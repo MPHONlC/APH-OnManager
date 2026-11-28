@@ -605,6 +605,7 @@ AoM.KnownAddonDependencies = {
 	["VulnerabilityTracker"] = { "LibAddonMenu-2.0" },
 	["WardenMastery"] = { "LibAddonMenu-2.0" },
 	["WaypointIt"] = { "Destinations", "LibDebugLogger", "MapPins", "QuestMap", "SimpleSkyshards" },
+	["WaypointPathfinder"] = { "AUI", "LibAddonMenu-2.0" },
 	["WayshrineArrow"] = { "LibAddonMenu-2.0" },
 	["WealthEvaluator"] = { "LibPrice", "MasterMerchant" },
 	["WerewolfRave"] = { "LibAddonMenu-2.0" },
