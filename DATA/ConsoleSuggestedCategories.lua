@@ -66,6 +66,7 @@ EsoTR	Unofficial game translations
 ESQL	Plug-Ins & Patches
 ExoYsCruxTracker	Arcanist
 EyeOnKeep	PvP
+FastReset	Raid Mods
 FCOLockpicker	Miscellaneous
 FunKillFeed	PvP
 GamePadHelper	Graphic UI Mods

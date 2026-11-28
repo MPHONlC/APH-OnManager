@@ -561,18 +561,18 @@
    "version": "0.17.0"
   },
   "0e9f8669-fa46-49bb-a578-54569ddb865b/ScoreboardFixXbox": {
-   "addOnVersion": "201",
+   "addOnVersion": "427",
    "addonId": "0e9f8669-fa46-49bb-a578-54569ddb865b",
    "apiVersion": "101051",
    "author": "RUSKlI",
-   "dependsOn": "",
-   "downloads": 31,
+   "dependsOn": "LibHarvensAddonSettings",
+   "downloads": 161,
    "folder": "ScoreboardFixXbox",
    "isLibrary": "",
    "optionalDependsOn": "",
    "title": "Scoreboard Fix Xbox BETA",
-   "updatedAt": 1791111889,
-   "version": "0.2.1"
+   "updatedAt": 1795894302,
+   "version": "0.4.27"
   },
   "0f2a1db4-049e-454b-96b8-52c65ff6cb85/DLCRoulette": {
    "addOnVersion": "5",
@@ -1980,13 +1980,13 @@
    "apiVersion": "101050 101051",
    "author": "j.hhh",
    "dependsOn": "",
-   "downloads": 54,
+   "downloads": 56,
    "folder": "MyUI",
    "isLibrary": "",
    "optionalDependsOn": "LibAddonMenu-2.0 LibStub LibGamepad CrutchAlerts",
    "title": "ttest",
-   "updatedAt": 1795826296,
-   "version": "v4.9"
+   "updatedAt": 1795877252,
+   "version": "v5.1"
   },
   "2d43e3ed-9017-4e93-95f0-125ddf2d99fa/ValknarrUIE": {
    "addOnVersion": "43",
@@ -3123,18 +3123,18 @@
    "version": "1.8"
   },
   "489ffb90-929c-4a85-965d-4ed59891c2fd/PBsCraftAssistant": {
-   "addOnVersion": "7",
+   "addOnVersion": "9",
    "addonId": "489ffb90-929c-4a85-965d-4ed59891c2fd",
    "apiVersion": "101050 101051",
    "author": "PinkBanther",
    "dependsOn": "",
-   "downloads": 5,
+   "downloads": 9,
    "folder": "PBsCraftAssistant",
    "isLibrary": "",
    "optionalDependsOn": "LibHarvensAddonSettings>=20106",
    "title": "PinkB's CraftAssistant(Beta)",
-   "updatedAt": 1795860786,
-   "version": "0.1.6"
+   "updatedAt": 1795893807,
+   "version": "0.1.8"
   },
   "48b63611-befb-44e1-b87a-1bac567ee234/AutoClaimGoldenPursuits": {
    "addOnVersion": "200010",
@@ -4752,13 +4752,13 @@
    "apiVersion": "101050 101051",
    "author": "PinkBanther",
    "dependsOn": "",
-   "downloads": 29,
+   "downloads": 31,
    "folder": "PBsBattleScrolls",
    "isLibrary": "",
    "optionalDependsOn": "LibHarvensAddonSettings>=20106 LibGroupBroadcast",
    "title": "PinkB's BattleScrolls",
-   "updatedAt": 1795854211,
-   "version": "0.4.2"
+   "updatedAt": 1795894462,
+   "version": "0.4.4"
   },
   "6ffa4cdf-3fbc-448c-84b8-6679bc28d4d3/exporter": {
    "addOnVersion": "3",
@@ -4803,7 +4803,7 @@
    "version": "0.8.2"
   },
   "7108ffcd-1a85-402c-a049-0559f5e1996e/PBsCraftAssistant": {
-   "addOnVersion": "7",
+   "addOnVersion": "9",
    "addonId": "7108ffcd-1a85-402c-a049-0559f5e1996e",
    "apiVersion": "101050 101051",
    "author": "PinkBanther",
@@ -4813,8 +4813,8 @@
    "isLibrary": "",
    "optionalDependsOn": "LibHarvensAddonSettings>=20106",
    "title": "PinkB's CraftAssistant",
-   "updatedAt": 1795861716,
-   "version": "0.1.6"
+   "updatedAt": 1795893772,
+   "version": "0.1.8"
   },
   "7121f08a-1fe7-4a77-b582-ad1815dcb6e6/LuiExecuteIcon": {
    "addOnVersion": "10001",
@@ -5186,13 +5186,13 @@
    "apiVersion": "101048",
    "author": "Vixen_Hunny",
    "dependsOn": "",
-   "downloads": 1151,
+   "downloads": 1223,
    "folder": "BetterEffectViewer",
    "isLibrary": "",
    "optionalDependsOn": "LibAddonMenu-2.0",
    "title": "Vixen's Effect Viewer",
-   "updatedAt": 1794096696,
-   "version": "5.0.0"
+   "updatedAt": 1795892384,
+   "version": "6.0.0"
   },
   "7b383e7f-a85f-491d-b950-dffc87bcec10/ArchdruidTracker": {
    "addOnVersion": "010101",
@@ -6670,13 +6670,13 @@
    "apiVersion": "101050 101051",
    "author": "PinkBanther",
    "dependsOn": "",
-   "downloads": 5,
+   "downloads": 7,
    "folder": "PBsBattleScrolls",
    "isLibrary": "",
    "optionalDependsOn": "LibHarvensAddonSettings>=20106 LibGroupBroadcast",
    "title": "PinkB's BattleScrolls(Beta)",
-   "updatedAt": 1795854244,
-   "version": "0.4.2"
+   "updatedAt": 1795894524,
+   "version": "0.4.4"
   },
   "9e3a7462-c06e-4ee2-a7da-ac5279f979c8/SetTracker": {
    "addOnVersion": "",
@@ -8364,13 +8364,13 @@
    "apiVersion": "101050 101051",
    "author": "PinkBanther",
    "dependsOn": "",
-   "downloads": 405,
+   "downloads": 616,
    "folder": "PBsTranslate",
    "isLibrary": "",
    "optionalDependsOn": "LibHarvensAddonSettings>=20106 LibGroupBroadcast",
    "title": "PinkB's Translator",
-   "updatedAt": 1792385191,
-   "version": "1.4.0-dev"
+   "updatedAt": 1795893687,
+   "version": "1.5.1-dev"
   },
   "c49eb98c-6821-47de-9cb2-10b972d1a55f/FurnishingTracker": {
    "addOnVersion": "",
@@ -8910,13 +8910,13 @@
    "apiVersion": "101050 101051",
    "author": "PinkBanther",
    "dependsOn": "",
-   "downloads": 164,
+   "downloads": 171,
    "folder": "PBsTranslate",
    "isLibrary": "",
    "optionalDependsOn": "LibHarvensAddonSettings>=20106 LibGroupBroadcast",
    "title": "PinkB's Translator(Beta)",
-   "updatedAt": 1795862899,
-   "version": "1.5.0-dev"
+   "updatedAt": 1795893641,
+   "version": "1.5.1-dev"
   },
   "cf1db8e3-57a8-40a1-b6ff-000333801e4c/Hazel": {
    "addOnVersion": "4057",
@@ -9953,6 +9953,20 @@
    "title": "Error Catcher",
    "updatedAt": 1795592504,
    "version": "ErrorCatcher-0.4.1-2026-11-24T234136"
+  },
+  "e5b53d10-715a-4a95-96f2-caad5883384d/FastReset": {
+   "addOnVersion": "2026112802",
+   "addonId": "e5b53d10-715a-4a95-96f2-caad5883384d",
+   "apiVersion": "101051",
+   "author": "FiNk3F13",
+   "dependsOn": "LibHarvensAddonSettings>=20103 LibGroupBroadcast>=95 LibRadialMenu",
+   "downloads": 2,
+   "folder": "FastReset",
+   "isLibrary": "",
+   "optionalDependsOn": "",
+   "title": "testing",
+   "updatedAt": 1795895106,
+   "version": "1.0.1"
   },
   "e5d7ad9e-23ff-4fdd-8531-4e3b7596ad76/Leo_sust_beta": {
    "addOnVersion": "",
@@ -11450,7 +11464,7 @@
    "folders": [
     "ScoreboardFixXbox"
    ],
-   "version": "0.2.1"
+   "version": "0.4.27"
   },
   "0f2a1db4-049e-454b-96b8-52c65ff6cb85": {
    "folders": [
@@ -12067,7 +12081,7 @@
    "folders": [
     "MyUI"
    ],
-   "version": "v4.9"
+   "version": "v5.1"
   },
   "2d43e3ed-9017-4e93-95f0-125ddf2d99fa": {
    "folders": [
@@ -12563,7 +12577,7 @@
    "folders": [
     "PBsCraftAssistant"
    ],
-   "version": "0.1.6"
+   "version": "0.1.8"
   },
   "48b63611-befb-44e1-b87a-1bac567ee234": {
    "folders": [
@@ -13256,7 +13270,7 @@
    "folders": [
     "PBsBattleScrolls"
    ],
-   "version": "0.4.2"
+   "version": "0.4.4"
   },
   "6ffa4cdf-3fbc-448c-84b8-6679bc28d4d3": {
    "folders": [
@@ -13281,7 +13295,7 @@
    "folders": [
     "PBsCraftAssistant"
    ],
-   "version": "0.1.6"
+   "version": "0.1.8"
   },
   "7121f08a-1fe7-4a77-b582-ad1815dcb6e6": {
    "folders": [
@@ -13457,7 +13471,7 @@
    "folders": [
     "BetterEffectViewer"
    ],
-   "version": "5.0.0"
+   "version": "6.0.0"
   },
   "7b383e7f-a85f-491d-b950-dffc87bcec10": {
    "folders": [
@@ -14101,7 +14115,7 @@
    "folders": [
     "PBsBattleScrolls"
    ],
-   "version": "0.4.2"
+   "version": "0.4.4"
   },
   "9e3a7462-c06e-4ee2-a7da-ac5279f979c8": {
    "folders": [
@@ -14822,7 +14836,7 @@
    "folders": [
     "PBsTranslate"
    ],
-   "version": "1.4.0-dev"
+   "version": "1.5.1-dev"
   },
   "c49eb98c-6821-47de-9cb2-10b972d1a55f": {
    "folders": [
@@ -15068,7 +15082,7 @@
    "folders": [
     "PBsTranslate"
    ],
-   "version": "1.5.0-dev"
+   "version": "1.5.1-dev"
   },
   "cf1db8e3-57a8-40a1-b6ff-000333801e4c": {
    "folders": [
@@ -15543,6 +15557,12 @@
     "ErrorCatcher"
    ],
    "version": "ErrorCatcher-0.4.1-2026-11-24T234136"
+  },
+  "e5b53d10-715a-4a95-96f2-caad5883384d": {
+   "folders": [
+    "FastReset"
+   ],
+   "version": "1.0.1"
   },
   "e5d7ad9e-23ff-4fdd-8531-4e3b7596ad76": {
    "folders": [
