@@ -261,6 +261,7 @@ AoM.KnownAddonDependencies = {
 	["HideResearchableIcon"] = { "ResearchAssistant" },
 	["HodorReflexes"] = { "LibCombat2", "LibCustomIcons", "LibCustomNames", "LibRadialMenu" },
 	["HodorReflexesIconExtension"] = { "LibCustomIcons", "LibCustomNames", "LibSlashCommander", "OdySupportIcons" },
+	["HotheadsWeaveHelper"] = { "LibAddonMenu-2.0" },
 	["HouseHotkey"] = { "LibRadialMenu" },
 	["HousingHub"] = { "DecoTrack" },
 	["HowManyFish"] = { "LibSlashCommander" },

@@ -415,7 +415,7 @@ CyrHUD		2026.11.15	559	101052
 CyrodiilMapLabels		1.9.2	4361	101052 101053
 CyrodiilScoreViewer		0.5.0	3166	101040
 CyroQuestManager		2.1	4208	101046
-CyroQueueStatus		1.4.2	5104	101051
+CyroQueueStatus		1.4.4	5104	101051
 DacksUndefinedGlobalsCatcher		1	4073	101045 101046
 DaedricTrickeryTracker		1.01	4080	101045
 DailyAlchemy		1.5.2	1899	101050
@@ -645,10 +645,12 @@ FurnitureCatalogue	9000000	9.0.0	1617	101051 101052
 FurnitureCatalogue_DevUtility		9.0.0	1617	101051 101052
 FurnitureFilter	2	1.0.1	4986	101051
 FurnitureShoppingList	2000000	2.0.0	1865	101051 101052
+FurysAccountSync	72	0.7.2	5106	101051 101052
 FurysCharacterTracker	193	1.9.3	5078	101051 101052
 FurysCommandCenter	103	1.0.3	5131	101051 101052
 FurysGuildToolset	192	1.34.14	5063	101051 101052
 FurysInventoryLedger	183	1.8.3	5099	101051 101052
+FurysQualityOfLife	78	0.6.18	5115	101051 101052
 FurysTankTools	410	0.4.10	5134	101051 101052
 GamePadHelper	10619	1.06.19	3268	101051
 GamePadHelper_GearComparison		1.03	4253	101047
@@ -804,6 +806,7 @@ HoFNotifier_jpFix		1.4.3.5	2977	101040
 HomesteadExtInfo		1.6	2134	101044 101045
 HomeStorageTracker		15.3	4196	101047
 HonestWrits	103010	1.3.1	4011	101050 101051
+HotheadsWeaveHelper	100	1.1	5135	101051
 HOTwindow	7	1.2.2	3948	101041 101042
 HouseAndWayshrine		1.0.3	4068	101047
 HouseClick		1.2	2962	101044
@@ -1291,7 +1294,7 @@ Raidificator	408040	4.8.4	1101	101051 101052
 RaidNotifier	230	2.30	1355	101046
 RaidNotifierZHPatch		2.28.1	3912	101041
 RajinesExpLeft	1	1.0	4636	101050
-Ramaladni_buff_debuff_tracker	10012	v1.0.1-Stable	5022	101051 101052
+Ramaladni_buff_debuff_tracker	10020	v1.0.2-Stable	5022	101051 101052
 RanckorsBaggage		v3.1.2	3933	101051
 RanckorsLeaderBoardTracker		v1.0.3	4047	101051
 Randwache	200	2.0.0	4842	101051 101050
@@ -1449,7 +1452,7 @@ SkillStyleCycler	10403	1.4.3	4014	101051
 Skillstyles	201	2.0.1	4178	101051 101052
 SkillTags		1.2	4446	101047
 SkullIssue	4	1.2.0	5026	101050 101051
-SkyshardPathfinder		0.4.37	5127	101051
+SkyshardPathfinder		0.4.46	5127	101051
 SkyShards	1064	10.64	128	101047 101048
 SlashBindButtons		1.4.2	4626	101049
 Slasher	81	2.51	1887	101052 101051
@@ -1699,7 +1702,7 @@ WARmartGuildHall	1	1.0	3816	101040 101041
 WarMask		1.4.0	4341	101048
 Wayfinder		1.2.1	4678	101051
 WaypointIt		1.14.12	955	101050 101051
-WaypointPathfinder	103	0.1.3	5129	101051
+WaypointPathfinder	106	0.1.6	5129	101051
 WayshrineArrow	1	0.1.0	5100	101051 101052
 WayshrineBlocker	2	1.1	4745	101050
 WCAI		1.0	4138	101045
@@ -1755,7 +1758,7 @@ YudosKillFeed		1.3.5	4390	101051
 YudosPowerStats		1.6.2	4323	101051
 ZaiDFTools	7122025	07.12.2025	4151	101048 101047
 ZBNS		2.0.6	2889	101044
-ZeraUI	10108	1.1.8	5116	101051
+ZeraUI	10191	1.1.91	5116	101051
 Zero_Panel	1000000	R1.0.0	4540	101049
 zFederGamepadCameraBoost	10002	1.0.2	4617	101049 101050
 Zgoo		1.34	1624	101045 101046

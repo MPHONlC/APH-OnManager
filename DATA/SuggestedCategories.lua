@@ -865,6 +865,7 @@ AoM.SuggestedCategories = {
 	["HomesteadExtInfo"] = "Homestead",
 	["HomeStorageTracker"] = "Bags, Bank, Inventory",
 	["HonestWrits"] = "RolePlay",
+	["HotheadsWeaveHelper"] = "Combat Mods",
 	["HOTwindow"] = "Buff, Debuff, Spell",
 	["HouseAndWayshrine"] = "Map, Coords, Compasses",
 	["HouseClick"] = "Graphic UI Mods",
