@@ -43,7 +43,7 @@ LibGroupCombatStats	20261004	2026-10-04	101046 101047	LibGroupCombatStats	m00nyO
 LibGroupPotionCooldowns	20260111	2026-01-11-fix	101046 101047	LibGroupPotionCooldowns	m00nyONE	c75ace9c-ba19-4bce-b7b1-4793854c4754
 LibGroupResources	95	2.0.0	101048 101049	LibGroupResources	sirinsidiator	f55094d7-29e8-4a43-a3f5-bd748dda7c09
 LibGroupUIReload	95	2.0.0	101048 101049	LibGroupUIReload	sirinsidiator	e06117c8-dc48-479b-aa35-08555712f2ef
-LibHarvensAddonSettings	20200	2.2.0	101049 101050	LibHarvensAddonSettings	votan73	ff73a91e-28b3-476c-be2b-ac5e47d079eb
+LibHarvensAddonSettings	20202	2.2.2	101051 101052	LibHarvensAddonSettings	votan73	ff73a91e-28b3-476c-be2b-ac5e47d079eb
 LibHistoire	1112	2.8.0	101051 101052	LibHistoire	sirinsidiator	f7fc3e7c-b17d-47bd-915b-40c09291efb0
 LibId64	28	1.0.1	101045 101046	LibId64	sirinsidiator	0faeb5c6-5fc7-48bc-91c6-61d863d7bf6e
 LibItemLinkDecoder	103	1.03	101049 101050	LibItemLinkDecoder	Delte	03b27b8e-253d-4288-ba88-4340d56faeac
@@ -70,7 +70,7 @@ LibTextFilter	13	1.0.7	101045 101046	LibTextFilter	sirinsidiator	e2dbb014-9ae4-4
 LibTextFormat	019	0.1.9	101050 101051	LibTextFormat	saranicole1980	cec7b602-5dc0-4af0-a949-cd5483dc7329
 LibTraitResearch	105	1.05	101049 101050	LibTraitResearch	Delte	deb4d4a9-52ea-4c0d-b446-dbcf31a7d437
 LibUndauntedPledges	102020	1.2.2	101046 101047	LibUndauntedPledges	code65536	9a183ede-4e80-4f0b-bf0c-13843831d603
-LibUser562	15	2.4	101048 101049 101050 101051	LibUser562	user562x	a76fc220-27fb-4174-8821-27351c50fea5
+LibUser562	16	2.5	101048 101049 101050 101051	LibUser562	user562x	a76fc220-27fb-4174-8821-27351c50fea5
 LibZone	0901	9.01	101051 101052	LibZone	Baertram_ESOUI	271c1d87-b92b-4c7e-b1c6-199f8a56c776
 LuiData	7231	7.2.3.1	101051 101052	LuiData	Dack.Janiels	9bb39b20-896b-4b23-a901-0c9d110edac7
 LuiMedia	7134	7.1.3.4	101051 101052	LuiMedia	Dack.Janiels	0b695623-5ffb-4700-835c-fa628fdcb1ba

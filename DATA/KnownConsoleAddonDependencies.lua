@@ -51,6 +51,7 @@ cChat	LibAsync
 ChatBeGone	LibAddonMenu-2.0	LibChatMessage	LibHarvensAddonSettings	pChat	rChat
 ClearSight	LibHarvensAddonSettings
 CombatAlerts	LibAddonMenu-2.0
+CombatBar	ActionBarSkillStyles	Untaunted
 CombatMascot	LibAddonMenu-2.0
 CombatMetrics2	LibRadialMenu
 CompanionPerkTracker	LibAddonMenu-2.0
@@ -156,6 +157,7 @@ LibPromises	LibDebugLogger	Taneth
 LibQuestStatus	LibAddonMenu-2.0
 LibRecipe	DebugLogViewer	LibDebugLogger
 LibTextFilter	Taneth
+LibUser562	LibGroupBroadcast
 LibVotansAddonList	AddonCategory	AddonSelector
 LibZone	LibSlashCommander
 LiveAchiever	LibVotans

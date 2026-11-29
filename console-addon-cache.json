@@ -118,13 +118,13 @@
    "apiVersion": "101051",
    "author": "Toudidef",
    "dependsOn": "LibAddonMenu-2.0",
-   "downloads": 76,
+   "downloads": 82,
    "folder": "TrueRessourceBars",
    "isLibrary": "",
    "optionalDependsOn": "",
    "title": "True Ressource Bars",
-   "updatedAt": 1795863811,
-   "version": "1.3"
+   "updatedAt": 1795948333,
+   "version": "1.4"
   },
   "0495e6ed-49a8-4a03-b529-048fbc4b758a/Andy": {
    "addOnVersion": "101100",
@@ -1084,13 +1084,13 @@
    "apiVersion": "101050 101051",
    "author": "PinkBanther",
    "dependsOn": "",
-   "downloads": 5,
+   "downloads": 7,
    "folder": "PBsQuickChat",
    "isLibrary": "",
    "optionalDependsOn": "LibHarvensAddonSettings>=20106",
    "title": "PinkB's QuickChat(Beta)",
-   "updatedAt": 1795063593,
-   "version": "0.3.0"
+   "updatedAt": 1795945595,
+   "version": "0.4.1"
   },
   "1987390f-3dbd-407c-996d-aa3ef3ad9773/YeOldeInfos": {
    "addOnVersion": "202",
@@ -4752,27 +4752,27 @@
    "apiVersion": "101050 101051",
    "author": "PinkBanther",
    "dependsOn": "",
-   "downloads": 31,
+   "downloads": 49,
    "folder": "PBsBattleScrolls",
    "isLibrary": "",
    "optionalDependsOn": "LibHarvensAddonSettings>=20106 LibGroupBroadcast",
    "title": "PinkB's BattleScrolls",
-   "updatedAt": 1795894462,
-   "version": "0.4.4"
+   "updatedAt": 1795952689,
+   "version": "0.5.0"
   },
   "6ffa4cdf-3fbc-448c-84b8-6679bc28d4d3/exporter": {
-   "addOnVersion": "3",
+   "addOnVersion": "4",
    "addonId": "6ffa4cdf-3fbc-448c-84b8-6679bc28d4d3",
    "apiVersion": "101050 101051",
    "author": "tiptoeing8680",
    "dependsOn": "",
-   "downloads": 2,
+   "downloads": 6,
    "folder": "exporter",
    "isLibrary": "",
    "optionalDependsOn": "LibHarvensAddonSettings",
    "title": "exporter",
-   "updatedAt": 1795572532,
-   "version": "0.2.1"
+   "updatedAt": 1795933650,
+   "version": "0.2.2"
   },
   "709a6cab-1710-4ae0-803a-1b4957a0a59a/MyDamageTracker": {
    "addOnVersion": "",
@@ -4892,13 +4892,13 @@
    "apiVersion": "101051 101050",
    "author": "SugaComa",
    "dependsOn": "",
-   "downloads": 979,
+   "downloads": 988,
    "folder": "CallToArm",
    "isLibrary": "",
    "optionalDependsOn": "LibHarvensAddonSettings LibConsoleDialogs",
    "title": "Call To Arms",
-   "updatedAt": 1795905867,
-   "version": "1.4.5"
+   "updatedAt": 1795971279,
+   "version": "1.4.7"
   },
   "73752f6e-3ac5-4ecd-9bfe-b71c1b926c3b/LibConsoleDialogs": {
    "addOnVersion": "10004",
@@ -5053,6 +5053,20 @@
    "title": "Aldrens Grandmaster Workshop",
    "updatedAt": 1784237248,
    "version": "2.0.1"
+  },
+  "76b60fca-3420-4db5-ab1d-f9eea3bc83ed/AddOnAddOff": {
+   "addOnVersion": "10",
+   "addonId": "76b60fca-3420-4db5-ab1d-f9eea3bc83ed",
+   "apiVersion": "101050",
+   "author": "-Chin",
+   "dependsOn": "LibHarvensAddonSettings",
+   "downloads": 3,
+   "folder": "AddOnAddOff",
+   "isLibrary": "",
+   "optionalDependsOn": "",
+   "title": "Add-on, Add-off",
+   "updatedAt": 1795976832,
+   "version": "0.1.10"
   },
   "76d8e5e1-619c-48d4-b331-b3895b578dc6/MARA": {
    "addOnVersion": "6",
@@ -5241,14 +5255,14 @@
    "addonId": "7b985ca5-bafc-42c9-be94-041c712725d9",
    "apiVersion": "101048 101049 101050 101051",
    "author": "user562x",
-   "dependsOn": "LibUser562>=15",
-   "downloads": 37,
+   "dependsOn": "LibUser562>=16",
+   "downloads": 39,
    "folder": "MyExtras",
    "isLibrary": "",
    "optionalDependsOn": "",
    "title": "MyExtras",
-   "updatedAt": 1795928648,
-   "version": "11.8"
+   "updatedAt": 1795943053,
+   "version": "13"
   },
   "7c18ff01-65ca-424a-9797-987227ea3ac6/CombatTopHealthbar": {
    "addOnVersion": "",
@@ -5811,18 +5825,18 @@
    "version": "1.0.0"
   },
   "8d7c9b63-ddca-49fd-9d5c-ef22b9970f14/PBsCombatAssistant": {
-   "addOnVersion": "8",
+   "addOnVersion": "9",
    "addonId": "8d7c9b63-ddca-49fd-9d5c-ef22b9970f14",
    "apiVersion": "101050 101051",
    "author": "PinkBanther",
    "dependsOn": "",
-   "downloads": 8,
+   "downloads": 9,
    "folder": "PBsCombatAssistant",
    "isLibrary": "",
    "optionalDependsOn": "LibHarvensAddonSettings>=20106",
    "title": "PinkB's CombatAssistant(Beta)",
-   "updatedAt": 1795474738,
-   "version": "0.4.1"
+   "updatedAt": 1795951266,
+   "version": "0.5.1"
   },
   "8d7c9b63-ddca-49fd-9d5c-ef22b9970f14/PBsEmber": {
    "addOnVersion": "3",
@@ -6021,18 +6035,18 @@
    "version": "1.0.4"
   },
   "907d1030-3b91-4fa4-a87d-05125dec0012/PBsCombatAssistant": {
-   "addOnVersion": "8",
+   "addOnVersion": "9",
    "addonId": "907d1030-3b91-4fa4-a87d-05125dec0012",
    "apiVersion": "101050 101051",
    "author": "PinkBanther",
    "dependsOn": "",
-   "downloads": 0,
+   "downloads": 6,
    "folder": "PBsCombatAssistant",
    "isLibrary": "",
    "optionalDependsOn": "LibHarvensAddonSettings>=20106",
    "title": "PinkB's CombatAssistant Original by Meru-Sawa",
-   "updatedAt": 1795474691,
-   "version": "0.4.1"
+   "updatedAt": 1795951306,
+   "version": "0.5.0"
   },
   "90c97baa-6170-421f-bd23-7fd88500168d/LibMessagePlugin": {
    "addOnVersion": "110",
@@ -6670,13 +6684,13 @@
    "apiVersion": "101050 101051",
    "author": "PinkBanther",
    "dependsOn": "",
-   "downloads": 7,
+   "downloads": 9,
    "folder": "PBsBattleScrolls",
    "isLibrary": "",
    "optionalDependsOn": "LibHarvensAddonSettings>=20106 LibGroupBroadcast",
    "title": "PinkB's BattleScrolls(Beta)",
-   "updatedAt": 1795894524,
-   "version": "0.4.4"
+   "updatedAt": 1795952658,
+   "version": "0.5.0"
   },
   "9e3a7462-c06e-4ee2-a7da-ac5279f979c8/SetTracker": {
    "addOnVersion": "",
@@ -7043,18 +7057,18 @@
    "version": "0.5.1"
   },
   "a76fc220-27fb-4174-8821-27351c50fea5/LibUser562": {
-   "addOnVersion": "15",
+   "addOnVersion": "16",
    "addonId": "a76fc220-27fb-4174-8821-27351c50fea5",
    "apiVersion": "101048 101049 101050 101051",
    "author": "user562x",
    "dependsOn": "",
-   "downloads": 9206,
+   "downloads": 10884,
    "folder": "LibUser562",
    "isLibrary": "true",
-   "optionalDependsOn": "",
+   "optionalDependsOn": "LibGroupBroadcast",
    "title": "LibUser562",
-   "updatedAt": 1795421184,
-   "version": "2.4"
+   "updatedAt": 1795942186,
+   "version": "2.5"
   },
   "a77b6722-e51b-4b17-9543-632248774cf3/StyleNewCleaner": {
    "addOnVersion": "000100000",
@@ -7573,6 +7587,20 @@
    "title": "Hide Targetframe by JH",
    "updatedAt": 1789580583,
    "version": "Final version"
+  },
+  "b220ad35-e9d5-4e43-89b9-7461571a5bef/CombatBar": {
+   "addOnVersion": "30000",
+   "addonId": "b220ad35-e9d5-4e43-89b9-7461571a5bef",
+   "apiVersion": "101050",
+   "author": "Bucketmore",
+   "dependsOn": "",
+   "downloads": 6,
+   "folder": "CombatBar",
+   "isLibrary": "",
+   "optionalDependsOn": "ActionBarSkillStyles Untaunted",
+   "title": "CombatBar",
+   "updatedAt": 1795955391,
+   "version": "v1.3"
   },
   "b22ade94-a817-47da-bc4f-cfa7e1dd25ff/EyesOfTheUndaunted": {
    "addOnVersion": "15103",
@@ -9941,18 +9969,18 @@
    "version": "ErrorCatcher-0.4.1-2026-11-24T234136"
   },
   "e5b53d10-715a-4a95-96f2-caad5883384d/FastReset": {
-   "addOnVersion": "2026112802",
+   "addOnVersion": "2026112914",
    "addonId": "e5b53d10-715a-4a95-96f2-caad5883384d",
    "apiVersion": "101051",
    "author": "FiNk3F13",
    "dependsOn": "LibHarvensAddonSettings>=20103 LibGroupBroadcast>=95 LibRadialMenu",
-   "downloads": 2,
+   "downloads": 25,
    "folder": "FastReset",
    "isLibrary": "",
    "optionalDependsOn": "",
    "title": "testing",
-   "updatedAt": 1795895106,
-   "version": "1.0.1"
+   "updatedAt": 1795973734,
+   "version": "1.0.15"
   },
   "e5d7ad9e-23ff-4fdd-8531-4e3b7596ad76/Leo_sust_beta": {
    "addOnVersion": "",
@@ -10044,13 +10072,13 @@
    "apiVersion": "101050 101051",
    "author": "PinkBanther",
    "dependsOn": "",
-   "downloads": 8,
+   "downloads": 21,
    "folder": "PBsQuickChat",
    "isLibrary": "",
    "optionalDependsOn": "LibHarvensAddonSettings>=20106",
    "title": "PinkB's QuickChat",
-   "updatedAt": 1795063736,
-   "version": "0.3.0"
+   "updatedAt": 1795945625,
+   "version": "0.4.1"
   },
   "e739c3a3-b9ea-4ac4-afff-0962e63338c6/ESOCGoldDigger": {
    "addOnVersion": "19",
@@ -11145,18 +11173,18 @@
    "version": "1.6.0"
   },
   "ff73a91e-28b3-476c-be2b-ac5e47d079eb/LibHarvensAddonSettings": {
-   "addOnVersion": "20200",
+   "addOnVersion": "20202",
    "addonId": "ff73a91e-28b3-476c-be2b-ac5e47d079eb",
-   "apiVersion": "101049 101050",
+   "apiVersion": "101051 101052",
    "author": "votan73",
    "dependsOn": "",
-   "downloads": 2859851,
+   "downloads": 3003505,
    "folder": "LibHarvensAddonSettings",
    "isLibrary": "true",
    "optionalDependsOn": "",
    "title": "LibHarvensAddonSettings",
-   "updatedAt": 1784461683,
-   "version": "2.2.0"
+   "updatedAt": 1795957494,
+   "version": "2.2.2"
   },
   "ffe303a8-aa0e-4c0c-a21f-62dcc0da1107/PointsofColor": {
    "addOnVersion": "262",
@@ -11240,7 +11268,7 @@
    "folders": [
     "TrueRessourceBars"
    ],
-   "version": "1.3"
+   "version": "1.4"
   },
   "0495e6ed-49a8-4a03-b529-048fbc4b758a": {
    "folders": [
@@ -11672,7 +11700,7 @@
    "folders": [
     "PBsQuickChat"
    ],
-   "version": "0.3.0"
+   "version": "0.4.1"
   },
   "1987390f-3dbd-407c-996d-aa3ef3ad9773": {
    "folders": [
@@ -13256,13 +13284,13 @@
    "folders": [
     "PBsBattleScrolls"
    ],
-   "version": "0.4.4"
+   "version": "0.5.0"
   },
   "6ffa4cdf-3fbc-448c-84b8-6679bc28d4d3": {
    "folders": [
     "exporter"
    ],
-   "version": "0.2.1"
+   "version": "0.2.2"
   },
   "709a6cab-1710-4ae0-803a-1b4957a0a59a": {
    "folders": [
@@ -13317,7 +13345,7 @@
    "folders": [
     "CallToArm"
    ],
-   "version": "1.4.5"
+   "version": "1.4.7"
   },
   "73752f6e-3ac5-4ecd-9bfe-b71c1b926c3b": {
    "folders": [
@@ -13389,6 +13417,12 @@
   "765c8914-fa3a-4662-8b55-9edead0f309a": {
    "folders": [],
    "version": "v1.3"
+  },
+  "76b60fca-3420-4db5-ab1d-f9eea3bc83ed": {
+   "folders": [
+    "AddOnAddOff"
+   ],
+   "version": "0.1.10"
   },
   "76d8e5e1-619c-48d4-b331-b3895b578dc6": {
    "folders": [
@@ -13482,7 +13516,7 @@
    "folders": [
     "MyExtras"
    ],
-   "version": "11.8"
+   "version": "13"
   },
   "7c18ff01-65ca-424a-9797-987227ea3ac6": {
    "folders": [
@@ -13734,7 +13768,7 @@
    "folders": [
     "PBsCombatAssistant"
    ],
-   "version": "0.4.1"
+   "version": "0.5.1"
   },
   "8dc100fb-6c43-4ea7-ba01-1a23d306e216": {
    "folders": [
@@ -13822,7 +13856,7 @@
    "folders": [
     "PBsCombatAssistant"
    ],
-   "version": "0.4.1"
+   "version": "0.5.0"
   },
   "90c97baa-6170-421f-bd23-7fd88500168d": {
    "folders": [
@@ -14101,7 +14135,7 @@
    "folders": [
     "PBsBattleScrolls"
    ],
-   "version": "0.4.4"
+   "version": "0.5.0"
   },
   "9e3a7462-c06e-4ee2-a7da-ac5279f979c8": {
    "folders": [
@@ -14265,7 +14299,7 @@
    "folders": [
     "LibUser562"
    ],
-   "version": "2.4"
+   "version": "2.5"
   },
   "a77b6722-e51b-4b17-9543-632248774cf3": {
    "folders": [
@@ -14484,6 +14518,12 @@
     "NoTargetFrame"
    ],
    "version": "Final version"
+  },
+  "b220ad35-e9d5-4e43-89b9-7461571a5bef": {
+   "folders": [
+    "CombatBar"
+   ],
+   "version": "v1.3"
   },
   "b22ade94-a817-47da-bc4f-cfa7e1dd25ff": {
    "folders": [
@@ -15542,7 +15582,7 @@
    "folders": [
     "FastReset"
    ],
-   "version": "1.0.1"
+   "version": "1.0.15"
   },
   "e5d7ad9e-23ff-4fdd-8531-4e3b7596ad76": {
    "folders": [
@@ -15584,7 +15624,7 @@
    "folders": [
     "PBsQuickChat"
    ],
-   "version": "0.3.0"
+   "version": "0.4.1"
   },
   "e739c3a3-b9ea-4ac4-afff-0962e63338c6": {
    "folders": [
@@ -16071,7 +16111,7 @@
    "folders": [
     "LibHarvensAddonSettings"
    ],
-   "version": "2.2.0"
+   "version": "2.2.2"
   },
   "ffe303a8-aa0e-4c0c-a21f-62dcc0da1107": {
    "folders": [
