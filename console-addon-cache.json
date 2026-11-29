@@ -4892,13 +4892,13 @@
    "apiVersion": "101051 101050",
    "author": "SugaComa",
    "dependsOn": "",
-   "downloads": 945,
+   "downloads": 979,
    "folder": "CallToArm",
    "isLibrary": "",
    "optionalDependsOn": "LibHarvensAddonSettings LibConsoleDialogs",
    "title": "Call To Arms",
-   "updatedAt": 1795196055,
-   "version": "1.3.3"
+   "updatedAt": 1795905867,
+   "version": "1.4.5"
   },
   "73752f6e-3ac5-4ecd-9bfe-b71c1b926c3b/LibConsoleDialogs": {
    "addOnVersion": "10004",
@@ -5242,13 +5242,13 @@
    "apiVersion": "101048 101049 101050 101051",
    "author": "user562x",
    "dependsOn": "LibUser562>=15",
-   "downloads": 36,
+   "downloads": 37,
    "folder": "MyExtras",
    "isLibrary": "",
    "optionalDependsOn": "",
    "title": "MyExtras",
-   "updatedAt": 1795421152,
-   "version": "9.7"
+   "updatedAt": 1795928648,
+   "version": "11.8"
   },
   "7c18ff01-65ca-424a-9797-987227ea3ac6/CombatTopHealthbar": {
    "addOnVersion": "",
@@ -7574,20 +7574,6 @@
    "updatedAt": 1789580583,
    "version": "Final version"
   },
-  "b220ad35-e9d5-4e43-89b9-7461571a5bef/CombatBar": {
-   "addOnVersion": "110",
-   "addonId": "b220ad35-e9d5-4e43-89b9-7461571a5bef",
-   "apiVersion": "101050",
-   "author": "Bucketmore",
-   "dependsOn": "",
-   "downloads": 2,
-   "folder": "CombatBar",
-   "isLibrary": "",
-   "optionalDependsOn": "",
-   "title": "CombatBar",
-   "updatedAt": 1795861195,
-   "version": "v1.1.0"
-  },
   "b22ade94-a817-47da-bc4f-cfa7e1dd25ff/EyesOfTheUndaunted": {
    "addOnVersion": "15103",
    "addonId": "b22ade94-a817-47da-bc4f-cfa7e1dd25ff",
@@ -8611,18 +8597,18 @@
    "version": "v2.3"
   },
   "ca0d62e7-58ab-4ea4-9729-f139cb28a64d/LoreLibrary": {
-   "addOnVersion": "01000128",
+   "addOnVersion": "01000129",
    "addonId": "ca0d62e7-58ab-4ea4-9729-f139cb28a64d",
    "apiVersion": "101051 101050",
    "author": "Shinni42",
    "dependsOn": "LibHarvensAddonSettings",
-   "downloads": 23767,
+   "downloads": 23928,
    "folder": "LoreLibrary",
    "isLibrary": "",
    "optionalDependsOn": "MiniMap VotansMiniMap AUI LibHarvensAddonSettings",
    "title": "Lore Book Locations",
-   "updatedAt": 1795838413,
-   "version": "1.0.128"
+   "updatedAt": 1795924813,
+   "version": "1.0.129"
   },
   "cae51d07-5b11-4feb-ab79-11e17ca47dca/KhajiitFengShui": {
    "addOnVersion": "137",
@@ -13331,7 +13317,7 @@
    "folders": [
     "CallToArm"
    ],
-   "version": "1.3.3"
+   "version": "1.4.5"
   },
   "73752f6e-3ac5-4ecd-9bfe-b71c1b926c3b": {
    "folders": [
@@ -13496,7 +13482,7 @@
    "folders": [
     "MyExtras"
    ],
-   "version": "9.7"
+   "version": "11.8"
   },
   "7c18ff01-65ca-424a-9797-987227ea3ac6": {
    "folders": [
@@ -14499,12 +14485,6 @@
    ],
    "version": "Final version"
   },
-  "b220ad35-e9d5-4e43-89b9-7461571a5bef": {
-   "folders": [
-    "CombatBar"
-   ],
-   "version": "v1.1.0"
-  },
   "b22ade94-a817-47da-bc4f-cfa7e1dd25ff": {
    "folders": [
     "EyesOfTheUndaunted"
@@ -14952,7 +14932,7 @@
    "folders": [
     "LoreLibrary"
    ],
-   "version": "1.0.128"
+   "version": "1.0.129"
   },
   "cae51d07-5b11-4feb-ab79-11e17ca47dca": {
    "folders": [
