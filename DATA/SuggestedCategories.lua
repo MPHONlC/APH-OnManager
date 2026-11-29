@@ -689,6 +689,7 @@ AoM.SuggestedCategories = {
 	["FurysGuildToolset"] = "Group, Guild & Friends",
 	["FurysInventoryLedger"] = "Bags, Bank, Inventory",
 	["FurysQualityOfLife"] = "Miscellaneous",
+	["FurysTankTools"] = "Tank",
 	["GamePadHelper"] = "Graphic UI Mods",
 	["GamePadHelper_GearComparison"] = "Plug-Ins & Patches",
 	["GamePadHelper_InventoryCovetousCountess"] = "Plug-Ins & Patches",

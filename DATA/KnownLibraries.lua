@@ -133,7 +133,7 @@ LibGuardArrow	100	1.0.1	3553	100036	LibGuardArrow	LibGuardArrow
 LibGuildRoster	104	1.0.4	2784	101049 101050	LibGuildRoster	LibGuildRoster
 LibGuildStore	105	3.8.34	2753	101049 101050	Master Merchant 3.0	LibGuildStore
 LibHandler	3	0.0.3	3156	101033 101034	LibHandler	LibHandler
-LibHarvensAddonSettings	20201	2.2.1	584	101051 101052	LibHarvensAddonSettings	LHAS
+LibHarvensAddonSettings	20202	2.2.2	584	101051 101052	LibHarvensAddonSettings	LHAS
 LibHistoire	1112	2.8.0	2817	101051 101052	LibHistoire	LibHistoire
 LibId64	28	1.0.1	3585	101045 101046	LibId64	LibId64
 LibImplex	25	25	4108	101049	LibImplex	LibImplex
