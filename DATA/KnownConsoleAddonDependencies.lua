@@ -203,6 +203,7 @@ PBsCombatAssistant	LibHarvensAddonSettings
 PBsCompanionAffinity	LibHarvensAddonSettings
 PBsCompass	LibHarvensAddonSettings
 PBsConsoleHudCustomizer	LibHarvensAddonSettings
+PBsCostumeChanger	LibHarvensAddonSettings
 PBsCraftAssistant	LibHarvensAddonSettings
 PBsCraftMaterialAssistant	LibHarvensAddonSettings
 PBsCyrodiilAlert	LibHarvensAddonSettings
@@ -269,7 +270,7 @@ SimpleOffBalanceTracker	LibHarvensAddonSettings
 SkyShards	DebugLogViewer	LibDebugLogger
 SlayansBossTimer	LibChatMessage
 SmartTrader	LibConsoleLogger
-SnipersFriend	LibHarvensAddonSettings
+SnipersFriend	LibConsoleLogger	LibHarvensAddonSettings
 SpaulderNotifier	LibHarvensAddonSettings
 STARS	LibHarvensAddonSettings
 StonehulkDominationTracker	LibAddonMenu-2.0

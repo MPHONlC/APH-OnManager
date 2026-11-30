@@ -1070,13 +1070,13 @@
    "apiVersion": "101049 101050",
    "author": "clubwratt",
    "dependsOn": "",
-   "downloads": 55,
+   "downloads": 177,
    "folder": "SnipersFriend",
    "isLibrary": "",
    "optionalDependsOn": "LibHarvensAddonSettings",
    "title": "Snipers Friend",
-   "updatedAt": 1791026945,
-   "version": "SnipersFriend-0.8.0-2026-10-03T042857"
+   "updatedAt": 1796001022,
+   "version": "SnipersFriend-0.9.0-2026-11-29T171008"
   },
   "18f58bd9-6671-4da3-9a9e-fb27a4cec897/PBsQuickChat": {
    "addOnVersion": "1",
@@ -1189,6 +1189,20 @@
    "title": "Camera Angles",
    "updatedAt": 1795037327,
    "version": "CameraAngles-1.0.1-2026-11-18T132834"
+  },
+  "1b2fb21a-46e4-4647-82d4-864730775bb9/PBsCostumeChanger": {
+   "addOnVersion": "1",
+   "addonId": "1b2fb21a-46e4-4647-82d4-864730775bb9",
+   "apiVersion": "101050 101051",
+   "author": "PinkBanther",
+   "dependsOn": "",
+   "downloads": 1,
+   "folder": "PBsCostumeChanger",
+   "isLibrary": "",
+   "optionalDependsOn": "LibHarvensAddonSettings>=20106",
+   "title": "PinkB's SandBox",
+   "updatedAt": 1795994234,
+   "version": "0.1"
   },
   "1d8faf08-ce78-4d71-8e33-81d704e62fc5/CompanionRapport": {
    "addOnVersion": "221",
@@ -1513,18 +1527,18 @@
    "version": "V 0.1"
   },
   "23989a49-5901-4ccb-9b71-6e848d4bceee/BetterCharacterOverview": {
-   "addOnVersion": "11600",
+   "addOnVersion": "11700",
    "addonId": "23989a49-5901-4ccb-9b71-6e848d4bceee",
    "apiVersion": "101050 101051",
    "author": "clubwratt",
    "dependsOn": "",
-   "downloads": 121,
+   "downloads": 128,
    "folder": "BetterCharacterOverview",
    "isLibrary": "",
    "optionalDependsOn": "",
    "title": "BetterCharacterOverview (Patch)",
-   "updatedAt": 1795591286,
-   "version": "BetterCharacterOverview-1.16.0-2026-11-24T232114"
+   "updatedAt": 1796001301,
+   "version": "BetterCharacterOverview-1.17.0-2026-11-29T171447"
   },
   "23c4dbd3-8273-4fc3-8416-f6c79eeb76ab/ESOBuildTracker": {
    "addOnVersion": "4",
@@ -1980,13 +1994,13 @@
    "apiVersion": "101050 101051",
    "author": "j.hhh",
    "dependsOn": "",
-   "downloads": 56,
+   "downloads": 58,
    "folder": "MyUI",
    "isLibrary": "",
    "optionalDependsOn": "LibAddonMenu-2.0 LibStub LibGamepad CrutchAlerts",
    "title": "ttest",
-   "updatedAt": 1795877252,
-   "version": "v5.1"
+   "updatedAt": 1795992429,
+   "version": "v5.3"
   },
   "2d43e3ed-9017-4e93-95f0-125ddf2d99fa/ValknarrUIE": {
    "addOnVersion": "43",
@@ -4481,18 +4495,18 @@
    "version": "1.1"
   },
   "66e37433-eec7-410c-8d64-001233195f18/PerCharacterMounts": {
-   "addOnVersion": "15",
+   "addOnVersion": "17",
    "addonId": "66e37433-eec7-410c-8d64-001233195f18",
    "apiVersion": "101051",
    "author": "-Chin",
    "dependsOn": "",
-   "downloads": 18,
+   "downloads": 28,
    "folder": "PerCharacterMounts",
    "isLibrary": "",
    "optionalDependsOn": "LibAddonMenu-2.0 LibHarvensAddonSettings",
    "title": "Mount Shuffle - Random Favorite Mount per Character",
-   "updatedAt": 1791645690,
-   "version": "1.5.1"
+   "updatedAt": 1795987785,
+   "version": "1.5.3"
   },
   "670babe5-297e-4cb3-88d6-cda790275d1a/UnknownFilter": {
    "addOnVersion": "302",
@@ -4892,13 +4906,13 @@
    "apiVersion": "101051 101050",
    "author": "SugaComa",
    "dependsOn": "",
-   "downloads": 988,
+   "downloads": 1004,
    "folder": "CallToArm",
    "isLibrary": "",
    "optionalDependsOn": "LibHarvensAddonSettings LibConsoleDialogs",
    "title": "Call To Arms",
-   "updatedAt": 1795971279,
-   "version": "1.4.7"
+   "updatedAt": 1795993434,
+   "version": "1.4.12"
   },
   "73752f6e-3ac5-4ecd-9bfe-b71c1b926c3b/LibConsoleDialogs": {
    "addOnVersion": "10004",
@@ -5055,18 +5069,18 @@
    "version": "2.0.1"
   },
   "76b60fca-3420-4db5-ab1d-f9eea3bc83ed/AddOnAddOff": {
-   "addOnVersion": "10",
+   "addOnVersion": "29",
    "addonId": "76b60fca-3420-4db5-ab1d-f9eea3bc83ed",
    "apiVersion": "101050",
    "author": "-Chin",
    "dependsOn": "LibHarvensAddonSettings",
-   "downloads": 3,
+   "downloads": 23,
    "folder": "AddOnAddOff",
    "isLibrary": "",
    "optionalDependsOn": "",
    "title": "Add-on, Add-off",
-   "updatedAt": 1795976832,
-   "version": "0.1.10"
+   "updatedAt": 1795991920,
+   "version": "0.1.29"
   },
   "76d8e5e1-619c-48d4-b331-b3895b578dc6/MARA": {
    "addOnVersion": "6",
@@ -6432,13 +6446,13 @@
    "apiVersion": "101050",
    "author": "clubwratt",
    "dependsOn": "",
-   "downloads": 656,
+   "downloads": 708,
    "folder": "SatchelExchange",
    "isLibrary": "",
    "optionalDependsOn": "LibConsoleLogger LibRadialMenu",
    "title": "Satchel Exchange",
-   "updatedAt": 1795855836,
-   "version": "SatchelExchange-0.12.2-2026-11-28T005023"
+   "updatedAt": 1795996745,
+   "version": "SatchelExchange-0.13.0-2026-11-29T155848"
   },
   "981d34f1-c0ba-4bc4-afa2-490348db8c16/PBsAutoLoot": {
    "addOnVersion": "5",
@@ -7028,6 +7042,20 @@
    "updatedAt": 1785825590,
    "version": "2.1.1"
   },
+  "a6ebed0c-d881-4caa-bd1c-702d7a156788/FishingAssistant": {
+   "addOnVersion": "10",
+   "addonId": "a6ebed0c-d881-4caa-bd1c-702d7a156788",
+   "apiVersion": "101050 101051",
+   "author": "Crzytoast1",
+   "dependsOn": "",
+   "downloads": 3,
+   "folder": "FishingAssistant",
+   "isLibrary": "",
+   "optionalDependsOn": "",
+   "title": "Fishing Assistant",
+   "updatedAt": 1795979344,
+   "version": "1.0.1"
+  },
   "a70e4425-99f9-4fdb-85da-dc21b578e10f/atronachTracker": {
    "addOnVersion": "",
    "addonId": "a70e4425-99f9-4fdb-85da-dc21b578e10f",
@@ -7083,20 +7111,6 @@
    "title": "Style New Cleaner",
    "updatedAt": 1783028539,
    "version": "1.0.3"
-  },
-  "a81be41a-b218-428d-a90f-c54380141fa6/TMEHorizon": {
-   "addOnVersion": "201",
-   "addonId": "a81be41a-b218-428d-a90f-c54380141fa6",
-   "apiVersion": "101051 101052 2.5.3.0",
-   "author": "m1lkst3ak",
-   "dependsOn": "LibHarvensAddonSettings",
-   "downloads": 6,
-   "folder": "TMEHorizon",
-   "isLibrary": "",
-   "optionalDependsOn": "",
-   "title": "Expanded Camera",
-   "updatedAt": 1795817417,
-   "version": "test"
   },
   "a847021b-2ae6-4d43-81a4-9a8f3985f8b8/TamrielTextStudio": {
    "addOnVersion": "",
@@ -7589,7 +7603,7 @@
    "version": "Final version"
   },
   "b220ad35-e9d5-4e43-89b9-7461571a5bef/CombatBar": {
-   "addOnVersion": "30000",
+   "addOnVersion": "30001",
    "addonId": "b220ad35-e9d5-4e43-89b9-7461571a5bef",
    "apiVersion": "101050",
    "author": "Bucketmore",
@@ -7599,8 +7613,8 @@
    "isLibrary": "",
    "optionalDependsOn": "ActionBarSkillStyles Untaunted",
    "title": "CombatBar",
-   "updatedAt": 1795955391,
-   "version": "v1.3"
+   "updatedAt": 1795994637,
+   "version": "v3.0.1"
   },
   "b22ade94-a817-47da-bc4f-cfa7e1dd25ff/EyesOfTheUndaunted": {
    "addOnVersion": "15103",
@@ -7617,18 +7631,18 @@
    "version": "1.51.03"
   },
   "b23b1b15-1b8f-4f2a-882b-95bbe7eaf985/OnePack": {
-   "addOnVersion": "5",
+   "addOnVersion": "6",
    "addonId": "b23b1b15-1b8f-4f2a-882b-95bbe7eaf985",
    "apiVersion": "101051 101052 2.5.3.0",
    "author": "m1lkst3ak",
    "dependsOn": "",
-   "downloads": 2,
+   "downloads": 7,
    "folder": "OnePack",
    "isLibrary": "",
    "optionalDependsOn": "LibRadialMenu TSCPriceDataAPI TSCPriceDataLite",
    "title": "OnePack",
-   "updatedAt": 1795802370,
-   "version": "OnePack v1.0"
+   "updatedAt": 1795988268,
+   "version": "v1.1"
   },
   "b2507553-0888-4fae-9f69-5b1f89f1b266/MoreTargetInformation": {
    "addOnVersion": "",
@@ -7785,18 +7799,18 @@
    "version": "1.2"
   },
   "b6cb7ba1-4505-427c-811d-0a008aeb4e79/ESOFantasy": {
-   "addOnVersion": "32.0.0",
+   "addOnVersion": "33.0.0",
    "addonId": "b6cb7ba1-4505-427c-811d-0a008aeb4e79",
    "apiVersion": "2.5.3.0",
    "author": "m1lkst3ak",
    "dependsOn": "",
-   "downloads": 99,
+   "downloads": 125,
    "folder": "ESOFantasy",
    "isLibrary": "",
    "optionalDependsOn": "",
    "title": "Battle Ground Rating (BGR)",
-   "updatedAt": 1795379191,
-   "version": "4.0.3"
+   "updatedAt": 1795994837,
+   "version": "v4.0.4"
   },
   "b6fb28ee-9e94-46d0-b44e-94ee0b5852a3/AutoImproveGear": {
    "addOnVersion": "",
@@ -8049,6 +8063,20 @@
    "title": "dev sandbox 2",
    "updatedAt": 1794520836,
    "version": "SatchelExchange-0.10.0-2026-11-12T140025"
+  },
+  "bc6b3b76-f701-4533-9492-c50acb1783bc/SnipersFriend": {
+   "addOnVersion": "1000",
+   "addonId": "bc6b3b76-f701-4533-9492-c50acb1783bc",
+   "apiVersion": "101049 101050",
+   "author": "clubwratt",
+   "dependsOn": "",
+   "downloads": 324,
+   "folder": "SnipersFriend",
+   "isLibrary": "",
+   "optionalDependsOn": "LibHarvensAddonSettings LibConsoleLogger",
+   "title": "dev sandbox 2",
+   "updatedAt": 1796001861,
+   "version": "SnipersFriend-0.10.0-2026-11-29T172412"
   },
   "bc6b3b76-f701-4533-9492-c50acb1783bc/VaultCategories": {
    "addOnVersion": "100",
@@ -8905,18 +8933,18 @@
    "version": "0.1.9"
   },
   "cf03f2d9-c234-46ee-a20b-ae75c678e225/Flexatron": {
-   "addOnVersion": "19",
+   "addOnVersion": "21",
    "addonId": "cf03f2d9-c234-46ee-a20b-ae75c678e225",
    "apiVersion": "101050",
    "author": "-Chin",
    "dependsOn": "LibHarvensAddonSettings",
-   "downloads": 21,
+   "downloads": 57,
    "folder": "Flexatron",
    "isLibrary": "",
    "optionalDependsOn": "",
    "title": "Flexatron",
-   "updatedAt": 1791121789,
-   "version": "0.8.6"
+   "updatedAt": 1795987930,
+   "version": "0.8.6.2"
   },
   "cf0aea14-ea0e-49d3-89c4-1987b725c79e/PBsTranslate": {
    "addOnVersion": "",
@@ -9969,18 +9997,18 @@
    "version": "ErrorCatcher-0.4.1-2026-11-24T234136"
   },
   "e5b53d10-715a-4a95-96f2-caad5883384d/FastReset": {
-   "addOnVersion": "2026112914",
+   "addOnVersion": "2026112916",
    "addonId": "e5b53d10-715a-4a95-96f2-caad5883384d",
    "apiVersion": "101051",
    "author": "FiNk3F13",
    "dependsOn": "LibHarvensAddonSettings>=20103 LibGroupBroadcast>=95 LibRadialMenu",
-   "downloads": 25,
+   "downloads": 31,
    "folder": "FastReset",
    "isLibrary": "",
    "optionalDependsOn": "",
    "title": "testing",
-   "updatedAt": 1795973734,
-   "version": "1.0.15"
+   "updatedAt": 1795988883,
+   "version": "1.0.17"
   },
   "e5d7ad9e-23ff-4fdd-8531-4e3b7596ad76/Leo_sust_beta": {
    "addOnVersion": "",
@@ -10669,18 +10697,18 @@
    "version": "1.07"
   },
   "f481dfac-4530-40b0-a73d-8f25cf55ac78/TMEUI": {
-   "addOnVersion": "10007",
+   "addOnVersion": "10009",
    "addonId": "f481dfac-4530-40b0-a73d-8f25cf55ac78",
    "apiVersion": "101051 101052 2.5.3.0",
    "author": "m1lkst3ak",
    "dependsOn": "LibHarvensAddonSettings",
-   "downloads": 3,
+   "downloads": 11,
    "folder": "TMEUI",
    "isLibrary": "",
    "optionalDependsOn": "",
    "title": "TME UI",
-   "updatedAt": 1795805846,
-   "version": "TME UI v1.4"
+   "updatedAt": 1796000189,
+   "version": "TME UI v1.5"
   },
   "f4878125-abb0-49bd-b8d3-ca06c9ad746a/PBsLuaMemoryMonitor": {
    "addOnVersion": "",
@@ -11694,7 +11722,7 @@
    "folders": [
     "SnipersFriend"
    ],
-   "version": "SnipersFriend-0.8.0-2026-10-03T042857"
+   "version": "SnipersFriend-0.9.0-2026-11-29T171008"
   },
   "18f58bd9-6671-4da3-9a9e-fb27a4cec897": {
    "folders": [
@@ -11747,6 +11775,12 @@
     "CameraAngles"
    ],
    "version": "CameraAngles-1.0.1-2026-11-18T132834"
+  },
+  "1b2fb21a-46e4-4647-82d4-864730775bb9": {
+   "folders": [
+    "PBsCostumeChanger"
+   ],
+   "version": "0.1"
   },
   "1d8faf08-ce78-4d71-8e33-81d704e62fc5": {
    "folders": [
@@ -11891,7 +11925,7 @@
    "folders": [
     "BetterCharacterOverview"
    ],
-   "version": "BetterCharacterOverview-1.16.0-2026-11-24T232114"
+   "version": "BetterCharacterOverview-1.17.0-2026-11-29T171447"
   },
   "23c4dbd3-8273-4fc3-8416-f6c79eeb76ab": {
    "folders": [
@@ -12095,7 +12129,7 @@
    "folders": [
     "MyUI"
    ],
-   "version": "v5.1"
+   "version": "v5.3"
   },
   "2d43e3ed-9017-4e93-95f0-125ddf2d99fa": {
    "folders": [
@@ -12318,7 +12352,7 @@
   },
   "384135b6-4bca-4589-8b05-ebf91afd43ee": {
    "folders": [],
-   "version": "0.0.605"
+   "version": "0.0.606"
   },
   "3880ed7f-304b-4af0-a403-83a982df9091": {
    "folders": [
@@ -13169,7 +13203,7 @@
    "folders": [
     "PerCharacterMounts"
    ],
-   "version": "1.5.1"
+   "version": "1.5.3"
   },
   "670babe5-297e-4cb3-88d6-cda790275d1a": {
    "folders": [
@@ -13345,7 +13379,7 @@
    "folders": [
     "CallToArm"
    ],
-   "version": "1.4.7"
+   "version": "1.4.12"
   },
   "73752f6e-3ac5-4ecd-9bfe-b71c1b926c3b": {
    "folders": [
@@ -13422,7 +13456,7 @@
    "folders": [
     "AddOnAddOff"
    ],
-   "version": "0.1.10"
+   "version": "0.1.29"
   },
   "76d8e5e1-619c-48d4-b331-b3895b578dc6": {
    "folders": [
@@ -14027,7 +14061,7 @@
    "folders": [
     "SatchelExchange"
    ],
-   "version": "SatchelExchange-0.12.2-2026-11-28T005023"
+   "version": "SatchelExchange-0.13.0-2026-11-29T155848"
   },
   "981d34f1-c0ba-4bc4-afa2-490348db8c16": {
    "folders": [
@@ -14282,6 +14316,12 @@
    ],
    "version": "2.1.1"
   },
+  "a6ebed0c-d881-4caa-bd1c-702d7a156788": {
+   "folders": [
+    "FishingAssistant"
+   ],
+   "version": "1.0.1"
+  },
   "a70e4425-99f9-4fdb-85da-dc21b578e10f": {
    "folders": [
     "atronachTracker"
@@ -14306,12 +14346,6 @@
     "StyleNewCleaner"
    ],
    "version": "1.0.3"
-  },
-  "a81be41a-b218-428d-a90f-c54380141fa6": {
-   "folders": [
-    "TMEHorizon"
-   ],
-   "version": "test"
   },
   "a847021b-2ae6-4d43-81a4-9a8f3985f8b8": {
    "folders": [
@@ -14523,7 +14557,7 @@
    "folders": [
     "CombatBar"
    ],
-   "version": "v1.3"
+   "version": "v3.0.1"
   },
   "b22ade94-a817-47da-bc4f-cfa7e1dd25ff": {
    "folders": [
@@ -14535,7 +14569,7 @@
    "folders": [
     "OnePack"
    ],
-   "version": "OnePack v1.0"
+   "version": "v1.1"
   },
   "b2507553-0888-4fae-9f69-5b1f89f1b266": {
    "folders": [
@@ -14615,7 +14649,7 @@
    "folders": [
     "ESOFantasy"
    ],
-   "version": "4.0.3"
+   "version": "v4.0.4"
   },
   "b6fb28ee-9e94-46d0-b44e-94ee0b5852a3": {
    "folders": [
@@ -14707,9 +14741,9 @@
   },
   "bc6b3b76-f701-4533-9492-c50acb1783bc": {
    "folders": [
-    "PreviewAnywhere"
+    "SnipersFriend"
    ],
-   "version": "PreviewAnywhere-1.4.1-2026-11-23T182921"
+   "version": "SnipersFriend-0.10.0-2026-11-29T172412"
   },
   "bcbbd5b5-03d6-4958-a225-2c9f4b63cfa8": {
    "folders": [
@@ -15096,7 +15130,7 @@
    "folders": [
     "Flexatron"
    ],
-   "version": "0.8.6"
+   "version": "0.8.6.2"
   },
   "cf0aea14-ea0e-49d3-89c4-1987b725c79e": {
    "folders": [
@@ -15582,7 +15616,7 @@
    "folders": [
     "FastReset"
    ],
-   "version": "1.0.15"
+   "version": "1.0.17"
   },
   "e5d7ad9e-23ff-4fdd-8531-4e3b7596ad76": {
    "folders": [
@@ -15889,7 +15923,7 @@
    "folders": [
     "TMEUI"
    ],
-   "version": "TME UI v1.4"
+   "version": "TME UI v1.5"
   },
   "f4878125-abb0-49bd-b8d3-ca06c9ad746a": {
    "folders": [
