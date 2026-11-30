@@ -51,7 +51,7 @@ cChat	LibAsync
 ChatBeGone	LibAddonMenu-2.0	LibChatMessage	LibHarvensAddonSettings	pChat	rChat
 ClearSight	LibHarvensAddonSettings
 CombatAlerts	LibAddonMenu-2.0
-CombatBar	ActionBarSkillStyles	Untaunted
+CombatBar	ActionBarSkillStyles	FancyActionBar+
 CombatMascot	LibAddonMenu-2.0
 CombatMetrics2	LibRadialMenu
 CompanionPerkTracker	LibAddonMenu-2.0
@@ -77,7 +77,6 @@ DolmenRunner	LibHarvensAddonSettings
 DragonWall	LibHarvensAddonSettings
 DryzlerElderGeekNetLore	LibMOTD
 DuelResults	LibAddonMenu-2.0
-DungeonRating	GoldStandard	LibAddonMenu-2.0	LibRadialMenu
 DWAllianceRankProgress	LibHarvensAddonSettings
 ESO_BuildForge	LibAddonMenu-2.0
 EsoAR	LibAddonMenu-2.0	LibHarvensAddonSettings
@@ -86,7 +85,6 @@ EsoBR	LibHarvensAddonSettings
 ESOCKeepMyCrafts	LibHarvensAddonSettings
 ESOCompanionQRTest	LibHarvensAddonSettings
 ESOCSetHunter	LibHarvensAddonSettings	LibLazyCrafting
-ESOHardcore	LibAddonMenu-2.0	LibGamepad	LibHarvensAddonSettings	LibRadialMenu	LibVotans
 EsoKR	AdvancedNameplates
 EsoPL	LibHarvensAddonSettings
 EsoTR	LibHarvensAddonSettings
@@ -182,6 +180,7 @@ MicToggle	LibAddonMenu-2.0
 MSPAINTUI	AbilityIconsFramework
 MuchSmarterAutoLoot	ArkadiusTradeTools	LibCharacterKnowledge	LibCustomMenu	LibRadialMenu	LibSavedVars	MasterMerchant	PerfectPixel	TSCPriceFetcher2	TamrielTradeCentre
 MultiMark	LibAddonMenu-2.0
+MyExtras	LibRadialMenu
 MyUI	CrutchAlerts	LibAddonMenu-2.0	LibGamepad	LibStub
 Nemesis	LibHarvensAddonSettings	LibVotans
 NewQuestAssist	LibAddonMenu-2.0
@@ -208,7 +207,6 @@ PBsCraftAssistant	LibHarvensAddonSettings
 PBsCraftMaterialAssistant	LibHarvensAddonSettings
 PBsCyrodiilAlert	LibHarvensAddonSettings
 PBsDiceExtension	LibHarvensAddonSettings
-PBsEmber	LibHarvensAddonSettings
 PBsEmoteSynchronizer	LibGroupBroadcast	LibHarvensAddonSettings
 PBsEquipmentChanger	LibHarvensAddonSettings
 PBsFurnitureEditor	LibHarvensAddonSettings
@@ -283,6 +281,7 @@ TamrielMasterLedger	LibHistoire	LibMainMenu-2.0
 TargetInfo	LibHarvensAddonSettings
 TauntAssist	LibAddonMenu	LibHarvensAddonSettings
 TeaAndToast	LibHarvensAddonSettings
+TMEUI	LibAddonMenu-2.0	LibGamepad	LibHarvensAddonSettings
 TorigaHUD	LibAddonMenu-2.0
 TraderFilter	LibHarvensAddonSettings	LibQRCode
 TradeSkills	LibMapPins-1.0	LibPrice	TamrielTradeCentre

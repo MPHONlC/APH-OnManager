@@ -140,20 +140,6 @@
    "updatedAt": 1762972838,
    "version": "1.1.2"
   },
-  "04dfa0a7-6446-437f-a0ef-ee5a17d1fd07/PBsCompanionAffinity": {
-   "addOnVersion": "51",
-   "addonId": "04dfa0a7-6446-437f-a0ef-ee5a17d1fd07",
-   "apiVersion": "101050 101051",
-   "author": "PinkBanther",
-   "dependsOn": "",
-   "downloads": 3,
-   "folder": "PBsCompanionAffinity",
-   "isLibrary": "",
-   "optionalDependsOn": "LibHarvensAddonSettings>=20106",
-   "title": "PinkB's CompanionAffinity(Beta)",
-   "updatedAt": 1794105973,
-   "version": "0.5.1"
-  },
   "05de6273-f39c-4bd4-a38a-ee75245118af/CraftMaster": {
    "addOnVersion": "",
    "addonId": "05de6273-f39c-4bd4-a38a-ee75245118af",
@@ -258,27 +244,13 @@
    "apiVersion": "101050",
    "author": "m1lkst3ak",
    "dependsOn": "",
-   "downloads": 29,
+   "downloads": 67,
    "folder": "GoldStandard",
    "isLibrary": "",
    "optionalDependsOn": "LibAddonMenu-2.0 TSCPriceDataAPI TSCPriceDataLite",
    "title": "Gold Standard",
-   "updatedAt": 1795403354,
-   "version": "v1.6"
-  },
-  "07ad2fa8-6b34-4021-bcb1-886119449ac1/PBsGammaAdjuster": {
-   "addOnVersion": "",
-   "addonId": "07ad2fa8-6b34-4021-bcb1-886119449ac1",
-   "apiVersion": "101050 101051",
-   "author": "PinkBanther",
-   "dependsOn": "LibHarvensAddonSettings>=20106",
-   "downloads": 6,
-   "folder": "PBsGammaAdjuster",
-   "isLibrary": "",
-   "optionalDependsOn": "",
-   "title": "PinkB's GammaAdjuster(Beta)",
-   "updatedAt": 1791579356,
-   "version": "1.1.0"
+   "updatedAt": 1796053692,
+   "version": "v1.9"
   },
   "081b2e52-b426-454f-9be3-3a9a4aa5678f/Test": {
    "addOnVersion": "",
@@ -546,20 +518,6 @@
    "updatedAt": 1788477709,
    "version": "A"
   },
-  "0e2f2124-0a27-485c-9912-c57878e87090/PBsWarTable": {
-   "addOnVersion": "1700",
-   "addonId": "0e2f2124-0a27-485c-9912-c57878e87090",
-   "apiVersion": "101050 101051",
-   "author": "PinkBanther",
-   "dependsOn": "",
-   "downloads": 22,
-   "folder": "PBsWarTable",
-   "isLibrary": "",
-   "optionalDependsOn": "LibGroupBroadcast",
-   "title": "PinkB's WarTable(Beta)",
-   "updatedAt": 1790108789,
-   "version": "0.17.0"
-  },
   "0e9f8669-fa46-49bb-a578-54569ddb865b/ScoreboardFixXbox": {
    "addOnVersion": "427",
    "addonId": "0e9f8669-fa46-49bb-a578-54569ddb865b",
@@ -728,20 +686,6 @@
    "updatedAt": 1779384818,
    "version": "0.10"
   },
-  "112c25bb-1103-4636-a4f6-5c6a280ff8e2/PBsJanken": {
-   "addOnVersion": "10010",
-   "addonId": "112c25bb-1103-4636-a4f6-5c6a280ff8e2",
-   "apiVersion": "101050",
-   "author": "PinkBanther",
-   "dependsOn": "",
-   "downloads": 18,
-   "folder": "PBsJanken",
-   "isLibrary": "",
-   "optionalDependsOn": "LibGroupBroadcast",
-   "title": "PinkB's Tamriel de Janken(Beta)",
-   "updatedAt": 1789757571,
-   "version": "1.0.10"
-  },
   "114d9b29-d8d7-4dde-a962-edcf1670fb91/AAMemoryWatch": {
    "addOnVersion": "2",
    "addonId": "114d9b29-d8d7-4dde-a962-edcf1670fb91",
@@ -757,18 +701,18 @@
    "version": "1.0.1"
   },
   "1156c297-4c51-44e7-8267-9f934307f36e/MuchSmarterAutoLoot": {
-   "addOnVersion": "80312",
+   "addOnVersion": "80313",
    "addonId": "1156c297-4c51-44e7-8267-9f934307f36e",
    "apiVersion": "101051 101052",
    "author": "Lykeion+",
    "dependsOn": "",
-   "downloads": 187129,
+   "downloads": 192460,
    "folder": "MuchSmarterAutoLoot",
    "isLibrary": "",
    "optionalDependsOn": "LibCharacterKnowledge>=201030 TamrielTradeCentre MasterMerchant ArkadiusTradeTools LibSavedVars LibRadialMenu PerfectPixel TSCPriceFetcher2 LibCustomMenu",
    "title": "Lykeion's AutoLoot+",
-   "updatedAt": 1793713531,
-   "version": "8.3.12"
+   "updatedAt": 1796007440,
+   "version": "8.3.13"
   },
   "11615176-cc74-452d-a5b3-cd3fe5272a2a/AreYouSlow": {
    "addOnVersion": "2",
@@ -938,20 +882,6 @@
    "updatedAt": 1752685579,
    "version": "3.1 Stable"
   },
-  "15f83719-bd33-413d-b56d-23d5ab418501/PBsTetris": {
-   "addOnVersion": "11600",
-   "addonId": "15f83719-bd33-413d-b56d-23d5ab418501",
-   "apiVersion": "101050 101051",
-   "author": "PinkBanther",
-   "dependsOn": "",
-   "downloads": 36,
-   "folder": "PBsTetris",
-   "isLibrary": "",
-   "optionalDependsOn": "LibGroupBroadcast",
-   "title": "PinkB's Tamriel de Tetris(Beta)",
-   "updatedAt": 1789850476,
-   "version": "1.16.0"
-  },
   "16d4e42f-4a91-4dbc-bdc4-31abcd5d5640/HUDMoveUI": {
    "addOnVersion": "10100",
    "addonId": "16d4e42f-4a91-4dbc-bdc4-31abcd5d5640",
@@ -1077,20 +1007,6 @@
    "title": "Snipers Friend",
    "updatedAt": 1796001022,
    "version": "SnipersFriend-0.9.0-2026-11-29T171008"
-  },
-  "18f58bd9-6671-4da3-9a9e-fb27a4cec897/PBsQuickChat": {
-   "addOnVersion": "1",
-   "addonId": "18f58bd9-6671-4da3-9a9e-fb27a4cec897",
-   "apiVersion": "101050 101051",
-   "author": "PinkBanther",
-   "dependsOn": "",
-   "downloads": 7,
-   "folder": "PBsQuickChat",
-   "isLibrary": "",
-   "optionalDependsOn": "LibHarvensAddonSettings>=20106",
-   "title": "PinkB's QuickChat(Beta)",
-   "updatedAt": 1795945595,
-   "version": "0.4.1"
   },
   "1987390f-3dbd-407c-996d-aa3ef3ad9773/YeOldeInfos": {
    "addOnVersion": "202",
@@ -1386,33 +1302,19 @@
    "updatedAt": 1794519303,
    "version": "1.0.0"
   },
-  "20cda1ba-c4a4-4f82-9dcb-81e274222d9e/PBsOmikuji": {
-   "addOnVersion": "",
-   "addonId": "20cda1ba-c4a4-4f82-9dcb-81e274222d9e",
-   "apiVersion": "101050 101051",
-   "author": "PinkBanther",
-   "dependsOn": "",
-   "downloads": 2,
-   "folder": "PBsOmikuji",
-   "isLibrary": "",
-   "optionalDependsOn": "LibHarvensAddonSettings>=20106",
-   "title": "PinkB's Omikuji(Beta)",
-   "updatedAt": 1788989244,
-   "version": "1.1.0"
-  },
   "20d33141-7896-4ba2-9a65-348314a2ed9c/WritPrice": {
-   "addOnVersion": "5219",
+   "addOnVersion": "5220",
    "addonId": "20d33141-7896-4ba2-9a65-348314a2ed9c",
    "apiVersion": "101051 101052",
    "author": "Gamer_sa22",
    "dependsOn": "TSCPriceFetcher2>=124 LibCharacterKnowledge>=300040 LibAlchemy>=18 LibLazyCrafting>=4042 LibHarvensAddonSettings>=20200",
-   "downloads": 8,
+   "downloads": 28,
    "folder": "WritPrice",
    "isLibrary": "",
    "optionalDependsOn": "",
    "title": "WritPrice",
-   "updatedAt": 1795394623,
-   "version": "52.19"
+   "updatedAt": 1796005257,
+   "version": "52.20"
   },
   "2150f7ed-d4e8-426c-b6e0-2df807f1db92/CleanLeadsUI": {
    "addOnVersion": "",
@@ -1498,20 +1400,6 @@
    "updatedAt": 1777065357,
    "version": "1.5.0"
   },
-  "233a612c-6650-451b-80d8-b1862f95c90a/PBsCyrodiilAlert": {
-   "addOnVersion": "",
-   "addonId": "233a612c-6650-451b-80d8-b1862f95c90a",
-   "apiVersion": "101050 101051",
-   "author": "PinkBanther",
-   "dependsOn": "",
-   "downloads": 33,
-   "folder": "PBsCyrodiilAlert",
-   "isLibrary": "",
-   "optionalDependsOn": "LibHarvensAddonSettings>=20106",
-   "title": "PinkB's CyrodiilAlert(Beta)",
-   "updatedAt": 1795421803,
-   "version": "2.8.2"
-  },
   "234cc4ca-99c3-4aa0-be89-edbeee2ee743/0NEUP": {
    "addOnVersion": "1",
    "addonId": "234cc4ca-99c3-4aa0-be89-edbeee2ee743",
@@ -1527,18 +1415,18 @@
    "version": "V 0.1"
   },
   "23989a49-5901-4ccb-9b71-6e848d4bceee/BetterCharacterOverview": {
-   "addOnVersion": "11700",
+   "addOnVersion": "11802",
    "addonId": "23989a49-5901-4ccb-9b71-6e848d4bceee",
    "apiVersion": "101050 101051",
    "author": "clubwratt",
    "dependsOn": "",
-   "downloads": 128,
+   "downloads": 136,
    "folder": "BetterCharacterOverview",
    "isLibrary": "",
    "optionalDependsOn": "",
    "title": "BetterCharacterOverview (Patch)",
-   "updatedAt": 1796001301,
-   "version": "BetterCharacterOverview-1.17.0-2026-11-29T171447"
+   "updatedAt": 1796053972,
+   "version": "BetterCharacterOverview-1.18.2-2026-11-30T075238"
   },
   "23c4dbd3-8273-4fc3-8416-f6c79eeb76ab/ESOBuildTracker": {
    "addOnVersion": "4",
@@ -1581,20 +1469,6 @@
    "title": "Calamath's Test Site",
    "updatedAt": 1782721027,
    "version": "260627.2"
-  },
-  "23fd4e21-b28d-4af9-badd-3e009f4cb75b/PBsConsoleHudCustomizer": {
-   "addOnVersion": "",
-   "addonId": "23fd4e21-b28d-4af9-badd-3e009f4cb75b",
-   "apiVersion": "101050 101051",
-   "author": "PinkBanther",
-   "dependsOn": "",
-   "downloads": 73,
-   "folder": "PBsConsoleHudCustomizer",
-   "isLibrary": "",
-   "optionalDependsOn": "LibHarvensAddonSettings>=20106",
-   "title": "PinkB's ResourceAndSkillBarCustomizer(Beta)",
-   "updatedAt": 1792568731,
-   "version": "1.27.18"
   },
   "242aa937-0c55-4d1f-b667-0716e81eb4e7/BattleScrolls": {
    "addOnVersion": "10003",
@@ -1700,13 +1574,13 @@
    "apiVersion": "101051",
    "author": "codeWarrior82",
    "dependsOn": "LibAddonMenu-2.0>=42 LibChatMessage",
-   "downloads": 37,
+   "downloads": 41,
    "folder": "wardTracker",
    "isLibrary": "",
    "optionalDependsOn": "",
    "title": "Hardened Ward Tracker",
-   "updatedAt": 1795083838,
-   "version": "1.2.9"
+   "updatedAt": 1796035073,
+   "version": "1.3.4"
   },
   "2709a81d-caea-4f77-a89d-0d83661bf7ee/DarkConvergenceTimer": {
    "addOnVersion": "1.0.4",
@@ -2323,20 +2197,6 @@
    "title": "LibESQL",
    "updatedAt": 1795236162,
    "version": "3.0.00"
-  },
-  "35920898-3b27-4e32-9f59-c0d8fee0b3bb/PBsQuestTrackerFontChanger": {
-   "addOnVersion": "",
-   "addonId": "35920898-3b27-4e32-9f59-c0d8fee0b3bb",
-   "apiVersion": "101050 101051",
-   "author": "PinkBanther",
-   "dependsOn": "LibHarvensAddonSettings>=20106",
-   "downloads": 5,
-   "folder": "PBsQuestTrackerFontChanger",
-   "isLibrary": "",
-   "optionalDependsOn": "",
-   "title": "PinkB's QuestTrackerFontChanger(Beta)",
-   "updatedAt": 1790714280,
-   "version": "1.3.0"
   },
   "35b41333-fe07-42d9-b8f7-aa2f6b7c83cc/Leo_tracker_beta": {
    "addOnVersion": "",
@@ -3136,20 +2996,6 @@
    "updatedAt": 1751599530,
    "version": "1.8"
   },
-  "489ffb90-929c-4a85-965d-4ed59891c2fd/PBsCraftAssistant": {
-   "addOnVersion": "9",
-   "addonId": "489ffb90-929c-4a85-965d-4ed59891c2fd",
-   "apiVersion": "101050 101051",
-   "author": "PinkBanther",
-   "dependsOn": "",
-   "downloads": 9,
-   "folder": "PBsCraftAssistant",
-   "isLibrary": "",
-   "optionalDependsOn": "LibHarvensAddonSettings>=20106",
-   "title": "PinkB's CraftAssistant(Beta)",
-   "updatedAt": 1795893807,
-   "version": "0.1.8"
-  },
   "48b63611-befb-44e1-b87a-1bac567ee234/AutoClaimGoldenPursuits": {
    "addOnVersion": "200010",
    "addonId": "48b63611-befb-44e1-b87a-1bac567ee234",
@@ -3458,20 +3304,6 @@
    "updatedAt": 1787944835,
    "version": "1.2"
   },
-  "4e8c5fa9-767a-4036-87fe-ba872cd76529/PBsDiceExtension": {
-   "addOnVersion": "",
-   "addonId": "4e8c5fa9-767a-4036-87fe-ba872cd76529",
-   "apiVersion": "101050 101051",
-   "author": "PinkBanther",
-   "dependsOn": "",
-   "downloads": 5,
-   "folder": "PBsDiceExtension",
-   "isLibrary": "",
-   "optionalDependsOn": "LibHarvensAddonSettings>=20106",
-   "title": "PinkB's DiceExtension(Beta)",
-   "updatedAt": 1789002214,
-   "version": "1.4.1"
-  },
   "4f27162e-d1c9-4d60-ba2b-1d33d0645a33/PBsWayPoint": {
    "addOnVersion": "17",
    "addonId": "4f27162e-d1c9-4d60-ba2b-1d33d0645a33",
@@ -3632,13 +3464,13 @@
    "apiVersion": "101051",
    "author": "codeWarrior82",
    "dependsOn": "LibAddonMenu-2.0>=42 LibChatMessage",
-   "downloads": 64,
+   "downloads": 66,
    "folder": "esoReport",
    "isLibrary": "",
    "optionalDependsOn": "",
    "title": "eso Report",
-   "updatedAt": 1795080189,
-   "version": "1.6.1"
+   "updatedAt": 1796033687,
+   "version": "1.6.3"
   },
   "53c19565-2bb9-4872-a40f-90825e736a2f/GoldLedger": {
    "addOnVersion": "8",
@@ -3850,20 +3682,6 @@
    "updatedAt": 1752437512,
    "version": "1.0.6"
   },
-  "5ad76243-a1e2-42b3-ad86-ad1aabc5940d/PBsMailerExtension": {
-   "addOnVersion": "",
-   "addonId": "5ad76243-a1e2-42b3-ad86-ad1aabc5940d",
-   "apiVersion": "101050 101051",
-   "author": "PinkBanther",
-   "dependsOn": "",
-   "downloads": 20,
-   "folder": "PBsMailerExtension",
-   "isLibrary": "",
-   "optionalDependsOn": "LibHarvensAddonSettings>=20106",
-   "title": "PinkB's MailerExtension(Beta)",
-   "updatedAt": 1789027331,
-   "version": "1.9.2"
-  },
   "5af6522d-980d-4335-9328-4e5077cee058/BagSpaceIndicator": {
    "addOnVersion": "",
    "addonId": "5af6522d-980d-4335-9328-4e5077cee058",
@@ -3891,20 +3709,6 @@
    "title": "Archdruid Tracker",
    "updatedAt": 1795773187,
    "version": "2.5.6"
-  },
-  "5cc8ec52-378a-4e09-aa6a-02f2409b2f2a/PBsEmoteSynchronizer": {
-   "addOnVersion": "",
-   "addonId": "5cc8ec52-378a-4e09-aa6a-02f2409b2f2a",
-   "apiVersion": "101050 101051",
-   "author": "PinkBanther",
-   "dependsOn": "",
-   "downloads": 1,
-   "folder": "PBsEmoteSynchronizer",
-   "isLibrary": "",
-   "optionalDependsOn": "LibGroupBroadcast LibHarvensAddonSettings>=20106",
-   "title": "PinkB's EmoteSynchronizer(Beta)",
-   "updatedAt": 1793843157,
-   "version": "0.1.0"
   },
   "5d0f8b9b-9537-4b51-b576-5ec13219cc73/FurniturePlanSearch": {
    "addOnVersion": "",
@@ -4089,18 +3893,18 @@
    "version": "0.3.0"
   },
   "5eaa0d91-47f8-4c5e-8673-db3ab518a752/LibCustomNames": {
-   "addOnVersion": "20261123",
+   "addOnVersion": "20261130",
    "addonId": "5eaa0d91-47f8-4c5e-8673-db3ab518a752",
    "apiVersion": "101049 101050",
    "author": "m00nyONE",
    "dependsOn": "",
-   "downloads": 333043,
+   "downloads": 337362,
    "folder": "LibCustomNames",
    "isLibrary": "true",
    "optionalDependsOn": "",
    "title": "LibCustomNames",
-   "updatedAt": 1795424256,
-   "version": "2026-11-23"
+   "updatedAt": 1796009122,
+   "version": "2026-11-30"
   },
   "5fcc6401-3a36-427e-acd5-9611fb589e78/Puma": {
    "addOnVersion": "1",
@@ -4199,34 +4003,6 @@
    "title": "H8 Ball",
    "updatedAt": 1792010569,
    "version": "1.1.0"
-  },
-  "61641950-b365-49c6-bb98-dff4fa7bcc01/PBsClock": {
-   "addOnVersion": "",
-   "addonId": "61641950-b365-49c6-bb98-dff4fa7bcc01",
-   "apiVersion": "101050 101051",
-   "author": "PinkBanther",
-   "dependsOn": "",
-   "downloads": 6,
-   "folder": "PBsClock",
-   "isLibrary": "",
-   "optionalDependsOn": "LibHarvensAddonSettings>=20106",
-   "title": "PinkB's Clock(Beta)",
-   "updatedAt": 1790051931,
-   "version": "1.3.1"
-  },
-  "61f70cc8-746a-48f4-90d2-6a3d490188d9/PBsUltraDetailedStats": {
-   "addOnVersion": "302",
-   "addonId": "61f70cc8-746a-48f4-90d2-6a3d490188d9",
-   "apiVersion": "101050",
-   "author": "PinkBanther",
-   "dependsOn": "",
-   "downloads": 25,
-   "folder": "PBsUltraDetailedStats",
-   "isLibrary": "",
-   "optionalDependsOn": "",
-   "title": "PinkB's UltraDetailedStats(Beta)",
-   "updatedAt": 1789814054,
-   "version": "0.3.2"
   },
   "61ffae27-7976-4d4b-a9fa-0fafb387434a/WhatsMyBuildAgain": {
    "addOnVersion": "005005004",
@@ -4817,18 +4593,18 @@
    "version": "0.8.2"
   },
   "7108ffcd-1a85-402c-a049-0559f5e1996e/PBsCraftAssistant": {
-   "addOnVersion": "9",
+   "addOnVersion": "11",
    "addonId": "7108ffcd-1a85-402c-a049-0559f5e1996e",
    "apiVersion": "101050 101051",
    "author": "PinkBanther",
    "dependsOn": "",
-   "downloads": 0,
+   "downloads": 14,
    "folder": "PBsCraftAssistant",
    "isLibrary": "",
    "optionalDependsOn": "LibHarvensAddonSettings>=20106",
    "title": "PinkB's CraftAssistant",
-   "updatedAt": 1795893772,
-   "version": "0.1.8"
+   "updatedAt": 1796042655,
+   "version": "0.2.1"
   },
   "7121f08a-1fe7-4a77-b582-ad1815dcb6e6/LuiExecuteIcon": {
    "addOnVersion": "10001",
@@ -5194,20 +4970,6 @@
    "updatedAt": 1782442061,
    "version": "1.8"
   },
-  "79dd6cfe-4b31-471a-96b6-061bf53f35f6/PBsKillLog": {
-   "addOnVersion": "",
-   "addonId": "79dd6cfe-4b31-471a-96b6-061bf53f35f6",
-   "apiVersion": "101050 101051",
-   "author": "PinkBanther",
-   "dependsOn": "",
-   "downloads": 8,
-   "folder": "PBsKillLog",
-   "isLibrary": "",
-   "optionalDependsOn": "LibHarvensAddonSettings>=20106",
-   "title": "PinkB's KillLog(Beta)",
-   "updatedAt": 1793276795,
-   "version": "1.6.0"
-  },
   "7a48fb7e-4903-4ff4-8d74-c6050c85363a/BetterEffectViewer": {
    "addOnVersion": "20",
    "addonId": "7a48fb7e-4903-4ff4-8d74-c6050c85363a",
@@ -5269,14 +5031,14 @@
    "addonId": "7b985ca5-bafc-42c9-be94-041c712725d9",
    "apiVersion": "101048 101049 101050 101051",
    "author": "user562x",
-   "dependsOn": "LibUser562>=16",
-   "downloads": 39,
+   "dependsOn": "LibUser562>=21",
+   "downloads": 40,
    "folder": "MyExtras",
    "isLibrary": "",
-   "optionalDependsOn": "",
+   "optionalDependsOn": "LibRadialMenu",
    "title": "MyExtras",
-   "updatedAt": 1795943053,
-   "version": "13"
+   "updatedAt": 1796026132,
+   "version": "15.2"
   },
   "7c18ff01-65ca-424a-9797-987227ea3ac6/CombatTopHealthbar": {
    "addOnVersion": "",
@@ -5460,20 +5222,6 @@
    "updatedAt": 1795474813,
    "version": "FurnishingCatalog-1.8.1-2026-11-23T145959"
   },
-  "81a06296-da7a-447d-8784-8b2116d37dbf/PBsProcSetTimer": {
-   "addOnVersion": "",
-   "addonId": "81a06296-da7a-447d-8784-8b2116d37dbf",
-   "apiVersion": "101050 101051",
-   "author": "PinkBanther",
-   "dependsOn": "",
-   "downloads": 23,
-   "folder": "PBsProcSetTimer",
-   "isLibrary": "",
-   "optionalDependsOn": "LibHarvensAddonSettings>=20106",
-   "title": "PinkB's ProcSetTimer(Beta)",
-   "updatedAt": 1794476813,
-   "version": "0.7.1"
-  },
   "8289722e-8e80-4a3d-ba1a-31ae1194ffce/CanITravelBack": {
    "addOnVersion": "1",
    "addonId": "8289722e-8e80-4a3d-ba1a-31ae1194ffce",
@@ -5515,20 +5263,6 @@
    "title": "Tea and Toast",
    "updatedAt": 1787346506,
    "version": "2.2.3"
-  },
-  "8409de55-043d-4bcc-8876-395671fdc7b5/PBsChatAssistant": {
-   "addOnVersion": "",
-   "addonId": "8409de55-043d-4bcc-8876-395671fdc7b5",
-   "apiVersion": "101050 101051",
-   "author": "PinkBanther",
-   "dependsOn": "LibHarvensAddonSettings>=20106",
-   "downloads": 115,
-   "folder": "PBsChatAssistant",
-   "isLibrary": "",
-   "optionalDependsOn": "",
-   "title": "PinkB's ChatAssistant(Beta)",
-   "updatedAt": 1793500859,
-   "version": "1.31.0"
   },
   "8421afb6-ec3a-4d66-a247-e161c5656103/TrustButVerify": {
    "addOnVersion": "",
@@ -5838,34 +5572,6 @@
    "updatedAt": 1782578592,
    "version": "1.0.0"
   },
-  "8d7c9b63-ddca-49fd-9d5c-ef22b9970f14/PBsCombatAssistant": {
-   "addOnVersion": "9",
-   "addonId": "8d7c9b63-ddca-49fd-9d5c-ef22b9970f14",
-   "apiVersion": "101050 101051",
-   "author": "PinkBanther",
-   "dependsOn": "",
-   "downloads": 9,
-   "folder": "PBsCombatAssistant",
-   "isLibrary": "",
-   "optionalDependsOn": "LibHarvensAddonSettings>=20106",
-   "title": "PinkB's CombatAssistant(Beta)",
-   "updatedAt": 1795951266,
-   "version": "0.5.1"
-  },
-  "8d7c9b63-ddca-49fd-9d5c-ef22b9970f14/PBsEmber": {
-   "addOnVersion": "3",
-   "addonId": "8d7c9b63-ddca-49fd-9d5c-ef22b9970f14",
-   "apiVersion": "101050 101051",
-   "author": "PinkBanther",
-   "dependsOn": "",
-   "downloads": 3,
-   "folder": "PBsEmber",
-   "isLibrary": "",
-   "optionalDependsOn": "LibHarvensAddonSettings>=20106",
-   "title": "PinkB's Ember(Beta)",
-   "updatedAt": 1795397174,
-   "version": "0.1.2"
-  },
   "8dc100fb-6c43-4ea7-ba01-1a23d306e216/RareFishTracker": {
    "addOnVersion": "",
    "addonId": "8dc100fb-6c43-4ea7-ba01-1a23d306e216",
@@ -5921,6 +5627,20 @@
    "title": "Group Finder Alerts",
    "updatedAt": 1789906874,
    "version": "1.6.5"
+  },
+  "8e5c1905-4770-4b07-ae00-e22e3a97d4e3/PBsCostumeChanger": {
+   "addOnVersion": "3",
+   "addonId": "8e5c1905-4770-4b07-ae00-e22e3a97d4e3",
+   "apiVersion": "101050 101051",
+   "author": "PinkBanther",
+   "dependsOn": "",
+   "downloads": 8,
+   "folder": "PBsCostumeChanger",
+   "isLibrary": "",
+   "optionalDependsOn": "LibHarvensAddonSettings>=20106",
+   "title": "PinkB's CostumeChanger",
+   "updatedAt": 1796028578,
+   "version": "0.3.0"
   },
   "8e6dc008-7b2f-4d55-8a1b-3ee825b1de0f/ShogrinUI": {
    "addOnVersion": "10106",
@@ -6244,20 +5964,6 @@
    "updatedAt": 1794476855,
    "version": "0.7.1"
   },
-  "9244a9ac-fb16-46cf-a7e5-e15c98fdd7a6/PBsLowestPriceFinder": {
-   "addOnVersion": "",
-   "addonId": "9244a9ac-fb16-46cf-a7e5-e15c98fdd7a6",
-   "apiVersion": "101050 101051",
-   "author": "PinkBanther",
-   "dependsOn": "",
-   "downloads": 9,
-   "folder": "PBsLowestPriceFinder",
-   "isLibrary": "",
-   "optionalDependsOn": "LibHarvensAddonSettings>=20106",
-   "title": "PinkB's LowestPriceFinder(Beta)",
-   "updatedAt": 1794029501,
-   "version": "0.5.1"
-  },
   "927489b3-77bf-45d1-9b05-9d60e2102770/HeavyAttackTapTarget": {
    "addOnVersion": "1",
    "addonId": "927489b3-77bf-45d1-9b05-9d60e2102770",
@@ -6453,20 +6159,6 @@
    "title": "Satchel Exchange",
    "updatedAt": 1795996745,
    "version": "SatchelExchange-0.13.0-2026-11-29T155848"
-  },
-  "981d34f1-c0ba-4bc4-afa2-490348db8c16/PBsAutoLoot": {
-   "addOnVersion": "5",
-   "addonId": "981d34f1-c0ba-4bc4-afa2-490348db8c16",
-   "apiVersion": "101050 101051",
-   "author": "PinkBanther",
-   "dependsOn": "",
-   "downloads": 2,
-   "folder": "PBsAutoLoot",
-   "isLibrary": "",
-   "optionalDependsOn": "LibHarvensAddonSettings>=20106",
-   "title": "PinkB's AutoLoot(Beta)",
-   "updatedAt": 1794803677,
-   "version": "0.1.4"
   },
   "989b1df5-3c15-479c-b13d-a42ed8b45214/CombatRecap": {
    "addOnVersion": "9",
@@ -6691,20 +6383,6 @@
    "title": "Wizard's Helper",
    "updatedAt": 1793563640,
    "version": "0.1.1"
-  },
-  "9dd9ee5b-e3db-4539-879a-926cb3a8daa8/PBsBattleScrolls": {
-   "addOnVersion": "",
-   "addonId": "9dd9ee5b-e3db-4539-879a-926cb3a8daa8",
-   "apiVersion": "101050 101051",
-   "author": "PinkBanther",
-   "dependsOn": "",
-   "downloads": 9,
-   "folder": "PBsBattleScrolls",
-   "isLibrary": "",
-   "optionalDependsOn": "LibHarvensAddonSettings>=20106 LibGroupBroadcast",
-   "title": "PinkB's BattleScrolls(Beta)",
-   "updatedAt": 1795952658,
-   "version": "0.5.0"
   },
   "9e3a7462-c06e-4ee2-a7da-ac5279f979c8/SetTracker": {
    "addOnVersion": "",
@@ -7014,20 +6692,6 @@
    "updatedAt": 1795397325,
    "version": "0.4.8"
   },
-  "a65f7431-18ba-4958-a2e4-c2b14621d1b3/PBsPlayerMarkerExtension": {
-   "addOnVersion": "12",
-   "addonId": "a65f7431-18ba-4958-a2e4-c2b14621d1b3",
-   "apiVersion": "101050 101051",
-   "author": "PinkBanther",
-   "dependsOn": "",
-   "downloads": 27,
-   "folder": "PBsPlayerMarkerExtension",
-   "isLibrary": "",
-   "optionalDependsOn": "LibHarvensAddonSettings>=20106 LibGroupBroadcast",
-   "title": "PinkB's PlayerMarkerExtension(Beta)",
-   "updatedAt": 1795397287,
-   "version": "0.4.8"
-  },
   "a6c22156-8b52-467d-ab02-287e5731a1fb/SynergyCooldown": {
    "addOnVersion": "20101",
    "addonId": "a6c22156-8b52-467d-ab02-287e5731a1fb",
@@ -7085,18 +6749,18 @@
    "version": "0.5.1"
   },
   "a76fc220-27fb-4174-8821-27351c50fea5/LibUser562": {
-   "addOnVersion": "16",
+   "addOnVersion": "21",
    "addonId": "a76fc220-27fb-4174-8821-27351c50fea5",
    "apiVersion": "101048 101049 101050 101051",
    "author": "user562x",
    "dependsOn": "",
-   "downloads": 10884,
+   "downloads": 11873,
    "folder": "LibUser562",
    "isLibrary": "true",
    "optionalDependsOn": "LibGroupBroadcast",
    "title": "LibUser562",
-   "updatedAt": 1795942186,
-   "version": "2.5"
+   "updatedAt": 1796026103,
+   "version": "3"
   },
   "a77b6722-e51b-4b17-9543-632248774cf3/StyleNewCleaner": {
    "addOnVersion": "000100000",
@@ -7434,20 +7098,6 @@
    "updatedAt": 1795237845,
    "version": "Added BG History Support and LibESQL support"
   },
-  "ae47138d-8a74-4929-b2e2-acb03b38eb43/PBsLuaMemoryMonitor": {
-   "addOnVersion": "",
-   "addonId": "ae47138d-8a74-4929-b2e2-acb03b38eb43",
-   "apiVersion": "101050 101051",
-   "author": "PinkBanther",
-   "dependsOn": "",
-   "downloads": 6,
-   "folder": "PBsLuaMemoryMonitor",
-   "isLibrary": "",
-   "optionalDependsOn": "LibHarvensAddonSettings>=20106",
-   "title": "PinkB's LuaMemoryMonitor(Beta)",
-   "updatedAt": 1789673604,
-   "version": "0.5.0"
-  },
   "ae6c1833-5a02-4baf-8bf6-d18c7c8d33d8/BackBarTimer": {
    "addOnVersion": "",
    "addonId": "ae6c1833-5a02-4baf-8bf6-d18c7c8d33d8",
@@ -7602,20 +7252,6 @@
    "updatedAt": 1789580583,
    "version": "Final version"
   },
-  "b220ad35-e9d5-4e43-89b9-7461571a5bef/CombatBar": {
-   "addOnVersion": "30001",
-   "addonId": "b220ad35-e9d5-4e43-89b9-7461571a5bef",
-   "apiVersion": "101050",
-   "author": "Bucketmore",
-   "dependsOn": "",
-   "downloads": 6,
-   "folder": "CombatBar",
-   "isLibrary": "",
-   "optionalDependsOn": "ActionBarSkillStyles Untaunted",
-   "title": "CombatBar",
-   "updatedAt": 1795994637,
-   "version": "v3.0.1"
-  },
   "b22ade94-a817-47da-bc4f-cfa7e1dd25ff/EyesOfTheUndaunted": {
    "addOnVersion": "15103",
    "addonId": "b22ade94-a817-47da-bc4f-cfa7e1dd25ff",
@@ -7631,18 +7267,18 @@
    "version": "1.51.03"
   },
   "b23b1b15-1b8f-4f2a-882b-95bbe7eaf985/OnePack": {
-   "addOnVersion": "6",
+   "addOnVersion": "9",
    "addonId": "b23b1b15-1b8f-4f2a-882b-95bbe7eaf985",
    "apiVersion": "101051 101052 2.5.3.0",
    "author": "m1lkst3ak",
    "dependsOn": "",
-   "downloads": 7,
+   "downloads": 13,
    "folder": "OnePack",
    "isLibrary": "",
    "optionalDependsOn": "LibRadialMenu TSCPriceDataAPI TSCPriceDataLite",
    "title": "OnePack",
-   "updatedAt": 1795988268,
-   "version": "v1.1"
+   "updatedAt": 1796053781,
+   "version": "v1.4"
   },
   "b2507553-0888-4fae-9f69-5b1f89f1b266/MoreTargetInformation": {
    "addOnVersion": "",
@@ -7727,20 +7363,6 @@
    "title": "702's Craft Completionist List",
    "updatedAt": 1778822035,
    "version": "Version 2.4.3.4"
-  },
-  "b3cb5c11-367d-4c6e-9868-4a0cb33b4fcb/PBsReticle": {
-   "addOnVersion": "110",
-   "addonId": "b3cb5c11-367d-4c6e-9868-4a0cb33b4fcb",
-   "apiVersion": "101050 101051",
-   "author": "PinkBanther",
-   "dependsOn": "",
-   "downloads": 3,
-   "folder": "PBsReticle",
-   "isLibrary": "",
-   "optionalDependsOn": "LibHarvensAddonSettings>=20106",
-   "title": "PinkB's Reticle(Beta)",
-   "updatedAt": 1793997774,
-   "version": "1.1.0"
   },
   "b57202fe-9b3a-4021-ad86-f2db8dfe0c5e/PairsWellWithCheese": {
    "addOnVersion": "029",
@@ -7938,20 +7560,6 @@
    "updatedAt": 1795038012,
    "version": "2.0.0"
   },
-  "baaabdd5-bf2d-4387-a5b8-939929d52a35/ESOHardcore": {
-   "addOnVersion": "67",
-   "addonId": "baaabdd5-bf2d-4387-a5b8-939929d52a35",
-   "apiVersion": "101051 101052 2.5.3.0",
-   "author": "m1lkst3ak",
-   "dependsOn": "",
-   "downloads": 47,
-   "folder": "ESOHardcore",
-   "isLibrary": "",
-   "optionalDependsOn": "LibRadialMenu LibAddonMenu-2.0 LibGamepad LibVotans LibHarvensAddonSettings",
-   "title": "ESO Hardcore",
-   "updatedAt": 1795749650,
-   "version": "0.51"
-  },
   "bb565e61-5481-49e2-9550-7c8aa18aa17a/BetterScoreboard": {
    "addOnVersion": "50",
    "addonId": "bb565e61-5481-49e2-9550-7c8aa18aa17a",
@@ -7965,20 +7573,6 @@
    "title": "Better Scoreboard",
    "updatedAt": 1748555978,
    "version": "5.0"
-  },
-  "bb9043ae-169f-4492-8abb-7d3111e97820/PBsCraftMaterialAssistant": {
-   "addOnVersion": "",
-   "addonId": "bb9043ae-169f-4492-8abb-7d3111e97820",
-   "apiVersion": "101050 101051",
-   "author": "PinkBanther",
-   "dependsOn": "",
-   "downloads": 4,
-   "folder": "PBsCraftMaterialAssistant",
-   "isLibrary": "",
-   "optionalDependsOn": "LibHarvensAddonSettings>=20106",
-   "title": "PinkB's CraftMaterialAssistant(Beta)",
-   "updatedAt": 1788914185,
-   "version": "1.2.0"
   },
   "bb95b657-e191-43cd-84b3-63ed659b9248/ProvisioningWatcher": {
    "addOnVersion": "",
@@ -8316,48 +7910,6 @@
    "updatedAt": 1783028178,
    "version": "2.3.6"
   },
-  "c27b406e-b19f-441b-876b-260e195df26d/PBsOnlineStatusAlert": {
-   "addOnVersion": "1",
-   "addonId": "c27b406e-b19f-441b-876b-260e195df26d",
-   "apiVersion": "101050 101051",
-   "author": "PinkBanther",
-   "dependsOn": "",
-   "downloads": 1,
-   "folder": "PBsOnlineStatusAlert",
-   "isLibrary": "",
-   "optionalDependsOn": "LibHarvensAddonSettings>=20106",
-   "title": "PBsOnlineStatusAlert(Beta)",
-   "updatedAt": 1794809871,
-   "version": "0.1.0"
-  },
-  "c2c3621e-0b20-4fae-9195-05862d266eef/PBsFurnitureEditor": {
-   "addOnVersion": "",
-   "addonId": "c2c3621e-0b20-4fae-9195-05862d266eef",
-   "apiVersion": "101050 101051",
-   "author": "PinkBanther",
-   "dependsOn": "",
-   "downloads": 25,
-   "folder": "PBsFurnitureEditor",
-   "isLibrary": "",
-   "optionalDependsOn": "LibHarvensAddonSettings>=20106",
-   "title": "PinkB's FurnitureEditor(Beta)",
-   "updatedAt": 1795256422,
-   "version": "1.0.8"
-  },
-  "c3b0724d-c60e-44de-9244-7cdc9f20c868/PBsScreenshotModeShortcut": {
-   "addOnVersion": "",
-   "addonId": "c3b0724d-c60e-44de-9244-7cdc9f20c868",
-   "apiVersion": "101050 101051",
-   "author": "PinkBanther",
-   "dependsOn": "",
-   "downloads": 16,
-   "folder": "PBsScreenshotModeShortcut",
-   "isLibrary": "",
-   "optionalDependsOn": "LibHarvensAddonSettings>=20106",
-   "title": "PinkB's ScreenshotModeShortcut(Beta)",
-   "updatedAt": 1793512381,
-   "version": "1.3.1"
-  },
   "c3d7fa6e-9024-4480-a02b-a9672c9da86e/TrueDebuffsBars": {
    "addOnVersion": "",
    "addonId": "c3d7fa6e-9024-4480-a02b-a9672c9da86e",
@@ -8638,33 +8190,19 @@
    "updatedAt": 1781186108,
    "version": "2.1.7"
   },
-  "c9f9f38f-e155-4e81-ab38-40b20bc1f130/DungeonRating": {
-   "addOnVersion": "21",
-   "addonId": "c9f9f38f-e155-4e81-ab38-40b20bc1f130",
-   "apiVersion": "101051 101052",
-   "author": "m1lkst3ak",
-   "dependsOn": "",
-   "downloads": 41,
-   "folder": "DungeonRating",
-   "isLibrary": "",
-   "optionalDependsOn": "LibAddonMenu-2.0 LibRadialMenu GoldStandard",
-   "title": "Dungeon Buddy",
-   "updatedAt": 1795483992,
-   "version": "v2.3"
-  },
   "ca0d62e7-58ab-4ea4-9729-f139cb28a64d/LoreLibrary": {
-   "addOnVersion": "01000129",
+   "addOnVersion": "01000130",
    "addonId": "ca0d62e7-58ab-4ea4-9729-f139cb28a64d",
    "apiVersion": "101051 101050",
    "author": "Shinni42",
    "dependsOn": "LibHarvensAddonSettings",
-   "downloads": 23928,
+   "downloads": 24366,
    "folder": "LoreLibrary",
    "isLibrary": "",
    "optionalDependsOn": "MiniMap VotansMiniMap AUI LibHarvensAddonSettings",
    "title": "Lore Book Locations",
-   "updatedAt": 1795924813,
-   "version": "1.0.129"
+   "updatedAt": 1796011213,
+   "version": "1.0.130"
   },
   "cae51d07-5b11-4feb-ab79-11e17ca47dca/KhajiitFengShui": {
    "addOnVersion": "137",
@@ -8946,20 +8484,6 @@
    "updatedAt": 1795987930,
    "version": "0.8.6.2"
   },
-  "cf0aea14-ea0e-49d3-89c4-1987b725c79e/PBsTranslate": {
-   "addOnVersion": "",
-   "addonId": "cf0aea14-ea0e-49d3-89c4-1987b725c79e",
-   "apiVersion": "101050 101051",
-   "author": "PinkBanther",
-   "dependsOn": "",
-   "downloads": 171,
-   "folder": "PBsTranslate",
-   "isLibrary": "",
-   "optionalDependsOn": "LibHarvensAddonSettings>=20106 LibGroupBroadcast",
-   "title": "PinkB's Translator(Beta)",
-   "updatedAt": 1795893641,
-   "version": "1.5.1-dev"
-  },
   "cf1db8e3-57a8-40a1-b6ff-000333801e4c/Hazel": {
    "addOnVersion": "4057",
    "addonId": "cf1db8e3-57a8-40a1-b6ff-000333801e4c",
@@ -9001,20 +8525,6 @@
    "title": "Guild Name Ticker",
    "updatedAt": 1792275615,
    "version": "GuildNameTicker-0.5.0-2026-10-17T152007"
-  },
-  "d0219382-bec1-477e-bcc2-d2b0c7138a79/PBsMiniMap": {
-   "addOnVersion": "",
-   "addonId": "d0219382-bec1-477e-bcc2-d2b0c7138a79",
-   "apiVersion": "101050 101051",
-   "author": "PinkBanther",
-   "dependsOn": "LibHarvensAddonSettings>=20106",
-   "downloads": 97,
-   "folder": "PBsMiniMap",
-   "isLibrary": "",
-   "optionalDependsOn": "",
-   "title": "PinkB's MiniMap(Beta)",
-   "updatedAt": 1795421668,
-   "version": "2.3.6"
   },
   "d081d271-bda5-4b78-a18c-251878246156/MapPinsTextureFix": {
    "addOnVersion": "",
@@ -9254,20 +8764,6 @@
    "updatedAt": 1794403083,
    "version": "1.2.3-alpha.25-ps5.2"
   },
-  "d761d228-adae-40b7-8320-6e4504e2d2ec/PBsHudManager": {
-   "addOnVersion": "",
-   "addonId": "d761d228-adae-40b7-8320-6e4504e2d2ec",
-   "apiVersion": "101050 101051",
-   "author": "PinkBanther",
-   "dependsOn": "",
-   "downloads": 12,
-   "folder": "PBsHudManager",
-   "isLibrary": "",
-   "optionalDependsOn": "LibHarvensAddonSettings>=20106 PBsConsoleHudCustomizer PBsClock PBsChatWindowCustomizer PBsCyrodiilAlert PBsMiniMap PBsNamePlateChanger PBsQuestTrackerFontChanger PBsPingAndBagSpaceIndicator",
-   "title": "PinkB's HudManager(Beta)",
-   "updatedAt": 1795854835,
-   "version": "1.4.0"
-  },
   "d85860ca-4b0a-47c6-8a0b-45472e2f1878/LibItemSets": {
    "addOnVersion": "100010",
    "addonId": "d85860ca-4b0a-47c6-8a0b-45472e2f1878",
@@ -9309,20 +8805,6 @@
    "title": "RockGrove Alkosh Timer",
    "updatedAt": 1765047668,
    "version": "1.0.3"
-  },
-  "d94c866b-c164-4188-b399-38e5eb5f7ac2/PBsPingAndBagSpaceIndicator": {
-   "addOnVersion": "1",
-   "addonId": "d94c866b-c164-4188-b399-38e5eb5f7ac2",
-   "apiVersion": "101050 101051",
-   "author": "PinkBanther",
-   "dependsOn": "",
-   "downloads": 1,
-   "folder": "PBsPingAndBagSpaceIndicator",
-   "isLibrary": "",
-   "optionalDependsOn": "LibHarvensAddonSettings>=20106",
-   "title": "PinkB's PingAndBagSpaceIndicator(Beta)",
-   "updatedAt": 1795852385,
-   "version": "0.1.0"
   },
   "d9742ac5-f315-4712-8383-b1a170801ba9/SmartTrader": {
    "addOnVersion": "",
@@ -9393,20 +8875,6 @@
    "title": "Survey Sentinel",
    "updatedAt": 1773100202,
    "version": "0.1.2"
-  },
-  "da044120-ac5c-4f05-8e4b-9910b5df0568/PBsEquipmentChanger": {
-   "addOnVersion": "8",
-   "addonId": "da044120-ac5c-4f05-8e4b-9910b5df0568",
-   "apiVersion": "101050 101051",
-   "author": "PinkBanther",
-   "dependsOn": "",
-   "downloads": 12,
-   "folder": "PBsEquipmentChanger",
-   "isLibrary": "",
-   "optionalDependsOn": "LibHarvensAddonSettings>=20106",
-   "title": "PinkB's EquipmentChanger with Yonechi(Beta)",
-   "updatedAt": 1794346552,
-   "version": "0.8.0"
   },
   "da37ddee-0a3a-403e-aee9-d45c9af8a488/DiabloFramesConsole": {
    "addOnVersion": "4",
@@ -9575,20 +9043,6 @@
    "title": "Rotation Trainer v1",
    "updatedAt": 1787155352,
    "version": "1.2.6"
-  },
-  "dca11eb6-a817-43a1-93f5-132e473a10b9/PBsWeaveBlockTrainer": {
-   "addOnVersion": "",
-   "addonId": "dca11eb6-a817-43a1-93f5-132e473a10b9",
-   "apiVersion": "101050 101051",
-   "author": "PinkBanther",
-   "dependsOn": "",
-   "downloads": 5,
-   "folder": "PBsWeaveBlockTrainer",
-   "isLibrary": "",
-   "optionalDependsOn": "LibHarvensAddonSettings>=20106",
-   "title": "PinkB's WeaveBlockTrainer(Beta)",
-   "updatedAt": 1792831386,
-   "version": "1.4.0"
   },
   "dd337340-e6c9-4835-8e50-ba68c7e949e4/LazyHorseFeed": {
    "addOnVersion": "",
@@ -9997,18 +9451,18 @@
    "version": "ErrorCatcher-0.4.1-2026-11-24T234136"
   },
   "e5b53d10-715a-4a95-96f2-caad5883384d/FastReset": {
-   "addOnVersion": "2026112916",
+   "addOnVersion": "2026113001",
    "addonId": "e5b53d10-715a-4a95-96f2-caad5883384d",
    "apiVersion": "101051",
    "author": "FiNk3F13",
    "dependsOn": "LibHarvensAddonSettings>=20103 LibGroupBroadcast>=95 LibRadialMenu",
-   "downloads": 31,
+   "downloads": 36,
    "folder": "FastReset",
    "isLibrary": "",
    "optionalDependsOn": "",
    "title": "testing",
-   "updatedAt": 1795988883,
-   "version": "1.0.17"
+   "updatedAt": 1796039820,
+   "version": "1.0.18"
   },
   "e5d7ad9e-23ff-4fdd-8531-4e3b7596ad76/Leo_sust_beta": {
    "addOnVersion": "",
@@ -10149,6 +9603,20 @@
    "title": "Slayan's Boss Timer",
    "updatedAt": 1792812008,
    "version": "1.0.1"
+  },
+  "e7fa5b62-6312-4a1b-80ea-b30ff284595a/CombatBar": {
+   "addOnVersion": "30008",
+   "addonId": "e7fa5b62-6312-4a1b-80ea-b30ff284595a",
+   "apiVersion": "101050",
+   "author": "Bucketmore",
+   "dependsOn": "",
+   "downloads": 5,
+   "folder": "CombatBar",
+   "isLibrary": "",
+   "optionalDependsOn": "FancyActionBar+ ActionBarSkillStyles",
+   "title": "Combat Bar",
+   "updatedAt": 1796042503,
+   "version": "v3.0.8"
   },
   "e8b21bff-aae1-4a24-b91b-8c49cd6acfd6/PBsTetris": {
    "addOnVersion": "11600",
@@ -10458,20 +9926,6 @@
    "updatedAt": 1762980200,
    "version": "1.3.1"
   },
-  "f06dec51-6718-4699-841e-ae9898433a01/PBsChatWindowCustomizer": {
-   "addOnVersion": "",
-   "addonId": "f06dec51-6718-4699-841e-ae9898433a01",
-   "apiVersion": "101050 101051",
-   "author": "PinkBanther",
-   "dependsOn": "",
-   "downloads": 10,
-   "folder": "PBsChatWindowCustomizer",
-   "isLibrary": "",
-   "optionalDependsOn": "LibHarvensAddonSettings>=20106",
-   "title": "PinkB's ChatWindowCustomizer(Beta)",
-   "updatedAt": 1791806674,
-   "version": "1.3.2"
-  },
   "f0873593-4222-438e-8d90-019fa403178b/GuildActivityTracker": {
    "addOnVersion": "",
    "addonId": "f0873593-4222-438e-8d90-019fa403178b",
@@ -10697,18 +10151,18 @@
    "version": "1.07"
   },
   "f481dfac-4530-40b0-a73d-8f25cf55ac78/TMEUI": {
-   "addOnVersion": "10009",
+   "addOnVersion": "10013",
    "addonId": "f481dfac-4530-40b0-a73d-8f25cf55ac78",
    "apiVersion": "101051 101052 2.5.3.0",
    "author": "m1lkst3ak",
-   "dependsOn": "LibHarvensAddonSettings",
-   "downloads": 11,
+   "dependsOn": "",
+   "downloads": 18,
    "folder": "TMEUI",
    "isLibrary": "",
-   "optionalDependsOn": "",
+   "optionalDependsOn": "LibHarvensAddonSettings LibAddonMenu-2.0 LibGamepad",
    "title": "TME UI",
-   "updatedAt": 1796000189,
-   "version": "TME UI v1.5"
+   "updatedAt": 1796017944,
+   "version": "v1.8"
   },
   "f4878125-abb0-49bd-b8d3-ca06c9ad746a/PBsLuaMemoryMonitor": {
    "addOnVersion": "",
@@ -10989,20 +10443,6 @@
    "title": "Satiated Hunger",
    "updatedAt": 1781138585,
    "version": "1.0.0"
-  },
-  "fc7e18ca-ae50-4284-8b26-df8f05312495/PBsWayPoint": {
-   "addOnVersion": "17",
-   "addonId": "fc7e18ca-ae50-4284-8b26-df8f05312495",
-   "apiVersion": "101050 101051",
-   "author": "PinkBanther",
-   "dependsOn": "",
-   "downloads": 27,
-   "folder": "PBsWayPoint",
-   "isLibrary": "",
-   "optionalDependsOn": "LibHarvensAddonSettings>=20106 LibGroupBroadcast",
-   "title": "PinkB's WayPoint(Beta)",
-   "updatedAt": 1795397114,
-   "version": "0.6.5"
   },
   "fc98f3c0-0b5a-4797-aaa4-379955c3310c/LibDateTime": {
    "addOnVersion": "32",
@@ -11304,12 +10744,6 @@
    ],
    "version": "1.1.2"
   },
-  "04dfa0a7-6446-437f-a0ef-ee5a17d1fd07": {
-   "folders": [
-    "PBsCompanionAffinity"
-   ],
-   "version": "0.5.1"
-  },
   "053412e8-989a-4dce-9551-7011dc3096ac": {
    "folders": [],
    "version": "1.0.8"
@@ -11368,13 +10802,7 @@
    "folders": [
     "GoldStandard"
    ],
-   "version": "v1.6"
-  },
-  "07ad2fa8-6b34-4021-bcb1-886119449ac1": {
-   "folders": [
-    "PBsGammaAdjuster"
-   ],
-   "version": "1.1.0"
+   "version": "v1.9"
   },
   "080f12f0-6b90-43c7-b89f-352feee686e2": {
    "folders": [],
@@ -11495,13 +10923,6 @@
    ],
    "version": "A"
   },
-  "0e2f2124-0a27-485c-9912-c57878e87090": {
-   "folders": [
-    "PBsWarTable",
-    "PBsWarTable"
-   ],
-   "version": "0.17.0"
-  },
   "0e9f8669-fa46-49bb-a578-54569ddb865b": {
    "folders": [
     "ScoreboardFixXbox"
@@ -11572,13 +10993,6 @@
    ],
    "version": "0.10"
   },
-  "112c25bb-1103-4636-a4f6-5c6a280ff8e2": {
-   "folders": [
-    "PBsJanken",
-    "PBsJanken"
-   ],
-   "version": "1.0.10"
-  },
   "114d9b29-d8d7-4dde-a962-edcf1670fb91": {
    "folders": [
     "AAMemoryWatch"
@@ -11589,7 +11003,7 @@
    "folders": [
     "MuchSmarterAutoLoot"
    ],
-   "version": "8.3.12"
+   "version": "8.3.13"
   },
   "11615176-cc74-452d-a5b3-cd3fe5272a2a": {
    "folders": [
@@ -11662,13 +11076,6 @@
    ],
    "version": "3.1 Stable"
   },
-  "15f83719-bd33-413d-b56d-23d5ab418501": {
-   "folders": [
-    "PBsTetris",
-    "PBsTetris"
-   ],
-   "version": "1.16.0"
-  },
   "16d4e42f-4a91-4dbc-bdc4-31abcd5d5640": {
    "folders": [
     "HUDMoveUI"
@@ -11723,12 +11130,6 @@
     "SnipersFriend"
    ],
    "version": "SnipersFriend-0.9.0-2026-11-29T171008"
-  },
-  "18f58bd9-6671-4da3-9a9e-fb27a4cec897": {
-   "folders": [
-    "PBsQuickChat"
-   ],
-   "version": "0.4.1"
   },
   "1987390f-3dbd-407c-996d-aa3ef3ad9773": {
    "folders": [
@@ -11861,17 +11262,11 @@
    ],
    "version": "1.0.0"
   },
-  "20cda1ba-c4a4-4f82-9dcb-81e274222d9e": {
-   "folders": [
-    "PBsOmikuji"
-   ],
-   "version": "1.1.0"
-  },
   "20d33141-7896-4ba2-9a65-348314a2ed9c": {
    "folders": [
     "WritPrice"
    ],
-   "version": "52.19"
+   "version": "52.20"
   },
   "2150f7ed-d4e8-426c-b6e0-2df807f1db92": {
    "folders": [
@@ -11909,12 +11304,6 @@
    ],
    "version": "1.5.0"
   },
-  "233a612c-6650-451b-80d8-b1862f95c90a": {
-   "folders": [
-    "PBsCyrodiilAlert"
-   ],
-   "version": "2.8.2"
-  },
   "234cc4ca-99c3-4aa0-be89-edbeee2ee743": {
    "folders": [
     "0NEUP"
@@ -11925,7 +11314,7 @@
    "folders": [
     "BetterCharacterOverview"
    ],
-   "version": "BetterCharacterOverview-1.17.0-2026-11-29T171447"
+   "version": "BetterCharacterOverview-1.18.2-2026-11-30T075238"
   },
   "23c4dbd3-8273-4fc3-8416-f6c79eeb76ab": {
    "folders": [
@@ -11945,12 +11334,6 @@
     "CTest"
    ],
    "version": "260627.2"
-  },
-  "23fd4e21-b28d-4af9-badd-3e009f4cb75b": {
-   "folders": [
-    "PBsConsoleHudCustomizer"
-   ],
-   "version": "1.27.18"
   },
   "242aa937-0c55-4d1f-b667-0716e81eb4e7": {
    "folders": [
@@ -11998,7 +11381,7 @@
    "folders": [
     "wardTracker"
    ],
-   "version": "1.2.9"
+   "version": "1.3.4"
   },
   "2709a81d-caea-4f77-a89d-0d83661bf7ee": {
    "folders": [
@@ -12270,12 +11653,6 @@
     "LibESQL"
    ],
    "version": "3.0.00"
-  },
-  "35920898-3b27-4e32-9f59-c0d8fee0b3bb": {
-   "folders": [
-    "PBsQuestTrackerFontChanger"
-   ],
-   "version": "1.3.0"
   },
   "35b41333-fe07-42d9-b8f7-aa2f6b7c83cc": {
    "folders": [
@@ -12621,12 +11998,6 @@
    ],
    "version": "1.8"
   },
-  "489ffb90-929c-4a85-965d-4ed59891c2fd": {
-   "folders": [
-    "PBsCraftAssistant"
-   ],
-   "version": "0.1.8"
-  },
   "48b63611-befb-44e1-b87a-1bac567ee234": {
    "folders": [
     "AutoClaimGoldenPursuits"
@@ -12758,12 +12129,6 @@
    ],
    "version": "1.2"
   },
-  "4e8c5fa9-767a-4036-87fe-ba872cd76529": {
-   "folders": [
-    "PBsDiceExtension"
-   ],
-   "version": "1.4.1"
-  },
   "4f27162e-d1c9-4d60-ba2b-1d33d0645a33": {
    "folders": [
     "PBsWayPoint"
@@ -12842,7 +12207,7 @@
    "folders": [
     "esoReport"
    ],
-   "version": "1.6.1"
+   "version": "1.6.3"
   },
   "53c19565-2bb9-4872-a40f-90825e736a2f": {
    "folders": [
@@ -12935,12 +12300,6 @@
    ],
    "version": "1.0.6"
   },
-  "5ad76243-a1e2-42b3-ad86-ad1aabc5940d": {
-   "folders": [
-    "PBsMailerExtension"
-   ],
-   "version": "1.9.2"
-  },
   "5af6522d-980d-4335-9328-4e5077cee058": {
    "folders": [
     "BagSpaceIndicator"
@@ -12952,12 +12311,6 @@
     "archdruidTracker"
    ],
    "version": "2.5.6"
-  },
-  "5cc8ec52-378a-4e09-aa6a-02f2409b2f2a": {
-   "folders": [
-    "PBsEmoteSynchronizer"
-   ],
-   "version": "0.1.0"
   },
   "5d0f8b9b-9537-4b51-b576-5ec13219cc73": {
    "folders": [
@@ -13024,7 +12377,7 @@
    "folders": [
     "LibCustomNames"
    ],
-   "version": "2026-11-23"
+   "version": "2026-11-30"
   },
   "5fcc6401-3a36-427e-acd5-9611fb589e78": {
    "folders": [
@@ -13067,19 +12420,6 @@
     "H8Ball"
    ],
    "version": "1.1.0"
-  },
-  "61641950-b365-49c6-bb98-dff4fa7bcc01": {
-   "folders": [
-    "PBsClock"
-   ],
-   "version": "1.3.1"
-  },
-  "61f70cc8-746a-48f4-90d2-6a3d490188d9": {
-   "folders": [
-    "PBsUltraDetailedStats",
-    "PBsUltraDetailedStats"
-   ],
-   "version": "0.3.2"
   },
   "61ffae27-7976-4d4b-a9fa-0fafb387434a": {
    "folders": [
@@ -13343,7 +12683,7 @@
    "folders": [
     "PBsCraftAssistant"
    ],
-   "version": "0.1.8"
+   "version": "0.2.1"
   },
   "7121f08a-1fe7-4a77-b582-ad1815dcb6e6": {
    "folders": [
@@ -13515,12 +12855,6 @@
    ],
    "version": "1.8"
   },
-  "79dd6cfe-4b31-471a-96b6-061bf53f35f6": {
-   "folders": [
-    "PBsKillLog"
-   ],
-   "version": "1.6.0"
-  },
   "7a48fb7e-4903-4ff4-8d74-c6050c85363a": {
    "folders": [
     "BetterEffectViewer"
@@ -13550,7 +12884,7 @@
    "folders": [
     "MyExtras"
    ],
-   "version": "13"
+   "version": "15.2"
   },
   "7c18ff01-65ca-424a-9797-987227ea3ac6": {
    "folders": [
@@ -13624,12 +12958,6 @@
    ],
    "version": "FurnishingCatalog-1.8.1-2026-11-23T145959"
   },
-  "81a06296-da7a-447d-8784-8b2116d37dbf": {
-   "folders": [
-    "PBsProcSetTimer"
-   ],
-   "version": "0.7.1"
-  },
   "8289722e-8e80-4a3d-ba1a-31ae1194ffce": {
    "folders": [
     "CanITravelBack"
@@ -13647,12 +12975,6 @@
     "TeaAndToast"
    ],
    "version": "2.2.3"
-  },
-  "8409de55-043d-4bcc-8876-395671fdc7b5": {
-   "folders": [
-    "PBsChatAssistant"
-   ],
-   "version": "1.31.0"
   },
   "8421afb6-ec3a-4d66-a247-e161c5656103": {
    "folders": [
@@ -13798,12 +13120,6 @@
    ],
    "version": "1.0.0"
   },
-  "8d7c9b63-ddca-49fd-9d5c-ef22b9970f14": {
-   "folders": [
-    "PBsCombatAssistant"
-   ],
-   "version": "0.5.1"
-  },
   "8dc100fb-6c43-4ea7-ba01-1a23d306e216": {
    "folders": [
     "RareFishTracker"
@@ -13831,6 +13147,12 @@
     "GroupFinderAlerts"
    ],
    "version": "1.6.5"
+  },
+  "8e5c1905-4770-4b07-ae00-e22e3a97d4e3": {
+   "folders": [
+    "PBsCostumeChanger"
+   ],
+   "version": "0.3.0"
   },
   "8e6dc008-7b2f-4d55-8a1b-3ee825b1de0f": {
    "folders": [
@@ -13971,12 +13293,6 @@
    ],
    "version": "0.7.1"
   },
-  "9244a9ac-fb16-46cf-a7e5-e15c98fdd7a6": {
-   "folders": [
-    "PBsLowestPriceFinder"
-   ],
-   "version": "0.5.1"
-  },
   "927489b3-77bf-45d1-9b05-9d60e2102770": {
    "folders": [
     "HeavyAttackTapTarget"
@@ -14062,12 +13378,6 @@
     "SatchelExchange"
    ],
    "version": "SatchelExchange-0.13.0-2026-11-29T155848"
-  },
-  "981d34f1-c0ba-4bc4-afa2-490348db8c16": {
-   "folders": [
-    "PBsAutoLoot"
-   ],
-   "version": "0.1.4"
   },
   "989b1df5-3c15-479c-b13d-a42ed8b45214": {
    "folders": [
@@ -14164,12 +13474,6 @@
     "WizardsHelper"
    ],
    "version": "0.1.1"
-  },
-  "9dd9ee5b-e3db-4539-879a-926cb3a8daa8": {
-   "folders": [
-    "PBsBattleScrolls"
-   ],
-   "version": "0.5.0"
   },
   "9e3a7462-c06e-4ee2-a7da-ac5279f979c8": {
    "folders": [
@@ -14304,12 +13608,6 @@
    ],
    "version": "0.4.8"
   },
-  "a65f7431-18ba-4958-a2e4-c2b14621d1b3": {
-   "folders": [
-    "PBsPlayerMarkerExtension"
-   ],
-   "version": "0.4.8"
-  },
   "a6c22156-8b52-467d-ab02-287e5731a1fb": {
    "folders": [
     "SynergyCooldown"
@@ -14339,7 +13637,7 @@
    "folders": [
     "LibUser562"
    ],
-   "version": "2.5"
+   "version": "3"
   },
   "a77b6722-e51b-4b17-9543-632248774cf3": {
    "folders": [
@@ -14481,12 +13779,6 @@
    ],
    "version": "Added BG History Support and LibESQL support"
   },
-  "ae47138d-8a74-4929-b2e2-acb03b38eb43": {
-   "folders": [
-    "PBsLuaMemoryMonitor"
-   ],
-   "version": "0.5.0"
-  },
   "ae6c1833-5a02-4baf-8bf6-d18c7c8d33d8": {
    "folders": [
     "BackBarTimer"
@@ -14553,12 +13845,6 @@
    ],
    "version": "Final version"
   },
-  "b220ad35-e9d5-4e43-89b9-7461571a5bef": {
-   "folders": [
-    "CombatBar"
-   ],
-   "version": "v3.0.1"
-  },
   "b22ade94-a817-47da-bc4f-cfa7e1dd25ff": {
    "folders": [
     "EyesOfTheUndaunted"
@@ -14569,7 +13855,7 @@
    "folders": [
     "OnePack"
    ],
-   "version": "v1.1"
+   "version": "v1.4"
   },
   "b2507553-0888-4fae-9f69-5b1f89f1b266": {
    "folders": [
@@ -14610,12 +13896,6 @@
     "702sCraftCompletionistList"
    ],
    "version": "Version 2.4.3.4"
-  },
-  "b3cb5c11-367d-4c6e-9868-4a0cb33b4fcb": {
-   "folders": [
-    "PBsReticle"
-   ],
-   "version": "1.1.0"
   },
   "b57202fe-9b3a-4021-ad86-f2db8dfe0c5e": {
    "folders": [
@@ -14705,23 +13985,11 @@
    ],
    "version": "2.0.0"
   },
-  "baaabdd5-bf2d-4387-a5b8-939929d52a35": {
-   "folders": [
-    "ESOHardcore"
-   ],
-   "version": "0.51"
-  },
   "bb565e61-5481-49e2-9550-7c8aa18aa17a": {
    "folders": [
     "BetterScoreboard"
    ],
    "version": "5.0"
-  },
-  "bb9043ae-169f-4492-8abb-7d3111e97820": {
-   "folders": [
-    "PBsCraftMaterialAssistant"
-   ],
-   "version": "1.2.0"
   },
   "bb9537f2-740f-4ba4-a1d8-d5f90aa1f606": {
    "folders": [],
@@ -14846,27 +14114,9 @@
    "folders": [],
    "version": "1"
   },
-  "c27b406e-b19f-441b-876b-260e195df26d": {
-   "folders": [
-    "PBsOnlineStatusAlert"
-   ],
-   "version": "0.1.0"
-  },
-  "c2c3621e-0b20-4fae-9195-05862d266eef": {
-   "folders": [
-    "PBsFurnitureEditor"
-   ],
-   "version": "1.0.8"
-  },
   "c370eaba-64de-4a9b-9d9a-d6bd0c3db0aa": {
    "folders": [],
    "version": "1.1.0"
-  },
-  "c3b0724d-c60e-44de-9244-7cdc9f20c868": {
-   "folders": [
-    "PBsScreenshotModeShortcut"
-   ],
-   "version": "1.3.1"
   },
   "c3d7fa6e-9024-4480-a02b-a9672c9da86e": {
    "folders": [
@@ -14996,17 +14246,11 @@
    ],
    "version": "2.1.7"
   },
-  "c9f9f38f-e155-4e81-ab38-40b20bc1f130": {
-   "folders": [
-    "DungeonRating"
-   ],
-   "version": "v2.3"
-  },
   "ca0d62e7-58ab-4ea4-9729-f139cb28a64d": {
    "folders": [
     "LoreLibrary"
    ],
-   "version": "1.0.129"
+   "version": "1.0.130"
   },
   "cae51d07-5b11-4feb-ab79-11e17ca47dca": {
    "folders": [
@@ -15132,12 +14376,6 @@
    ],
    "version": "0.8.6.2"
   },
-  "cf0aea14-ea0e-49d3-89c4-1987b725c79e": {
-   "folders": [
-    "PBsTranslate"
-   ],
-   "version": "1.5.1-dev"
-  },
   "cf1db8e3-57a8-40a1-b6ff-000333801e4c": {
    "folders": [
     "Hazel"
@@ -15155,12 +14393,6 @@
     "GuildNameTicker"
    ],
    "version": "GuildNameTicker-0.5.0-2026-10-17T152007"
-  },
-  "d0219382-bec1-477e-bcc2-d2b0c7138a79": {
-   "folders": [
-    "PBsMiniMap"
-   ],
-   "version": "2.3.6"
   },
   "d081d271-bda5-4b78-a18c-251878246156": {
    "folders": [
@@ -15274,12 +14506,6 @@
    ],
    "version": "1.2.3-alpha.25-ps5.2"
   },
-  "d761d228-adae-40b7-8320-6e4504e2d2ec": {
-   "folders": [
-    "PBsHudManager"
-   ],
-   "version": "1.4.0"
-  },
   "d85860ca-4b0a-47c6-8a0b-45472e2f1878": {
    "folders": [
     "LibItemSets"
@@ -15297,12 +14523,6 @@
     "RockGroveAlkoshTimer"
    ],
    "version": "1.0.3"
-  },
-  "d94c866b-c164-4188-b399-38e5eb5f7ac2": {
-   "folders": [
-    "PBsPingAndBagSpaceIndicator"
-   ],
-   "version": "0.1.0"
   },
   "d9742ac5-f315-4712-8383-b1a170801ba9": {
    "folders": [
@@ -15333,12 +14553,6 @@
     "SurveySentinel"
    ],
    "version": "0.1.2"
-  },
-  "da044120-ac5c-4f05-8e4b-9910b5df0568": {
-   "folders": [
-    "PBsEquipmentChanger"
-   ],
-   "version": "0.8.0"
   },
   "da37ddee-0a3a-403e-aee9-d45c9af8a488": {
    "folders": [
@@ -15413,12 +14627,6 @@
    ],
    "version": "1.2.6"
   },
-  "dca11eb6-a817-43a1-93f5-132e473a10b9": {
-   "folders": [
-    "PBsWeaveBlockTrainer"
-   ],
-   "version": "1.4.0"
-  },
   "dd337340-e6c9-4835-8e50-ba68c7e949e4": {
    "folders": [
     "LazyHorseFeed"
@@ -15430,10 +14638,6 @@
     "Ev"
    ],
    "version": "1.1"
-  },
-  "dda2c060-41fd-485e-b1f1-39c1b6f7ca6f": {
-   "folders": [],
-   "version": "1.1.0"
   },
   "ddf1a1e2-b627-4cb5-a40a-a3ece40c609c": {
    "folders": [
@@ -15616,7 +14820,7 @@
    "folders": [
     "FastReset"
    ],
-   "version": "1.0.17"
+   "version": "1.0.18"
   },
   "e5d7ad9e-23ff-4fdd-8531-4e3b7596ad76": {
    "folders": [
@@ -15677,6 +14881,12 @@
     "SlayansBossTimer"
    ],
    "version": "1.0.1"
+  },
+  "e7fa5b62-6312-4a1b-80ea-b30ff284595a": {
+   "folders": [
+    "CombatBar"
+   ],
+   "version": "v3.0.8"
   },
   "e816c8fb-9db6-4e60-a241-6bee24b8f1b0": {
    "folders": [],
@@ -15824,12 +15034,6 @@
    ],
    "version": "1.3.1"
   },
-  "f06dec51-6718-4699-841e-ae9898433a01": {
-   "folders": [
-    "PBsChatWindowCustomizer"
-   ],
-   "version": "1.3.2"
-  },
   "f0873593-4222-438e-8d90-019fa403178b": {
    "folders": [
     "GuildActivityTracker",
@@ -15923,7 +15127,7 @@
    "folders": [
     "TMEUI"
    ],
-   "version": "TME UI v1.5"
+   "version": "v1.8"
   },
   "f4878125-abb0-49bd-b8d3-ca06c9ad746a": {
    "folders": [
@@ -16044,12 +15248,6 @@
     "SatiatedHunger"
    ],
    "version": "1.0.0"
-  },
-  "fc7e18ca-ae50-4284-8b26-df8f05312495": {
-   "folders": [
-    "PBsWayPoint"
-   ],
-   "version": "0.6.5"
   },
   "fc98f3c0-0b5a-4797-aaa4-379955c3310c": {
    "folders": [
