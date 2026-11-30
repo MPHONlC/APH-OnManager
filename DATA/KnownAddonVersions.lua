@@ -527,7 +527,7 @@ EnchantPlus		1.1	4800	101051
 EndeavorAssistant		1.2	3936	101042
 EndeavorChatTracker		1.1.4	3274	101048
 EndeavorTracker		2.3.1	3154	101042 101043
-ESO_UA_GoA	108	47.97.32	4702	101051 101052
+ESO_UA_GoA	108	47.97.44	4702	101051 101052
 ESOAdventurerSuite	3725	0.29.790	4779	101050 101051
 EsoAR		2.4.2	4927	101050 101051
 EsoBR_Reforged		1.3.2	2256	101051
@@ -645,13 +645,10 @@ FurnitureCatalogue	9000000	9.0.0	1617	101051 101052
 FurnitureCatalogue_DevUtility		9.0.0	1617	101051 101052
 FurnitureFilter	2	1.0.1	4986	101051
 FurnitureShoppingList	2000000	2.0.0	1865	101051 101052
-FurysAccountSync	72	0.7.2	5106	101051 101052
-FurysCharacterTracker	193	1.9.3	5078	101051 101052
-FurysCommandCenter	103	1.0.3	5131	101051 101052
-FurysGuildToolset	192	1.34.14	5063	101051 101052
-FurysInventoryLedger	183	1.8.3	5099	101051 101052
-FurysQualityOfLife	78	0.6.18	5115	101051 101052
-FurysTankTools	410	0.4.10	5134	101051 101052
+FurysCharacterTracker	195	1.9.5	5078	101051 101052
+FurysGuildToolset	193	1.34.17	5063	101051 101052
+FurysInventoryLedger	184	1.8.4	5099	101051 101052
+FurysTankTools	1006	1.0.6	5134	101051 101052
 GamePadHelper	10619	1.06.19	3268	101051
 GamePadHelper_GearComparison		1.03	4253	101047
 GamePadHelper_InventoryCovetousCountess		1.03	4253	101047
@@ -697,7 +694,7 @@ GravvyShoppingList	37	0.19.4	4775	101050 101051
 GreasyGrabbyMitts		0.2.0	4366
 Greed	9	1	4691	101050
 GreymindQuickSlotBar		v2.7.2.25	258	101036 101051
-GridBags	25	0.15.3-beta.1	5081	101051
+GridBags	31	0.18.2-beta.3	5081	101051
 GridList		1.3.2	2341	101045
 GridPadInventory	167	1.45.3	4686	101051 101050
 GrimFocusCounter	10801	1.8.1	4776	101051
@@ -805,8 +802,9 @@ HodorRestyle		2.5	3533	101049 101050
 HoFNotifier_jpFix		1.4.3.5	2977	101040
 HomesteadExtInfo		1.6	2134	101044 101045
 HomeStorageTracker		15.3	4196	101047
+HomeTourFinder	100	1.0.0	5136	101051
 HonestWrits	103010	1.3.1	4011	101050 101051
-HotheadsWeaveHelper	100	1.1	5135	101051
+HotheadsWeaveHelper	101	1.1	5135	101051
 HOTwindow	7	1.2.2	3948	101041 101042
 HouseAndWayshrine		1.0.3	4068	101047
 HouseClick		1.2	2962	101044
@@ -912,7 +910,7 @@ KattsCryptIcons	18	1.7.2	3818	101050 101051
 KayzarUI	2	1.2	4387	101047 101048
 KeepDoor		1.0.6	3620	101049 101050
 KeepOne4Research		0.0.3	4605	101050
-KelaPadUIEnhanced	30000	3.0.0	5044	101051
+KelaPadUIEnhanced	30001	3.0.1	5044	101051
 KeybindCombos		1.0.0	4615	101049 101050
 KeybindDoubleTapDodge		1.0.9	2292	100034
 KeybindHolidayMemento		2.0.0	2310	101041
@@ -1063,7 +1061,7 @@ MountTrainingOverview	304	3.0.4	4422	101050
 Mousoboros	1	2026.08.07	4742	101050
 MrPancakesBiteSites	3	1.2	3753	101051 101052
 MSPAINTUI	160	1.6.0	4337	101051 101052
-MuchSmarterAutoLoot	80312	8.3.12	3367	101051 101052
+MuchSmarterAutoLoot	80313	8.3.13	3367	101051 101052
 Mudballed		1.0.2	3218	101045
 MudcrabCounter		1.1	4383	101048
 MudcrabTracker		0.1.4	4312	101049
@@ -1736,6 +1734,7 @@ WizardsWardrobeDisableZoneSwap		1.0.1	4023	101044 101045
 WizardsWardrobeDungeons		3.1	3845	101041 101042
 WizardsWardrobeExtensions		2.2	3874	101047 101048
 WorhelloAchievementExporter		3.0.1	3615	101043
+WorldBossPathfinder		0.1.25	5137	101051
 WorldEventAlert		1.6.0	2335	101047 101048
 WorldEventsTracker		3.4.0	2459	101047
 WorldMapWayshrinesController		1.9	2381	101044 101045
