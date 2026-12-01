@@ -13,10 +13,12 @@ AoM.KnownConsoleAddonDependencies = AoM.CreateConsoleListTable([==[
 1vXHelper	LibMapPins-1.0
 702sCraftCompletionistList	LibQRCode
 AdditionalReminders	LibAddonMenu-2.0
+AddOnAddOff	LibNotification
 advancingYokedaTracker	LibNotify
 AdventurersToolkit	LibAddonMenu-2.0	LibQRCode
 aeriesCryTracker	LibNotify
 ALCBenchmark	AutoLuaMemoryCleaner
+AllinOne	AutoConsume	LibRadialMenu	VerticalBuffsDebuffs
 AltAttributes	Azurah	LibAddonMenu-2.0	LibGamepad	LibHarvensAddonSettings	LibVotans
 AlternateDeathRecap	LibHarvensAddonSettings
 APH-FPSGraph	LibAddonMenu-2.0	LibHarvensAddonSettings
@@ -49,9 +51,11 @@ CBookFontStylist	LibDebugLogger
 CBStampOfManufacture	LibAddonMenu-2.0
 cChat	LibAsync
 ChatBeGone	LibAddonMenu-2.0	LibChatMessage	LibHarvensAddonSettings	pChat	rChat
+ChatLogPreserver	LibConsoleLogger
 ClearSight	LibHarvensAddonSettings
 CombatAlerts	LibAddonMenu-2.0
 CombatBar	ActionBarSkillStyles	FancyActionBar+
+CombatIntel	LibAddonMenu-2.0	LibGroupCombatStats	LibRadialMenu	LibSetDetection
 CombatMascot	LibAddonMenu-2.0
 CombatMetrics2	LibRadialMenu
 CompanionPerkTracker	LibAddonMenu-2.0
@@ -210,6 +214,7 @@ PBsDiceExtension	LibHarvensAddonSettings
 PBsEmoteSynchronizer	LibGroupBroadcast	LibHarvensAddonSettings
 PBsEquipmentChanger	LibHarvensAddonSettings
 PBsFurnitureEditor	LibHarvensAddonSettings
+PBsHarvestMap	LibHarvensAddonSettings	PBsMiniMap
 PBsHpsChecker	LibHarvensAddonSettings
 PBsHudManager	LibHarvensAddonSettings	PBsChatWindowCustomizer	PBsClock	PBsConsoleHudCustomizer	PBsCyrodiilAlert	PBsMiniMap	PBsNamePlateChanger	PBsPingAndBagSpaceIndicator	PBsQuestTrackerFontChanger
 PBsJanken	LibGroupBroadcast
