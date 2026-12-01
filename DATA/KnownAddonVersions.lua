@@ -72,7 +72,7 @@ AltBuffs		1.0.3	3875	101041
 AlternateDeathRecap	30200	3.3	4454	101049 101050
 AltGroupFrames	16	1.6.42	3053	101051
 AltGroupFramesBuffTracker	13	1.6.42	3053	101051
-ALTHI	20200	2.2.0	4984	101051
+ALTHI	20201	2.2.1	4984	101051
 AlwaysCompass		0.0.2	4107	101045
 AlwaysExpandedAttributeBars		4.0	2979	101051
 AlwaysLogging		v3.1.12.1.0	4081	101051 101050
@@ -392,7 +392,7 @@ CrosshairInfo		1.2	2989	101044
 CrowdednESO		2026.07.09	3296	101050
 CrownCrateCodex		0.12.7	5023	101051
 CroZone	100	1.1.0	4641	101049 101050
-CrutchAlerts	22900	2.29.0	3137	101051 101052
+CrutchAlerts	23000	2.30.0	3137	101051 101052
 CrutchAlerts-KR-Minion	10000	1.0.0	4517	101049
 CrutchAlertsExtensions	40	0.4.0	4693	101051
 CruxCounter	10200	1.3.0	3639	101044 101045
@@ -541,6 +541,7 @@ ESODatabaseLeaderboardExport		1.0.13	3438	101047
 ESOEmoji	1	0.4.2	3376	101042
 ESOFacts		1.0.3	4376	101049
 ESOFarmBuddy		1.0.36	2553	101048
+ESOFontExplorer	101	1.0.1	5148	101051 101052
 EsoHubScanner	10000	1.0.0		101051
 ESOHybridUI	40201	4.2.1-beta	5011	101050 101051
 EsoKR	1021	10.21	2334	101049 101050
@@ -645,13 +646,11 @@ FurnitureCatalogue	9000000	9.0.0	1617	101051 101052
 FurnitureCatalogue_DevUtility		9.0.0	1617	101051 101052
 FurnitureFilter	2	1.0.1	4986	101051
 FurnitureShoppingList	2000000	2.0.0	1865	101051 101052
-FurysAccountSync	100	1.0.0	5106	101051 101052
 FurysCharacterTracker	195	1.9.5	5078	101051 101052
-FurysCommandCenter	104	1.0.4	5131	101051 101052
-FurysGuildToolset	195	1.34.17	5063	101051 101052
+FurysGuildToolset	203	1.34.25	5063	101051 101052
 FurysInventoryLedger	184	1.8.4	5099	101051 101052
 FurysQualityOfLife	101	1.0.1	5115	101051 101052
-FurysTankTools	1007	1.0.7	5134	101051 101052
+FurysTankTools	1012	1.0.12	5134	101051 101052
 GamePadHelper	10619	1.06.19	3268	101051
 GamePadHelper_GearComparison		1.03	4253	101047
 GamePadHelper_InventoryCovetousCountess		1.03	4253	101047
@@ -724,7 +723,7 @@ GroupModerationBlacklist		0.0.1	4880	101045
 GroupResources	56	0.10.0	1338	101048 101049
 GroupUserId	116	2026.07.09	2589	101055
 GrumpysLarcenistTracker		1.1.0	4531	101050
-GTA		2026.11.28	4590	101051
+GTA		2026.11.30	4590	101051
 GuardHelper		1.0.1	3553	101040
 GuardWarner	20250221	1.4.1	3590	101044
 GuildAdblockCustomized		1.0.2	4340
@@ -746,6 +745,7 @@ GuildsBounty		1.12.0	4533	101051
 GuildTaxes		1.0.12	3331	101042
 GuildTickets		1.0.12	3205	101042
 GuildTraderCaption		0.1	4894	101051
+GuildWeeklyReport	100	1.0.0	5147	101051 101052
 Guldgryden		0.5.2	4954	101051
 HARDCORE		1.5.1	4480	101051
 HardModeReminders	51	0.51	4310	101049 101050
@@ -846,7 +846,15 @@ ImmersivePets		0.3.1 BETA	4148	101046
 ImmersiveQuests	59	0.0059	3538	101051
 ImmersiveRumors	10000	1.0.1	4901	101051 101052
 ImmersivesReiten	200	2.0.0	4843	101050 101051
+ImperialBars	11	1.5.3	5138	101051 101052
+ImperialBossTimer	7	1.1.1	5140	101051 101052
 ImperialCartographer	22	v22	4112	101050
+ImperialChat	1	1.0.0	5142	101051 101052
+ImperialGroupFrames	1	1.0.0	5144	101051 101052
+ImperialMinimap	10	1.4.2	5139	101051 101052
+ImperialPrice	1	1.0.0	5143	101051 101052
+ImperialSettings	1	1.0.0	5145	101051 101052
+ImperialSkillTimer	9	1.2.6	5141	101051 101052
 ImpifiedUI	2	2	4141	101046
 ImpitoyableStack		1.1	4168	101046
 ImpressiveStats	1157000	1.5.8	4032	101051
@@ -887,7 +895,7 @@ ItalianScrollsOnline		166	2854	101042
 ItemAlert	10102	1.1.2	3954	101044
 ItemBrowser	407030	4.7.3	1480	101051 101052
 ItemCooldownTracker	52	5.2	2823	101050 101051
-ItemSaverLite		2.7	4335	101051
+ItemSaverLite		2.8	4335	101051
 ItemSetCollectionTracker	41	0.4.1	2816	101041
 ItemTracker	5	5	4351	101048
 ITTSDonationBot	213	2.1.3	2765	101049 101050
@@ -1033,7 +1041,7 @@ MasterMerchant	3834	3.8.34	2753	101050 101051
 MasterRecipeList		1.56.76	1043	101043 101044
 MasterThief		1.9	1014	101052 101051
 MasterWritInventoryMarker	400040	4.0.4	2887	101049 101050
-MasterWritsCompanion	18	0.4.8b	5114	101051 101052
+MasterWritsCompanion	19	0.4.9b	5114	101051 101052
 Medic	185	2.2.0	1073	101048
 MementoRefresh		0.1.7	2671	101042
 MemoryGarbageCollector	1001003	1.1.3	4086	101044 101045
@@ -1046,7 +1054,7 @@ Meterskull		1.6.2	3941	101051
 MiatsTickTracker	115	1.15	4240	101047
 MidTrialMechs	1	1.0.1	4907	101050 101051
 MightyExperienceBar		1.1.0	3126	101041
-MiniMap		2026.11.15	3384	101052
+MiniMap		2026.11.30	3384	101052
 MinimapCoords	100	1.03	5045	101052
 MiniStats	1	0.1.0	4222	101046
 MinistryOfNormalWalks		1.0.0	4022	101044
@@ -1295,7 +1303,7 @@ Raidificator	408040	4.8.4	1101	101051 101052
 RaidNotifier	230	2.30	1355	101046
 RaidNotifierZHPatch		2.28.1	3912	101041
 RajinesExpLeft	1	1.0	4636	101050
-Ramaladni_buff_debuff_tracker	10020	v1.0.2-Stable	5022	101051 101052
+Ramaladni_buff_debuff_tracker	10030	v1.0.3-Stable	5022	101051 101052
 RanckorsBaggage		v3.1.2	3933	101051
 RanckorsLeaderBoardTracker		v1.0.3	4047	101051
 Randwache	200	2.0.0	4842	101051 101050
@@ -1453,7 +1461,7 @@ SkillStyleCycler	10403	1.4.3	4014	101051
 Skillstyles	201	2.0.1	4178	101051 101052
 SkillTags		1.2	4446	101047
 SkullIssue	4	1.2.0	5026	101050 101051
-SkyshardPathfinder		0.4.46	5127	101051
+SkyshardPathfinder		0.4.57	5127	101051
 SkyShards	1064	10.64	128	101047 101048
 SlashBindButtons		1.4.2	4626	101049
 Slasher	81	2.51	1887	101052 101051
@@ -1703,8 +1711,8 @@ WARmartGuildHall	1	1.0	3816	101040 101041
 WarMask		1.4.0	4341	101048
 Wayfinder		1.2.1	4678	101051
 WaypointIt		1.14.12	955	101050 101051
-WaypointPathfinder	106	0.1.6	5129	101051
-WayshrineArrow	1	0.1.0	5100	101051 101052
+WaypointPathfinder	107	0.1.16	5129	101051
+WayshrineArrow	3	0.2.1	5100	101051 101052
 WayshrineBlocker	2	1.1	4745	101050
 WCAI		1.0	4138	101045
 wdsPings	23	1.23	4000	101043 101044
@@ -1713,7 +1721,7 @@ WeaveDelays	111	1.1.1	2657	101050
 Wegesruhe	210	2.1.0	4849	101050 101051
 WerewolfHelper		1.1	3832	101041
 WerewolfRave		1.3.9	4739	101051
-WerewolfTimerBar	407	4.07	3814	101051 101052
+WerewolfTimerBar	408	4.08	3814	101051 101052
 WerewolfTrackersAndQOL		1.1.1	4698	101050
 WerrasGuildAddons		1.0	3982	101044
 WeylandHuntsmansWarmaskTracker	10100	1.1.0	5040	101051
@@ -1737,11 +1745,11 @@ WizardsWardrobeDisableZoneSwap		1.0.1	4023	101044 101045
 WizardsWardrobeDungeons		3.1	3845	101041 101042
 WizardsWardrobeExtensions		2.2	3874	101047 101048
 WorhelloAchievementExporter		3.0.1	3615	101043
-WorldBossPathfinder		0.1.25	5137	101051
+WorldBossPathfinder		0.1.48	5137	101051
 WorldEventAlert		1.6.0	2335	101047 101048
 WorldEventsTracker		3.4.0	2459	101047
 WorldMapWayshrinesController		1.9	2381	101044 101045
-WPamA	20608	2.6.8	1190	101051
+WPamA	20609	2.6.9	1190	101051
 Writ2Style	20260203	2.02	3849	101049
 WritFolioInspector	823	1.0.0	5039	101051 101052
 WrittenItemQuality	1	1.0.1	4721	101049 101050
