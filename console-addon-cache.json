@@ -1639,18 +1639,18 @@
    "version": "1.4.2"
   },
   "282c4ce3-9c61-409b-913c-b7bec357586d/AntiDK2": {
-   "addOnVersion": "1.5",
+   "addOnVersion": "20",
    "addonId": "282c4ce3-9c61-409b-913c-b7bec357586d",
-   "apiVersion": "101049",
+   "apiVersion": "101049 101050",
    "author": "Vixen_Hunny",
-   "dependsOn": "LibAddonMenu-2.0",
-   "downloads": 1966,
+   "dependsOn": "LibFights>=10000 LibESQL>=10000 LibAddonMenu-2.0",
+   "downloads": 2874,
    "folder": "AntiDK2",
    "isLibrary": "",
    "optionalDependsOn": "",
    "title": "AntiDK2",
-   "updatedAt": 1793630020,
-   "version": "1.5.0"
+   "updatedAt": 1796186724,
+   "version": "1.6.0"
   },
   "28cfc719-5113-4b1f-aab6-570be159ab81/AwesomeGuildStore": {
    "addOnVersion": "3282",
@@ -2563,18 +2563,18 @@
    "version": "1.3.3"
   },
   "3cf277b0-912b-487a-8849-fed141b66e38/CombatIntel": {
-   "addOnVersion": "201",
+   "addOnVersion": "206",
    "addonId": "3cf277b0-912b-487a-8849-fed141b66e38",
    "apiVersion": "101051 101052",
    "author": "m1lkst3ak",
    "dependsOn": "",
-   "downloads": 5,
+   "downloads": 9,
    "folder": "CombatIntel",
    "isLibrary": "",
    "optionalDependsOn": "LibAddonMenu-2.0 LibRadialMenu LibGroupCombatStats LibSetDetection",
    "title": "Combat Intel",
-   "updatedAt": 1796111745,
-   "version": "v0.6"
+   "updatedAt": 1796190887,
+   "version": "v0.8"
   },
   "3d1bd08c-876b-4248-b347-1a5fd451912d/GroupResources": {
    "addOnVersion": "56",
@@ -2750,13 +2750,13 @@
    "apiVersion": "101048 101049 101050 101051",
    "author": "clubwratt",
    "dependsOn": "",
-   "downloads": 261,
+   "downloads": 263,
    "folder": "PvPUAPatch",
    "isLibrary": "",
    "optionalDependsOn": "LibGroupBroadcast LibConsoleLogger",
    "title": "dev sandbox",
-   "updatedAt": 1795415600,
-   "version": "PvPUAPatch-5.15.0-2026-11-22T223308"
+   "updatedAt": 1796194820,
+   "version": "PvPUAPatch-5.16.0-2026-12-01T230010"
   },
   "438e8153-db0e-4264-87cb-29c1d97e20ef/PullCard": {
    "addOnVersion": "20",
@@ -2983,18 +2983,18 @@
    "version": "1.0.3"
   },
   "4837738d-e747-4e04-a49d-2241490b27d5/PBsHarvestMap": {
-   "addOnVersion": "7",
+   "addOnVersion": "14",
    "addonId": "4837738d-e747-4e04-a49d-2241490b27d5",
    "apiVersion": "101050 101051",
    "author": "PinkBanther",
    "dependsOn": "",
-   "downloads": 5,
+   "downloads": 20,
    "folder": "PBsHarvestMap",
    "isLibrary": "",
    "optionalDependsOn": "LibHarvensAddonSettings>=20106 PBsMiniMap",
    "title": "PinkB's HarvestMap",
-   "updatedAt": 1796078513,
-   "version": "0.2.3"
+   "updatedAt": 1796159874,
+   "version": "0.3.0"
   },
   "485900c9-f745-42fa-a0f4-d0bc09f8bc3c/AutoAcceptQ": {
    "addOnVersion": "4",
@@ -4850,13 +4850,13 @@
    "apiVersion": "101049 101050 101051",
    "author": "SugaComa",
    "dependsOn": "",
-   "downloads": 69,
+   "downloads": 78,
    "folder": "Sugas-Test-Zone",
    "isLibrary": "",
    "optionalDependsOn": "LibHarvensAddonSettings LibCombatSkills",
    "title": "Sugas-Test-Zone",
-   "updatedAt": 1790407318,
-   "version": "1.0- BBT V2 Beta 0.0.9"
+   "updatedAt": 1796157498,
+   "version": "0.1.9 writ test"
   },
   "764a614a-74ad-46e6-b587-0bea7cd6174c/AldrensGrandmasterWorkshop": {
    "addOnVersion": "",
@@ -5059,14 +5059,14 @@
    "addonId": "7b985ca5-bafc-42c9-be94-041c712725d9",
    "apiVersion": "101048 101049 101050 101051",
    "author": "user562x",
-   "dependsOn": "LibUser562>=26",
-   "downloads": 40,
+   "dependsOn": "LibUser562>=27",
+   "downloads": 42,
    "folder": "AllinOne",
    "isLibrary": "",
    "optionalDependsOn": "LibRadialMenu AutoConsume VerticalBuffsDebuffs",
    "title": "All In One",
-   "updatedAt": 1796116090,
-   "version": "16.2"
+   "updatedAt": 1796195899,
+   "version": "17.2"
   },
   "7b985ca5-bafc-42c9-be94-041c712725d9/MyExtras": {
    "addOnVersion": "",
@@ -6146,6 +6146,20 @@
    "updatedAt": 1790721423,
    "version": "0.1.5"
   },
+  "96d1c172-661c-4739-960f-fcf660401298/CraftMaterialAssistant": {
+   "addOnVersion": "",
+   "addonId": "96d1c172-661c-4739-960f-fcf660401298",
+   "apiVersion": "101051",
+   "author": "lesse83",
+   "dependsOn": "LibAddonMenu-2.0",
+   "downloads": 185,
+   "folder": "CraftMaterialAssistant",
+   "isLibrary": "",
+   "optionalDependsOn": "LibResearch",
+   "title": "CraftMaterialAssistant (Beta)",
+   "updatedAt": 1796149854,
+   "version": "0.0.1"
+  },
   "96f579ed-c17e-44c6-b3e3-969c34e8f20f/IsItTaunted": {
    "addOnVersion": "",
    "addonId": "96f579ed-c17e-44c6-b3e3-969c34e8f20f",
@@ -6791,18 +6805,18 @@
    "version": "0.5.1"
   },
   "a76fc220-27fb-4174-8821-27351c50fea5/LibUser562": {
-   "addOnVersion": "26",
+   "addOnVersion": "27",
    "addonId": "a76fc220-27fb-4174-8821-27351c50fea5",
    "apiVersion": "101048 101049 101050 101051",
    "author": "user562x",
    "dependsOn": "",
-   "downloads": 12712,
+   "downloads": 14038,
    "folder": "LibUser562",
    "isLibrary": "true",
    "optionalDependsOn": "LibGroupBroadcast",
    "title": "LibUser562",
-   "updatedAt": 1796116043,
-   "version": "3.5"
+   "updatedAt": 1796168870,
+   "version": "3.6"
   },
   "a77b6722-e51b-4b17-9543-632248774cf3/StyleNewCleaner": {
    "addOnVersion": "000100000",
@@ -6964,13 +6978,13 @@
    "apiVersion": "",
    "author": "Animosiityy",
    "dependsOn": "",
-   "downloads": 1,
+   "downloads": 3,
    "folder": "BrightGuard",
    "isLibrary": "",
    "optionalDependsOn": "",
    "title": "BrightGuard \u2013 Brightness Reset Fix (Console)",
-   "updatedAt": 1796075610,
-   "version": "1.0"
+   "updatedAt": 1796148026,
+   "version": "2.0"
   },
   "ab71c694-e122-4792-9268-fe2c2595f986/AltBossBar": {
    "addOnVersion": "",
@@ -6985,6 +6999,20 @@
    "title": "Alternative Boss Bar",
    "updatedAt": 1790877272,
    "version": "v3.4"
+  },
+  "abec17f8-0e68-4a16-b614-88d42b8d4081/SkillGuard": {
+   "addOnVersion": "101",
+   "addonId": "abec17f8-0e68-4a16-b614-88d42b8d4081",
+   "apiVersion": "101051",
+   "author": "FiNk3F13",
+   "dependsOn": "LibHarvensAddonSettings>=20008",
+   "downloads": 1,
+   "folder": "SkillGuard",
+   "isLibrary": "",
+   "optionalDependsOn": "",
+   "title": "SkillGuard",
+   "updatedAt": 1796158741,
+   "version": "0.1.1"
   },
   "ac31de38-34d3-4d5d-b0a4-282e26e25fa1/CompanionHelper": {
    "addOnVersion": "",
@@ -7477,18 +7505,18 @@
    "version": "1.2"
   },
   "b6cb7ba1-4505-427c-811d-0a008aeb4e79/ESOFantasy": {
-   "addOnVersion": "36.0.0",
+   "addOnVersion": "40.0.0",
    "addonId": "b6cb7ba1-4505-427c-811d-0a008aeb4e79",
    "apiVersion": "2.5.3.0",
    "author": "m1lkst3ak",
    "dependsOn": "",
-   "downloads": 152,
+   "downloads": 174,
    "folder": "ESOFantasy",
    "isLibrary": "",
    "optionalDependsOn": "",
    "title": "Battle Ground Rating (BGR)",
-   "updatedAt": 1796098273,
-   "version": "v5.0 - Public Leaderboard"
+   "updatedAt": 1796186255,
+   "version": "v5.0.4"
   },
   "b6fb28ee-9e94-46d0-b44e-94ee0b5852a3/AutoImproveGear": {
    "addOnVersion": "",
@@ -8246,6 +8274,20 @@
    "updatedAt": 1781186108,
    "version": "2.1.7"
   },
+  "c9f9f38f-e155-4e81-ab38-40b20bc1f130/DungeonRating": {
+   "addOnVersion": "32",
+   "addonId": "c9f9f38f-e155-4e81-ab38-40b20bc1f130",
+   "apiVersion": "101051 101052",
+   "author": "m1lkst3ak",
+   "dependsOn": "",
+   "downloads": 43,
+   "folder": "DungeonRating",
+   "isLibrary": "",
+   "optionalDependsOn": "LibAddonMenu-2.0 LibRadialMenu GoldStandard",
+   "title": "Dungeon Buddy",
+   "updatedAt": 1796194009,
+   "version": "v3.0"
+  },
   "ca0d62e7-58ab-4ea4-9729-f139cb28a64d/LoreLibrary": {
    "addOnVersion": "01000131",
    "addonId": "ca0d62e7-58ab-4ea4-9729-f139cb28a64d",
@@ -8294,13 +8336,13 @@
    "apiVersion": "101049 101050 101051",
    "author": "XANTOSTR",
    "dependsOn": "",
-   "downloads": 7,
+   "downloads": 10,
    "folder": "EsoTR_Lite",
    "isLibrary": "",
    "optionalDependsOn": "LibHarvensAddonSettings",
    "title": "ESOTR_TEST_MODUL",
-   "updatedAt": 1796074382,
-   "version": "TEST_LITE1"
+   "updatedAt": 1796158910,
+   "version": "TEST_LITE3"
   },
   "cbd43537-05b7-405f-b75d-511a3ceb083b/ESOCompanionQRTest": {
    "addOnVersion": "18",
@@ -9493,32 +9535,32 @@
    "version": "3.3.3"
   },
   "e5653713-b8c8-4408-9f6b-3ca2cad33006/ErrorCatcher": {
-   "addOnVersion": "500",
+   "addOnVersion": "800",
    "addonId": "e5653713-b8c8-4408-9f6b-3ca2cad33006",
    "apiVersion": "101050 101051",
    "author": "clubwratt",
    "dependsOn": "",
-   "downloads": 8,
+   "downloads": 10,
    "folder": "ErrorCatcher",
    "isLibrary": "true",
    "optionalDependsOn": "",
    "title": "Error Catcher",
-   "updatedAt": 1796089652,
-   "version": "ErrorCatcher-0.5.0-2026-11-30T174721"
+   "updatedAt": 1796187636,
+   "version": "ErrorCatcher-0.8.0-2026-12-01T210027"
   },
   "e5b53d10-715a-4a95-96f2-caad5883384d/FastReset": {
-   "addOnVersion": "2026113002",
+   "addOnVersion": "2026120106",
    "addonId": "e5b53d10-715a-4a95-96f2-caad5883384d",
    "apiVersion": "101051",
    "author": "FiNk3F13",
    "dependsOn": "LibHarvensAddonSettings>=20103 LibGroupBroadcast>=95 LibRadialMenu",
-   "downloads": 45,
+   "downloads": 63,
    "folder": "FastReset",
    "isLibrary": "",
    "optionalDependsOn": "",
    "title": "testing",
-   "updatedAt": 1796075371,
-   "version": "1.0.19"
+   "updatedAt": 1796152031,
+   "version": "1.0.25"
   },
   "e5d7ad9e-23ff-4fdd-8531-4e3b7596ad76/Leo_sust_beta": {
    "addOnVersion": "",
@@ -9661,18 +9703,18 @@
    "version": "1.0.1"
   },
   "e7fa5b62-6312-4a1b-80ea-b30ff284595a/CombatBar": {
-   "addOnVersion": "30008",
+   "addOnVersion": "30100",
    "addonId": "e7fa5b62-6312-4a1b-80ea-b30ff284595a",
    "apiVersion": "101050",
    "author": "Bucketmore",
    "dependsOn": "",
-   "downloads": 5,
+   "downloads": 8,
    "folder": "CombatBar",
    "isLibrary": "",
    "optionalDependsOn": "FancyActionBar+ ActionBarSkillStyles",
    "title": "Combat Bar",
-   "updatedAt": 1796042503,
-   "version": "v3.0.8"
+   "updatedAt": 1796123189,
+   "version": "v3.1.0"
   },
   "e8b21bff-aae1-4a24-b91b-8c49cd6acfd6/PBsTetris": {
    "addOnVersion": "11600",
@@ -11467,7 +11509,7 @@
    "folders": [
     "AntiDK2"
    ],
-   "version": "1.5.0"
+   "version": "1.6.0"
   },
   "28cfc719-5113-4b1f-aab6-570be159ab81": {
    "folders": [
@@ -11785,7 +11827,7 @@
   },
   "384135b6-4bca-4589-8b05-ebf91afd43ee": {
    "folders": [],
-   "version": "0.0.607"
+   "version": "0.0.609"
   },
   "3880ed7f-304b-4af0-a403-83a982df9091": {
    "folders": [
@@ -11879,7 +11921,7 @@
    "folders": [
     "CombatIntel"
    ],
-   "version": "v0.6"
+   "version": "v0.8"
   },
   "3d1bd08c-876b-4248-b347-1a5fd451912d": {
    "folders": [
@@ -11940,7 +11982,7 @@
    "folders": [
     "PvPUAPatch"
    ],
-   "version": "PvPUAPatch-5.15.0-2026-11-22T223308"
+   "version": "PvPUAPatch-5.16.0-2026-12-01T230010"
   },
   "438e8153-db0e-4264-87cb-29c1d97e20ef": {
    "folders": [
@@ -12052,7 +12094,7 @@
    "folders": [
     "PBsHarvestMap"
    ],
-   "version": "0.2.3"
+   "version": "0.3.0"
   },
   "485900c9-f745-42fa-a0f4-d0bc09f8bc3c": {
    "folders": [
@@ -12848,7 +12890,7 @@
    "folders": [
     "Sugas-Test-Zone"
    ],
-   "version": "1.0- BBT V2 Beta 0.0.9"
+   "version": "0.1.9 writ test"
   },
   "764a614a-74ad-46e6-b587-0bea7cd6174c": {
    "folders": [
@@ -12952,7 +12994,7 @@
    "folders": [
     "AllinOne"
    ],
-   "version": "16.2"
+   "version": "17.2"
   },
   "7c18ff01-65ca-424a-9797-987227ea3ac6": {
    "folders": [
@@ -13421,6 +13463,12 @@
    ],
    "version": "0.1.5"
   },
+  "96d1c172-661c-4739-960f-fcf660401298": {
+   "folders": [
+    "CraftMaterialAssistant"
+   ],
+   "version": "0.0.1"
+  },
   "96f579ed-c17e-44c6-b3e3-969c34e8f20f": {
    "folders": [
     "IsItTaunted"
@@ -13705,7 +13753,7 @@
    "folders": [
     "LibUser562"
    ],
-   "version": "3.5"
+   "version": "3.6"
   },
   "a77b6722-e51b-4b17-9543-632248774cf3": {
    "folders": [
@@ -13771,7 +13819,7 @@
    "folders": [
     "BrightGuard"
    ],
-   "version": "1.0"
+   "version": "2.0"
   },
   "ab71c694-e122-4792-9268-fe2c2595f986": {
    "folders": [
@@ -13779,6 +13827,12 @@
     "AltBossBar"
    ],
    "version": "v3.4"
+  },
+  "abec17f8-0e68-4a16-b614-88d42b8d4081": {
+   "folders": [
+    "SkillGuard"
+   ],
+   "version": "0.1.1"
   },
   "ac31de38-34d3-4d5d-b0a4-282e26e25fa1": {
    "folders": [
@@ -14003,7 +14057,7 @@
    "folders": [
     "ESOFantasy"
    ],
-   "version": "v5.0 - Public Leaderboard"
+   "version": "v5.0.4"
   },
   "b6fb28ee-9e94-46d0-b44e-94ee0b5852a3": {
    "folders": [
@@ -14064,10 +14118,6 @@
     "BetterScoreboard"
    ],
    "version": "5.0"
-  },
-  "bb9537f2-740f-4ba4-a1d8-d5f90aa1f606": {
-   "folders": [],
-   "version": "9987"
   },
   "bb95b657-e191-43cd-84b3-63ed659b9248": {
    "folders": [
@@ -14320,6 +14370,12 @@
    ],
    "version": "2.1.7"
   },
+  "c9f9f38f-e155-4e81-ab38-40b20bc1f130": {
+   "folders": [
+    "DungeonRating"
+   ],
+   "version": "v3.0"
+  },
   "ca0d62e7-58ab-4ea4-9729-f139cb28a64d": {
    "folders": [
     "LoreLibrary"
@@ -14342,7 +14398,7 @@
    "folders": [
     "EsoTR_Lite"
    ],
-   "version": "TEST_LITE1"
+   "version": "TEST_LITE3"
   },
   "cbd43537-05b7-405f-b75d-511a3ceb083b": {
    "folders": [
@@ -14385,10 +14441,6 @@
     "PvPCooldownTracker"
    ],
    "version": "1.0.0"
-  },
-  "cd627f74-6399-4b3d-9218-b2e0866b936d": {
-   "folders": [],
-   "version": "3"
   },
   "cda29292-5e10-4045-9219-10ff1a9444fe": {
    "folders": [
@@ -14888,13 +14940,13 @@
    "folders": [
     "ErrorCatcher"
    ],
-   "version": "ErrorCatcher-0.5.0-2026-11-30T174721"
+   "version": "ErrorCatcher-0.8.0-2026-12-01T210027"
   },
   "e5b53d10-715a-4a95-96f2-caad5883384d": {
    "folders": [
     "FastReset"
    ],
-   "version": "1.0.19"
+   "version": "1.0.25"
   },
   "e5d7ad9e-23ff-4fdd-8531-4e3b7596ad76": {
    "folders": [
@@ -14960,7 +15012,7 @@
    "folders": [
     "CombatBar"
    ],
-   "version": "v3.0.8"
+   "version": "v3.1.0"
   },
   "e816c8fb-9db6-4e60-a241-6bee24b8f1b0": {
    "folders": [],
