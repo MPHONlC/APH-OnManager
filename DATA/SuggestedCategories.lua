@@ -580,6 +580,7 @@ AoM.SuggestedCategories = {
 	["ESOFacts"] = "Chat Mods",
 	["ESOFarmBuddy"] = "Bags, Bank, Inventory",
 	["ESOFontExplorer"] = "ESO Tools & Utilities",
+	["ESOHousing"] = "Homestead",
 	["ESOHybridUI"] = "Game Controller",
 	["EsoKR"] = "Unofficial game translations",
 	["ESOLiveSplit"] = "Data Mods",
