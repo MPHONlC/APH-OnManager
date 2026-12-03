@@ -37,7 +37,7 @@ AldrensGrandmasterWorkshop		2.0.1	101050	Aldrens Grandmaster Workshop	Rhyojaan	7
 AldrensWorldEvents		0.4.4	101050	Aldrens World Events	Rhyojaan	1314f50c-ef2d-47b1-a8e8-18bf28416980
 AlkoshSynergyTracker	10	1.01.9	101050	Alkosh Timer	Eldibabalo	e1b107d5-082e-4ed1-9cfc-81b9a42e0528
 AllAP		1.3.3	101046	AllAP	Ace.r	c0c82f16-9b5b-4707-bf96-be0f3c78a77a
-AllinOne		17.2	101048 101049 101050 101051	All In One	user562x	7b985ca5-bafc-42c9-be94-041c712725d9
+AllinOne		17.6	101048 101049 101050 101051	All In One	user562x	7b985ca5-bafc-42c9-be94-041c712725d9
 AlreadyListed	101	1.1	101050	AlreadyListed	svammy	66e34000-1a7c-4b71-9c6b-18742fa714c5
 AltAttributes	2100	v2.7	101050	Alternative Attribute Bars (PS5)	j.hhh	e522328f-332e-4144-96c3-273d59d58ab6
 AltBossBar		v3.4	101050 101051	Alternative Boss Bar	j.hhh	ab71c694-e122-4792-9268-fe2c2595f986
@@ -106,7 +106,7 @@ BlockItemUsage		1.1	101041	Block Item Usage	Dolgubon	6afd8b79-471b-4c3d-b785-aae
 BonkSimulator		1.0.2	101050	Bonk Simulator	Vixen_Hunny	ef8601c8-c03d-43a8-9d73-d291ea37c868
 BoostTimer		0.0.18	101050	Aldrens Timers	Rhyojaan	9341ca4f-303b-4e36-b2c8-b559e428c6d2
 BossBarSuppressor		1.0.14	101046	Boss Bar Suppressor	brossin13	0c5ee200-59f0-443c-b3a8-4eb164532120
-BrightGuard		2.0		BrightGuard – Brightness Reset Fix (Console)	Animosiityy	aad37a58-67ff-47c1-9eae-7ed39cc5265a
+BrightGuard		3.0	101051	RoW Auto-Manager by Animosity - Total Count Edition	Animosiityy	1895bf85-64fc-4684-af2d-11387935836a
 buffdebuffbarplus	125	1.07	101050	BuffDebuffBar+	BLKx777	f47025d4-d5d3-4863-b0b0-1d9f57dd6c41
 BuffoverhaulByJH		v3	101050	Buffoverhaul	j.hhh	3b05def8-1192-4bc3-8954-f69f9cf0977c
 BuildAdvisor	5	0.1.6	101050 101051	BuildAdvisor	yodased-mods	c0db4e1c-b7ae-4821-b7e8-4a8cfed56e96
@@ -138,7 +138,7 @@ CollectablesTesting		1.0.8	101047	CollectablesTesting	brossin13	9cb042d4-e427-4f
 CollectiblesHoverPreview		1.1hotfix	101051 101052	Collectible Hover Preview	Lykeion+	aca5aa45-ead0-493d-96f4-34c83ddcb236
 CollectThemAll		1.2.2	101048 101049 101050	Collect Them All	Springpeace2575	75167780-fb8c-479c-86be-c0a208443b97
 CombatAlerts	207030	2.7.3	101051 101052	Code's Combat Alerts	code65536	fe065445-3217-4a76-8932-23a0a1c9c16c
-CombatBar	30100	v3.1.0	101050	Combat Bar	Bucketmore	e7fa5b62-6312-4a1b-80ea-b30ff284595a
+CombatBar	30200	v3.2.0	101050	Combat Bar	Bucketmore	e7fa5b62-6312-4a1b-80ea-b30ff284595a
 CombatFPSBooster	10505	1.5.5	101050 101051	Tetsu's Combat FPS Booster	Tetsurion	2edefdf7-97a0-476e-98a0-f76c40976159
 CombatIntel	206	v0.8	101051 101052	Combat Intel	m1lkst3ak	3cf277b0-912b-487a-8849-fed141b66e38
 CombatMascot	32	V6.1	101048 101049 101050 101051	Combat Mascot	Bucketmore	1496058e-eb41-4f99-bc99-591195752a8e
@@ -193,11 +193,12 @@ DragonWall		0.2.1	101051 101052	Dragon Wall	SugaComa	66a3a01e-a53b-4e57-985b-ee3
 DreadVision	602	A	101049 101050	Dread Vision	Dreadazar	0db118b4-92d1-4b06-b81a-64a67e477e60
 DryzlerElderGeekNetLore		1.15	101047 101048	Dryzler's LoreBooks	Sharlikran	747e5279-71c7-4d0b-8db8-5c7552b2ed65
 DuelResults	300	2.0.0	101046	Duel Results	Vixen_Hunny	47568dd9-5328-4e2a-9862-c59932473a4b
-DungeonRating	32	v3.0	101051 101052	Dungeon Buddy	m1lkst3ak	c9f9f38f-e155-4e81-ab38-40b20bc1f130
+DungeonRating	42	4.2 - Online logs hotfix	101051 101052	Dungeon Buddy	m1lkst3ak	c9f9f38f-e155-4e81-ab38-40b20bc1f130
 DungeonTrialTracker		2.0.4	101047	Dungeon Tracker	Eldibabalo	75746296-2f24-4d95-8fb5-1954d00fc1d6
 DVDScreenSaver		1.3.1	101048	DVD ScreenSaver	Phamo1000	f0561a3c-bea9-49e8-926e-53825934fb7e
 DWAllianceRankProgress	19	1.18	101048 101049	Alliance Rank Progress	Dusty-Warehouse	8e880053-fe2b-4934-9745-a0670e1e12d6
 EasyMark	110	1.1.0	101051	EasyMark	Th3rtythr33	2efc3a91-8534-4f0c-964e-56389bb3aa9b
+EasyWrits		1.1.7	101051	Easy Writs	SugaComa	e70d154c-5225-4f3c-b69e-c6ae1c0d5b84
 EnemyNegateWarning		0.1.12	101050	Test addon	Copper0	0633023c-b987-4b33-ba10-4437f11b6efd
 ErrorCatcher	800	ErrorCatcher-0.8.0-2026-12-01T210027	101050 101051	Error Catcher	clubwratt	e5653713-b8c8-4408-9f6b-3ca2cad33006
 ESO_BuildForge	400	v4.0.1	101050 101051	ESO_BuildForge	SremmurdDex	3ea08b32-8d76-48a9-8c15-7f6867883984
@@ -217,7 +218,7 @@ ESOFantasy	40.0.0	v5.0.4	2.5.3.0	Battle Ground Rating (BGR)	m1lkst3ak	b6cb7ba1-4
 EsoKR	1022	10.22	101049 101050	EsoKR	Sharlikran	b15376ba-5e02-4e7a-b5f8-249f644ad1ac
 EsoLiveToolbar		1.1.3	101050	EsoLiveToolbar	Eldibabalo	cce864e9-8d4b-4b05-b635-c68b101420de
 EsoPL		1.0.24	101051	EsoPL - Spolszczenie	tomkolp	10a87c9d-556d-4389-8952-629b42b5a3bc
-esoReport		1.6.3	101051	eso Report	codeWarrior82	52e26019-7e65-4ad8-9af6-bfdf51ef2bce
+esoReport		1.6.4	101051	eso Report	codeWarrior82	52e26019-7e65-4ad8-9af6-bfdf51ef2bce
 EsoTR		Rahaaden1.0.7	101049 101050 101051	Türkçe çeviri - ESOTR	XANTOSTR	56b19964-a32d-4e97-b922-6d446ff6b6fc
 EsoTR_Lite		TEST_LITE3	101049 101050 101051	ESOTR_TEST_MODUL	XANTOSTR	cbc2e748-501a-4137-8faa-cabf349da2d7
 ESQL	10000	3.0.00	101049 101050	ESQL	Vixen_Hunny	87e2599d-75fd-4fc9-94cd-630ad0c04a8b
@@ -308,8 +309,9 @@ HouseHotkey	183	1.8.3	101051 101052	House Hotkey	saranicole1980	256dc81e-d505-4e
 HousingForge	1400	1.4.0	101050	Test suite 2	Tekatsu	e1fa49c2-830c-41dc-9927-0d013ba1f21d
 HousingFPSBooster	10102	1.1.3	101050 101051	Tetsu's Housing FPS Booster	Tetsurion	febdb84e-a3d4-46d5-b70c-e9b1e491be5f
 HousingVote	19	0.4.1	101050 101051	HousingVote	yodased-mods	f78047ed-9eb4-471b-953c-3fdab2282231
+HoverPreview		1.2	101051 101052	Hover Preview	Lykeion+	aca5aa45-ead0-493d-96f4-34c83ddcb236
 HPSMeter	4	Added BG History Support and LibESQL support	101047 101048	Bloom HPS	Vixen_Hunny	adeb7cae-c7d2-4f05-9f6b-398235624c33
-HUDMoveUI	10100	1.1.0	101051 101052	Delta	FiNk3F13	16d4e42f-4a91-4dbc-bdc4-31abcd5d5640
+HUDMoveUI	10101	1.1.1	101051 101052	Delta	FiNk3F13	16d4e42f-4a91-4dbc-bdc4-31abcd5d5640
 IAHelper		50.09	101050	Infinite Archive Helper	Gamer_sa22	fd1c014a-ca0d-42e8-91b7-3ce3c64be6b8
 IFG		1.1.15	101049	IFG	FIG_BOT	869cd684-8dba-4750-bdf3-9b3be03ecdc6
 ImperialCityBossTimers	10400	5.0.0	101050 101051	Imperial City Boss Timers	ParanoidGaming	6684c311-afc5-48de-8ced-f86edbe863f1
@@ -509,11 +511,11 @@ PBsEquipmentChanger	8	0.8.0	101050 101051	PinkB's EquipmentChanger with Yonechi	
 PBsFMEGA	501	0.5.1	101050 101051	PinkB's F-MEGA(Beta)	PinkBanther	a73b49be-3025-4010-b2de-104c419bec54
 PBsFurnitureEditor		1.0.8	101050 101051	PinkB's FurnitureEditor	PinkBanther	656edbf4-6ad8-4faf-8bd8-25f06199c990
 PBsGammaAdjuster		1.1.0	101050 101051	PinkB's GammaAdjuster	PinkBanther	612f9579-3c45-4ab4-84e0-6989fb59bd19
-PBsHarvestMap	14	0.3.0	101050 101051	PinkB's HarvestMap	PinkBanther	4837738d-e747-4e04-a49d-2241490b27d5
+PBsHarvestMap	16	0.4.1	101050 101051	PinkB's HarvestMap	PinkBanther	4837738d-e747-4e04-a49d-2241490b27d5
 PBsHpsChecker		0.6.4	101050 101051	PinkB's HpsChecker for AD Stalkers	PinkBanther	8012442a-7f50-4f29-b7aa-04dad2dc9e8b
 PBsHudManager		1.4.0	101050 101051	PinkB's HudManager	PinkBanther	9f445510-52db-43d8-bb0a-c6e497fce454
 PBsJanken	10010	1.0.10	101050	PinkB's Tamriel de Janken	PinkBanther	d20dffae-5fe1-494b-b70d-0c0a5967bf72
-PBsKillLog		1.6.0	101050 101051	PinkB's KillLog	PinkBanther	ff4bafd1-1006-4f21-8d38-7a45f4527518
+PBsKillLog		1.7.0	101050 101051	PinkB's KillLog	PinkBanther	ff4bafd1-1006-4f21-8d38-7a45f4527518
 PBsLowestPriceFinder		0.5.1	101050 101051	PinkB's LowestPriceFinder	PinkBanther	72f3b989-5d83-4337-8114-fa1c23d38d9e
 PBsLuaMemoryMonitor		0.5.0	101050 101051	PinkB's LuaMemoryMonitor	PinkBanther	f4878125-abb0-49bd-b8d3-ca06c9ad746a
 PBsMailerExtension		1.9.2	101050 101051	PinkB's MailerExtension	PinkBanther	371fcd02-ae32-4937-a1d4-de4f33b01870
@@ -564,7 +566,7 @@ PvPCooldownTracker	121	25.0	101046	PvPCooldownTracker	Vixen_Hunny	b3a44425-48ff-
 PvpReadyEmotes		1.1		Pvp Ready Emotes	Architectofmusic	2d86078c-b982-4ffc-a7f0-7905e41c2354
 PvPTargetInfo	115	v2.5.1	101050	PvP Target Info	Bucketmore	a5490d07-2b02-4714-bf07-a18820977a3c
 PvPUA		5.4	101048 101049 101050 101051	PvP UA!	user562x	a453b6d3-5eb9-42cb-812d-605c297e8e87
-PvPUAPatch		PvPUAPatch-5.16.0-2026-12-01T230010	101048 101049 101050 101051	dev sandbox	clubwratt	436f6695-4798-423f-b276-d8c46cbd938e
+PvPUAPatch		PvPUAPatch-5.22.0-2026-12-02T181853	101048 101049 101050 101051	dev sandbox	clubwratt	436f6695-4798-423f-b276-d8c46cbd938e
 QAutoConfirm	1	1.0 Stable	101046	QAutoConfirm	Synkronist	9b9ff236-58fe-4815-8f7c-4b8c41245568
 QuestMover		51.03	101051	Quest Mover	Gamer_sa22	9a439c8a-322c-472e-99f9-e05a6f76532b
 queueNextWrit	300	3	101051 101052	queueNextWrit	Dack.Janiels	2ea327f5-7b87-49e2-a306-9e7ce0021db9
@@ -638,7 +640,6 @@ StealthIconOnly		1.2	101051	Stealth Icon Only	Buhpa	3880ed7f-304b-4af0-a403-83a9
 StonehulkDominationTracker		1.5.0	101049	StonehulkDominationTracker	FiNk3F13	230ed4c2-9e8f-43c0-a778-abad31557b72
 StoneTalker	010101	1.1.1	101051	StoneTalker	tmbrinks	b9e43d9e-2e7b-4530-941b-01e90bd15f5a
 StyleNewCleaner	000100000	1.0.3	101050	Style New Cleaner	Eldibabalo	a77b6722-e51b-4b17-9543-632248774cf3
-Sugas-Test-Zone		0.1.9 writ test	101049 101050 101051	Sugas-Test-Zone	SugaComa	75cafaa0-706c-4f77-a94a-9a8b0e2868f2
 SulXan		1.5	101048	Sul-Xan's Soul Catcher	Lykeion+	aa271fb4-3ce5-4584-ac5c-338617e92f62
 SupressErrors	1	0	101046	Test	wh0c4r35ab0utth15	43eacadc-428c-4ca4-b0da-e2777148a4fb
 SurveyResetMarker	020209	2.2.9	101051	Reset Markers (Survey & Treasure Map)	tmbrinks	6a2d5726-84d1-4db6-adba-e378e2005067
@@ -727,7 +728,7 @@ VixensGamedpadScene	10000	4.0.0	101049 101048	Vixen's Gamepad Scene	Vixen_Hunny	
 VotansFisherman		1.16.4	101051 101052	Votan's Fisherman	votan73	033f7a4a-8918-4753-be5b-2874afa50230
 VotansMiniMap		2.3.0	101051 101052	Votan's Minimap	votan73	afe5bbbc-a2e0-48de-965a-29eff222393f
 WardrobeShortcutHUD	7	0.1.6	101051	Wardrobe Shortcut HUD	wildskiller	bfec3ddc-e9fa-4766-a474-22cb11325ac7
-wardTracker		1.3.4	101051	Hardened Ward Tracker	codeWarrior82	268f4e04-0e98-4b2c-874e-c9da484f991e
+wardTracker		1.4.2	101051	Hardened Ward Tracker	codeWarrior82	268f4e04-0e98-4b2c-874e-c9da484f991e
 warHornTracker		1.4.8	101051	WarHorn Tracker	codeWarrior82	d978b81f-b679-4aa8-b9a2-6d1b0511c3b3
 warmaskTracker		1.5.9	101051	Warmask Tracker	codeWarrior82	b7f8c335-5c64-42cf-813e-c178bb11a1e5
 WarmasktrackerByJH		1.5	101051 101050	My Trackers	j.hhh	4b0c0d15-66db-4be0-b76a-b9817a229cfd

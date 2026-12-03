@@ -883,7 +883,7 @@
    "version": "3.1 Stable"
   },
   "16d4e42f-4a91-4dbc-bdc4-31abcd5d5640/HUDMoveUI": {
-   "addOnVersion": "10100",
+   "addOnVersion": "10101",
    "addonId": "16d4e42f-4a91-4dbc-bdc4-31abcd5d5640",
    "apiVersion": "101051 101052",
    "author": "FiNk3F13",
@@ -893,8 +893,8 @@
    "isLibrary": "",
    "optionalDependsOn": "",
    "title": "Delta",
-   "updatedAt": 1795705282,
-   "version": "1.1.0"
+   "updatedAt": 1796214601,
+   "version": "1.1.1"
   },
   "17071a4b-f373-41fa-8874-778672bae73c/LibRecipe": {
    "addOnVersion": "103",
@@ -993,6 +993,20 @@
    "title": "Rotation Helper",
    "updatedAt": 1773709224,
    "version": "1.0.52"
+  },
+  "1895bf85-64fc-4684-af2d-11387935836a/BrightGuard": {
+   "addOnVersion": "",
+   "addonId": "1895bf85-64fc-4684-af2d-11387935836a",
+   "apiVersion": "101051",
+   "author": "Animosiityy",
+   "dependsOn": "",
+   "downloads": 4,
+   "folder": "BrightGuard",
+   "isLibrary": "",
+   "optionalDependsOn": "",
+   "title": "RoW Auto-Manager by Animosity - Total Count Edition",
+   "updatedAt": 1796290913,
+   "version": "3.0"
   },
   "18d399f0-14ef-40a3-8f08-1aaa8cd0a5de/SnipersFriend": {
    "addOnVersion": "",
@@ -1574,13 +1588,13 @@
    "apiVersion": "101051",
    "author": "codeWarrior82",
    "dependsOn": "LibAddonMenu-2.0>=42 LibChatMessage",
-   "downloads": 41,
+   "downloads": 51,
    "folder": "wardTracker",
    "isLibrary": "",
    "optionalDependsOn": "",
    "title": "Hardened Ward Tracker",
-   "updatedAt": 1796035073,
-   "version": "1.3.4"
+   "updatedAt": 1796245078,
+   "version": "1.4.2"
   },
   "2709a81d-caea-4f77-a89d-0d83661bf7ee/DarkConvergenceTimer": {
    "addOnVersion": "1.0.4",
@@ -2750,13 +2764,13 @@
    "apiVersion": "101048 101049 101050 101051",
    "author": "clubwratt",
    "dependsOn": "",
-   "downloads": 263,
+   "downloads": 273,
    "folder": "PvPUAPatch",
    "isLibrary": "",
    "optionalDependsOn": "LibGroupBroadcast LibConsoleLogger",
    "title": "dev sandbox",
-   "updatedAt": 1796194820,
-   "version": "PvPUAPatch-5.16.0-2026-12-01T230010"
+   "updatedAt": 1796264342,
+   "version": "PvPUAPatch-5.22.0-2026-12-02T181853"
   },
   "438e8153-db0e-4264-87cb-29c1d97e20ef/PullCard": {
    "addOnVersion": "20",
@@ -2983,18 +2997,18 @@
    "version": "1.0.3"
   },
   "4837738d-e747-4e04-a49d-2241490b27d5/PBsHarvestMap": {
-   "addOnVersion": "14",
+   "addOnVersion": "16",
    "addonId": "4837738d-e747-4e04-a49d-2241490b27d5",
    "apiVersion": "101050 101051",
    "author": "PinkBanther",
    "dependsOn": "",
-   "downloads": 20,
+   "downloads": 29,
    "folder": "PBsHarvestMap",
    "isLibrary": "",
    "optionalDependsOn": "LibHarvensAddonSettings>=20106 PBsMiniMap",
    "title": "PinkB's HarvestMap",
-   "updatedAt": 1796159874,
-   "version": "0.3.0"
+   "updatedAt": 1796286796,
+   "version": "0.4.1"
   },
   "485900c9-f745-42fa-a0f4-d0bc09f8bc3c/AutoAcceptQ": {
    "addOnVersion": "4",
@@ -3492,13 +3506,13 @@
    "apiVersion": "101051",
    "author": "codeWarrior82",
    "dependsOn": "LibAddonMenu-2.0>=42 LibChatMessage",
-   "downloads": 66,
+   "downloads": 67,
    "folder": "esoReport",
    "isLibrary": "",
    "optionalDependsOn": "",
    "title": "eso Report",
-   "updatedAt": 1796033687,
-   "version": "1.6.3"
+   "updatedAt": 1796241150,
+   "version": "1.6.4"
   },
   "53c19565-2bb9-4872-a40f-90825e736a2f/GoldLedger": {
    "addOnVersion": "8",
@@ -4844,20 +4858,6 @@
    "updatedAt": 1783029510,
    "version": "2.0.4"
   },
-  "75cafaa0-706c-4f77-a94a-9a8b0e2868f2/Sugas-Test-Zone": {
-   "addOnVersion": "",
-   "addonId": "75cafaa0-706c-4f77-a94a-9a8b0e2868f2",
-   "apiVersion": "101049 101050 101051",
-   "author": "SugaComa",
-   "dependsOn": "",
-   "downloads": 78,
-   "folder": "Sugas-Test-Zone",
-   "isLibrary": "",
-   "optionalDependsOn": "LibHarvensAddonSettings LibCombatSkills",
-   "title": "Sugas-Test-Zone",
-   "updatedAt": 1796157498,
-   "version": "0.1.9 writ test"
-  },
   "764a614a-74ad-46e6-b587-0bea7cd6174c/AldrensGrandmasterWorkshop": {
    "addOnVersion": "",
    "addonId": "764a614a-74ad-46e6-b587-0bea7cd6174c",
@@ -5060,13 +5060,13 @@
    "apiVersion": "101048 101049 101050 101051",
    "author": "user562x",
    "dependsOn": "LibUser562>=27",
-   "downloads": 42,
+   "downloads": 44,
    "folder": "AllinOne",
    "isLibrary": "",
    "optionalDependsOn": "LibRadialMenu AutoConsume VerticalBuffsDebuffs",
    "title": "All In One",
-   "updatedAt": 1796195899,
-   "version": "17.2"
+   "updatedAt": 1796250047,
+   "version": "17.6"
   },
   "7b985ca5-bafc-42c9-be94-041c712725d9/MyExtras": {
    "addOnVersion": "",
@@ -6978,13 +6978,13 @@
    "apiVersion": "",
    "author": "Animosiityy",
    "dependsOn": "",
-   "downloads": 3,
+   "downloads": 6,
    "folder": "BrightGuard",
    "isLibrary": "",
    "optionalDependsOn": "",
    "title": "BrightGuard \u2013 Brightness Reset Fix (Console)",
-   "updatedAt": 1796148026,
-   "version": "2.0"
+   "updatedAt": 1796290851,
+   "version": "4.0"
   },
   "ab71c694-e122-4792-9268-fe2c2595f986/AltBossBar": {
    "addOnVersion": "",
@@ -7069,6 +7069,20 @@
    "title": "Collectible Hover Preview",
    "updatedAt": 1795654900,
    "version": "1.1hotfix"
+  },
+  "aca5aa45-ead0-493d-96f4-34c83ddcb236/HoverPreview": {
+   "addOnVersion": "",
+   "addonId": "aca5aa45-ead0-493d-96f4-34c83ddcb236",
+   "apiVersion": "101051 101052",
+   "author": "Lykeion+",
+   "dependsOn": "",
+   "downloads": 0,
+   "folder": "HoverPreview",
+   "isLibrary": "",
+   "optionalDependsOn": "",
+   "title": "Hover Preview",
+   "updatedAt": 1796251633,
+   "version": "1.2"
   },
   "acc220d2-3d92-4f47-8eae-979714894059/PBsOnlineStatusAlert": {
    "addOnVersion": "1",
@@ -8275,18 +8289,18 @@
    "version": "2.1.7"
   },
   "c9f9f38f-e155-4e81-ab38-40b20bc1f130/DungeonRating": {
-   "addOnVersion": "32",
+   "addOnVersion": "42",
    "addonId": "c9f9f38f-e155-4e81-ab38-40b20bc1f130",
    "apiVersion": "101051 101052",
    "author": "m1lkst3ak",
    "dependsOn": "",
-   "downloads": 43,
+   "downloads": 49,
    "folder": "DungeonRating",
    "isLibrary": "",
    "optionalDependsOn": "LibAddonMenu-2.0 LibRadialMenu GoldStandard",
    "title": "Dungeon Buddy",
-   "updatedAt": 1796194009,
-   "version": "v3.0"
+   "updatedAt": 1796200363,
+   "version": "4.2 - Online logs hotfix"
   },
   "ca0d62e7-58ab-4ea4-9729-f139cb28a64d/LoreLibrary": {
    "addOnVersion": "01000131",
@@ -9646,6 +9660,20 @@
    "updatedAt": 1786822264,
    "version": "RideAlong-0.1.0-2026-08-15T123050"
   },
+  "e70d154c-5225-4f3c-b69e-c6ae1c0d5b84/EasyWrits": {
+   "addOnVersion": "",
+   "addonId": "e70d154c-5225-4f3c-b69e-c6ae1c0d5b84",
+   "apiVersion": "101051",
+   "author": "SugaComa",
+   "dependsOn": "LibHarvensAddonSettings",
+   "downloads": 8,
+   "folder": "EasyWrits",
+   "isLibrary": "",
+   "optionalDependsOn": "",
+   "title": "Easy Writs",
+   "updatedAt": 1796256505,
+   "version": "1.1.7"
+  },
   "e71bb4da-eb0c-4506-a479-9a4260b65fd9/PBsQuickChat": {
    "addOnVersion": "1",
    "addonId": "e71bb4da-eb0c-4506-a479-9a4260b65fd9",
@@ -9703,18 +9731,18 @@
    "version": "1.0.1"
   },
   "e7fa5b62-6312-4a1b-80ea-b30ff284595a/CombatBar": {
-   "addOnVersion": "30100",
+   "addOnVersion": "30200",
    "addonId": "e7fa5b62-6312-4a1b-80ea-b30ff284595a",
    "apiVersion": "101050",
    "author": "Bucketmore",
    "dependsOn": "",
-   "downloads": 8,
+   "downloads": 11,
    "folder": "CombatBar",
    "isLibrary": "",
    "optionalDependsOn": "FancyActionBar+ ActionBarSkillStyles",
    "title": "Combat Bar",
-   "updatedAt": 1796123189,
-   "version": "v3.1.0"
+   "updatedAt": 1796209329,
+   "version": "v3.2.0"
   },
   "e8b21bff-aae1-4a24-b91b-8c49cd6acfd6/PBsTetris": {
    "addOnVersion": "11600",
@@ -10730,13 +10758,13 @@
    "apiVersion": "101050 101051",
    "author": "PinkBanther",
    "dependsOn": "",
-   "downloads": 14,
+   "downloads": 25,
    "folder": "PBsKillLog",
    "isLibrary": "",
    "optionalDependsOn": "LibHarvensAddonSettings>=20106",
    "title": "PinkB's KillLog",
-   "updatedAt": 1793276831,
-   "version": "1.6.0"
+   "updatedAt": 1796286056,
+   "version": "1.7.0"
   },
   "ff73a91e-28b3-476c-be2b-ac5e47d079eb/LibHarvensAddonSettings": {
    "addOnVersion": "20202",
@@ -11178,7 +11206,7 @@
    "folders": [
     "HUDMoveUI"
    ],
-   "version": "1.1.0"
+   "version": "1.1.1"
   },
   "17071a4b-f373-41fa-8874-778672bae73c": {
    "folders": [
@@ -11222,6 +11250,12 @@
     "RotationHelper"
    ],
    "version": "1.0.52"
+  },
+  "1895bf85-64fc-4684-af2d-11387935836a": {
+   "folders": [
+    "BrightGuard"
+   ],
+   "version": "3.0"
   },
   "18d399f0-14ef-40a3-8f08-1aaa8cd0a5de": {
    "folders": [
@@ -11479,7 +11513,7 @@
    "folders": [
     "wardTracker"
    ],
-   "version": "1.3.4"
+   "version": "1.4.2"
   },
   "2709a81d-caea-4f77-a89d-0d83661bf7ee": {
    "folders": [
@@ -11982,7 +12016,7 @@
    "folders": [
     "PvPUAPatch"
    ],
-   "version": "PvPUAPatch-5.16.0-2026-12-01T230010"
+   "version": "PvPUAPatch-5.22.0-2026-12-02T181853"
   },
   "438e8153-db0e-4264-87cb-29c1d97e20ef": {
    "folders": [
@@ -12094,7 +12128,7 @@
    "folders": [
     "PBsHarvestMap"
    ],
-   "version": "0.3.0"
+   "version": "0.4.1"
   },
   "485900c9-f745-42fa-a0f4-d0bc09f8bc3c": {
    "folders": [
@@ -12317,7 +12351,7 @@
    "folders": [
     "esoReport"
    ],
-   "version": "1.6.3"
+   "version": "1.6.4"
   },
   "53c19565-2bb9-4872-a40f-90825e736a2f": {
    "folders": [
@@ -12886,12 +12920,6 @@
    ],
    "version": "2.0.4"
   },
-  "75cafaa0-706c-4f77-a94a-9a8b0e2868f2": {
-   "folders": [
-    "Sugas-Test-Zone"
-   ],
-   "version": "0.1.9 writ test"
-  },
   "764a614a-74ad-46e6-b587-0bea7cd6174c": {
    "folders": [
     "AldrensGrandmasterWorkshop"
@@ -12994,7 +13022,7 @@
    "folders": [
     "AllinOne"
    ],
-   "version": "17.2"
+   "version": "17.6"
   },
   "7c18ff01-65ca-424a-9797-987227ea3ac6": {
    "folders": [
@@ -13819,7 +13847,7 @@
    "folders": [
     "BrightGuard"
    ],
-   "version": "2.0"
+   "version": "4.0"
   },
   "ab71c694-e122-4792-9268-fe2c2595f986": {
    "folders": [
@@ -13855,9 +13883,9 @@
   },
   "aca5aa45-ead0-493d-96f4-34c83ddcb236": {
    "folders": [
-    "CollectiblesHoverPreview"
+    "HoverPreview"
    ],
-   "version": "1.1hotfix"
+   "version": "1.2"
   },
   "acc220d2-3d92-4f47-8eae-979714894059": {
    "folders": [
@@ -14374,7 +14402,7 @@
    "folders": [
     "DungeonRating"
    ],
-   "version": "v3.0"
+   "version": "4.2 - Online logs hotfix"
   },
   "ca0d62e7-58ab-4ea4-9729-f139cb28a64d": {
    "folders": [
@@ -14984,6 +15012,12 @@
    ],
    "version": "RideAlong-0.1.0-2026-08-15T123050"
   },
+  "e70d154c-5225-4f3c-b69e-c6ae1c0d5b84": {
+   "folders": [
+    "EasyWrits"
+   ],
+   "version": "1.1.7"
+  },
   "e71bb4da-eb0c-4506-a479-9a4260b65fd9": {
    "folders": [
     "PBsQuickChat"
@@ -15012,7 +15046,7 @@
    "folders": [
     "CombatBar"
    ],
-   "version": "v3.1.0"
+   "version": "v3.2.0"
   },
   "e816c8fb-9db6-4e60-a241-6bee24b8f1b0": {
    "folders": [],
@@ -15463,7 +15497,7 @@
    "folders": [
     "PBsKillLog"
    ],
-   "version": "1.6.0"
+   "version": "1.7.0"
   },
   "ff73a91e-28b3-476c-be2b-ac5e47d079eb": {
    "folders": [

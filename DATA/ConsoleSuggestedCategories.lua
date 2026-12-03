@@ -84,6 +84,7 @@ HideGroupNecro	Graphic UI Mods
 HodorReflexes	Combat Mods
 HomeStationMarker	Libraries
 HouseHotkey	Miscellaneous
+HoverPreview	Character Advancement
 IAHelper	Combat Mods
 ImprovedAttributeBars	Info, Plug-in Bars
 ImprovedNightMarketHUD	Info, Plug-in Bars
