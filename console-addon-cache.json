@@ -1134,6 +1134,20 @@
    "updatedAt": 1795994234,
    "version": "0.1"
   },
+  "1b2fb21a-46e4-4647-82d4-864730775bb9/PBsFurniturePreview": {
+   "addOnVersion": "10",
+   "addonId": "1b2fb21a-46e4-4647-82d4-864730775bb9",
+   "apiVersion": "101050 101051",
+   "author": "PinkBanther",
+   "dependsOn": "",
+   "downloads": 3,
+   "folder": "PBsFurniturePreview",
+   "isLibrary": "",
+   "optionalDependsOn": "LibHarvensAddonSettings>=20106",
+   "title": "PinkB's SandBox",
+   "updatedAt": 1796373135,
+   "version": "0.9.0"
+  },
   "1d8faf08-ce78-4d71-8e33-81d704e62fc5/CompanionRapport": {
    "addOnVersion": "221",
    "addonId": "1d8faf08-ce78-4d71-8e33-81d704e62fc5",
@@ -1588,13 +1602,13 @@
    "apiVersion": "101051",
    "author": "codeWarrior82",
    "dependsOn": "LibAddonMenu-2.0>=42 LibChatMessage",
-   "downloads": 51,
+   "downloads": 58,
    "folder": "wardTracker",
    "isLibrary": "",
    "optionalDependsOn": "",
    "title": "Hardened Ward Tracker",
-   "updatedAt": 1796245078,
-   "version": "1.4.2"
+   "updatedAt": 1796356915,
+   "version": "1.5.0"
   },
   "2709a81d-caea-4f77-a89d-0d83661bf7ee/DarkConvergenceTimer": {
    "addOnVersion": "1.0.4",
@@ -1658,13 +1672,13 @@
    "apiVersion": "101049 101050",
    "author": "Vixen_Hunny",
    "dependsOn": "LibFights>=10000 LibESQL>=10000 LibAddonMenu-2.0",
-   "downloads": 2874,
+   "downloads": 3409,
    "folder": "AntiDK2",
    "isLibrary": "",
    "optionalDependsOn": "",
    "title": "AntiDK2",
-   "updatedAt": 1796186724,
-   "version": "1.6.0"
+   "updatedAt": 1796334252,
+   "version": "1.7.0"
   },
   "28cfc719-5113-4b1f-aab6-570be159ab81/AwesomeGuildStore": {
    "addOnVersion": "3282",
@@ -2479,18 +2493,18 @@
    "version": "2.5.0"
   },
   "3a4024fc-1465-4e5e-a96f-6d6b6a781497/DevSandbox3": {
-   "addOnVersion": "42200",
+   "addOnVersion": "42300",
    "addonId": "3a4024fc-1465-4e5e-a96f-6d6b6a781497",
    "apiVersion": "101050",
    "author": "clubwratt",
    "dependsOn": "",
-   "downloads": 99,
+   "downloads": 104,
    "folder": "DevSandbox3",
    "isLibrary": "",
    "optionalDependsOn": "LibConsoleLogger LibHarvensAddonSettings",
    "title": "dev sandbox 3",
-   "updatedAt": 1795591339,
-   "version": "DevSandbox3-4.22.0-2026-11-24T232211"
+   "updatedAt": 1796347187,
+   "version": "DevSandbox3-4.23.0-2026-12-03T171938"
   },
   "3a49967e-c0fb-4b54-b2f0-f681b2a23b7d/GamepadUITweaks": {
    "addOnVersion": "107",
@@ -2722,13 +2736,13 @@
    "apiVersion": "101051 101052",
    "author": "Lykeion+",
    "dependsOn": "LibAddonMenu-2.0>=43",
-   "downloads": 2201,
+   "downloads": 2608,
    "folder": "LykeionsAwareWolf",
    "isLibrary": "",
    "optionalDependsOn": "LibCombatAlerts",
    "title": "Lykeion's Aware Wolf",
-   "updatedAt": 1794448231,
-   "version": "2.7"
+   "updatedAt": 1796345132,
+   "version": "2.8"
   },
   "434ce5ca-211a-4a6b-8682-21f39dcb2d25/CanThisBeCraftedAtHome": {
    "addOnVersion": "",
@@ -2763,14 +2777,14 @@
    "addonId": "436f6695-4798-423f-b276-d8c46cbd938e",
    "apiVersion": "101048 101049 101050 101051",
    "author": "clubwratt",
-   "dependsOn": "",
-   "downloads": 273,
+   "dependsOn": "LibHarvensAddonSettings",
+   "downloads": 282,
    "folder": "PvPUAPatch",
    "isLibrary": "",
    "optionalDependsOn": "LibGroupBroadcast LibConsoleLogger",
    "title": "dev sandbox",
-   "updatedAt": 1796264342,
-   "version": "PvPUAPatch-5.22.0-2026-12-02T181853"
+   "updatedAt": 1796356550,
+   "version": "PvPUAPatch-5.29.0-2026-12-03T195537"
   },
   "438e8153-db0e-4264-87cb-29c1d97e20ef/PullCard": {
    "addOnVersion": "20",
@@ -6594,6 +6608,20 @@
    "updatedAt": 1784403503,
    "version": "3.1.1"
   },
+  "a197319b-1e83-4063-8e11-b1e2351077a1/AlchemySurveyReroller": {
+   "addOnVersion": "800",
+   "addonId": "a197319b-1e83-4063-8e11-b1e2351077a1",
+   "apiVersion": "101051 101052",
+   "author": "clubwratt",
+   "dependsOn": "",
+   "downloads": 9,
+   "folder": "AlchemySurveyReroller",
+   "isLibrary": "",
+   "optionalDependsOn": "LibConsoleLogger LibHarvensAddonSettings TSCPriceFetcher2",
+   "title": "Alchemy Survey Reroller",
+   "updatedAt": 1796366009,
+   "version": "AlchemySurveyReroller-0.8.0-2026-12-03T223320"
+  },
   "a213bf5d-d4a4-4bfb-bd6b-e10a127ea56e/PBsTradeGame": {
    "addOnVersion": "2502",
    "addonId": "a213bf5d-d4a4-4bfb-bd6b-e10a127ea56e",
@@ -6721,18 +6749,18 @@
    "version": "5.4"
   },
   "a5490d07-2b02-4714-bf07-a18820977a3c/PvPTargetInfo": {
-   "addOnVersion": "115",
+   "addOnVersion": "117",
    "addonId": "a5490d07-2b02-4714-bf07-a18820977a3c",
-   "apiVersion": "101050",
+   "apiVersion": "101051",
    "author": "Bucketmore",
    "dependsOn": "LibAddonMenu-2.0",
-   "downloads": 183,
+   "downloads": 193,
    "folder": "PvPTargetInfo",
    "isLibrary": "false",
    "optionalDependsOn": "",
    "title": "PvP Target Info",
-   "updatedAt": 1794566486,
-   "version": "v2.5.1"
+   "updatedAt": 1796343498,
+   "version": "v2.6.0"
   },
   "a5a47140-37bb-4fb8-a0be-2d8b424ad400/PBsPlayerMarkerExtension": {
    "addOnVersion": "12",
@@ -6936,13 +6964,13 @@
    "apiVersion": "101050 101051",
    "author": "clubwratt",
    "dependsOn": "LibHarvensAddonSettings LibRadialMenu",
-   "downloads": 16,
+   "downloads": 17,
    "folder": "TravelWheel",
    "isLibrary": "",
    "optionalDependsOn": "LibConsoleLogger",
    "title": "dev sandbox 5",
-   "updatedAt": 1795519945,
-   "version": "TravelWheel-0.15.0-2026-11-24T033214"
+   "updatedAt": 1796344295,
+   "version": "TravelWheel-0.17.0-2026-12-03T163127"
   },
   "aa271fb4-3ce5-4584-ac5c-338617e92f62/SulXan": {
    "addOnVersion": "",
@@ -7322,6 +7350,20 @@
    "updatedAt": 1781572935,
    "version": "10.22"
   },
+  "b1a53bbe-8efd-414c-9749-6cd05fea3f3c/BetterPerformance": {
+   "addOnVersion": "7",
+   "addonId": "b1a53bbe-8efd-414c-9749-6cd05fea3f3c",
+   "apiVersion": "101051",
+   "author": "BMGxSancho",
+   "dependsOn": "",
+   "downloads": 6,
+   "folder": "BetterPerformance",
+   "isLibrary": "",
+   "optionalDependsOn": "LibHarvensAddonSettings",
+   "title": "Better Performance",
+   "updatedAt": 1796350705,
+   "version": "v0.0.07"
+  },
   "b1a7539b-4888-4ad6-b04c-28000d99976d/RandoMoteDev": {
    "addOnVersion": "",
    "addonId": "b1a7539b-4888-4ad6-b04c-28000d99976d",
@@ -7658,6 +7700,20 @@
    "updatedAt": 1795038012,
    "version": "2.0.0"
   },
+  "bb44f8ff-3f48-426e-beb6-5a2272f70ddc/NotMyCrown": {
+   "addOnVersion": "",
+   "addonId": "bb44f8ff-3f48-426e-beb6-5a2272f70ddc",
+   "apiVersion": "101050 101051",
+   "author": "SugaComa",
+   "dependsOn": "",
+   "downloads": 2,
+   "folder": "NotMyCrown",
+   "isLibrary": "",
+   "optionalDependsOn": "LibHarvensAddonSettings",
+   "title": "Not My Crown",
+   "updatedAt": 1796338232,
+   "version": "1.0.3"
+  },
   "bb565e61-5481-49e2-9550-7c8aa18aa17a/BetterScoreboard": {
    "addOnVersion": "50",
    "addonId": "bb565e61-5481-49e2-9550-7c8aa18aa17a",
@@ -7699,6 +7755,20 @@
    "title": "Curved Resource HUD",
    "updatedAt": 1790967162,
    "version": "1.1.3"
+  },
+  "bc6b3b76-f701-4533-9492-c50acb1783bc/BetterCharacterOverview": {
+   "addOnVersion": "20100",
+   "addonId": "bc6b3b76-f701-4533-9492-c50acb1783bc",
+   "apiVersion": "101050 101051",
+   "author": "clubwratt",
+   "dependsOn": "",
+   "downloads": 329,
+   "folder": "BetterCharacterOverview",
+   "isLibrary": "",
+   "optionalDependsOn": "LibConsoleLogger JumpToSearch",
+   "title": "dev sandbox 2",
+   "updatedAt": 1796340499,
+   "version": "BetterCharacterOverview-2.1.0-2026-12-03T152810"
   },
   "bc6b3b76-f701-4533-9492-c50acb1783bc/CameraAngles": {
    "addOnVersion": "100",
@@ -9549,18 +9619,18 @@
    "version": "3.3.3"
   },
   "e5653713-b8c8-4408-9f6b-3ca2cad33006/ErrorCatcher": {
-   "addOnVersion": "800",
+   "addOnVersion": "900",
    "addonId": "e5653713-b8c8-4408-9f6b-3ca2cad33006",
    "apiVersion": "101050 101051",
    "author": "clubwratt",
    "dependsOn": "",
-   "downloads": 10,
+   "downloads": 13,
    "folder": "ErrorCatcher",
    "isLibrary": "true",
    "optionalDependsOn": "",
    "title": "Error Catcher",
-   "updatedAt": 1796187636,
-   "version": "ErrorCatcher-0.8.0-2026-12-01T210027"
+   "updatedAt": 1796345572,
+   "version": "ErrorCatcher-0.9.0-2026-12-03T165244"
   },
   "e5b53d10-715a-4a95-96f2-caad5883384d/FastReset": {
    "addOnVersion": "2026120106",
@@ -9666,13 +9736,13 @@
    "apiVersion": "101051",
    "author": "SugaComa",
    "dependsOn": "LibHarvensAddonSettings",
-   "downloads": 8,
+   "downloads": 9,
    "folder": "EasyWrits",
    "isLibrary": "",
    "optionalDependsOn": "",
    "title": "Easy Writs",
-   "updatedAt": 1796256505,
-   "version": "1.1.7"
+   "updatedAt": 1796323392,
+   "version": "1.1.8"
   },
   "e71bb4da-eb0c-4506-a479-9a4260b65fd9/PBsQuickChat": {
    "addOnVersion": "1",
@@ -9731,18 +9801,18 @@
    "version": "1.0.1"
   },
   "e7fa5b62-6312-4a1b-80ea-b30ff284595a/CombatBar": {
-   "addOnVersion": "30200",
+   "addOnVersion": "30201",
    "addonId": "e7fa5b62-6312-4a1b-80ea-b30ff284595a",
    "apiVersion": "101050",
    "author": "Bucketmore",
    "dependsOn": "",
-   "downloads": 11,
+   "downloads": 14,
    "folder": "CombatBar",
    "isLibrary": "",
    "optionalDependsOn": "FancyActionBar+ ActionBarSkillStyles",
    "title": "Combat Bar",
-   "updatedAt": 1796209329,
-   "version": "v3.2.0"
+   "updatedAt": 1796343421,
+   "version": "v3.2.1"
   },
   "e8b21bff-aae1-4a24-b91b-8c49cd6acfd6/PBsTetris": {
    "addOnVersion": "11600",
@@ -9925,6 +9995,20 @@
    "title": "Better Buffs",
    "updatedAt": 1789229265,
    "version": "v0.3.17"
+  },
+  "ed37afd4-6e96-4c8d-8142-813ef111c2c8/GuildSalesLedger": {
+   "addOnVersion": "100",
+   "addonId": "ed37afd4-6e96-4c8d-8142-813ef111c2c8",
+   "apiVersion": "101051 101052",
+   "author": "clubwratt",
+   "dependsOn": "",
+   "downloads": 0,
+   "folder": "GuildSalesLedger",
+   "isLibrary": "",
+   "optionalDependsOn": "LibConsoleLogger TSCPriceFetcher2",
+   "title": "dev sandbox 6",
+   "updatedAt": 1796364929,
+   "version": "GuildSalesLedger-0.1.0-2026-12-03T221521"
   },
   "ee217f7c-81b5-40dc-beb5-a6a184260d9d/Zaji": {
    "addOnVersion": "3",
@@ -11311,9 +11395,9 @@
   },
   "1b2fb21a-46e4-4647-82d4-864730775bb9": {
    "folders": [
-    "PBsCostumeChanger"
+    "PBsFurniturePreview"
    ],
-   "version": "0.1"
+   "version": "0.9.0"
   },
   "1d8faf08-ce78-4d71-8e33-81d704e62fc5": {
    "folders": [
@@ -11513,7 +11597,7 @@
    "folders": [
     "wardTracker"
    ],
-   "version": "1.4.2"
+   "version": "1.5.0"
   },
   "2709a81d-caea-4f77-a89d-0d83661bf7ee": {
    "folders": [
@@ -11543,7 +11627,7 @@
    "folders": [
     "AntiDK2"
    ],
-   "version": "1.6.0"
+   "version": "1.7.0"
   },
   "28cfc719-5113-4b1f-aab6-570be159ab81": {
    "folders": [
@@ -11909,7 +11993,7 @@
    "folders": [
     "DevSandbox3"
    ],
-   "version": "DevSandbox3-4.22.0-2026-11-24T232211"
+   "version": "DevSandbox3-4.23.0-2026-12-03T171938"
   },
   "3a49967e-c0fb-4b54-b2f0-f681b2a23b7d": {
    "folders": [
@@ -12004,7 +12088,7 @@
    "folders": [
     "LykeionsAwareWolf"
    ],
-   "version": "2.7"
+   "version": "2.8"
   },
   "434ce5ca-211a-4a6b-8682-21f39dcb2d25": {
    "folders": [
@@ -12016,7 +12100,7 @@
    "folders": [
     "PvPUAPatch"
    ],
-   "version": "PvPUAPatch-5.22.0-2026-12-02T181853"
+   "version": "PvPUAPatch-5.29.0-2026-12-03T195537"
   },
   "438e8153-db0e-4264-87cb-29c1d97e20ef": {
    "folders": [
@@ -13685,6 +13769,12 @@
    ],
    "version": "3.1.1"
   },
+  "a197319b-1e83-4063-8e11-b1e2351077a1": {
+   "folders": [
+    "AlchemySurveyReroller"
+   ],
+   "version": "AlchemySurveyReroller-0.8.0-2026-12-03T223320"
+  },
   "a213bf5d-d4a4-4bfb-bd6b-e10a127ea56e": {
    "folders": [
     "PBsTradeGame",
@@ -13744,7 +13834,7 @@
    "folders": [
     "PvPTargetInfo"
    ],
-   "version": "v2.5.1"
+   "version": "v2.6.0"
   },
   "a5a47140-37bb-4fb8-a0be-2d8b424ad400": {
    "folders": [
@@ -13829,7 +13919,7 @@
    "folders": [
     "TravelWheel"
    ],
-   "version": "TravelWheel-0.15.0-2026-11-24T033214"
+   "version": "TravelWheel-0.17.0-2026-12-03T163127"
   },
   "aa271fb4-3ce5-4584-ac5c-338617e92f62": {
    "folders": [
@@ -13989,6 +14079,12 @@
    ],
    "version": "10.22"
   },
+  "b1a53bbe-8efd-414c-9749-6cd05fea3f3c": {
+   "folders": [
+    "BetterPerformance"
+   ],
+   "version": "v0.0.07"
+  },
   "b1a7539b-4888-4ad6-b04c-28000d99976d": {
    "folders": [
     "RandoMoteDev"
@@ -14141,6 +14237,12 @@
    ],
    "version": "2.0.0"
   },
+  "bb44f8ff-3f48-426e-beb6-5a2272f70ddc": {
+   "folders": [
+    "NotMyCrown"
+   ],
+   "version": "1.0.3"
+  },
   "bb565e61-5481-49e2-9550-7c8aa18aa17a": {
    "folders": [
     "BetterScoreboard"
@@ -14161,9 +14263,9 @@
   },
   "bc6b3b76-f701-4533-9492-c50acb1783bc": {
    "folders": [
-    "SnipersFriend"
+    "BetterCharacterOverview"
    ],
-   "version": "SnipersFriend-0.10.0-2026-11-29T172412"
+   "version": "BetterCharacterOverview-2.1.0-2026-12-03T152810"
   },
   "bcbbd5b5-03d6-4958-a225-2c9f4b63cfa8": {
    "folders": [
@@ -14968,7 +15070,7 @@
    "folders": [
     "ErrorCatcher"
    ],
-   "version": "ErrorCatcher-0.8.0-2026-12-01T210027"
+   "version": "ErrorCatcher-0.9.0-2026-12-03T165244"
   },
   "e5b53d10-715a-4a95-96f2-caad5883384d": {
    "folders": [
@@ -15016,7 +15118,7 @@
    "folders": [
     "EasyWrits"
    ],
-   "version": "1.1.7"
+   "version": "1.1.8"
   },
   "e71bb4da-eb0c-4506-a479-9a4260b65fd9": {
    "folders": [
@@ -15046,7 +15148,7 @@
    "folders": [
     "CombatBar"
    ],
-   "version": "v3.2.0"
+   "version": "v3.2.1"
   },
   "e816c8fb-9db6-4e60-a241-6bee24b8f1b0": {
    "folders": [],
@@ -15138,6 +15240,12 @@
     "BetterBuffs"
    ],
    "version": "v0.3.17"
+  },
+  "ed37afd4-6e96-4c8d-8142-813ef111c2c8": {
+   "folders": [
+    "GuildSalesLedger"
+   ],
+   "version": "GuildSalesLedger-0.1.0-2026-12-03T221521"
   },
   "ee217f7c-81b5-40dc-beb5-a6a184260d9d": {
    "folders": [

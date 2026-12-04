@@ -18,6 +18,7 @@ advancingYokedaTracker	LibNotify
 AdventurersToolkit	LibAddonMenu-2.0	LibQRCode
 aeriesCryTracker	LibNotify
 ALCBenchmark	AutoLuaMemoryCleaner
+AlchemySurveyReroller	LibConsoleLogger	LibHarvensAddonSettings	TSCPriceFetcher2
 AllinOne	AutoConsume	LibRadialMenu	VerticalBuffsDebuffs
 AltAttributes	Azurah	LibAddonMenu-2.0	LibGamepad	LibHarvensAddonSettings	LibVotans
 AlternateDeathRecap	LibHarvensAddonSettings
@@ -40,8 +41,10 @@ BaasWritCrafter	ArkadiusTradeToolsSales	LibCustomMenu	LibFeedback	LibHistoire	Li
 BackBarTimer	LibHarvensAddonSettings
 BattleStats	LibHarvensAddonSettings
 BeamMeUp	BanditsUserInterface	LibChatMenuButton	LibCustomMenu	LibMapPing	LibSets	LibSlashCommander	MorrowindStyleUI	PortToFriendsHouse
+BetterCharacterOverview	JumpToSearch	LibConsoleLogger
 BetterEffectViewer	LibAddonMenu-2.0
 BetterGroupFinderConsole	LibAddonMenu-2.0	LibHarvensAddonSettings
+BetterPerformance	LibHarvensAddonSettings
 BoostTimer	LibAddonMenu-2.0
 BuildForge	LibAddonMenu-2.0
 CadenceCoach	LibHarvensAddonSettings
@@ -117,6 +120,7 @@ GamepadUITweaks	LibGamepad
 GoldStandard	LibAddonMenu-2.0	TSCPriceDataAPI	TSCPriceDataLite
 gorethiefTracker	LibNotify
 GroupFrames	LibGroupBroadcast	LibGroupCombatStats	LibGroupResources	LibHarvensAddonSettings
+GuildSalesLedger	LibConsoleLogger	TSCPriceFetcher2
 H8Ball	LibHarvensAddonSettings
 HarvestMapConsole	AUI	LibMapPins-1.0	MiniMap	VotansMiniMap
 Hazel	ArkadiusTradeToolsSales	LibCustomMenu	LibFeedback	LibHistoire	LibRadialMenu	LibStub	pChat
@@ -192,6 +196,7 @@ NewQuestAssist	LibAddonMenu-2.0
 NGear	LibHarvensAddonSettings
 NGear-dev	LibHarvensAddonSettings
 NoTargetFrame	LibAddonMenu-2.0
+NotMyCrown	LibHarvensAddonSettings
 NQOL	AddonLoadouts	DolgubonsLazyWritCreator	LibCustomNames	LibFoodDrinkBuff	LibGPS	LibLazyCrafting	LibQRC
 NQOL-dev	AddonLoadouts	DolgubonsLazyWritCreator	LibCustomNames	LibFoodDrinkBuff	LibGPS	LibLazyCrafting	LibQRC
 OffBalanceTracker	LibAddonMenu-2.0
@@ -215,6 +220,7 @@ PBsDiceExtension	LibHarvensAddonSettings
 PBsEmoteSynchronizer	LibGroupBroadcast	LibHarvensAddonSettings
 PBsEquipmentChanger	LibHarvensAddonSettings
 PBsFurnitureEditor	LibHarvensAddonSettings
+PBsFurniturePreview	LibHarvensAddonSettings
 PBsHarvestMap	LibHarvensAddonSettings	PBsMiniMap
 PBsHpsChecker	LibHarvensAddonSettings
 PBsHudManager	LibHarvensAddonSettings	PBsChatWindowCustomizer	PBsClock	PBsConsoleHudCustomizer	PBsCyrodiilAlert	PBsMiniMap	PBsNamePlateChanger	PBsPingAndBagSpaceIndicator	PBsQuestTrackerFontChanger
