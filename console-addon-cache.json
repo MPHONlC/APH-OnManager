@@ -1135,18 +1135,18 @@
    "version": "0.1"
   },
   "1b2fb21a-46e4-4647-82d4-864730775bb9/PBsFurniturePreview": {
-   "addOnVersion": "10",
+   "addOnVersion": "17",
    "addonId": "1b2fb21a-46e4-4647-82d4-864730775bb9",
    "apiVersion": "101050 101051",
    "author": "PinkBanther",
    "dependsOn": "",
-   "downloads": 3,
+   "downloads": 12,
    "folder": "PBsFurniturePreview",
    "isLibrary": "",
    "optionalDependsOn": "LibHarvensAddonSettings>=20106",
    "title": "PinkB's SandBox",
-   "updatedAt": 1796373135,
-   "version": "0.9.0"
+   "updatedAt": 1796383550,
+   "version": "1.0.5"
   },
   "1d8faf08-ce78-4d71-8e33-81d704e62fc5/CompanionRapport": {
    "addOnVersion": "221",
@@ -6609,7 +6609,7 @@
    "version": "3.1.1"
   },
   "a197319b-1e83-4063-8e11-b1e2351077a1/AlchemySurveyReroller": {
-   "addOnVersion": "800",
+   "addOnVersion": "801",
    "addonId": "a197319b-1e83-4063-8e11-b1e2351077a1",
    "apiVersion": "101051 101052",
    "author": "clubwratt",
@@ -6619,8 +6619,8 @@
    "isLibrary": "",
    "optionalDependsOn": "LibConsoleLogger LibHarvensAddonSettings TSCPriceFetcher2",
    "title": "Alchemy Survey Reroller",
-   "updatedAt": 1796366009,
-   "version": "AlchemySurveyReroller-0.8.0-2026-12-03T223320"
+   "updatedAt": 1796376578,
+   "version": "AlchemySurveyReroller-0.8.1-2026-12-04T012929"
   },
   "a213bf5d-d4a4-4bfb-bd6b-e10a127ea56e/PBsTradeGame": {
    "addOnVersion": "2502",
@@ -7027,20 +7027,6 @@
    "title": "Alternative Boss Bar",
    "updatedAt": 1790877272,
    "version": "v3.4"
-  },
-  "abec17f8-0e68-4a16-b614-88d42b8d4081/SkillGuard": {
-   "addOnVersion": "101",
-   "addonId": "abec17f8-0e68-4a16-b614-88d42b8d4081",
-   "apiVersion": "101051",
-   "author": "FiNk3F13",
-   "dependsOn": "LibHarvensAddonSettings>=20008",
-   "downloads": 1,
-   "folder": "SkillGuard",
-   "isLibrary": "",
-   "optionalDependsOn": "",
-   "title": "SkillGuard",
-   "updatedAt": 1796158741,
-   "version": "0.1.1"
   },
   "ac31de38-34d3-4d5d-b0a4-282e26e25fa1/CompanionHelper": {
    "addOnVersion": "",
@@ -9633,18 +9619,18 @@
    "version": "ErrorCatcher-0.9.0-2026-12-03T165244"
   },
   "e5b53d10-715a-4a95-96f2-caad5883384d/FastReset": {
-   "addOnVersion": "2026120106",
+   "addOnVersion": "2026120401",
    "addonId": "e5b53d10-715a-4a95-96f2-caad5883384d",
    "apiVersion": "101051",
    "author": "FiNk3F13",
    "dependsOn": "LibHarvensAddonSettings>=20103 LibGroupBroadcast>=95 LibRadialMenu",
-   "downloads": 63,
+   "downloads": 75,
    "folder": "FastReset",
    "isLibrary": "",
    "optionalDependsOn": "",
    "title": "testing",
-   "updatedAt": 1796152031,
-   "version": "1.0.25"
+   "updatedAt": 1796391774,
+   "version": "1.0.26"
   },
   "e5d7ad9e-23ff-4fdd-8531-4e3b7596ad76/Leo_sust_beta": {
    "addOnVersion": "",
@@ -9741,8 +9727,8 @@
    "isLibrary": "",
    "optionalDependsOn": "",
    "title": "Easy Writs",
-   "updatedAt": 1796323392,
-   "version": "1.1.8"
+   "updatedAt": 1796403012,
+   "version": "1.1.9"
   },
   "e71bb4da-eb0c-4506-a479-9a4260b65fd9/PBsQuickChat": {
    "addOnVersion": "1",
@@ -9997,18 +9983,18 @@
    "version": "v0.3.17"
   },
   "ed37afd4-6e96-4c8d-8142-813ef111c2c8/GuildSalesLedger": {
-   "addOnVersion": "100",
+   "addOnVersion": "300",
    "addonId": "ed37afd4-6e96-4c8d-8142-813ef111c2c8",
    "apiVersion": "101051 101052",
    "author": "clubwratt",
    "dependsOn": "",
-   "downloads": 0,
+   "downloads": 1,
    "folder": "GuildSalesLedger",
    "isLibrary": "",
    "optionalDependsOn": "LibConsoleLogger TSCPriceFetcher2",
    "title": "dev sandbox 6",
-   "updatedAt": 1796364929,
-   "version": "GuildSalesLedger-0.1.0-2026-12-03T221521"
+   "updatedAt": 1796379148,
+   "version": "GuildSalesLedger-0.3.0-2026-12-04T021219"
   },
   "ee217f7c-81b5-40dc-beb5-a6a184260d9d/Zaji": {
    "addOnVersion": "3",
@@ -11397,7 +11383,7 @@
    "folders": [
     "PBsFurniturePreview"
    ],
-   "version": "0.9.0"
+   "version": "1.0.5"
   },
   "1d8faf08-ce78-4d71-8e33-81d704e62fc5": {
    "folders": [
@@ -13773,7 +13759,7 @@
    "folders": [
     "AlchemySurveyReroller"
    ],
-   "version": "AlchemySurveyReroller-0.8.0-2026-12-03T223320"
+   "version": "AlchemySurveyReroller-0.8.1-2026-12-04T012929"
   },
   "a213bf5d-d4a4-4bfb-bd6b-e10a127ea56e": {
    "folders": [
@@ -13945,12 +13931,6 @@
     "AltBossBar"
    ],
    "version": "v3.4"
-  },
-  "abec17f8-0e68-4a16-b614-88d42b8d4081": {
-   "folders": [
-    "SkillGuard"
-   ],
-   "version": "0.1.1"
   },
   "ac31de38-34d3-4d5d-b0a4-282e26e25fa1": {
    "folders": [
@@ -15076,7 +15056,7 @@
    "folders": [
     "FastReset"
    ],
-   "version": "1.0.25"
+   "version": "1.0.26"
   },
   "e5d7ad9e-23ff-4fdd-8531-4e3b7596ad76": {
    "folders": [
@@ -15118,7 +15098,7 @@
    "folders": [
     "EasyWrits"
    ],
-   "version": "1.1.8"
+   "version": "1.1.9"
   },
   "e71bb4da-eb0c-4506-a479-9a4260b65fd9": {
    "folders": [
@@ -15245,7 +15225,7 @@
    "folders": [
     "GuildSalesLedger"
    ],
-   "version": "GuildSalesLedger-0.1.0-2026-12-03T221521"
+   "version": "GuildSalesLedger-0.3.0-2026-12-04T021219"
   },
   "ee217f7c-81b5-40dc-beb5-a6a184260d9d": {
    "folders": [

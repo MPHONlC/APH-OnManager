@@ -33,7 +33,7 @@ AdventurersToolkit	652	14.12.652	101048	Adventurer's Toolkit	Tekatsu	8ba040d8-fb
 aeriesCryTracker		1.3.3	101051	Aerie's Cry Tracker	codeWarrior82	ad7a6e1f-ea28-463b-819f-fd0ce5f2395d
 ALCBenchmark	26101514	2026.10.18.01.41	101051 101052	ALCBenchmark	APH0NlC	e96f0d83-b3f0-47a8-a59a-2d6020816550
 AlchemyOpener	1	1.0.2	101046	Alchemy Opener	Vixen_Hunny	8f125308-c2a5-40e6-b249-d29e85f81020
-AlchemySurveyReroller	800	AlchemySurveyReroller-0.8.0-2026-12-03T223320	101051 101052	Alchemy Survey Reroller	clubwratt	a197319b-1e83-4063-8e11-b1e2351077a1
+AlchemySurveyReroller	801	AlchemySurveyReroller-0.8.1-2026-12-04T012929	101051 101052	Alchemy Survey Reroller	clubwratt	a197319b-1e83-4063-8e11-b1e2351077a1
 AldrensGrandmasterWorkshop		2.0.1	101050	Aldrens Grandmaster Workshop	Rhyojaan	764a614a-74ad-46e6-b587-0bea7cd6174c
 AldrensWorldEvents		0.4.4	101050	Aldrens World Events	Rhyojaan	1314f50c-ef2d-47b1-a8e8-18bf28416980
 AlkoshSynergyTracker	10	1.01.9	101050	Alkosh Timer	Eldibabalo	e1b107d5-082e-4ed1-9cfc-81b9a42e0528
@@ -200,7 +200,7 @@ DungeonTrialTracker		2.0.4	101047	Dungeon Tracker	Eldibabalo	75746296-2f24-4d95-
 DVDScreenSaver		1.3.1	101048	DVD ScreenSaver	Phamo1000	f0561a3c-bea9-49e8-926e-53825934fb7e
 DWAllianceRankProgress	19	1.18	101048 101049	Alliance Rank Progress	Dusty-Warehouse	8e880053-fe2b-4934-9745-a0670e1e12d6
 EasyMark	110	1.1.0	101051	EasyMark	Th3rtythr33	2efc3a91-8534-4f0c-964e-56389bb3aa9b
-EasyWrits		1.1.8	101051	Easy Writs	SugaComa	e70d154c-5225-4f3c-b69e-c6ae1c0d5b84
+EasyWrits		1.1.9	101051	Easy Writs	SugaComa	e70d154c-5225-4f3c-b69e-c6ae1c0d5b84
 EnemyNegateWarning		0.1.12	101050	Test addon	Copper0	0633023c-b987-4b33-ba10-4437f11b6efd
 ErrorCatcher	900	ErrorCatcher-0.9.0-2026-12-03T165244	101050 101051	Error Catcher	clubwratt	e5653713-b8c8-4408-9f6b-3ca2cad33006
 ESO_BuildForge	400	v4.0.1	101050 101051	ESO_BuildForge	SremmurdDex	3ea08b32-8d76-48a9-8c15-7f6867883984
@@ -233,7 +233,7 @@ EyeOnKeep		1.4.3	101051 101050	EyeOnKeep	SugaComa	4c644add-5991-49a0-ad77-6b91a5
 EyesOfTheUndaunted	15103	1.51.03	101051	Eyes of the Undaunted	xbutch	b22ade94-a817-47da-bc4f-cfa7e1dd25ff
 FancyActionBarPlus	21909	2.18.9	101050	Fancy Action Bar+	acastanza	922792c1-1d90-4415-ada5-c356757e857f
 FashionMount		1.1.2	101049 101050 101051	Fashion Mount	SugaComa	91a5e014-74ee-4d3b-a612-b2b05dd223d8
-FastReset	2026120106	1.0.25	101051	testing	FiNk3F13	e5b53d10-715a-4a95-96f2-caad5883384d
+FastReset	2026120401	1.0.26	101051	testing	FiNk3F13	e5b53d10-715a-4a95-96f2-caad5883384d
 FavOptions		1.2.5	101050 101051	FavOptions	murphyx	d13d8dac-6694-4ebe-8685-ce038ec06a1e
 FavoriteGuildCycler	140	1.4.0	101051 101050 101049 101048	Favorite Guild Cycler	Animosiityy	0a76b1e2-2754-4c05-8647-04f6f0216c0d
 FavoriteHomeTeleports		1.5	101049	Favorite Home Teleporter	codeman1734	fc9f4f62-3d31-41cd-b9ee-e1a0ea0f6ecb
@@ -289,7 +289,7 @@ GuildCompare	10000	0.0.1a	101050 101051	Roster Comparison	Scribe_Rob	29a889a4-06
 GuildMarketScannerDev	300	v1.3.0	101051	Tamriel Collections – Guild Market Scanner	MajesticMinxi	f419b0e2-e53c-4875-bcf2-5bf0e372218b
 GuildNameTicker		GuildNameTicker-0.5.0-2026-10-17T152007	101050	Guild Name Ticker	clubwratt	cfca5ccd-3799-4e8b-9607-99f4f175a2df
 GuildSalesJournal		0.2.26	101049 101050	GuildSalesJournal	SugaComa	13c6152d-1296-46e6-8b14-b42b77bb68df
-GuildSalesLedger	100	GuildSalesLedger-0.1.0-2026-12-03T221521	101051 101052	dev sandbox 6	clubwratt	ed37afd4-6e96-4c8d-8142-813ef111c2c8
+GuildSalesLedger	300	GuildSalesLedger-0.3.0-2026-12-04T021219	101051 101052	dev sandbox 6	clubwratt	ed37afd4-6e96-4c8d-8142-813ef111c2c8
 GuildStacker		1.0.6	101047	Guild Items Stacker	Eldibabalo	97602269-0c8d-4bb7-aa31-33cde23e39b7
 GuildStoreTimeSort		1.5.7	101050 101051	Guild Store Time Sort	murphyx	a3a0c6d0-3d0a-4e8c-a79a-1e4d3ca82d10
 GuildTraderTracker		0.1.0	101047	Guild Trader Tracker	ReliktKoala	f2495833-84b0-4142-8a25-f2063d0f0a23
@@ -514,7 +514,7 @@ PBsEmoteSynchronizer		0.1.0	101050 101051	PinkB's EmoteSynchronizer	PinkBanther	
 PBsEquipmentChanger	8	0.8.0	101050 101051	PinkB's EquipmentChanger with Yonechi	PinkBanther	18130d34-73cc-4a58-be8c-a9f9ba92d4ed
 PBsFMEGA	501	0.5.1	101050 101051	PinkB's F-MEGA(Beta)	PinkBanther	a73b49be-3025-4010-b2de-104c419bec54
 PBsFurnitureEditor		1.0.8	101050 101051	PinkB's FurnitureEditor	PinkBanther	656edbf4-6ad8-4faf-8bd8-25f06199c990
-PBsFurniturePreview	10	0.9.0	101050 101051	PinkB's SandBox	PinkBanther	1b2fb21a-46e4-4647-82d4-864730775bb9
+PBsFurniturePreview	17	1.0.5	101050 101051	PinkB's SandBox	PinkBanther	1b2fb21a-46e4-4647-82d4-864730775bb9
 PBsGammaAdjuster		1.1.0	101050 101051	PinkB's GammaAdjuster	PinkBanther	612f9579-3c45-4ab4-84e0-6989fb59bd19
 PBsHarvestMap	16	0.4.1	101050 101051	PinkB's HarvestMap	PinkBanther	4837738d-e747-4e04-a49d-2241490b27d5
 PBsHpsChecker		0.6.4	101050 101051	PinkB's HpsChecker for AD Stalkers	PinkBanther	8012442a-7f50-4f29-b7aa-04dad2dc9e8b
@@ -626,7 +626,6 @@ SimpleGroupDPS		2.0.9	101051	SimpleGroupDPS	FiNk3F13	31353ae2-3899-477e-935e-69f
 SimpleOffBalanceTracker	10501	1.5.3	101048 101049	Simple Off Balance Tracker	Shienar	a2157cd5-8974-464f-b688-df9b184b6350
 SimpleUltShare	1	1	101049	SimpleUltShare	M0R	6a159f04-1342-485c-be46-ea92c4b7c730
 SimpleWarhornTimer		1.6.3	101051	SimpleWarhornTimer	FiNk3F13	543e2fe8-def0-4dc1-a833-07518e6432eb
-SkillGuard	101	0.1.1	101051	SkillGuard	FiNk3F13	abec17f8-0e68-4a16-b614-88d42b8d4081
 SkyShards	1059	10.59	101045 101046	Skyshards	Sharlikran	e0335eb7-8445-4bde-9db4-1a4ace8ee8b1
 SlayansBossTimer	3	1.0.1	101051	Slayan's Boss Timer	xSuperSlayan	e77534ef-ba1c-4ce2-becb-c7c534a86ebe
 SmartLooter	101020	1.1.2	101051	Smart Looter	code65536	09511722-e9f3-4e32-b5f9-d04c0cbee9c4
