@@ -182,6 +182,7 @@ AoM.SuggestedCategories = {
 	["AutoMessage"] = "Mail",
 	["AutoNomNom"] = "Utility Mods",
 	["AutoOffline"] = "Combat Mods",
+	["AutoQuestShare"] = "Utility Mods",
 	["AutoRanks"] = "Group, Guild & Friends",
 	["AutoReadyCheck"] = "Miscellaneous",
 	["AutoRecruit"] = "Group, Guild & Friends",
