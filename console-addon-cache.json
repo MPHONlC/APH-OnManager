@@ -1135,18 +1135,18 @@
    "version": "0.1"
   },
   "1b2fb21a-46e4-4647-82d4-864730775bb9/PBsFurniturePreview": {
-   "addOnVersion": "17",
+   "addOnVersion": "19",
    "addonId": "1b2fb21a-46e4-4647-82d4-864730775bb9",
    "apiVersion": "101050 101051",
    "author": "PinkBanther",
    "dependsOn": "",
-   "downloads": 12,
+   "downloads": 14,
    "folder": "PBsFurniturePreview",
    "isLibrary": "",
    "optionalDependsOn": "LibHarvensAddonSettings>=20106",
    "title": "PinkB's SandBox",
-   "updatedAt": 1796383550,
-   "version": "1.0.5"
+   "updatedAt": 1796419180,
+   "version": "1.0.7"
   },
   "1d8faf08-ce78-4d71-8e33-81d704e62fc5/CompanionRapport": {
    "addOnVersion": "221",
@@ -6082,13 +6082,13 @@
    "apiVersion": "101051",
    "author": "lesse83",
    "dependsOn": "LibAddonMenu-2.0",
-   "downloads": 374,
+   "downloads": 414,
    "folder": "CraftMaterialAssistant",
    "isLibrary": "",
    "optionalDependsOn": "LibResearch",
    "title": "CraftMaterialAssistant",
-   "updatedAt": 1795724666,
-   "version": "1.0.16"
+   "updatedAt": 1796423451,
+   "version": "1.0.18"
   },
   "9526cff9-d7f1-4c3c-a96b-aecfb0daa347/feedingFrenzyTracker": {
    "addOnVersion": "",
@@ -6159,20 +6159,6 @@
    "title": "PacketByte Exporter",
    "updatedAt": 1790721423,
    "version": "0.1.5"
-  },
-  "96d1c172-661c-4739-960f-fcf660401298/CraftMaterialAssistant": {
-   "addOnVersion": "",
-   "addonId": "96d1c172-661c-4739-960f-fcf660401298",
-   "apiVersion": "101051",
-   "author": "lesse83",
-   "dependsOn": "LibAddonMenu-2.0",
-   "downloads": 185,
-   "folder": "CraftMaterialAssistant",
-   "isLibrary": "",
-   "optionalDependsOn": "LibResearch",
-   "title": "CraftMaterialAssistant (Beta)",
-   "updatedAt": 1796149854,
-   "version": "0.0.1"
   },
   "96f579ed-c17e-44c6-b3e3-969c34e8f20f/IsItTaunted": {
    "addOnVersion": "",
@@ -7643,6 +7629,20 @@
    "title": "Asylum Timers",
    "updatedAt": 1773066995,
    "version": "1.3.5"
+  },
+  "b9b795e0-de9f-4ffd-90a8-780c8af5e040/FishMap": {
+   "addOnVersion": "4",
+   "addonId": "b9b795e0-de9f-4ffd-90a8-780c8af5e040",
+   "apiVersion": "101051",
+   "author": "vendetta1672",
+   "dependsOn": "",
+   "downloads": 0,
+   "folder": "FishMap",
+   "isLibrary": "",
+   "optionalDependsOn": "",
+   "title": "Fish Map",
+   "updatedAt": 1796435568,
+   "version": "1.0"
   },
   "b9de0194-bc49-4ea7-9c65-b2db1caecca7/StatsForNerds": {
    "addOnVersion": "",
@@ -9800,6 +9800,20 @@
    "updatedAt": 1796343421,
    "version": "v3.2.1"
   },
+  "e8185f90-21ee-461a-8051-d900372d8f75/XZRO_ROA": {
+   "addOnVersion": "3000",
+   "addonId": "e8185f90-21ee-461a-8051-d900372d8f75",
+   "apiVersion": "101051 101052",
+   "author": "Technyc05",
+   "dependsOn": "LibCombatAlerts>=9020 LibAddonMenu-2.0",
+   "downloads": 2,
+   "folder": "XZRO_ROA",
+   "isLibrary": "",
+   "optionalDependsOn": "",
+   "title": "XZRO ROA \u2013 Rare Opportunities Alerts",
+   "updatedAt": 1796432208,
+   "version": "v0.30.0"
+  },
   "e8b21bff-aae1-4a24-b91b-8c49cd6acfd6/PBsTetris": {
    "addOnVersion": "11600",
    "addonId": "e8b21bff-aae1-4a24-b91b-8c49cd6acfd6",
@@ -9983,18 +9997,18 @@
    "version": "v0.3.17"
   },
   "ed37afd4-6e96-4c8d-8142-813ef111c2c8/GuildSalesLedger": {
-   "addOnVersion": "300",
+   "addOnVersion": "400",
    "addonId": "ed37afd4-6e96-4c8d-8142-813ef111c2c8",
    "apiVersion": "101051 101052",
    "author": "clubwratt",
    "dependsOn": "",
-   "downloads": 1,
+   "downloads": 2,
    "folder": "GuildSalesLedger",
    "isLibrary": "",
    "optionalDependsOn": "LibConsoleLogger TSCPriceFetcher2",
    "title": "dev sandbox 6",
-   "updatedAt": 1796379148,
-   "version": "GuildSalesLedger-0.3.0-2026-12-04T021219"
+   "updatedAt": 1796429776,
+   "version": "GuildSalesLedger-0.4.0-2026-12-04T161608"
   },
   "ee217f7c-81b5-40dc-beb5-a6a184260d9d/Zaji": {
    "addOnVersion": "3",
@@ -11383,7 +11397,7 @@
    "folders": [
     "PBsFurniturePreview"
    ],
-   "version": "1.0.5"
+   "version": "1.0.7"
   },
   "1d8faf08-ce78-4d71-8e33-81d704e62fc5": {
    "folders": [
@@ -13529,7 +13543,7 @@
    "folders": [
     "CraftMaterialAssistant"
    ],
-   "version": "1.0.16"
+   "version": "1.0.18"
   },
   "9526cff9-d7f1-4c3c-a96b-aecfb0daa347": {
    "folders": [
@@ -13560,12 +13574,6 @@
     "PacketByteExporter"
    ],
    "version": "0.1.5"
-  },
-  "96d1c172-661c-4739-960f-fcf660401298": {
-   "folders": [
-    "CraftMaterialAssistant"
-   ],
-   "version": "0.0.1"
   },
   "96f579ed-c17e-44c6-b3e3-969c34e8f20f": {
    "folders": [
@@ -14198,6 +14206,12 @@
     "AsylumTimers"
    ],
    "version": "1.3.5"
+  },
+  "b9b795e0-de9f-4ffd-90a8-780c8af5e040": {
+   "folders": [
+    "FishMap"
+   ],
+   "version": "1.0"
   },
   "b9de0194-bc49-4ea7-9c65-b2db1caecca7": {
    "folders": [
@@ -15134,6 +15148,12 @@
    "folders": [],
    "version": "4.0.7"
   },
+  "e8185f90-21ee-461a-8051-d900372d8f75": {
+   "folders": [
+    "XZRO_ROA"
+   ],
+   "version": "v0.30.0"
+  },
   "e8b21bff-aae1-4a24-b91b-8c49cd6acfd6": {
    "folders": [
     "PBsTetris",
@@ -15225,7 +15245,7 @@
    "folders": [
     "GuildSalesLedger"
    ],
-   "version": "GuildSalesLedger-0.3.0-2026-12-04T021219"
+   "version": "GuildSalesLedger-0.4.0-2026-12-04T161608"
   },
   "ee217f7c-81b5-40dc-beb5-a6a184260d9d": {
    "folders": [
