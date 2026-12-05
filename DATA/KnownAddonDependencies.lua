@@ -565,6 +565,7 @@ AoM.KnownAddonDependencies = {
 	["TacticalDisplay"] = { "LibScrollList" },
 	["TaichouIconHighlight"] = { "LibAddonMenu-2.0" },
 	["TamrielicTongues"] = { "pChat" },
+	["TamrielMapFilters"] = { "NoThankYou", "VotansMiniMap" },
 	["TamrielTomes_MapPins"] = { "CustomCompassPins" },
 	["TamrielTradeCentre"] = { "AwesomeGuildStore", "LibHistoire" },
 	["TamrielTradeCentre-KR-Minion"] = { "TamrielKR" },

@@ -1835,6 +1835,7 @@ AoM.SuggestedCategories = {
 	["TamrielBooks"] = "RolePlay",
 	["TamrielCalendar"] = "Graphic UI Mods",
 	["TamrielicTongues"] = "RolePlay",
+	["TamrielMapFilters"] = "Map, Coords, Compasses",
 	["TamrielProgressMap"] = "Map, Coords, Compasses",
 	["TamrielSkyDial"] = "Info, Plug-in Bars",
 	["TamrielTomes_MapPins"] = "Map, Coords, Compasses",
