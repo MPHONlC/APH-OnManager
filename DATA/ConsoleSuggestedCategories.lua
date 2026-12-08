@@ -17,7 +17,6 @@
 assert(APHOnManagerCore, "APH-OnManager.lua must be loaded before this file")
 local AoM = APHOnManagerCore
 AoM.ConsoleSuggestedCategories = AoM.CreateConsoleValueTable([==[
-AAAConsoleUIShim	Libraries
 ALCBenchmark	Plug-Ins & Patches
 AllAP	PvP
 AltBossBar	Unit Mods
@@ -29,7 +28,9 @@ Andy	Utility Mods
 AntiAllCaps	Chat Mods
 AntiDismount	Utility Mods
 APH-FPSGraph	Utility Mods
+APH-OnManager	Utility Mods
 APH-Profiler	Utility Mods
+APH-Search	Utility Mods
 ArchdruidTracker	Casting Bars, Cooldowns
 ArmoryRoleSwitcher	Character Advancement
 ArtaeumGroupTool	PvP
@@ -64,11 +65,14 @@ DolgubonsLazySetCrafter	TradeSkill Mods
 DolgubonsLazyWritCreator	TradeSkill Mods
 DryzlerElderGeekNetLore	Map, Coords, Compasses
 DWAllianceRankProgress	Character Advancement
+ErrorCatcher	Libraries
 EsoAR	Unofficial game translations
 EsoKR	Unofficial game translations
 EsoTR	Unofficial game translations
+ESQL	Plug-Ins & Patches
 ExoYsCruxTracker	Arcanist
 EyeOnKeep	PvP
+FastReset	Raid Mods
 FCOLockpicker	Miscellaneous
 FunKillFeed	PvP
 GamePadHelper	Graphic UI Mods
@@ -84,7 +88,9 @@ GrumpysLarcenistTracker	Utility Mods
 HideAntiquariansEyePrompt	Miscellaneous
 HideGroupNecro	Graphic UI Mods
 HodorReflexes	Combat Mods
+HomeStationMarker	Libraries
 HouseHotkey	Miscellaneous
+HoverPreview	Character Advancement
 IAHelper	Combat Mods
 ImprovedAttributeBars	Info, Plug-in Bars
 ImprovedNightMarketHUD	Info, Plug-in Bars
@@ -92,7 +98,9 @@ InsatiableHungerBlocker	Combat Mods
 InstaQ	Discontinued & Outdated
 ItalianScrollsOnline	Unofficial game translations
 KillCount	PvP
+LazyAlchemyLearner	TradeSkill Mods
 LazyHorseFeed	Character Advancement
+LazyOverlandChallenger	Utility Mods
 LibAddonMenu-2.0	Libraries
 LibAlchemy	Libraries
 LibAPH	Libraries
@@ -111,6 +119,9 @@ LibCustomNames	Libraries
 LibDateTime	Libraries
 LibDebugLogger	Libraries
 LibDynamicMail	Libraries
+LibESQL	Libraries
+LibFights	Libraries
+LibFurnitureCatalogue	Libraries
 LibGamepad	Libraries
 LibGamepadTooltipFilters	Libraries
 LibGetText	Libraries
@@ -147,6 +158,7 @@ LibTextFilter	Libraries
 LibTextFormat	Libraries
 LibTraitResearch	Libraries
 LibUndauntedPledges	Libraries
+LibUser562	Libraries
 LibVotansAddonList	Utility Mods
 LibZone	Libraries
 LiveAchiever	Character Advancement
@@ -185,16 +197,20 @@ PetHealth	Unit Mods
 PinAutoResizer	Map, Coords, Compasses
 PinKiller	Map, Coords, Compasses
 PointsofColor	Map, Coords, Compasses
+PreviewAnywhere	Graphic UI Mods
 ProvisioningWatcher	Buff, Debuff, Spell
 PullCard	Raid Mods
 QAutoConfirm	Discontinued & Outdated
-QcellDreadsailReefHelper	Combat Mods
+queueNextWrit	TradeSkill Mods
 RanckorsBaggage	Bags, Bank, Inventory
 RareFishTracker	Info, Plug-in Bars
+RideAlong	Discontinued & Outdated
 RoaringOpportunist	Casting Bars, Cooldowns
 Roomba	Bags, Bank, Inventory
 SatiatedHunger	Combat Mods
+SetTracker	Bags, Bank, Inventory
 ShogrinUI	UI Media
+ShoppingList	Libraries
 SkyShards	Map, Coords, Compasses
 SmartLooter	Bags, Bank, Inventory
 SPFLib	Libraries
@@ -203,6 +219,7 @@ STARS	Beta-version AddOns
 StoneTalker	Casting Bars, Cooldowns
 SulXan	Buff, Debuff, Spell
 SurveyResetMarker	Map, Coords, Compasses
+SurveyResetter	TradeSkill Mods
 SynergyCooldown	Combat Mods
 SynergyPriority	Combat Mods
 TorigaCam	Miscellaneous
