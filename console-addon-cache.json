@@ -4369,18 +4369,18 @@
    "version": "1.5.3"
   },
   "66f84e16-95a1-4d5f-8b61-88ff60393f35/APH-ccessibility": {
-   "addOnVersion": "26110602",
+   "addOnVersion": "26120901",
    "addonId": "66f84e16-95a1-4d5f-8b61-88ff60393f35",
    "apiVersion": "101051 101052",
    "author": "APH0NlC",
-   "dependsOn": "LibAPH>=26112504",
+   "dependsOn": "LibAPH>=26120901",
    "downloads": 0,
    "folder": "APH-ccessibility",
    "isLibrary": "",
    "optionalDependsOn": "LibAddonMenu-2.0 LibHarvensAddonSettings LibAPH-ccessibilityFonts LibQuestData",
    "title": "APH-ccessibility (Accessibility)",
-   "updatedAt": 1796747317,
-   "version": "2026.11.06.02.09"
+   "updatedAt": 1796753197,
+   "version": "2026.12.09.01.04"
   },
   "670babe5-297e-4cb3-88d6-cda790275d1a/UnknownFilter": {
    "addOnVersion": "302",
@@ -12792,7 +12792,7 @@
    "folders": [
     "APH-ccessibility"
    ],
-   "version": "2026.11.06.02.09"
+   "version": "2026.12.09.01.04"
   },
   "670babe5-297e-4cb3-88d6-cda790275d1a": {
    "folders": [
