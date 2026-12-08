@@ -46,7 +46,7 @@ local BuildBugReportSettings
 local BuildDataSection
 local LibAPH = LibAPH
 AoM.name = "APH-OnManager"
-AoM.VERSION = "2026.10.18.01.41"
+AoM.VERSION = "2026.12.08.22.04"
 
 function AoM.L(key, ...)
 	local id = _G["SI_AOM_" .. key]

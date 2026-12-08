@@ -1,4 +1,4 @@
-### Version 2026.10.20.03.37 <sub>*(10/20/2026)*</sub>
+### Version 2026.12.08.22.04 <sub>*(12/08/2026)*</sub>
 
 #### Gamepad
 * Added options entries and keybinds on PC in gamepad mode.
