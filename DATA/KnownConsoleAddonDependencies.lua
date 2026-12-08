@@ -31,7 +31,7 @@ AltAttributes	Azurah	LibAddonMenu-2.0	LibGamepad	LibHarvensAddonSettings	LibVota
 AlternateDeathRecap	LibHarvensAddonSettings
 APH-FPSGraph	LibAddonMenu-2.0	LibHarvensAddonSettings
 APH-OnManager	AddonSelector	PerfectPixel
-APH-Profiler	LibAddonMenu-2.0	LibDebugLogger
+APH-Profiler	LibAddonMenu-2.0	LibDebugLogger	LibHarvensAddonSettings
 APH-Search	LibAddonMenu-2.0	LibHarvensAddonSettings
 Archaeology	LibHarvensAddonSettings
 archdruidTracker	LibNotify
@@ -68,7 +68,6 @@ CombatAlerts	LibAddonMenu-2.0
 CombatBar	ActionBarSkillStyles	FancyActionBar+
 CombatIntel	LibAddonMenu-2.0	LibGroupCombatStats	LibRadialMenu	LibSetDetection
 CombatMascot	LibAddonMenu-2.0
-CombatMetrics2	LibRadialMenu
 CompanionPerkTracker	LibAddonMenu-2.0
 ConfirmButtonFix	LibConsoleLogger
 ConsoleMetrics	LMB	LibAddonMenu-2.0	LibConsoleDialogs	LibFights	LibHarvensAddonSettings	PvPCooldownTracker
@@ -280,7 +279,6 @@ ScoreboardRemastered	LibAddonMenu-2.0	LibFights	LibHarvensAddonSettings
 ScryersLedger	LibHarvensAddonSettings
 Seamstress	LibHarvensAddonSettings
 SetTracker	LibHarvensAddonSettings-1.0
-SetupWardrobe	LibRadialMenu
 ShogrinUI	LibAddonMenu-2.0	LibSlashCommander
 ShoppingList	LibConsoleLogger	LibHarvensAddonSettings
 ShowEquipped	LibHarvensAddonSettings

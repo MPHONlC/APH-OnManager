@@ -882,20 +882,6 @@
    "updatedAt": 1752685579,
    "version": "3.1 Stable"
   },
-  "16d4e42f-4a91-4dbc-bdc4-31abcd5d5640/HUDMoveUI": {
-   "addOnVersion": "10101",
-   "addonId": "16d4e42f-4a91-4dbc-bdc4-31abcd5d5640",
-   "apiVersion": "101051 101052",
-   "author": "FiNk3F13",
-   "dependsOn": "LibHarvensAddonSettings",
-   "downloads": 3,
-   "folder": "HUDMoveUI",
-   "isLibrary": "",
-   "optionalDependsOn": "",
-   "title": "Delta",
-   "updatedAt": 1796214601,
-   "version": "1.1.1"
-  },
   "17071a4b-f373-41fa-8874-778672bae73c/LibRecipe": {
    "addOnVersion": "103",
    "addonId": "17071a4b-f373-41fa-8874-778672bae73c",
@@ -1301,20 +1287,6 @@
    "title": "Iso",
    "updatedAt": 1795802211,
    "version": "2.3.6"
-  },
-  "202b48d5-1fa7-42bb-aeed-fc06f01a7874/APH-Profiler": {
-   "addOnVersion": "26101520",
-   "addonId": "202b48d5-1fa7-42bb-aeed-fc06f01a7874",
-   "apiVersion": "101051 101052",
-   "author": "FiNk3F13",
-   "dependsOn": "LibHarvensAddonSettings",
-   "downloads": 3,
-   "folder": "APH-Profiler",
-   "isLibrary": "",
-   "optionalDependsOn": "LibAddonMenu-2.0 LibDebugLogger",
-   "title": "Gamma",
-   "updatedAt": 1795690775,
-   "version": "2.2"
   },
   "20837ea1-4531-40f4-b11b-d2658a48fa8e/BetterGroupFinderConsole": {
    "addOnVersion": "100",
@@ -3864,20 +3836,6 @@
    "updatedAt": 1795324133,
    "version": "v2.0.9"
   },
-  "5d54d232-188f-4ee1-a2fa-61c641f2538b/CombatMetrics2": {
-   "addOnVersion": "1071800",
-   "addonId": "5d54d232-188f-4ee1-a2fa-61c641f2538b",
-   "apiVersion": "101051 101052",
-   "author": "FiNk3F13",
-   "dependsOn": "",
-   "downloads": 20,
-   "folder": "CombatMetrics2",
-   "isLibrary": "",
-   "optionalDependsOn": "LibRadialMenu",
-   "title": "Test",
-   "updatedAt": 1794852289,
-   "version": "1.7.18"
-  },
   "5d612b95-1149-48f4-b359-2aaee406bd86/ItalianScrollsOnline": {
    "addOnVersion": "",
    "addonId": "5d612b95-1149-48f4-b359-2aaee406bd86",
@@ -5964,20 +5922,6 @@
    "updatedAt": 1792438625,
    "version": "0.1.10"
   },
-  "9115b4e2-1fab-4a8c-969b-4e8af57ea6f9/TrueShotMarkers": {
-   "addOnVersion": "10011",
-   "addonId": "9115b4e2-1fab-4a8c-969b-4e8af57ea6f9",
-   "apiVersion": "101051",
-   "author": "FiNk3F13",
-   "dependsOn": "LibHarvensAddonSettings",
-   "downloads": 14,
-   "folder": "TrueShotMarkers",
-   "isLibrary": "",
-   "optionalDependsOn": "",
-   "title": "Beta",
-   "updatedAt": 1795522750,
-   "version": "1.0.11"
-  },
   "91330ebe-27c8-46b9-ad71-42991b96789d/RezBot": {
    "addOnVersion": "",
    "addonId": "91330ebe-27c8-46b9-ad71-42991b96789d",
@@ -7840,20 +7784,6 @@
    "updatedAt": 1796703906,
    "version": "1.3.1"
   },
-  "be6d30f1-4978-43a3-92b5-67677e4c80b0/RGBAOE": {
-   "addOnVersion": "20403",
-   "addonId": "be6d30f1-4978-43a3-92b5-67677e4c80b0",
-   "apiVersion": "101051 101052",
-   "author": "FiNk3F13",
-   "dependsOn": "LibHarvensAddonSettings",
-   "downloads": 0,
-   "folder": "RGBAOE",
-   "isLibrary": "",
-   "optionalDependsOn": "",
-   "title": "rgb",
-   "updatedAt": 1796740151,
-   "version": "2.4.3"
-  },
   "be74c988-2267-4f01-a4e5-c54cbf6aba19/SurveyResetter": {
    "addOnVersion": "",
    "addonId": "be74c988-2267-4f01-a4e5-c54cbf6aba19",
@@ -8112,13 +8042,13 @@
    "apiVersion": "101050 101051",
    "author": "PinkBanther",
    "dependsOn": "",
-   "downloads": 817,
+   "downloads": 859,
    "folder": "PBsTranslate",
    "isLibrary": "",
    "optionalDependsOn": "LibHarvensAddonSettings>=20106 LibGroupBroadcast",
    "title": "PinkB's Translator",
-   "updatedAt": 1796712701,
-   "version": "1.7.0-dev"
+   "updatedAt": 1796740658,
+   "version": "1.8.0-dev"
   },
   "c49eb98c-6821-47de-9cb2-10b972d1a55f/FurnishingTracker": {
    "addOnVersion": "",
@@ -10808,20 +10738,6 @@
    "updatedAt": 1792935408,
    "version": "2026-10-25"
   },
-  "ff14753f-cf35-4f3e-89b9-3880b4976bab/SetupWardrobe": {
-   "addOnVersion": "10502",
-   "addonId": "ff14753f-cf35-4f3e-89b9-3880b4976bab",
-   "apiVersion": "101051",
-   "author": "FiNk3F13",
-   "dependsOn": "LibHarvensAddonSettings",
-   "downloads": 13,
-   "folder": "SetupWardrobe",
-   "isLibrary": "",
-   "optionalDependsOn": "LibRadialMenu",
-   "title": "Alpha",
-   "updatedAt": 1795803009,
-   "version": "1.5.2"
-  },
   "ff4bafd1-1006-4f21-8d38-7a45f4527518/PBsKillLog": {
    "addOnVersion": "",
    "addonId": "ff4bafd1-1006-4f21-8d38-7a45f4527518",
@@ -11284,12 +11200,6 @@
    ],
    "version": "3.1 Stable"
   },
-  "16d4e42f-4a91-4dbc-bdc4-31abcd5d5640": {
-   "folders": [
-    "HUDMoveUI"
-   ],
-   "version": "1.1.1"
-  },
   "17071a4b-f373-41fa-8874-778672bae73c": {
    "folders": [
     "LibRecipe"
@@ -11462,12 +11372,6 @@
     "IsoStats2"
    ],
    "version": "2.3.6"
-  },
-  "202b48d5-1fa7-42bb-aeed-fc06f01a7874": {
-   "folders": [
-    "APH-Profiler"
-   ],
-   "version": "2.2"
   },
   "20837ea1-4531-40f4-b11b-d2658a48fa8e": {
    "folders": [
@@ -12567,12 +12471,6 @@
    ],
    "version": "v2.0.9"
   },
-  "5d54d232-188f-4ee1-a2fa-61c641f2538b": {
-   "folders": [
-    "CombatMetrics2"
-   ],
-   "version": "1.7.18"
-  },
   "5d612b95-1149-48f4-b359-2aaee406bd86": {
    "folders": [
     "ItalianScrollsOnline",
@@ -13489,12 +13387,6 @@
    ],
    "version": "0.1.10"
   },
-  "9115b4e2-1fab-4a8c-969b-4e8af57ea6f9": {
-   "folders": [
-    "TrueShotMarkers"
-   ],
-   "version": "1.0.11"
-  },
   "91330ebe-27c8-46b9-ad71-42991b96789d": {
    "folders": [
     "RezBot"
@@ -14302,12 +14194,6 @@
    ],
    "version": "1.3.1"
   },
-  "be6d30f1-4978-43a3-92b5-67677e4c80b0": {
-   "folders": [
-    "RGBAOE"
-   ],
-   "version": "2.4.3"
-  },
   "be74c988-2267-4f01-a4e5-c54cbf6aba19": {
    "folders": [
     "SurveyResetter"
@@ -14429,7 +14315,7 @@
    "folders": [
     "PBsTranslate"
    ],
-   "version": "1.7.0-dev"
+   "version": "1.8.0-dev"
   },
   "c49eb98c-6821-47de-9cb2-10b972d1a55f": {
    "folders": [
@@ -15637,12 +15523,6 @@
     "HodorReflexes"
    ],
    "version": "2026-10-25"
-  },
-  "ff14753f-cf35-4f3e-89b9-3880b4976bab": {
-   "folders": [
-    "SetupWardrobe"
-   ],
-   "version": "1.5.2"
   },
   "ff4bafd1-1006-4f21-8d38-7a45f4527518": {
    "folders": [
