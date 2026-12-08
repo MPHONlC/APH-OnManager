@@ -87,7 +87,7 @@ LibChatMenuButton	1006	1.6	3805	101042	LibChatMenuButton	LibChatMenuButton
 LibChatMessage	120	1.2.3	2382	101050	LibChatMessage	LCMsg
 LibCInteraction	10100	2.2.9	3276	101041 101042	CQuestTracker	LibCInteraction
 LibCombat	89	89	2528	101049 101050	LibCombat	LibCombat
-LibCombatAlerts	9020	0.9.2	4225	101051 101052	LibCombatAlerts	LCA
+LibCombatAlerts	10000	0.10.0	4225	101051 101052	LibCombatAlerts	LCA
 LibCompression	26102003	2026.10.20.03.22		101051 101052	LibCompression	LibCompression
 LibConsoleDialogs	10004	1.0.4.2	4106	101047 101048	LibConsoleDialogs	LibConsoleDialogs
 LibCopyWindow	4	0.0.4	2853	100035 101031	LibCopyWindow	LibCopyWindow
