@@ -491,18 +491,18 @@
    "version": "2.13"
   },
   "0bfedee5-e73d-43f5-8e5a-cee64c2f5e6f/APH-Profiler": {
-   "addOnVersion": "26101514",
+   "addOnVersion": "26120901",
    "addonId": "0bfedee5-e73d-43f5-8e5a-cee64c2f5e6f",
    "apiVersion": "101051 101052",
    "author": "APH0NlC",
-   "dependsOn": "LibAPH>=26100607",
-   "downloads": 0,
+   "dependsOn": "LibAPH>=26120901",
+   "downloads": 36,
    "folder": "APH-Profiler",
    "isLibrary": "",
    "optionalDependsOn": "LibAddonMenu-2.0 LibHarvensAddonSettings LibDebugLogger",
    "title": "APH Profiler",
-   "updatedAt": 1792262301,
-   "version": "2026.10.18.01.41"
+   "updatedAt": 1796753673,
+   "version": "2026.12.09.01.04"
   },
   "0c5ee200-59f0-443c-b3a8-4eb164532120/BossBarSuppressor": {
    "addOnVersion": "",
@@ -895,6 +895,20 @@
    "title": "CCTracker",
    "updatedAt": 1752685579,
    "version": "3.1 Stable"
+  },
+  "16d4e42f-4a91-4dbc-bdc4-31abcd5d5640/HUDMoveUI": {
+   "addOnVersion": "10101",
+   "addonId": "16d4e42f-4a91-4dbc-bdc4-31abcd5d5640",
+   "apiVersion": "101051 101052",
+   "author": "FiNk3F13",
+   "dependsOn": "LibHarvensAddonSettings",
+   "downloads": 4,
+   "folder": "HUDMoveUI",
+   "isLibrary": "",
+   "optionalDependsOn": "",
+   "title": "Delta",
+   "updatedAt": 1796761868,
+   "version": "1.1.1"
   },
   "17071a4b-f373-41fa-8874-778672bae73c/LibRecipe": {
    "addOnVersion": "103",
@@ -1779,18 +1793,18 @@
    "version": "126"
   },
   "2aa223e9-ba88-45f7-90d3-0a47002c720c/PermMemento": {
-   "addOnVersion": "26101801",
+   "addOnVersion": "26120901",
    "addonId": "2aa223e9-ba88-45f7-90d3-0a47002c720c",
    "apiVersion": "101051 101052",
    "author": "APH0NlC",
-   "dependsOn": "LibAPH>=26101801",
-   "downloads": 120333,
+   "dependsOn": "LibAPH>=26120901",
+   "downloads": 129962,
    "folder": "PermMemento",
    "isLibrary": "",
-   "optionalDependsOn": "LibAddonMenu-2.0 LibHarvensAddonSettings LibGroupBroadcast",
+   "optionalDependsOn": "LibAddonMenu-2.0 LibHarvensAddonSettings LibGroupBroadcast BeamMeUp",
    "title": "Permanent Memento",
-   "updatedAt": 1792260878,
-   "version": "2026.10.18.01.41"
+   "updatedAt": 1796754597,
+   "version": "2026.12.09.01.04"
   },
   "2aa54bfe-011a-4602-830c-7304cc48ba5d/vigorTracker": {
    "addOnVersion": "",
@@ -2577,18 +2591,18 @@
    "version": "v3"
   },
   "3b4ab551-7e9e-4a11-9db5-e23b03dcc608/APH-Search": {
-   "addOnVersion": "26101514",
+   "addOnVersion": "26120901",
    "addonId": "3b4ab551-7e9e-4a11-9db5-e23b03dcc608",
    "apiVersion": "101051 101052",
    "author": "APH0NlC",
-   "dependsOn": "LibAPH>=26100607",
+   "dependsOn": "LibAPH>=26120901",
    "downloads": 12,
    "folder": "APH-Search",
    "isLibrary": "",
-   "optionalDependsOn": "LibAddonMenu-2.0 LibHarvensAddonSettings",
+   "optionalDependsOn": "LibAddonMenu-2.0 LibHarvensAddonSettings IIfA",
    "title": "APH Search",
-   "updatedAt": 1792264336,
-   "version": "2026.10.18.01.41"
+   "updatedAt": 1796754172,
+   "version": "2026.12.09.01.04"
   },
   "3c805ef7-47fe-43a7-b480-52342549e9f4/CustomCompassPins": {
    "addOnVersion": "137",
@@ -3165,18 +3179,18 @@
    "version": "2.0.3"
   },
   "49e5c9da-dc0d-4bf5-b60c-6e6e53784107/CharacterBoundItemHider": {
-   "addOnVersion": "26101801",
+   "addOnVersion": "26120901",
    "addonId": "49e5c9da-dc0d-4bf5-b60c-6e6e53784107",
    "apiVersion": "101051 101052",
    "author": "APH0NlC",
    "dependsOn": "",
-   "downloads": 5,
+   "downloads": 73,
    "folder": "CharacterBoundItemHider",
    "isLibrary": "",
-   "optionalDependsOn": "",
+   "optionalDependsOn": "LibAPH",
    "title": "Character Bound Item Hider",
-   "updatedAt": 1792260649,
-   "version": "2026.10.18.01.41"
+   "updatedAt": 1796754142,
+   "version": "2026.12.09.01.04"
   },
   "4b0c0d15-66db-4be0-b76a-b9817a229cfd/TrackersByJH": {
    "addOnVersion": "1112",
@@ -3599,18 +3613,18 @@
    "version": "1.5.1"
   },
   "53c80097-33fd-4ef3-83f4-e78d6d9482ee/OneAPHaTime": {
-   "addOnVersion": "26101801",
+   "addOnVersion": "26120901",
    "addonId": "53c80097-33fd-4ef3-83f4-e78d6d9482ee",
    "apiVersion": "101051 101052",
    "author": "APH0NlC",
    "dependsOn": "",
-   "downloads": 4,
+   "downloads": 20,
    "folder": "OneAPHaTime",
    "isLibrary": "",
    "optionalDependsOn": "LibAddonMenu-2.0 LibHarvensAddonSettings LibAPH",
    "title": "One APH a Time",
-   "updatedAt": 1792260681,
-   "version": "2026.10.18.01.41"
+   "updatedAt": 1796754590,
+   "version": "2026.12.09.01.04"
   },
   "541ab871-9386-4990-a3c7-32563ded9243/ProcReminder": {
    "addOnVersion": "1.0.0",
@@ -5097,18 +5111,18 @@
    "version": "1.1.1"
   },
   "7b833469-41d6-4060-b6df-547ae3ca188c/APH-OnManager": {
-   "addOnVersion": "26101514",
+   "addOnVersion": "26120901",
    "addonId": "7b833469-41d6-4060-b6df-547ae3ca188c",
    "apiVersion": "101051 101052",
    "author": "APH0NlC",
-   "dependsOn": "LibAPH>=26100607",
-   "downloads": 47,
+   "dependsOn": "LibAPH>=26120901",
+   "downloads": 48,
    "folder": "APH-OnManager",
    "isLibrary": "",
    "optionalDependsOn": "AddonSelector PerfectPixel",
    "title": "APH-On Manager",
-   "updatedAt": 1792263159,
-   "version": "2026.10.18.01.41"
+   "updatedAt": 1796753760,
+   "version": "2026.12.09.01.04"
   },
   "7b940de0-c594-4695-8235-c75c98259513/BulkBuy": {
    "addOnVersion": "",
@@ -6301,18 +6315,18 @@
    "version": "1.0.2"
   },
   "9926b8d4-d4ca-4215-8790-013c0b1630c0/AutoLuaMemoryCleaner": {
-   "addOnVersion": "26101801",
+   "addOnVersion": "26120901",
    "addonId": "9926b8d4-d4ca-4215-8790-013c0b1630c0",
    "apiVersion": "101051 101052",
    "author": "APH0NlC",
-   "dependsOn": "LibAPH>=26101801",
-   "downloads": 39254,
+   "dependsOn": "LibAPH>=26120901",
+   "downloads": 50599,
    "folder": "AutoLuaMemoryCleaner",
    "isLibrary": "",
    "optionalDependsOn": "LibAddonMenu-2.0 LibHarvensAddonSettings",
    "title": "AUTO LUA MEMORY CLEANER",
-   "updatedAt": 1792260704,
-   "version": "2026.10.18.01.41"
+   "updatedAt": 1796754159,
+   "version": "2026.12.09.01.04"
   },
   "992e3a70-4653-4937-9089-bfee29417439/SpringPeaceDev": {
    "addOnVersion": "",
@@ -8037,7 +8051,7 @@
    "version": "2.3.6"
   },
   "c31e32f9-2e2f-4c05-81f8-c132887ffb79/LibCompression": {
-   "addOnVersion": "26102003",
+   "addOnVersion": "26120901",
    "addonId": "c31e32f9-2e2f-4c05-81f8-c132887ffb79",
    "apiVersion": "101051 101052",
    "author": "APH0NlC",
@@ -8047,8 +8061,8 @@
    "isLibrary": "true",
    "optionalDependsOn": "LibAPH",
    "title": "LibCompression",
-   "updatedAt": 1796748156,
-   "version": "2026.10.20.03.22"
+   "updatedAt": 1796754525,
+   "version": "2026.12.09.01.04"
   },
   "c3d7fa6e-9024-4480-a02b-a9672c9da86e/TrueDebuffsBars": {
    "addOnVersion": "",
@@ -9367,18 +9381,18 @@
    "version": "50.12"
   },
   "e0ac0303-b41c-439c-9f20-8dc5ad789f3d/APH-Stats": {
-   "addOnVersion": "26110602",
+   "addOnVersion": "26120901",
    "addonId": "e0ac0303-b41c-439c-9f20-8dc5ad789f3d",
    "apiVersion": "101051 101052",
    "author": "APH0NlC",
-   "dependsOn": "LibAPH>=26112504",
+   "dependsOn": "LibAPH>=26120901",
    "downloads": 0,
    "folder": "APH-Stats",
    "isLibrary": "",
    "optionalDependsOn": "LibAddonMenu-2.0 LibHarvensAddonSettings LibQuestData",
    "title": "APH Stats",
-   "updatedAt": 1796747959,
-   "version": "2026.11.06.02.09"
+   "updatedAt": 1796754056,
+   "version": "2026.12.09.01.04"
   },
   "e0ba98a7-7f17-4c46-8ef2-b2dfc1a2f1e1/LibVotansAddonList": {
    "addOnVersion": "11001",
@@ -9512,13 +9526,13 @@
    "apiVersion": "101051",
    "author": "Toudidef",
    "dependsOn": "LibAddonMenu-2.0 LibGroupBroadcast LibGroupCombatStats LibGroupResources",
-   "downloads": 1,
+   "downloads": 4,
    "folder": "AeternalGroupTools",
    "isLibrary": "",
    "optionalDependsOn": "",
    "title": "Aeternal Group Tools",
-   "updatedAt": 1796672049,
-   "version": "0.1"
+   "updatedAt": 1796763105,
+   "version": "1.1"
   },
   "e42700aa-3021-495e-9ff4-9e83377c9f99/ContainerHighlighter": {
    "addOnVersion": "651",
@@ -11111,7 +11125,7 @@
    "folders": [
     "APH-Profiler"
    ],
-   "version": "2026.10.18.01.41"
+   "version": "2026.12.09.01.04"
   },
   "0c5ee200-59f0-443c-b3a8-4eb164532120": {
    "folders": [
@@ -11289,6 +11303,12 @@
     "CCTracker"
    ],
    "version": "3.1 Stable"
+  },
+  "16d4e42f-4a91-4dbc-bdc4-31abcd5d5640": {
+   "folders": [
+    "HUDMoveUI"
+   ],
+   "version": "1.1.1"
   },
   "17071a4b-f373-41fa-8874-778672bae73c": {
    "folders": [
@@ -11673,7 +11693,7 @@
    "folders": [
     "PermMemento"
    ],
-   "version": "2026.10.18.01.41"
+   "version": "2026.12.09.01.04"
   },
   "2aa54bfe-011a-4602-830c-7304cc48ba5d": {
    "folders": [
@@ -12026,7 +12046,7 @@
    "folders": [
     "APH-Search"
    ],
-   "version": "2026.10.18.01.41"
+   "version": "2026.12.09.01.04"
   },
   "3c805ef7-47fe-43a7-b480-52342549e9f4": {
    "folders": [
@@ -12264,7 +12284,7 @@
    "folders": [
     "CharacterBoundItemHider"
    ],
-   "version": "2026.10.18.01.41"
+   "version": "2026.12.09.01.04"
   },
   "4b0c0d15-66db-4be0-b76a-b9817a229cfd": {
    "folders": [
@@ -12456,7 +12476,7 @@
    "folders": [
     "OneAPHaTime"
    ],
-   "version": "2026.10.18.01.41"
+   "version": "2026.12.09.01.04"
   },
   "541ab871-9386-4990-a3c7-32563ded9243": {
    "folders": [
@@ -13116,7 +13136,7 @@
    "folders": [
     "APH-OnManager"
    ],
-   "version": "2026.10.18.01.41"
+   "version": "2026.12.09.01.04"
   },
   "7b940de0-c594-4695-8235-c75c98259513": {
    "folders": [
@@ -13640,7 +13660,7 @@
    "folders": [
     "AutoLuaMemoryCleaner"
    ],
-   "version": "2026.10.18.01.41"
+   "version": "2026.12.09.01.04"
   },
   "992e3a70-4653-4937-9089-bfee29417439": {
    "folders": [
@@ -14395,7 +14415,7 @@
    "folders": [
     "LibCompression"
    ],
-   "version": "2026.10.20.03.22"
+   "version": "2026.12.09.01.04"
   },
   "c370eaba-64de-4a9b-9d9a-d6bd0c3db0aa": {
    "folders": [],
@@ -14993,7 +15013,7 @@
    "folders": [
     "APH-Stats"
    ],
-   "version": "2026.11.06.02.09"
+   "version": "2026.12.09.01.04"
   },
   "e0ba98a7-7f17-4c46-8ef2-b2dfc1a2f1e1": {
    "folders": [
@@ -15062,7 +15082,7 @@
    "folders": [
     "AeternalGroupTools"
    ],
-   "version": "0.1"
+   "version": "1.1"
   },
   "e42700aa-3021-495e-9ff4-9e83377c9f99": {
    "folders": [

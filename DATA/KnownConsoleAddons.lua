@@ -38,7 +38,7 @@ AdvancedCruxTracker		v1.5	101050	Advanced Crux Tracker	j.hhh	7c2543a8-c08b-4c48-
 advancingYokedaTracker		1.3.3	101051	Advancing Yokeda Tracker	codeWarrior82	3cd8f841-6502-49d4-866c-a49b12a16460
 AdventurersToolkit	652	14.12.652	101048	Adventurer's Toolkit	Tekatsu	8ba040d8-fba0-4a01-aa63-4ee74dd2d1d6
 aeriesCryTracker		1.3.3	101051	Aerie's Cry Tracker	codeWarrior82	ad7a6e1f-ea28-463b-819f-fd0ce5f2395d
-AeternalGroupTools		0.1	101051	Aeternal Group Tools	Toudidef	e3fd2115-d944-4ad2-8694-31ddb87ddc08
+AeternalGroupTools		1.1	101051	Aeternal Group Tools	Toudidef	e3fd2115-d944-4ad2-8694-31ddb87ddc08
 ALCBenchmark	26120901	2026.12.09.01.04	101051 101052	ALC Benchmark	APH0NlC	e96f0d83-b3f0-47a8-a59a-2d6020816550
 AlchemyOpener	1	1.0.2	101046	Alchemy Opener	Vixen_Hunny	8f125308-c2a5-40e6-b249-d29e85f81020
 AlchemySurveyReroller	801	AlchemySurveyReroller-0.8.1-2026-12-04T012929	101051 101052	Alchemy Survey Reroller	clubwratt	a197319b-1e83-4063-8e11-b1e2351077a1
@@ -67,9 +67,9 @@ APH-ccessibility	26120901	2026.12.09.01.04	101051 101052	APH-ccessibility (Acces
 APH-FPSGraph	26120901	2026.12.09.01.04	101051 101052	APH FPS GRAPH	APH0NlC	ad02eccd-a3f5-4375-8c13-e631101449c5
 APH-LongMessage	26120901	2026.12.09.01.04	101051 101052	APH Long Message (Long Chat Messages)	APH0NlC	1e4c3c88-7257-4369-be85-67b935625ddb
 APH-OnManager	26120901	2026.12.09.01.04	101051 101052	APH-On Manager	APH0NlC	7b833469-41d6-4060-b6df-547ae3ca188c
-APH-Profiler	26101514	2026.10.18.01.41	101051 101052	APH Profiler	APH0NlC	0bfedee5-e73d-43f5-8e5a-cee64c2f5e6f
-APH-Search	26101514	2026.10.18.01.41	101051 101052	APH Search	APH0NlC	3b4ab551-7e9e-4a11-9db5-e23b03dcc608
-APH-Stats	26110602	2026.11.06.02.09	101051 101052	APH Stats	APH0NlC	e0ac0303-b41c-439c-9f20-8dc5ad789f3d
+APH-Profiler	26120901	2026.12.09.01.04	101051 101052	APH Profiler	APH0NlC	0bfedee5-e73d-43f5-8e5a-cee64c2f5e6f
+APH-Search	26120901	2026.12.09.01.04	101051 101052	APH Search	APH0NlC	3b4ab551-7e9e-4a11-9db5-e23b03dcc608
+APH-Stats	26120901	2026.12.09.01.04	101051 101052	APH Stats	APH0NlC	e0ac0303-b41c-439c-9f20-8dc5ad789f3d
 Archaeology		0.0.22	101047	Archaeology	ReliktKoala	30667c51-455c-4759-a4eb-84cb77525452
 ArchdruidTracker	010101	1.1.1	101051	ArchdruidTracker	tmbrinks	7b383e7f-a85f-491d-b950-dffc87bcec10
 archdruidTracker		2.5.6	101051	Archdruid Tracker	codeWarrior82	5c997615-ee42-43dd-a5d0-5337fb785714
@@ -89,7 +89,7 @@ AutoConsume		3.6	101048 101049 101050 101051	AutoConsume	user562x	126f9ed8-95dd-
 AutoGuildWelcome	10002	1.21	101049 101050	Auto Guild Welcome Revised	CaffeinatedMayhem	2b95c809-f14b-4c3c-9c0c-945a3e8547c4
 AutoImproveGear		3.5.3	101051	Auto Improve Gear	codeWarrior82	b6fb28ee-9e94-46d0-b44e-94ee0b5852a3
 AutoInteract	185	1.8.6	101048 101049	AutoInteract	Squid.Meat	ddf1a1e2-b627-4cb5-a40a-a3ece40c609c
-AutoLuaMemoryCleaner	26101801	2026.10.18.01.41	101051 101052	AUTO LUA MEMORY CLEANER	APH0NlC	9926b8d4-d4ca-4215-8790-013c0b1630c0
+AutoLuaMemoryCleaner	26120901	2026.12.09.01.04	101051 101052	AUTO LUA MEMORY CLEANER	APH0NlC	9926b8d4-d4ca-4215-8790-013c0b1630c0
 AutoMasterWrits	15103	1.51.03	101051	Auto Master Writs	xbutch	8ac74138-bfc3-481a-9baf-7e2cdbca36a0
 AutoReadyCheck	241	v2.4.1	101049 101048	AutoReadyCheck	L_cky	be99bdeb-a9e3-4b63-abe8-9aa886190e8e
 AutoRechargeAndRepair	10503	1.5.5	101048 101049	Auto Repair and Recharge	Shienar	560a465f-d7b4-49ae-af7a-0558e1683ada
@@ -139,7 +139,7 @@ cChat	2	2.2	101050	cChat	svammy	93511248-c8d1-4b19-9167-08bbeb5d10ac
 CCSentinel	1	2.1 Stable Revised	101046	CCSentinel	Synkronist	070110ba-7a49-4a58-8a9a-a164977f2835
 CCTracker	010006	3.1 Stable	101046	CCTracker	Synkronist	154706f1-4dcc-478b-a08e-42bd6f7caeff
 ChampionXPBar		1.8	101051	ChampionXPBar	thewizadt	863227c7-d9fe-4803-b842-d9fb1aa79f16
-CharacterBoundItemHider	26101801	2026.10.18.01.41	101051 101052	Character Bound Item Hider	APH0NlC	49e5c9da-dc0d-4bf5-b60c-6e6e53784107
+CharacterBoundItemHider	26120901	2026.12.09.01.04	101051 101052	Character Bound Item Hider	APH0NlC	49e5c9da-dc0d-4bf5-b60c-6e6e53784107
 ChatBeGone	10143	1.1.4.3	101050 101049 101048	Chat Be Gone	xPricee	85e2f419-414a-48a9-ad3b-4b713c098ca2
 ChatKeeper	13	1.0.2	101050 101051	Chat keeper	TheGreyWolf98	47608f50-4be4-46b1-833f-575274a7dbf2
 ChatLogPreserver		ChatLogPreserver-0.0.3-2026-11-30T202233	101048	Chat Log Preserver	clubwratt	cebfe41b-3168-432c-a3cf-795bbe56e54e
@@ -323,6 +323,7 @@ HousingFPSBooster	10102	1.1.3	101050 101051	Tetsu's Housing FPS Booster	Tetsurio
 HousingVote	19	0.4.1	101050 101051	HousingVote	yodased-mods	f78047ed-9eb4-471b-953c-3fdab2282231
 HoverPreview		1.2	101051 101052	Hover Preview	Lykeion+	aca5aa45-ead0-493d-96f4-34c83ddcb236
 HPSMeter	4	Added BG History Support and LibESQL support	101047 101048	Bloom HPS	Vixen_Hunny	adeb7cae-c7d2-4f05-9f6b-398235624c33
+HUDMoveUI	10101	1.1.1	101051 101052	Delta	FiNk3F13	16d4e42f-4a91-4dbc-bdc4-31abcd5d5640
 IAHelper		50.09	101050	Infinite Archive Helper	Gamer_sa22	fd1c014a-ca0d-42e8-91b7-3ce3c64be6b8
 IFG		1.1.15	101049	IFG	FIG_BOT	869cd684-8dba-4750-bdf3-9b3be03ecdc6
 ImperialCityBossTimers	10400	5.0.0	101050 101051	Imperial City Boss Timers	ParanoidGaming	6684c311-afc5-48de-8ced-f86edbe863f1
@@ -368,7 +369,7 @@ LibCInteraction	10402	1.4.2	101047	LibCInteraction	Calamath	49a3eac1-a81d-43dc-8
 LibCombat2	8	8	101046	LibCombat2	SolinurAddons	96103ec3-3c4e-4865-be32-cc3b57df04d0
 LibCombatAlerts	010000	0.10.0	101051 101052	LibCombatAlerts	code65536	756d3118-70ee-4ed7-a49e-5217da36e5fe
 LibCombatSkills	1	1.0.13	101049 101050	LibCombatSkills	SugaComa	4500daea-ed3f-4071-822c-24329a5831e3
-LibCompression	26102003	2026.10.20.03.22	101051 101052	LibCompression	APH0NlC	c31e32f9-2e2f-4c05-81f8-c132887ffb79
+LibCompression	26120901	2026.12.09.01.04	101051 101052	LibCompression	APH0NlC	c31e32f9-2e2f-4c05-81f8-c132887ffb79
 LibConsoleDialogs	10004	1.0.4.2c	101048 101049	LibConsoleDialogs	votan73	73752f6e-3ac5-4ecd-9bfe-b71c1b926c3b
 LibConsoleLogger	801	LibConsoleLogger-0.8.1-2026-12-07T025828	101050	LibConsoleLogger	clubwratt	6bd5f4ac-b518-489a-b1b8-31811650b446
 LibConsoleMenu	115	0.15.12	101050 101051	LibConsoleMenu	Fluazinam	dec0fe25-b1d4-4adf-b351-101e44def098
@@ -498,7 +499,7 @@ NumbersOnDummyOnly		2025.05.29	101046	NumbersOnDummyOnly	Masteroshi430	7dd87315-
 OffBalanceTracker	0005	20260914-0005	101050	Off Balance Tracker - incl. Smart Tracking Mode	DuesentriebESO	ee431f44-2522-4944-ad58-8916644ec121
 OhNoMyMenu		1.0.1	101050	Oh No My Menu	BLKx777	30102403-93a7-4fd2-a08a-4b249f03e4d4
 Olorime	020301	2.3.1	101051	Olorime	tmbrinks	2abdc7a0-d15d-42ae-aad7-bccf995da180
-OneAPHaTime	26101801	2026.10.18.01.41	101051 101052	One APH a Time	APH0NlC	53c80097-33fd-4ef3-83f4-e78d6d9482ee
+OneAPHaTime	26120901	2026.12.09.01.04	101051 101052	One APH a Time	APH0NlC	53c80097-33fd-4ef3-83f4-e78d6d9482ee
 OneMorRockgrove	140	1.4.0	101048	One More Rockgrove Helper	M0R	38f0df90-e793-4c9c-af2b-44a958ed38cf
 OnePack	9	v1.4	101051 101052 2.5.3.0	OnePack	m1lkst3ak	b23b1b15-1b8f-4f2a-882b-95bbe7eaf985
 OpenAll	1312	1.3.2	101046	Auto Opener	Copper0	79b6b597-9e33-4cd7-b076-44e9a153a44c
@@ -555,7 +556,7 @@ PBsWayPoint	17	0.6.5	101050 101051	PinkB's WayPoint	PinkBanther	4f27162e-d1c9-4d
 PBsWeaveBlockTrainer		1.4.0	101050 101051	PinkB's WeaveBlockTrainer	PinkBanther	79482b3e-9063-4aa7-a50f-81fedd155fc5
 PerCharacterMounts	17	1.5.3	101051	Mount Shuffle - Random Favorite Mount per Character	-Chin	66e37433-eec7-410c-8d64-001233195f18
 PerfectedWeave	10300	1.3.0	101048 101049	PerfectWeavePort	mYoda01	c0bb6f24-c2ad-470f-885d-34928944caba
-PermMemento	26101801	2026.10.18.01.41	101051 101052	Permanent Memento	APH0NlC	2aa223e9-ba88-45f7-90d3-0a47002c720c
+PermMemento	26120901	2026.12.09.01.04	101051 101052	Permanent Memento	APH0NlC	2aa223e9-ba88-45f7-90d3-0a47002c720c
 Persona		1.3.3	101051 101050	Persona	SugaComa	a3bda6e6-a854-4387-825a-dccb05d706d8
 PersonalDpsTracker	21007	2.1.7	101050 101051	Personal Dps Tracker	Shienar	c9b85989-bab6-4000-a3fc-80ed49e25e87
 PetHealth	1.15.1	1.15.1	101048	Pet Health	Gamer_sa22	d8639f08-8c9a-4f4c-af6d-5a86588cd787

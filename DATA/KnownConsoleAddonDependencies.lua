@@ -35,7 +35,7 @@ APH-FPSGraph	LibAddonMenu-2.0	LibHarvensAddonSettings
 APH-LongMessage	LibAddonMenu-2.0	LibHarvensAddonSettings
 APH-OnManager	AddonSelector	PerfectPixel
 APH-Profiler	LibAddonMenu-2.0	LibDebugLogger	LibHarvensAddonSettings
-APH-Search	LibAddonMenu-2.0	LibHarvensAddonSettings
+APH-Search	IIfA	LibAddonMenu-2.0	LibHarvensAddonSettings
 APH-Stats	LibAddonMenu-2.0	LibHarvensAddonSettings	LibQuestData
 Archaeology	LibHarvensAddonSettings
 archdruidTracker	LibNotify
@@ -65,6 +65,7 @@ CanCraftMasterWrit	LibHarvensAddonSettings
 CBookFontStylist	LibDebugLogger
 CBStampOfManufacture	LibAddonMenu-2.0
 cChat	LibAsync
+CharacterBoundItemHider	LibAPH
 ChatBeGone	LibAddonMenu-2.0	LibChatMessage	LibHarvensAddonSettings	pChat	rChat
 ChatLogPreserver	LibConsoleLogger
 ClearSight	LibHarvensAddonSettings
@@ -259,7 +260,7 @@ PBsWarTable	LibGroupBroadcast
 PBsWayPoint	LibGroupBroadcast	LibHarvensAddonSettings
 PBsWeaveBlockTrainer	LibHarvensAddonSettings
 PerCharacterMounts	LibAddonMenu-2.0	LibHarvensAddonSettings
-PermMemento	LibAddonMenu-2.0	LibGroupBroadcast	LibHarvensAddonSettings
+PermMemento	BeamMeUp	LibAddonMenu-2.0	LibGroupBroadcast	LibHarvensAddonSettings
 PersonalDpsTracker	LibHarvensAddonSettings
 PetHealth	LibAddonMenu-2.0	LibAddonMenuOrderListBox	LibHarvensAddonSettings	LibSlashCommander
 PinAutoResizer	LibGPS
