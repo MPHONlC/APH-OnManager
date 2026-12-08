@@ -72,8 +72,8 @@ LibAkaUtils	22	22	3683	101045	LibAkaUtils	LibAkaUtils
 LibAlchemy	27	2.7	2618	101051 101052	LibAlchemy	LibAlchemy
 LibAlchemyStation	345	3.4.5	2628	101037 101038	LibAlchemyStation	LAS
 LibAnimation-1.0	23	2.3	54	101032 101033	LibAnimation-1.0	LibAnimation-1.0
-LibAPH	26101801	2026.10.18.01.41	4917	101051 101052	LibAPH	LibAPH
-LibAPH-ccessibilityFonts	26110602	2026.11.06.02.09		101051 101052	LibAPH-ccessibilityFonts	LibAPH-ccessibilityFonts
+LibAPH	26120901	2026.12.09.01.04	4917	101051 101052	LibAPH	LibAPH
+LibAPH-ccessibilityFonts	26110602	2026.11.06.02.09	5189	101051 101052	LibAPH-ccessibilityFonts	LibAPH-ccessibilityFonts
 LibArmorInsulation	22	2.7.11	4709	101050 101051	LibArmorInsulation	LibArmorInsulation
 LibAsync	30106	3.1.6	2125	101051 101052	LibAsync	LibAsync
 LibBase64		1.0	3795	101040	LibBase64	LibBase64
@@ -88,7 +88,7 @@ LibChatMessage	120	1.2.3	2382	101050	LibChatMessage	LCMsg
 LibCInteraction	10100	2.2.9	3276	101041 101042	CQuestTracker	LibCInteraction
 LibCombat	89	89	2528	101049 101050	LibCombat	LibCombat
 LibCombatAlerts	10000	0.10.0	4225	101051 101052	LibCombatAlerts	LCA
-LibCompression	26102003	2026.10.20.03.22		101051 101052	LibCompression	LibCompression
+LibCompression	26102003	2026.10.20.03.22	5188	101051 101052	LibCompression	LibCompression
 LibConsoleDialogs	10004	1.0.4.2	4106	101047 101048	LibConsoleDialogs	LibConsoleDialogs
 LibCopyWindow	4	0.0.4	2853	100035 101031	LibCopyWindow	LibCopyWindow
 LibCovetousCountess	103	1.03	3266	101049 101050	LibCovetousCountess	LibCovetousCountess
