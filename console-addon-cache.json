@@ -1177,18 +1177,18 @@
    "version": "1.0.0"
   },
   "1e4c3c88-7257-4369-be85-67b935625ddb/APH-LongMessage": {
-   "addOnVersion": "26120214",
+   "addOnVersion": "26120901",
    "addonId": "1e4c3c88-7257-4369-be85-67b935625ddb",
    "apiVersion": "101051 101052",
    "author": "APH0NlC",
-   "dependsOn": "LibAPH>=26112504",
+   "dependsOn": "LibAPH>=26120901",
    "downloads": 0,
    "folder": "APH-LongMessage",
    "isLibrary": "",
    "optionalDependsOn": "LibAddonMenu-2.0 LibHarvensAddonSettings",
    "title": "APH Long Message (Long Chat Messages)",
-   "updatedAt": 1796747688,
-   "version": "2026.12.02.14.09"
+   "updatedAt": 1796753595,
+   "version": "2026.12.09.01.04"
   },
   "1e6ecfd4-9947-49dc-9392-c5fab2256ab2/Rebar": {
    "addOnVersion": "71",
@@ -7155,18 +7155,18 @@
    "version": "0.2.0"
   },
   "ad02eccd-a3f5-4375-8c13-e631101449c5/APH-FPSGraph": {
-   "addOnVersion": "26101514",
+   "addOnVersion": "26120901",
    "addonId": "ad02eccd-a3f5-4375-8c13-e631101449c5",
    "apiVersion": "101051 101052",
    "author": "APH0NlC",
-   "dependsOn": "LibAPH>=26100607",
-   "downloads": 0,
+   "dependsOn": "LibAPH>=26120901",
+   "downloads": 14,
    "folder": "APH-FPSGraph",
    "isLibrary": "",
    "optionalDependsOn": "LibAddonMenu-2.0 LibHarvensAddonSettings",
    "title": "APH FPS GRAPH",
-   "updatedAt": 1792261683,
-   "version": "2026.10.18.01.41"
+   "updatedAt": 1796753495,
+   "version": "2026.12.09.01.04"
   },
   "ad7a6e1f-ea28-463b-819f-fd0ce5f2395d/aeriesCryTracker": {
    "addOnVersion": "",
@@ -11413,7 +11413,7 @@
    "folders": [
     "APH-LongMessage"
    ],
-   "version": "2026.12.02.14.09"
+   "version": "2026.12.09.01.04"
   },
   "1e6ecfd4-9947-49dc-9392-c5fab2256ab2": {
    "folders": [
@@ -14010,7 +14010,7 @@
    "folders": [
     "APH-FPSGraph"
    ],
-   "version": "2026.10.18.01.41"
+   "version": "2026.12.09.01.04"
   },
   "ad7a6e1f-ea28-463b-819f-fd0ce5f2395d": {
    "folders": [
