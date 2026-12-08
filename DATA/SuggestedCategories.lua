@@ -1276,6 +1276,7 @@ AoM.SuggestedCategories = {
 	["LRSA"] = "Info, Plug-in Bars",
 	["LSAchievTracker"] = "Buff, Debuff, Spell",
 	["LT-VotansKeybinder"] = "Plug-Ins & Patches",
+	["LT_ShutYerTrap"] = "Chat Mods",
 	["LucentCitadel"] = "Raid Mods",
 	["LucentCitadelHelper"] = "Raid Mods",
 	["LuiData"] = "Libraries",
