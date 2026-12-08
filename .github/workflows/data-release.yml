@@ -31,8 +31,8 @@ on:
         default: false
 
 env:
-  AUTO_RELEASE_ENABLED: 'false'
-  AUTO_RELEASE_DRY_RUN: 'true'
+  AUTO_RELEASE_ENABLED: 'true'
+  AUTO_RELEASE_DRY_RUN: 'false'
   RELEASE_DAYS: 'Tuesday Saturday'
   RELEASE_DAYS_UTC_OFFSET: '8'
   REFRESHES_BEFORE_RELEASE: '4'
