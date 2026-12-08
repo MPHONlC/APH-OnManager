@@ -770,6 +770,20 @@
    "updatedAt": 1785038847,
    "version": "0.4.4"
   },
+  "1360f84c-1b05-4dc3-bd53-06c5ba4927be/APH-Broker": {
+   "addOnVersion": "26120901",
+   "addonId": "1360f84c-1b05-4dc3-bd53-06c5ba4927be",
+   "apiVersion": "101051 101052",
+   "author": "APH0NlC",
+   "dependsOn": "LibAPH>=26120901",
+   "downloads": 0,
+   "folder": "APH-Broker",
+   "isLibrary": "",
+   "optionalDependsOn": "LibAddonMenu-2.0 LibHarvensAddonSettings TamrielTradeCentre LibEsoHubPrices TSCPriceFetcher2 LibHistoire",
+   "title": "APH Broker (Guild Trader Auto List)",
+   "updatedAt": 1796753083,
+   "version": "2026.12.09.01.04"
+  },
   "13b7c120-6cfa-462b-b22a-d8eb5fb5389c/SimpleResourceBars": {
    "addOnVersion": "110",
    "addonId": "13b7c120-6cfa-462b-b22a-d8eb5fb5389c",
@@ -1161,6 +1175,20 @@
    "title": "Anti Dismount",
    "updatedAt": 1778454507,
    "version": "1.0.0"
+  },
+  "1e4c3c88-7257-4369-be85-67b935625ddb/APH-LongMessage": {
+   "addOnVersion": "26120214",
+   "addonId": "1e4c3c88-7257-4369-be85-67b935625ddb",
+   "apiVersion": "101051 101052",
+   "author": "APH0NlC",
+   "dependsOn": "LibAPH>=26112504",
+   "downloads": 0,
+   "folder": "APH-LongMessage",
+   "isLibrary": "",
+   "optionalDependsOn": "LibAddonMenu-2.0 LibHarvensAddonSettings",
+   "title": "APH Long Message (Long Chat Messages)",
+   "updatedAt": 1796747688,
+   "version": "2026.12.02.14.09"
   },
   "1e6ecfd4-9947-49dc-9392-c5fab2256ab2/Rebar": {
    "addOnVersion": "71",
@@ -2190,13 +2218,13 @@
    "apiVersion": "101051",
    "author": "codeWarrior82",
    "dependsOn": "LibAddonMenu-2.0>=42 LibChatMessage",
-   "downloads": 5,
+   "downloads": 18,
    "folder": "trialAlerts",
    "isLibrary": "",
    "optionalDependsOn": "LibNotify",
    "title": "Trial Alerts",
-   "updatedAt": 1796742036,
-   "version": "1.0.8"
+   "updatedAt": 1796751787,
+   "version": "1.1.9"
   },
   "35674482-a2ce-4dfb-86f8-519b941a350a/LibLoreLibraryCesarska": {
    "addOnVersion": "",
@@ -4339,6 +4367,20 @@
    "title": "Mount Shuffle - Random Favorite Mount per Character",
    "updatedAt": 1795987785,
    "version": "1.5.3"
+  },
+  "66f84e16-95a1-4d5f-8b61-88ff60393f35/APH-ccessibility": {
+   "addOnVersion": "26110602",
+   "addonId": "66f84e16-95a1-4d5f-8b61-88ff60393f35",
+   "apiVersion": "101051 101052",
+   "author": "APH0NlC",
+   "dependsOn": "LibAPH>=26112504",
+   "downloads": 0,
+   "folder": "APH-ccessibility",
+   "isLibrary": "",
+   "optionalDependsOn": "LibAddonMenu-2.0 LibHarvensAddonSettings LibAPH-ccessibilityFonts LibQuestData",
+   "title": "APH-ccessibility (Accessibility)",
+   "updatedAt": 1796747317,
+   "version": "2026.11.06.02.09"
   },
   "670babe5-297e-4cb3-88d6-cda790275d1a/UnknownFilter": {
    "addOnVersion": "302",
@@ -7994,6 +8036,20 @@
    "updatedAt": 1783028178,
    "version": "2.3.6"
   },
+  "c31e32f9-2e2f-4c05-81f8-c132887ffb79/LibCompression": {
+   "addOnVersion": "26102003",
+   "addonId": "c31e32f9-2e2f-4c05-81f8-c132887ffb79",
+   "apiVersion": "101051 101052",
+   "author": "APH0NlC",
+   "dependsOn": "",
+   "downloads": 0,
+   "folder": "LibCompression",
+   "isLibrary": "true",
+   "optionalDependsOn": "LibAPH",
+   "title": "LibCompression",
+   "updatedAt": 1796748156,
+   "version": "2026.10.20.03.22"
+  },
   "c3d7fa6e-9024-4480-a02b-a9672c9da86e/TrueDebuffsBars": {
    "addOnVersion": "",
    "addonId": "c3d7fa6e-9024-4480-a02b-a9672c9da86e",
@@ -9059,18 +9115,18 @@
    "version": "1.0.8"
   },
   "dac0d37e-2d2f-4813-a148-6198c2d54687/LibAPH": {
-   "addOnVersion": "26101801",
+   "addOnVersion": "26120901",
    "addonId": "dac0d37e-2d2f-4813-a148-6198c2d54687",
    "apiVersion": "101051 101052",
    "author": "APH0NlC",
    "dependsOn": "",
-   "downloads": 9580,
+   "downloads": 32353,
    "folder": "LibAPH",
    "isLibrary": "true",
-   "optionalDependsOn": "",
+   "optionalDependsOn": "LibAddonMenu-2.0 LibHarvensAddonSettings",
    "title": "LibAPH",
-   "updatedAt": 1792259189,
-   "version": "2026.10.18.01.41"
+   "updatedAt": 1796750828,
+   "version": "2026.12.09.01.04"
   },
   "db3e5212-7543-479f-a881-7cda2bd1a1c9/UndauntedDaily": {
    "addOnVersion": "49",
@@ -9310,6 +9366,20 @@
    "updatedAt": 1783736067,
    "version": "50.12"
   },
+  "e0ac0303-b41c-439c-9f20-8dc5ad789f3d/APH-Stats": {
+   "addOnVersion": "26110602",
+   "addonId": "e0ac0303-b41c-439c-9f20-8dc5ad789f3d",
+   "apiVersion": "101051 101052",
+   "author": "APH0NlC",
+   "dependsOn": "LibAPH>=26112504",
+   "downloads": 0,
+   "folder": "APH-Stats",
+   "isLibrary": "",
+   "optionalDependsOn": "LibAddonMenu-2.0 LibHarvensAddonSettings LibQuestData",
+   "title": "APH Stats",
+   "updatedAt": 1796747959,
+   "version": "2026.11.06.02.09"
+  },
   "e0ba98a7-7f17-4c46-8ef2-b2dfc1a2f1e1/LibVotansAddonList": {
    "addOnVersion": "11001",
    "addonId": "e0ba98a7-7f17-4c46-8ef2-b2dfc1a2f1e1",
@@ -9435,6 +9505,20 @@
    "title": "LibTextFilter",
    "updatedAt": 1746126992,
    "version": "1.0.7"
+  },
+  "e3fd2115-d944-4ad2-8694-31ddb87ddc08/AeternalGroupTools": {
+   "addOnVersion": "",
+   "addonId": "e3fd2115-d944-4ad2-8694-31ddb87ddc08",
+   "apiVersion": "101051",
+   "author": "Toudidef",
+   "dependsOn": "LibAddonMenu-2.0 LibGroupBroadcast LibGroupCombatStats LibGroupResources",
+   "downloads": 1,
+   "folder": "AeternalGroupTools",
+   "isLibrary": "",
+   "optionalDependsOn": "",
+   "title": "Aeternal Group Tools",
+   "updatedAt": 1796672049,
+   "version": "0.1"
   },
   "e42700aa-3021-495e-9ff4-9e83377c9f99/ContainerHighlighter": {
    "addOnVersion": "651",
@@ -9759,18 +9843,18 @@
    "version": "1.16.0"
   },
   "e96f0d83-b3f0-47a8-a59a-2d6020816550/ALCBenchmark": {
-   "addOnVersion": "26101514",
+   "addOnVersion": "26120901",
    "addonId": "e96f0d83-b3f0-47a8-a59a-2d6020816550",
    "apiVersion": "101051 101052",
    "author": "APH0NlC",
-   "dependsOn": "LibAPH>=26100717",
-   "downloads": 0,
+   "dependsOn": "LibAPH>=26120901",
+   "downloads": 20,
    "folder": "ALCBenchmark",
    "isLibrary": "",
    "optionalDependsOn": "AutoLuaMemoryCleaner",
-   "title": "ALCBenchmark",
-   "updatedAt": 1792259843,
-   "version": "2026.10.18.01.41"
+   "title": "ALC Benchmark",
+   "updatedAt": 1796753038,
+   "version": "2026.12.09.01.04"
   },
   "e9774308-4827-4806-b3bd-924016769cd3/PBsOmikuji": {
    "addOnVersion": "",
@@ -9927,7 +10011,7 @@
    "version": "v0.3.17"
   },
   "ed37afd4-6e96-4c8d-8142-813ef111c2c8/GuildSalesLedger": {
-   "addOnVersion": "5301",
+   "addOnVersion": "5400",
    "addonId": "ed37afd4-6e96-4c8d-8142-813ef111c2c8",
    "apiVersion": "101051 101052",
    "author": "clubwratt",
@@ -9937,8 +10021,8 @@
    "isLibrary": "",
    "optionalDependsOn": "LibConsoleLogger TSCPriceFetcher2 PreviewAnywhere SmartTrader",
    "title": "dev sandbox 6",
-   "updatedAt": 1796734119,
-   "version": "DevSandbox6-0.53.1-2026-12-08T044829"
+   "updatedAt": 1796752097,
+   "version": "DevSandbox6-0.54.0-2026-12-08T094806"
   },
   "ee217f7c-81b5-40dc-beb5-a6a184260d9d/Zaji": {
    "addOnVersion": "3",
@@ -11148,6 +11232,12 @@
    ],
    "version": "0.4.4"
   },
+  "1360f84c-1b05-4dc3-bd53-06c5ba4927be": {
+   "folders": [
+    "APH-Broker"
+   ],
+   "version": "2026.12.09.01.04"
+  },
   "13b7c120-6cfa-462b-b22a-d8eb5fb5389c": {
    "folders": [
     "SimpleResourceBars"
@@ -11318,6 +11408,12 @@
     "AntiDismount"
    ],
    "version": "1.0.0"
+  },
+  "1e4c3c88-7257-4369-be85-67b935625ddb": {
+   "folders": [
+    "APH-LongMessage"
+   ],
+   "version": "2026.12.02.14.09"
   },
   "1e6ecfd4-9947-49dc-9392-c5fab2256ab2": {
    "folders": [
@@ -11769,7 +11865,7 @@
    "folders": [
     "trialAlerts"
    ],
-   "version": "1.0.8"
+   "version": "1.1.9"
   },
   "35674482-a2ce-4dfb-86f8-519b941a350a": {
    "folders": [
@@ -12691,6 +12787,12 @@
     "PerCharacterMounts"
    ],
    "version": "1.5.3"
+  },
+  "66f84e16-95a1-4d5f-8b61-88ff60393f35": {
+   "folders": [
+    "APH-ccessibility"
+   ],
+   "version": "2026.11.06.02.09"
   },
   "670babe5-297e-4cb3-88d6-cda790275d1a": {
    "folders": [
@@ -14289,6 +14391,12 @@
    "folders": [],
    "version": "1"
   },
+  "c31e32f9-2e2f-4c05-81f8-c132887ffb79": {
+   "folders": [
+    "LibCompression"
+   ],
+   "version": "2026.10.20.03.22"
+  },
   "c370eaba-64de-4a9b-9d9a-d6bd0c3db0aa": {
    "folders": [],
    "version": "1.1.0"
@@ -14771,7 +14879,7 @@
    "folders": [
     "LibAPH"
    ],
-   "version": "2026.10.18.01.41"
+   "version": "2026.12.09.01.04"
   },
   "db3e5212-7543-479f-a881-7cda2bd1a1c9": {
    "folders": [
@@ -14881,6 +14989,12 @@
    ],
    "version": "50.12"
   },
+  "e0ac0303-b41c-439c-9f20-8dc5ad789f3d": {
+   "folders": [
+    "APH-Stats"
+   ],
+   "version": "2026.11.06.02.09"
+  },
   "e0ba98a7-7f17-4c46-8ef2-b2dfc1a2f1e1": {
    "folders": [
     "LibVotansAddonList"
@@ -14943,6 +15057,12 @@
     "LibTextFilter"
    ],
    "version": "1.0.7"
+  },
+  "e3fd2115-d944-4ad2-8694-31ddb87ddc08": {
+   "folders": [
+    "AeternalGroupTools"
+   ],
+   "version": "0.1"
   },
   "e42700aa-3021-495e-9ff4-9e83377c9f99": {
    "folders": [
@@ -15092,7 +15212,7 @@
    "folders": [
     "ALCBenchmark"
    ],
-   "version": "2026.10.18.01.41"
+   "version": "2026.12.09.01.04"
   },
   "e9774308-4827-4806-b3bd-924016769cd3": {
    "folders": [
@@ -15172,7 +15292,7 @@
    "folders": [
     "GuildSalesLedger"
    ],
-   "version": "DevSandbox6-0.53.1-2026-12-08T044829"
+   "version": "DevSandbox6-0.54.0-2026-12-08T094806"
   },
   "ee217f7c-81b5-40dc-beb5-a6a184260d9d": {
    "folders": [

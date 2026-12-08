@@ -38,7 +38,8 @@ AdvancedCruxTracker		v1.5	101050	Advanced Crux Tracker	j.hhh	7c2543a8-c08b-4c48-
 advancingYokedaTracker		1.3.3	101051	Advancing Yokeda Tracker	codeWarrior82	3cd8f841-6502-49d4-866c-a49b12a16460
 AdventurersToolkit	652	14.12.652	101048	Adventurer's Toolkit	Tekatsu	8ba040d8-fba0-4a01-aa63-4ee74dd2d1d6
 aeriesCryTracker		1.3.3	101051	Aerie's Cry Tracker	codeWarrior82	ad7a6e1f-ea28-463b-819f-fd0ce5f2395d
-ALCBenchmark	26101514	2026.10.18.01.41	101051 101052	ALCBenchmark	APH0NlC	e96f0d83-b3f0-47a8-a59a-2d6020816550
+AeternalGroupTools		0.1	101051	Aeternal Group Tools	Toudidef	e3fd2115-d944-4ad2-8694-31ddb87ddc08
+ALCBenchmark	26120901	2026.12.09.01.04	101051 101052	ALC Benchmark	APH0NlC	e96f0d83-b3f0-47a8-a59a-2d6020816550
 AlchemyOpener	1	1.0.2	101046	Alchemy Opener	Vixen_Hunny	8f125308-c2a5-40e6-b249-d29e85f81020
 AlchemySurveyReroller	801	AlchemySurveyReroller-0.8.1-2026-12-04T012929	101051 101052	Alchemy Survey Reroller	clubwratt	a197319b-1e83-4063-8e11-b1e2351077a1
 AldrensGrandmasterWorkshop		2.0.1	101050	Aldrens Grandmaster Workshop	Rhyojaan	764a614a-74ad-46e6-b587-0bea7cd6174c
@@ -61,10 +62,14 @@ AntiDK	1.0.0	1.0.1	101048	AntiDK	Vixen_Hunny	1f552d57-81fb-407f-b9f2-f45228e2a17
 AntiDK2	20	1.8.0 HOTFIX	101049 101050	AntiDK2	Vixen_Hunny	282c4ce3-9c61-409b-913c-b7bec357586d
 AntiquarianCodex	15107	1.51.07	101051	Antiquarian's Codex	xbutch	09fedb91-c1d9-4f3b-8882-b8c9e36bda36
 AntiquityTracker		2.3.6	101047	Antiquities Tracker	Eldibabalo	c26064b6-d685-492c-b750-3bc59f315109
+APH-Broker	26120901	2026.12.09.01.04	101051 101052	APH Broker (Guild Trader Auto List)	APH0NlC	1360f84c-1b05-4dc3-bd53-06c5ba4927be
+APH-ccessibility	26110602	2026.11.06.02.09	101051 101052	APH-ccessibility (Accessibility)	APH0NlC	66f84e16-95a1-4d5f-8b61-88ff60393f35
 APH-FPSGraph	26101514	2026.10.18.01.41	101051 101052	APH FPS GRAPH	APH0NlC	ad02eccd-a3f5-4375-8c13-e631101449c5
+APH-LongMessage	26120214	2026.12.02.14.09	101051 101052	APH Long Message (Long Chat Messages)	APH0NlC	1e4c3c88-7257-4369-be85-67b935625ddb
 APH-OnManager	26120822	2026.12.08.22.55	101051 101052	APH-On Manager	APH0NlC	7b833469-41d6-4060-b6df-547ae3ca188c
 APH-Profiler	26101514	2026.10.18.01.41	101051 101052	APH Profiler	APH0NlC	0bfedee5-e73d-43f5-8e5a-cee64c2f5e6f
 APH-Search	26101514	2026.10.18.01.41	101051 101052	APH Search	APH0NlC	3b4ab551-7e9e-4a11-9db5-e23b03dcc608
+APH-Stats	26110602	2026.11.06.02.09	101051 101052	APH Stats	APH0NlC	e0ac0303-b41c-439c-9f20-8dc5ad789f3d
 Archaeology		0.0.22	101047	Archaeology	ReliktKoala	30667c51-455c-4759-a4eb-84cb77525452
 ArchdruidTracker	010101	1.1.1	101051	ArchdruidTracker	tmbrinks	7b383e7f-a85f-491d-b950-dffc87bcec10
 archdruidTracker		2.5.6	101051	Archdruid Tracker	codeWarrior82	5c997615-ee42-43dd-a5d0-5337fb785714
@@ -294,7 +299,7 @@ GuildActivityTracker		4.2.2	101047	Guild Activity Tracker	Eldibabalo	f0873593-42
 GuildMarketScannerDev	300	v1.3.0	101051	Tamriel Collections – Guild Market Scanner	MajesticMinxi	f419b0e2-e53c-4875-bcf2-5bf0e372218b
 GuildNameTicker		GuildNameTicker-0.5.0-2026-10-17T152007	101050	Guild Name Ticker	clubwratt	cfca5ccd-3799-4e8b-9607-99f4f175a2df
 GuildSalesJournal		0.2.26	101049 101050	GuildSalesJournal	SugaComa	13c6152d-1296-46e6-8b14-b42b77bb68df
-GuildSalesLedger	5301	DevSandbox6-0.53.1-2026-12-08T044829	101051 101052	dev sandbox 6	clubwratt	ed37afd4-6e96-4c8d-8142-813ef111c2c8
+GuildSalesLedger	5400	DevSandbox6-0.54.0-2026-12-08T094806	101051 101052	dev sandbox 6	clubwratt	ed37afd4-6e96-4c8d-8142-813ef111c2c8
 GuildStacker		1.0.6	101047	Guild Items Stacker	Eldibabalo	97602269-0c8d-4bb7-aa31-33cde23e39b7
 GuildStoreTimeSort		1.5.7	101050 101051	Guild Store Time Sort	murphyx	a3a0c6d0-3d0a-4e8c-a79a-1e4d3ca82d10
 GuildTraderTracker		0.1.0	101047	Guild Trader Tracker	ReliktKoala	f2495833-84b0-4142-8a25-f2063d0f0a23
@@ -355,7 +360,7 @@ Leo_tracker_beta		0.3.4	101051	Leo_tracker_beta	LeonShu	35b41333-fe07-42d9-b8f7-
 LibAbilityLogger	3.0.0	LAB 7.0.0	101046	LibAbilityLogger	Vixen_Hunny	e4b71317-9236-4462-a9a2-889700f950bb
 LibAddonMenu-2.0	44	2.0r44	101049 101050	LibAddonMenu	sirinsidiator	04141a46-3d9c-4b14-aa0e-d841090d128c
 LibAlchemy	18	1.8	101045 101046	LibAlchemy	Sharlikran	48762aef-8240-473f-aef5-17d1b5d5b9b6
-LibAPH	26101801	2026.10.18.01.41	101051 101052	LibAPH	APH0NlC	dac0d37e-2d2f-4813-a148-6198c2d54687
+LibAPH	26120901	2026.12.09.01.04	101051 101052	LibAPH	APH0NlC	dac0d37e-2d2f-4813-a148-6198c2d54687
 LibAsync	30106	3.1.6	101051 101052	LibAsync	votan73	72c475de-1f9e-433f-8047-57f7fb4ff786
 LibCharacterKnowledge	301050	3.1.5	101051 101052	LibCharacterKnowledge	code65536	ec23fab6-f620-4366-90ab-82e8702a62bb
 LibChatMessage	120	1.2.3	101050	LibChatMessage	sirinsidiator	37466506-930a-44cb-864d-2bd760f24da7
@@ -363,6 +368,7 @@ LibCInteraction	10402	1.4.2	101047	LibCInteraction	Calamath	49a3eac1-a81d-43dc-8
 LibCombat2	8	8	101046	LibCombat2	SolinurAddons	96103ec3-3c4e-4865-be32-cc3b57df04d0
 LibCombatAlerts	010000	0.10.0	101051 101052	LibCombatAlerts	code65536	756d3118-70ee-4ed7-a49e-5217da36e5fe
 LibCombatSkills	1	1.0.13	101049 101050	LibCombatSkills	SugaComa	4500daea-ed3f-4071-822c-24329a5831e3
+LibCompression	26102003	2026.10.20.03.22	101051 101052	LibCompression	APH0NlC	c31e32f9-2e2f-4c05-81f8-c132887ffb79
 LibConsoleDialogs	10004	1.0.4.2c	101048 101049	LibConsoleDialogs	votan73	73752f6e-3ac5-4ecd-9bfe-b71c1b926c3b
 LibConsoleLogger	801	LibConsoleLogger-0.8.1-2026-12-07T025828	101050	LibConsoleLogger	clubwratt	6bd5f4ac-b518-489a-b1b8-31811650b446
 LibConsoleMenu	115	0.15.12	101050 101051	LibConsoleMenu	Fluazinam	dec0fe25-b1d4-4adf-b351-101e44def098
@@ -698,7 +704,7 @@ TraitCraft	243	2.4.3	101050 101051	TraitCraft	saranicole1980	6214b947-f6ff-4d1b-
 TraitScout	1	1.0	101050	TraitScout	dicen9	4b83f722-f447-4d05-a262-1f0427f9fca2
 TransmuteSaver		1.0.3	101046	Transmute Saver	Dolgubon	1006e4e4-396e-4dec-9923-d80c541614d5
 TravelWheel		TravelWheel-0.17.0-2026-12-03T163127	101050 101051	dev sandbox 5	clubwratt	a981c79d-3b39-400d-94d1-e164bdd88393
-trialAlerts		1.0.8	101051	Trial Alerts	codeWarrior82	33dade9d-fea9-47fc-a90d-9c52b2a21a1b
+trialAlerts		1.1.9	101051	Trial Alerts	codeWarrior82	33dade9d-fea9-47fc-a90d-9c52b2a21a1b
 TrialArenaTracker		2.0.3	101047	Trials & Arenas Tracker	Eldibabalo	49b41fa8-a5b3-4249-ae8d-44d7381651f4
 TrialTagger	1	0.1.1	101050 101051	Discord Trial Tagger	greeneca	097d0094-d2c0-4e8c-be4e-016e8046d655
 TrueCombatText		1.3	101051	True Combat Text	Toudidef	9c4d5a13-410a-4a89-9024-319578ddd3a4

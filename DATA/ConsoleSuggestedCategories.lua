@@ -27,10 +27,14 @@ AmIBlockingPlus	Plug-Ins & Patches
 Andy	Utility Mods
 AntiAllCaps	Chat Mods
 AntiDismount	Utility Mods
+APH-Broker	Auction House & Vendors
+APH-ccessibility	Utility Mods
 APH-FPSGraph	Utility Mods
+APH-LongMessage	Chat Mods
 APH-OnManager	Utility Mods
 APH-Profiler	Utility Mods
 APH-Search	Utility Mods
+APH-Stats	Info, Plug-in Bars
 ArchdruidTracker	Casting Bars, Cooldowns
 ArmoryRoleSwitcher	Character Advancement
 ArtaeumGroupTool	PvP
@@ -110,6 +114,7 @@ LibChatMessage	Libraries
 LibCInteraction	Libraries
 LibCombat2	Libraries
 LibCombatAlerts	Libraries
+LibCompression	Libraries
 LibConsoleDialogs	Libraries
 LibConsoleLogger	Libraries
 LibConsoleMenu	Libraries

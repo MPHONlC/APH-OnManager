@@ -29,10 +29,14 @@ AlchemySurveyReroller	LibConsoleLogger	LibHarvensAddonSettings	TSCPriceFetcher2
 AllinOne	AutoConsume	LibRadialMenu	VerticalBuffsDebuffs
 AltAttributes	Azurah	LibAddonMenu-2.0	LibGamepad	LibHarvensAddonSettings	LibVotans
 AlternateDeathRecap	LibHarvensAddonSettings
+APH-Broker	LibAddonMenu-2.0	LibEsoHubPrices	LibHarvensAddonSettings	LibHistoire	TSCPriceFetcher2	TamrielTradeCentre
+APH-ccessibility	LibAPH-ccessibilityFonts	LibAddonMenu-2.0	LibHarvensAddonSettings	LibQuestData
 APH-FPSGraph	LibAddonMenu-2.0	LibHarvensAddonSettings
+APH-LongMessage	LibAddonMenu-2.0	LibHarvensAddonSettings
 APH-OnManager	AddonSelector	PerfectPixel
 APH-Profiler	LibAddonMenu-2.0	LibDebugLogger	LibHarvensAddonSettings
 APH-Search	LibAddonMenu-2.0	LibHarvensAddonSettings
+APH-Stats	LibAddonMenu-2.0	LibHarvensAddonSettings	LibQuestData
 Archaeology	LibHarvensAddonSettings
 archdruidTracker	LibNotify
 ArdysBuffTracker	LibHarvensAddonSettings	LibVotans
@@ -151,10 +155,12 @@ LazyAlchemyLearner	LibPrice
 LazyCrown	LibGroupCombatStats	LibHarvensAddonSettings
 LibAddonMenu-2.0	LibDebugLogger	LibHarvensAddonSettings	LibStub
 LibAlchemy	DebugLogViewer	LibDebugLogger
+LibAPH	LibAddonMenu-2.0	LibHarvensAddonSettings
 LibAsync	LibDebugLogger	Taneth
 LibCharacterKnowledge	LibAddonMenu-2.0	LibHarvensAddonSettings
 LibCInteraction	LibDebugLogger
 LibCombat2	LibCombat	LibDebugLogger
+LibCompression	LibAPH
 LibConsoleLogger	ErrorCatcher	LibHarvensAddonSettings
 LibDateTime	Taneth
 LibDebugLogger	Taneth
