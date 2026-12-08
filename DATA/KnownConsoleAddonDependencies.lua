@@ -310,6 +310,7 @@ TradeSkills	LibMapPins-1.0	LibPrice	TamrielTradeCentre
 TraitCraft	LibDynamicMail	LibLazyCrafting	LibTextFormat
 TraitScout	LibAddonMenu-2.0
 TravelWheel	LibConsoleLogger
+trialAlerts	LibNotify
 TrialTagger	LibAddonMenu-2.0
 TrueCombatText	LibAddonMenu-2.0
 TrueDeathStalker	LibAddonMenu-2.0

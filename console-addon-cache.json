@@ -224,6 +224,20 @@
    "updatedAt": 1785395353,
    "version": "0.1a"
   },
+  "076230ad-120d-4d3c-9186-28addeaad32c/TraderInquest": {
+   "addOnVersion": "3",
+   "addonId": "076230ad-120d-4d3c-9186-28addeaad32c",
+   "apiVersion": "101050 101051",
+   "author": "Scribe_Rob",
+   "dependsOn": "",
+   "downloads": 1,
+   "folder": "TraderInquest",
+   "isLibrary": "",
+   "optionalDependsOn": "",
+   "title": "Trader Inquest",
+   "updatedAt": 1796728254,
+   "version": "0.0.3"
+  },
   "0798cfcd-e028-41a6-a40d-fb1654087be8/ScoreboardRemastered": {
    "addOnVersion": "192",
    "addonId": "0798cfcd-e028-41a6-a40d-fb1654087be8",
@@ -2198,6 +2212,20 @@
    "updatedAt": 1793134363,
    "version": "V0.5.5"
   },
+  "33dade9d-fea9-47fc-a90d-9c52b2a21a1b/trialAlerts": {
+   "addOnVersion": "",
+   "addonId": "33dade9d-fea9-47fc-a90d-9c52b2a21a1b",
+   "apiVersion": "101051",
+   "author": "codeWarrior82",
+   "dependsOn": "LibAddonMenu-2.0>=42 LibChatMessage",
+   "downloads": 3,
+   "folder": "trialAlerts",
+   "isLibrary": "",
+   "optionalDependsOn": "LibNotify",
+   "title": "Trial Alerts",
+   "updatedAt": 1796738234,
+   "version": "1.0.3"
+  },
   "35674482-a2ce-4dfb-86f8-519b941a350a/LibLoreLibraryCesarska": {
    "addOnVersion": "",
    "addonId": "35674482-a2ce-4dfb-86f8-519b941a350a",
@@ -3977,18 +4005,18 @@
    "version": "2.0.0"
   },
   "5fd04a8a-63d6-40ce-bc42-fe09c6da3fee/EsoBuildCompanion": {
-   "addOnVersion": "4",
+   "addOnVersion": "5",
    "addonId": "5fd04a8a-63d6-40ce-bc42-fe09c6da3fee",
    "apiVersion": "101047 101051",
    "author": "Hopthings",
    "dependsOn": "",
-   "downloads": 3,
+   "downloads": 4,
    "folder": "EsoBuildCompanion",
    "isLibrary": "",
    "optionalDependsOn": "",
    "title": "ESO Build Companion",
-   "updatedAt": 1796717315,
-   "version": "0.4.0"
+   "updatedAt": 1796727165,
+   "version": "0.4.1"
   },
   "6062f2e4-8b5a-48e5-9327-cf8de18eb5e5/TradeSkills": {
    "addOnVersion": "12",
@@ -6791,18 +6819,18 @@
    "version": "5.4"
   },
   "a5490d07-2b02-4714-bf07-a18820977a3c/PvPTargetInfo": {
-   "addOnVersion": "121",
+   "addOnVersion": "122",
    "addonId": "a5490d07-2b02-4714-bf07-a18820977a3c",
    "apiVersion": "101050",
    "author": "Bucketmore",
    "dependsOn": "LibAddonMenu-2.0",
-   "downloads": 200,
+   "downloads": 201,
    "folder": "PvPTargetInfo",
    "isLibrary": "false",
    "optionalDependsOn": "",
    "title": "PvP Target Info",
-   "updatedAt": 1796724881,
-   "version": "v2.7.0"
+   "updatedAt": 1796734441,
+   "version": "v2.7.1"
   },
   "a5a47140-37bb-4fb8-a0be-2d8b424ad400/PBsPlayerMarkerExtension": {
    "addOnVersion": "12",
@@ -9955,7 +9983,7 @@
    "version": "v0.3.17"
   },
   "ed37afd4-6e96-4c8d-8142-813ef111c2c8/GuildSalesLedger": {
-   "addOnVersion": "5100",
+   "addOnVersion": "5301",
    "addonId": "ed37afd4-6e96-4c8d-8142-813ef111c2c8",
    "apiVersion": "101051 101052",
    "author": "clubwratt",
@@ -9965,8 +9993,8 @@
    "isLibrary": "",
    "optionalDependsOn": "LibConsoleLogger TSCPriceFetcher2 PreviewAnywhere SmartTrader",
    "title": "dev sandbox 6",
-   "updatedAt": 1796723712,
-   "version": "DevSandbox6-0.51.0-2026-12-08T015502"
+   "updatedAt": 1796734119,
+   "version": "DevSandbox6-0.53.1-2026-12-08T044829"
   },
   "ee217f7c-81b5-40dc-beb5-a6a184260d9d/Zaji": {
    "addOnVersion": "3",
@@ -10942,6 +10970,12 @@
    ],
    "version": "0.1a"
   },
+  "076230ad-120d-4d3c-9186-28addeaad32c": {
+   "folders": [
+    "TraderInquest"
+   ],
+   "version": "0.0.3"
+  },
   "0763042f-816e-4f4f-baae-c50159fc5bd5": {
    "folders": [],
    "version": "Version 1.2.2"
@@ -11813,6 +11847,12 @@
    ],
    "version": "V0.5.5"
   },
+  "33dade9d-fea9-47fc-a90d-9c52b2a21a1b": {
+   "folders": [
+    "trialAlerts"
+   ],
+   "version": "1.0.3"
+  },
   "35674482-a2ce-4dfb-86f8-519b941a350a": {
    "folders": [
     "LibLoreLibraryCesarska"
@@ -12578,7 +12618,7 @@
    "folders": [
     "EsoBuildCompanion"
    ],
-   "version": "0.4.0"
+   "version": "0.4.1"
   },
   "6062f2e4-8b5a-48e5-9327-cf8de18eb5e5": {
    "folders": [
@@ -13809,7 +13849,7 @@
    "folders": [
     "PvPTargetInfo"
    ],
-   "version": "v2.7.0"
+   "version": "v2.7.1"
   },
   "a5a47140-37bb-4fb8-a0be-2d8b424ad400": {
    "folders": [
@@ -15226,7 +15266,7 @@
    "folders": [
     "GuildSalesLedger"
    ],
-   "version": "DevSandbox6-0.51.0-2026-12-08T015502"
+   "version": "DevSandbox6-0.53.1-2026-12-08T044829"
   },
   "ee217f7c-81b5-40dc-beb5-a6a184260d9d": {
    "folders": [
