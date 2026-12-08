@@ -692,13 +692,13 @@ TorigaHUD		1.0.0	101050 101051	TorigaHUD	Master-Antonio	ac816501-4787-4c8b-942f-
 TrackersByJH	1112	v2.7	101050 101051	My Trackers	j.hhh	4b0c0d15-66db-4be0-b76a-b9817a229cfd
 TradeQR	6	0.5.0	101051	TradeQR	RereRongonui	46afefc4-e422-4c9f-a163-3b7ed6c11a84
 TraderFilter		1.0.6	101043	TraderFilter	wh0c4r35ab0utth15	44df98e8-01a5-48d2-903d-41d3516f3289
-TraderInquest	3	0.0.3	101050 101051	Trader Inquest	Scribe_Rob	076230ad-120d-4d3c-9186-28addeaad32c
+TraderInquest	5	0.0.5	101050 101051	Trader Inquest	Scribe_Rob	076230ad-120d-4d3c-9186-28addeaad32c
 TradeSkills	12	1.0	101042	Trade Skills	Necis	6062f2e4-8b5a-48e5-9327-cf8de18eb5e5
 TraitCraft	243	2.4.3	101050 101051	TraitCraft	saranicole1980	6214b947-f6ff-4d1b-b443-987daf528ecb
 TraitScout	1	1.0	101050	TraitScout	dicen9	4b83f722-f447-4d05-a262-1f0427f9fca2
 TransmuteSaver		1.0.3	101046	Transmute Saver	Dolgubon	1006e4e4-396e-4dec-9923-d80c541614d5
 TravelWheel		TravelWheel-0.17.0-2026-12-03T163127	101050 101051	dev sandbox 5	clubwratt	a981c79d-3b39-400d-94d1-e164bdd88393
-trialAlerts		1.0.7	101051	Trial Alerts	codeWarrior82	33dade9d-fea9-47fc-a90d-9c52b2a21a1b
+trialAlerts		1.0.8	101051	Trial Alerts	codeWarrior82	33dade9d-fea9-47fc-a90d-9c52b2a21a1b
 TrialArenaTracker		2.0.3	101047	Trials & Arenas Tracker	Eldibabalo	49b41fa8-a5b3-4249-ae8d-44d7381651f4
 TrialTagger	1	0.1.1	101050 101051	Discord Trial Tagger	greeneca	097d0094-d2c0-4e8c-be4e-016e8046d655
 TrueCombatText		1.3	101051	True Combat Text	Toudidef	9c4d5a13-410a-4a89-9024-319578ddd3a4

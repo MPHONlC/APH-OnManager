@@ -225,18 +225,18 @@
    "version": "0.1a"
   },
   "076230ad-120d-4d3c-9186-28addeaad32c/TraderInquest": {
-   "addOnVersion": "3",
+   "addOnVersion": "5",
    "addonId": "076230ad-120d-4d3c-9186-28addeaad32c",
    "apiVersion": "101050 101051",
    "author": "Scribe_Rob",
    "dependsOn": "",
-   "downloads": 1,
+   "downloads": 2,
    "folder": "TraderInquest",
    "isLibrary": "",
    "optionalDependsOn": "",
    "title": "Trader Inquest",
-   "updatedAt": 1796728254,
-   "version": "0.0.3"
+   "updatedAt": 1796744047,
+   "version": "0.0.5"
   },
   "0798cfcd-e028-41a6-a40d-fb1654087be8/ScoreboardRemastered": {
    "addOnVersion": "192",
@@ -2190,13 +2190,13 @@
    "apiVersion": "101051",
    "author": "codeWarrior82",
    "dependsOn": "LibAddonMenu-2.0>=42 LibChatMessage",
-   "downloads": 6,
+   "downloads": 5,
    "folder": "trialAlerts",
    "isLibrary": "",
    "optionalDependsOn": "LibNotify",
    "title": "Trial Alerts",
-   "updatedAt": 1796739768,
-   "version": "1.0.7"
+   "updatedAt": 1796742036,
+   "version": "1.0.8"
   },
   "35674482-a2ce-4dfb-86f8-519b941a350a/LibLoreLibraryCesarska": {
    "addOnVersion": "",
@@ -10904,7 +10904,7 @@
    "folders": [
     "TraderInquest"
    ],
-   "version": "0.0.3"
+   "version": "0.0.5"
   },
   "0763042f-816e-4f4f-baae-c50159fc5bd5": {
    "folders": [],
@@ -11769,7 +11769,7 @@
    "folders": [
     "trialAlerts"
    ],
-   "version": "1.0.7"
+   "version": "1.0.8"
   },
   "35674482-a2ce-4dfb-86f8-519b941a350a": {
    "folders": [
