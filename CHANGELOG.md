@@ -1,4 +1,4 @@
-### Version 2026.12.08.22.31 [ December 8th 2026 ]
+### Version 2026.12.08.22.55 [ December 8th 2026 ]
 *   **Gamepad:**
     *   Added options entries and keybinds on PC in gamepad mode.
     *   Added By Author to the Filter picker in gamepad mode.
