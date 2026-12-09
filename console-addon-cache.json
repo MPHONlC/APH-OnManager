@@ -118,13 +118,13 @@
    "apiVersion": "101051",
    "author": "Toudidef",
    "dependsOn": "LibAddonMenu-2.0",
-   "downloads": 94,
+   "downloads": 99,
    "folder": "TrueRessourceBars",
    "isLibrary": "",
    "optionalDependsOn": "",
    "title": "True Ressource Bars",
-   "updatedAt": 1795948333,
-   "version": "1.4"
+   "updatedAt": 1796829595,
+   "version": "1.5"
   },
   "0495e6ed-49a8-4a03-b529-048fbc4b758a/Andy": {
    "addOnVersion": "101100",
@@ -2232,13 +2232,13 @@
    "apiVersion": "101051",
    "author": "codeWarrior82",
    "dependsOn": "LibAddonMenu-2.0>=42 LibChatMessage",
-   "downloads": 33,
+   "downloads": 45,
    "folder": "trialAlerts",
    "isLibrary": "",
    "optionalDependsOn": "LibNotify",
    "title": "Trial Alerts",
-   "updatedAt": 1796787635,
-   "version": "1.3.9"
+   "updatedAt": 1796825952,
+   "version": "1.4.6"
   },
   "35674482-a2ce-4dfb-86f8-519b941a350a/LibLoreLibraryCesarska": {
    "addOnVersion": "",
@@ -4005,18 +4005,18 @@
    "version": "2.0.0"
   },
   "5fd04a8a-63d6-40ce-bc42-fe09c6da3fee/EsoBuildCompanion": {
-   "addOnVersion": "7",
+   "addOnVersion": "8",
    "addonId": "5fd04a8a-63d6-40ce-bc42-fe09c6da3fee",
    "apiVersion": "101047 101051",
    "author": "Hopthings",
    "dependsOn": "",
-   "downloads": 6,
+   "downloads": 7,
    "folder": "EsoBuildCompanion",
    "isLibrary": "",
    "optionalDependsOn": "",
    "title": "ESO Build Companion",
-   "updatedAt": 1796808107,
-   "version": "0.5.0"
+   "updatedAt": 1796814378,
+   "version": "0.6.0"
   },
   "6062f2e4-8b5a-48e5-9327-cf8de18eb5e5/TradeSkills": {
    "addOnVersion": "12",
@@ -5516,6 +5516,20 @@
    "updatedAt": 1783273870,
    "version": "1.1.4.3"
   },
+  "85e8d9ac-97a5-4f7f-ba9f-0d38fa8fd721/LucentLightningTimer": {
+   "addOnVersion": "8",
+   "addonId": "85e8d9ac-97a5-4f7f-ba9f-0d38fa8fd721",
+   "apiVersion": "101051 101052",
+   "author": "FiNk3F13",
+   "dependsOn": "LibHarvensAddonSettings>=20201",
+   "downloads": 5,
+   "folder": "LucentLightningTimer",
+   "isLibrary": "",
+   "optionalDependsOn": "",
+   "title": "Lucent",
+   "updatedAt": 1796823709,
+   "version": "0.3.4"
+  },
   "863227c7-d9fe-4803-b842-d9fb1aa79f16/ChampionXPBar": {
    "addOnVersion": "",
    "addonId": "863227c7-d9fe-4803-b842-d9fb1aa79f16",
@@ -6299,6 +6313,20 @@
    "title": "Satchel Exchange",
    "updatedAt": 1795996745,
    "version": "SatchelExchange-0.13.0-2026-11-29T155848"
+  },
+  "982ca695-d9e5-4825-84f3-5ff2f5de785a/GuildMarket": {
+   "addOnVersion": "100",
+   "addonId": "982ca695-d9e5-4825-84f3-5ff2f5de785a",
+   "apiVersion": "101051 101052",
+   "author": "clubwratt",
+   "dependsOn": "",
+   "downloads": 0,
+   "folder": "GuildMarket",
+   "isLibrary": "",
+   "optionalDependsOn": "LibConsoleLogger TSCPriceFetcher2 SmartTrader",
+   "title": "dev sandbox 7",
+   "updatedAt": 1796832283,
+   "version": "DevSandbox7-0.1.0-2026-12-09T080432"
   },
   "989b1df5-3c15-479c-b13d-a42ed8b45214/CombatRecap": {
    "addOnVersion": "9",
@@ -7490,6 +7518,20 @@
    "updatedAt": 1779332423,
    "version": "1.0.3"
   },
+  "b350c4f1-bcd0-475f-9e3e-2e12732fa9fc/TruePvPAlert": {
+   "addOnVersion": "",
+   "addonId": "b350c4f1-bcd0-475f-9e3e-2e12732fa9fc",
+   "apiVersion": "101051",
+   "author": "Toudidef",
+   "dependsOn": "",
+   "downloads": 3,
+   "folder": "TruePvPAlert",
+   "isLibrary": "",
+   "optionalDependsOn": "LibAddonMenu-2.0",
+   "title": "True PvP Alert",
+   "updatedAt": 1796831330,
+   "version": "0.2"
+  },
   "b3a44425-48ff-494d-bbfe-64c8be868720/PvPCooldownTracker": {
    "addOnVersion": "121",
    "addonId": "b3a44425-48ff-494d-bbfe-64c8be868720",
@@ -8084,13 +8126,13 @@
    "apiVersion": "101051",
    "author": "Toudidef",
    "dependsOn": "LibAddonMenu-2.0",
-   "downloads": 140,
+   "downloads": 147,
    "folder": "TrueDebuffsBars",
    "isLibrary": "",
    "optionalDependsOn": "",
    "title": "True (De)Buffs Bars",
-   "updatedAt": 1795864431,
-   "version": "2.12"
+   "updatedAt": 1796829328,
+   "version": "2.13"
   },
   "c41f5a50-974f-45e6-a218-e99590da3841/M0RMarkers": {
    "addOnVersion": "222",
@@ -8126,13 +8168,13 @@
    "apiVersion": "101050 101051",
    "author": "PinkBanther",
    "dependsOn": "",
-   "downloads": 945,
+   "downloads": 1006,
    "folder": "PBsTranslate",
    "isLibrary": "",
    "optionalDependsOn": "LibHarvensAddonSettings>=20106 LibGroupBroadcast",
    "title": "PinkB's Translator",
-   "updatedAt": 1796806202,
-   "version": "1.9.1-dev"
+   "updatedAt": 1796821616,
+   "version": "1.9.2-dev"
   },
   "c49eb98c-6821-47de-9cb2-10b972d1a55f/FurnishingTracker": {
    "addOnVersion": "",
@@ -9540,13 +9582,13 @@
    "apiVersion": "101051",
    "author": "Toudidef",
    "dependsOn": "LibAddonMenu-2.0 LibGroupBroadcast LibGroupCombatStats LibGroupResources",
-   "downloads": 15,
+   "downloads": 25,
    "folder": "AeternalGroupTools",
    "isLibrary": "",
    "optionalDependsOn": "",
    "title": "Aeternal Group Tools",
-   "updatedAt": 1796792731,
-   "version": "1.4"
+   "updatedAt": 1796826397,
+   "version": "1.6"
   },
   "e42700aa-3021-495e-9ff4-9e83377c9f99/ContainerHighlighter": {
    "addOnVersion": "651",
@@ -9568,13 +9610,13 @@
    "apiVersion": "101051",
    "author": "Toudidef",
    "dependsOn": "LibAddonMenu-2.0",
-   "downloads": 404,
+   "downloads": 622,
    "folder": "TrueOptionsPannelMover",
    "isLibrary": "",
    "optionalDependsOn": "",
    "title": "True Options Pannel Mover",
-   "updatedAt": 1791555131,
-   "version": "1.0.8"
+   "updatedAt": 1796833371,
+   "version": "1.1"
   },
   "e4b71317-9236-4462-a9a2-889700f950bb/LibAbilityLogger": {
    "addOnVersion": "3.0.0",
@@ -10960,7 +11002,7 @@
    "folders": [
     "TrueRessourceBars"
    ],
-   "version": "1.4"
+   "version": "1.5"
   },
   "0495e6ed-49a8-4a03-b529-048fbc4b758a": {
    "folders": [
@@ -11899,7 +11941,7 @@
    "folders": [
     "trialAlerts"
    ],
-   "version": "1.3.9"
+   "version": "1.4.6"
   },
   "35674482-a2ce-4dfb-86f8-519b941a350a": {
    "folders": [
@@ -12660,7 +12702,7 @@
    "folders": [
     "EsoBuildCompanion"
    ],
-   "version": "0.5.0"
+   "version": "0.6.0"
   },
   "6062f2e4-8b5a-48e5-9327-cf8de18eb5e5": {
    "folders": [
@@ -13310,6 +13352,12 @@
    ],
    "version": "1.1.4.3"
   },
+  "85e8d9ac-97a5-4f7f-ba9f-0d38fa8fd721": {
+   "folders": [
+    "LucentLightningTimer"
+   ],
+   "version": "0.3.4"
+  },
   "863227c7-d9fe-4803-b842-d9fb1aa79f16": {
    "folders": [
     "ChampionXPBar"
@@ -13663,6 +13711,12 @@
     "SatchelExchange"
    ],
    "version": "SatchelExchange-0.13.0-2026-11-29T155848"
+  },
+  "982ca695-d9e5-4825-84f3-5ff2f5de785a": {
+   "folders": [
+    "GuildMarket"
+   ],
+   "version": "DevSandbox7-0.1.0-2026-12-09T080432"
   },
   "989b1df5-3c15-479c-b13d-a42ed8b45214": {
    "folders": [
@@ -14182,6 +14236,12 @@
    ],
    "version": "1.0.3"
   },
+  "b350c4f1-bcd0-475f-9e3e-2e12732fa9fc": {
+   "folders": [
+    "TruePvPAlert"
+   ],
+   "version": "0.2"
+  },
   "b3a44425-48ff-494d-bbfe-64c8be868720": {
    "folders": [
     "PvPCooldownTracker"
@@ -14445,7 +14505,7 @@
    "folders": [
     "TrueDebuffsBars"
    ],
-   "version": "2.12"
+   "version": "2.13"
   },
   "c41f5a50-974f-45e6-a218-e99590da3841": {
    "folders": [
@@ -14463,7 +14523,7 @@
    "folders": [
     "PBsTranslate"
    ],
-   "version": "1.9.1-dev"
+   "version": "1.9.2-dev"
   },
   "c49eb98c-6821-47de-9cb2-10b972d1a55f": {
    "folders": [
@@ -15102,7 +15162,7 @@
    "folders": [
     "AeternalGroupTools"
    ],
-   "version": "1.4"
+   "version": "1.6"
   },
   "e42700aa-3021-495e-9ff4-9e83377c9f99": {
    "folders": [
@@ -15115,7 +15175,7 @@
    "folders": [
     "TrueOptionsPannelMover"
    ],
-   "version": "1.0.8"
+   "version": "1.1"
   },
   "e4b71317-9236-4462-a9a2-889700f950bb": {
    "folders": [

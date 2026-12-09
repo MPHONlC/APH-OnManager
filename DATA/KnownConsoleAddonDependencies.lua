@@ -135,6 +135,7 @@ GamepadUITweaks	LibGamepad
 GoldStandard	LibAddonMenu-2.0	TSCPriceDataAPI	TSCPriceDataLite
 gorethiefTracker	LibNotify
 GroupFrames	LibGroupBroadcast	LibGroupCombatStats	LibGroupResources	LibHarvensAddonSettings
+GuildMarket	LibConsoleLogger	SmartTrader	TSCPriceFetcher2
 GuildSalesLedger	LibConsoleLogger	PreviewAnywhere	SmartTrader	TSCPriceFetcher2
 H8Ball	LibHarvensAddonSettings
 HarvestMapConsole	AUI	LibMapPins-1.0	MiniMap	VotansMiniMap
@@ -321,6 +322,7 @@ TrialTagger	LibAddonMenu-2.0
 TrueCombatText	LibAddonMenu-2.0
 TrueDeathStalker	LibAddonMenu-2.0
 TrueExploration	AUI	LibDebugLogger
+TruePvPAlert	LibAddonMenu-2.0
 TrueStatsDisplayer	LibAddonMenu-2.0
 turningTideTracker	LibNotify
 UnchainedHelper	LibAddonMenu-2.0
