@@ -2232,13 +2232,13 @@
    "apiVersion": "101051",
    "author": "codeWarrior82",
    "dependsOn": "LibAddonMenu-2.0>=42 LibChatMessage",
-   "downloads": 18,
+   "downloads": 22,
    "folder": "trialAlerts",
    "isLibrary": "",
    "optionalDependsOn": "LibNotify",
    "title": "Trial Alerts",
-   "updatedAt": 1796751787,
-   "version": "1.1.9"
+   "updatedAt": 1796777306,
+   "version": "1.2.7"
   },
   "35674482-a2ce-4dfb-86f8-519b941a350a/LibLoreLibraryCesarska": {
    "addOnVersion": "",
@@ -4444,13 +4444,13 @@
    "apiVersion": "101050 101051",
    "author": "j.hhh",
    "dependsOn": "",
-   "downloads": 4,
+   "downloads": 7,
    "folder": "JHUI",
    "isLibrary": "",
    "optionalDependsOn": "LibAddonMenu-2.0 LibStub LibGamepad CrutchAlerts",
    "title": "UI",
-   "updatedAt": 1796684498,
-   "version": "v1.3"
+   "updatedAt": 1796772418,
+   "version": "v1.6"
   },
   "68d33b7d-c5e1-4b2e-a1f2-52275806fc62/MailHistoryConsole": {
    "addOnVersion": "1",
@@ -10025,18 +10025,18 @@
    "version": "v0.3.17"
   },
   "ed37afd4-6e96-4c8d-8142-813ef111c2c8/GuildSalesLedger": {
-   "addOnVersion": "5400",
+   "addOnVersion": "5402",
    "addonId": "ed37afd4-6e96-4c8d-8142-813ef111c2c8",
    "apiVersion": "101051 101052",
    "author": "clubwratt",
    "dependsOn": "",
-   "downloads": 56,
+   "downloads": 58,
    "folder": "GuildSalesLedger",
    "isLibrary": "",
    "optionalDependsOn": "LibConsoleLogger TSCPriceFetcher2 PreviewAnywhere SmartTrader",
    "title": "dev sandbox 6",
-   "updatedAt": 1796752097,
-   "version": "DevSandbox6-0.54.0-2026-12-08T094806"
+   "updatedAt": 1796777564,
+   "version": "DevSandbox6-0.54.2-2026-12-08T165233"
   },
   "ee217f7c-81b5-40dc-beb5-a6a184260d9d/Zaji": {
    "addOnVersion": "3",
@@ -11885,7 +11885,7 @@
    "folders": [
     "trialAlerts"
    ],
-   "version": "1.1.9"
+   "version": "1.2.7"
   },
   "35674482-a2ce-4dfb-86f8-519b941a350a": {
    "folders": [
@@ -11974,7 +11974,7 @@
   },
   "384135b6-4bca-4589-8b05-ebf91afd43ee": {
    "folders": [],
-   "version": "0.0.609"
+   "version": "0.0.610"
   },
   "3880ed7f-304b-4af0-a403-83a982df9091": {
    "folders": [
@@ -12836,7 +12836,7 @@
    "folders": [
     "JHUI"
    ],
-   "version": "v1.3"
+   "version": "v1.6"
   },
   "68d33b7d-c5e1-4b2e-a1f2-52275806fc62": {
    "folders": [
@@ -15312,7 +15312,7 @@
    "folders": [
     "GuildSalesLedger"
    ],
-   "version": "DevSandbox6-0.54.0-2026-12-08T094806"
+   "version": "DevSandbox6-0.54.2-2026-12-08T165233"
   },
   "ee217f7c-81b5-40dc-beb5-a6a184260d9d": {
    "folders": [
