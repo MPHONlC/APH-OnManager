@@ -340,7 +340,7 @@ CloakTracker	10008	1.0.8	3984	101050
 CloudrestMiniHelper		1.1	3015	100034
 CloudrestPortalSafe		1.0.5	3784	101046 101047
 cmpqt		1.0.2	4695	101050
-CoachClaude	12	1.7.5	5130	101051 101052
+CoachClaude	13	1.7.5	5130	101051 101052
 CogsAssistants	5	0.1.5	4687	101050 101051
 CollectiblesTracker	306061	3.6.6.1	2588	101051 101052
 CollectiblesTrackerAllTheThings	2	2.2	4638	101051 101052
@@ -837,7 +837,7 @@ HouseAndWayshrine		1.0.3	4068	101047
 HouseClick		1.2	2962	101044
 HouseHotkey	183	1.8.3	4185	101051 101052
 HousePreviewHotkey	10	1.0	4391	101048
-HousersEphemera	110	1.1.0	5170	101051
+HousersEphemera	120	1.2.0	5170	101051
 HousingHub		1776	1959	101050
 HoustonSkillPath		1.7	4051	101046
 HoverPreview		1.2	5112	101051 101052
@@ -1592,7 +1592,7 @@ TamrielAmbulance		1.2.11	3124	101044
 TamrielBooks		0.1 BETA	4167	101046
 TamrielCalendar	20402	2.4.2	4357	101051 101052
 TamrielicTongues	20001	2.0.1	4814	101051 101052
-TamrielMapFilters	100000	1.0.0	5160	101051 101052
+TamrielMapFilters	100001	1.0.1	5160	101051 101052
 TamrielProgressMap	20900	2.9.0	4799	101050 101051
 TamrielSkyDial	1	1.1	4860	101050 101051
 TamrielTomes_MapPins	64	1.2.3	4591	101050 101051
