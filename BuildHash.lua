@@ -15,10 +15,10 @@
 ]]
 
 local LibAPH = LibAPH
-LibAPH.SetBuild("APH-OnManager", "4f8ea601cf6e546370c06c87454048e3dba43bb45198b26baaadda1bc56b457a", [[
+LibAPH.SetBuild("APH-OnManager", "5148ccf12c6ba14c81b61a307fbff0682ba485875eee0e9e108500d4c24a7ae9", [[
 ad4791803050df0519be0b78f9a810ad4feeee8acd943d3ac3c8f8b1a7735d14  AGENTS.md
 c0c08507f87a2186f334d76897c0eef67a5b3b2c757e374171b9b802ec6da0b6  APH-OnManager.addon
-19fed816aedbcbce86bc130ef6a486047a3f0e15a22b3034c37c79de30964c73  CHANGELOG.md
+845461053ef82087cebb3629fe92db20f0bf68653e1bcf9dd3d8cf2a7213dffc  CHANGELOG.md
 ef56da526ce834a3e3cc3e6b6da81076408b4ec15d9ddac2900e114831dcedf9  CORE/APH-OnManager.lua
 14bf78fec98ed32435265da955eee3aa59306ccb76ec47305293fe86010af6e1  DATA/ConsoleSuggestedCategories.lua
 492578f8baa3bf70accffe07b458067af132c2d3dea13ddb1df1d79bc4307667  DATA/KnownAddonDependencies.lua

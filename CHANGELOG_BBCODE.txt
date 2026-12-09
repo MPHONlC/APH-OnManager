@@ -1,3 +1,10 @@
+[b][COLOR="Orange"]Version 2026.12.09.08.13[/COLOR]: [COLOR="Gray"][i](12/09/2026)[/i][/COLOR][/b]
+
+[SIZE="2"][b][COLOR="RoyalBlue"]Add-Ons Menu:[/COLOR][/b][/SIZE]
+[LIST]
+[*] [COLOR="#FF4500"]Removed[/COLOR] [COLOR="#FF4500"]extra checks[/COLOR] for [COLOR="#FF69B4"]LibAPH[/COLOR]'s save functions.
+[/LIST]
+
 [b][COLOR="Orange"]Version 2026.12.09.01.04[/COLOR]: [COLOR="Gray"][i](12/09/2026)[/i][/COLOR][/b]
 
 [SIZE="2"][b][COLOR="RoyalBlue"]Gamepad:[/COLOR][/b][/SIZE]

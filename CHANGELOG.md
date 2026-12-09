@@ -1,3 +1,7 @@
+### Version 2026.12.09.08.13 [ December 9th 2026 ]
+*   **Add-Ons Menu:**
+    *   Removed extra checks for LibAPH's save functions.
+
 ### Version 2026.12.09.01.04 [ December 9th 2026 ]
 *   **Gamepad:**
     *   Added options entries and keybinds on PC in gamepad mode.
