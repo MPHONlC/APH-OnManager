@@ -601,6 +601,7 @@ AoM.KnownAddonDependencies = {
 	["TamrielTradeCentrePatchPT-BR"] = { "AwesomeGuildStore" },
 	["TamrielTrashCentre"] = { "ArkadiusTradeTools", "AwesomeGuildStore", "LibEsoHubPrices", "MasterMerchant", "TamrielTradeCentre" },
 	["TargetTaunt"] = { "LibAddonMenu-2.0" },
+	["TAT"] = { "LibAddonMenu-2.0" },
 	["TauntHelper"] = { "LibZone" },
 	["TauntTracker"] = { "LibGroupBroadcast" },
 	["TDAddon"] = { "AutoInvite", "ForwardCampPreview", "LightsOfMeridia", "PersonalAssistant" },
