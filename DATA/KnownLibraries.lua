@@ -42,7 +42,6 @@ DariansUtilities	10808	1.7.8 - beta	3987	101051	Combat Metronome (GCD Tracker) -
 DsRPlayerDBData	100	2026.04.29	3776	101048 101049	DsR GuildRoster (Loot-/ Inventory, Stickerbook, PvP, PersonalAssistant, BuffTracker and more)	DsRPlayerDBData
 esoa_datastore	110	2.00.10	2070	100030 100031	ElderScrollsOfAlts	esoa_datastore
 FCOAccessibility	20300	2.3	3586	101050 101051	FCO Accessibility	FCOAccessibility
-FurysAddonMenu	140	1.4.0	5126	101051 101052	Fury's Addons Menu (Retired)	FurysAddonMenu
 GankProbability		1.0.0	3890	101041 101042	Gank Probability	GankProbability
 GS00Data	100	3.8.34	2753	101049 101050	Master Merchant 3.0	GS00Data
 GS01Data	100	3.8.34	2753	101049 101050	Master Merchant 3.0	GS01Data
@@ -128,6 +127,7 @@ LibFloatingIcons		0.2	3599	101045	LibFloatingIcons	LibFloatingIcons
 LibFonts	10000	1.0.0	4004	101044	LibFonts	LibFonts
 LibFoodDrinkBuff	19	19	1902	101049 101050	LibFoodDrinkBuff	LibFoodDrinkBuff
 LibFurnitureCatalogue	1004000	1.4.0	4804	101051 101052	LibFurnitureCatalogue	LibFurnitureCatalogue
+LibFury	2026120901	2026.12.09.01	5161	101051 101052	LibFury	LibFury
 LibGamepad	107	1.0.8	4441	101049	LibGamepad	LibGamepad
 LibGamepadContextMenuBridge	156	1.5.6	4432	101051	[Beta] LibGamepadContextMenuBridge v1.5.1 - gamepad context actions for LibCustomMenu	LibGamepadContextMenuBridge
 LibGamepadOptions	7	0.2.4	4614	101049 101050	LibGamepadOptions	LibGamepadOptions
