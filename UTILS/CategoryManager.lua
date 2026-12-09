@@ -717,7 +717,6 @@ function AoM.IsSavedVariablesSortActive()
 end
 
 local function SavedVariablesUsage(addonIndex)
-	if type(LibAPH.GetSavedVariablesDiskUsageMB) ~= "function" then return 0 end
 	local usage = LibAPH.GetSavedVariablesDiskUsageMB(addonIndex)
 	if type(usage) ~= "number" then return 0 end
 	return usage
@@ -742,13 +741,11 @@ local function SumSavedVariablesUsage()
 end
 
 function AoM.GetSaveSizeUsage()
-	local capacity = type(LibAPH.GetSavedVariablesDiskCapacityMB) == "function"
-		and LibAPH.GetSavedVariablesDiskCapacityMB() or nil
+	local capacity = LibAPH.GetSavedVariablesDiskCapacityMB()
 	if type(capacity) ~= "number" or capacity <= 0 or capacity >= UNLIMITED_CAPACITY_MB then
 		capacity = nil
 	end
-	local used = type(LibAPH.GetTotalSavedVariablesDiskUsageMB) == "function"
-		and LibAPH.GetTotalSavedVariablesDiskUsageMB() or nil
+	local used = LibAPH.GetTotalSavedVariablesDiskUsageMB()
 	if type(used) ~= "number" or used <= 0 then used = SumSavedVariablesUsage() end
 	if type(used) ~= "number" then return nil end
 	return used, capacity

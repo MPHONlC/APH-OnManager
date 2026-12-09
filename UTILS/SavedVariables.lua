@@ -111,7 +111,6 @@ end
 
 function AoM.RequestPrioritySaveSweep(force)
 	if not AoM.IsPrioritySaveEnabled() then return 0 end
-	if type(LibAPH.RequestThrottledPrioritySaveSweep) ~= "function" then return 0 end
 	local saved = LibAPH.RequestThrottledPrioritySaveSweep(AoM.name, SWEEP_THROTTLE_MS, force, CheckOneAddon)
 	if saved > 0 or force then CheckTotal() end
 	return saved
@@ -119,7 +118,6 @@ end
 
 function AoM.NoteSavedVariablesChanged(force)
 	if not AoM.IsPrioritySaveEnabled() then return false end
-	if type(LibAPH.RequestThrottledPrioritySave) ~= "function" then return false end
 	return LibAPH.RequestThrottledPrioritySave(AoM.name, AoM.name, SELF_THROTTLE_MS, force)
 end
 
@@ -140,7 +138,6 @@ function AoM.ApplyPrioritySaveWatch()
 end
 
 function AoM.GetSavedVariablesUsageMB(addonIndex)
-	if type(LibAPH.GetSavedVariablesDiskUsageMB) ~= "function" then return nil end
 	local usage = LibAPH.GetSavedVariablesDiskUsageMB(addonIndex)
 	if type(usage) ~= "number" or usage <= 0 then return nil end
 	return usage
@@ -155,7 +152,6 @@ function AoM.FormatSavedVariablesUsageShort(usage)
 end
 
 function AoM.GetUnusedSavedVariablesMB()
-	if type(LibAPH.GetUnusedSavedVariablesDiskUsageMB) ~= "function" then return 0 end
 	local unused = LibAPH.GetUnusedSavedVariablesDiskUsageMB()
 	if type(unused) ~= "number" or unused <= 0 then return 0 end
 	return unused
@@ -214,11 +210,6 @@ function AoM.ConfirmClearUnusedSavedVariables(onDone)
 end
 
 function AoM.DevReportPrioritySaveSweep()
-	if type(LibAPH.RequestPrioritySaveForRunningAddons) ~= "function" then
-		logger:Print("LibAPH has no sweep to run.")
-		return 0
-	end
-
 	local names = {}
 	local saved = LibAPH.RequestPrioritySaveForRunningAddons(function(name, _, usage, title)
 		names[#names + 1] = string.format("%s%s", PlainTitle(title, name),
