@@ -4005,18 +4005,18 @@
    "version": "2.0.0"
   },
   "5fd04a8a-63d6-40ce-bc42-fe09c6da3fee/EsoBuildCompanion": {
-   "addOnVersion": "5",
+   "addOnVersion": "7",
    "addonId": "5fd04a8a-63d6-40ce-bc42-fe09c6da3fee",
    "apiVersion": "101047 101051",
    "author": "Hopthings",
    "dependsOn": "",
-   "downloads": 4,
+   "downloads": 6,
    "folder": "EsoBuildCompanion",
    "isLibrary": "",
    "optionalDependsOn": "",
    "title": "ESO Build Companion",
-   "updatedAt": 1796727165,
-   "version": "0.4.1"
+   "updatedAt": 1796808107,
+   "version": "0.5.0"
   },
   "6062f2e4-8b5a-48e5-9327-cf8de18eb5e5/TradeSkills": {
    "addOnVersion": "12",
@@ -6636,6 +6636,20 @@
    "updatedAt": 1751903207,
    "version": "2.3"
   },
+  "a0ab5fa7-1bf9-45fa-9722-72d1292ebcbf/CombatStatMonitor": {
+   "addOnVersion": "100",
+   "addonId": "a0ab5fa7-1bf9-45fa-9722-72d1292ebcbf",
+   "apiVersion": "101050",
+   "author": "Bucketmore",
+   "dependsOn": "",
+   "downloads": 0,
+   "folder": "CombatStatMonitor",
+   "isLibrary": "",
+   "optionalDependsOn": "LibAddonMenu-2.0",
+   "title": "Combat Stat Monitor",
+   "updatedAt": 1796812428,
+   "version": "v1.0.0"
+  },
   "a10a8862-6862-4916-a685-c75f5a098637/LeadReminder": {
    "addOnVersion": "002",
    "addonId": "a10a8862-6862-4916-a685-c75f5a098637",
@@ -8112,13 +8126,13 @@
    "apiVersion": "101050 101051",
    "author": "PinkBanther",
    "dependsOn": "",
-   "downloads": 859,
+   "downloads": 945,
    "folder": "PBsTranslate",
    "isLibrary": "",
    "optionalDependsOn": "LibHarvensAddonSettings>=20106 LibGroupBroadcast",
    "title": "PinkB's Translator",
-   "updatedAt": 1796740658,
-   "version": "1.8.0-dev"
+   "updatedAt": 1796806202,
+   "version": "1.9.1-dev"
   },
   "c49eb98c-6821-47de-9cb2-10b972d1a55f/FurnishingTracker": {
    "addOnVersion": "",
@@ -9526,13 +9540,13 @@
    "apiVersion": "101051",
    "author": "Toudidef",
    "dependsOn": "LibAddonMenu-2.0 LibGroupBroadcast LibGroupCombatStats LibGroupResources",
-   "downloads": 9,
+   "downloads": 15,
    "folder": "AeternalGroupTools",
    "isLibrary": "",
    "optionalDependsOn": "",
    "title": "Aeternal Group Tools",
-   "updatedAt": 1796779626,
-   "version": "1.2"
+   "updatedAt": 1796792731,
+   "version": "1.4"
   },
   "e42700aa-3021-495e-9ff4-9e83377c9f99/ContainerHighlighter": {
    "addOnVersion": "651",
@@ -10025,18 +10039,18 @@
    "version": "v0.3.17"
   },
   "ed37afd4-6e96-4c8d-8142-813ef111c2c8/GuildSalesLedger": {
-   "addOnVersion": "5500",
+   "addOnVersion": "5608",
    "addonId": "ed37afd4-6e96-4c8d-8142-813ef111c2c8",
    "apiVersion": "101051 101052",
    "author": "clubwratt",
    "dependsOn": "",
-   "downloads": 61,
+   "downloads": 65,
    "folder": "GuildSalesLedger",
    "isLibrary": "",
    "optionalDependsOn": "LibConsoleLogger TSCPriceFetcher2 PreviewAnywhere SmartTrader",
    "title": "dev sandbox 6",
-   "updatedAt": 1796783929,
-   "version": "DevSandbox6-0.55.0-2026-12-08T183840"
+   "updatedAt": 1796806443,
+   "version": "DevSandbox6-0.56.8-2026-12-09T005354"
   },
   "ee217f7c-81b5-40dc-beb5-a6a184260d9d/Zaji": {
    "addOnVersion": "3",
@@ -12646,7 +12660,7 @@
    "folders": [
     "EsoBuildCompanion"
    ],
-   "version": "0.4.1"
+   "version": "0.5.0"
   },
   "6062f2e4-8b5a-48e5-9327-cf8de18eb5e5": {
    "folders": [
@@ -13794,6 +13808,12 @@
    ],
    "version": "2.3"
   },
+  "a0ab5fa7-1bf9-45fa-9722-72d1292ebcbf": {
+   "folders": [
+    "CombatStatMonitor"
+   ],
+   "version": "v1.0.0"
+  },
   "a10a8862-6862-4916-a685-c75f5a098637": {
    "folders": [
     "LeadReminder"
@@ -14443,7 +14463,7 @@
    "folders": [
     "PBsTranslate"
    ],
-   "version": "1.8.0-dev"
+   "version": "1.9.1-dev"
   },
   "c49eb98c-6821-47de-9cb2-10b972d1a55f": {
    "folders": [
@@ -15082,7 +15102,7 @@
    "folders": [
     "AeternalGroupTools"
    ],
-   "version": "1.2"
+   "version": "1.4"
   },
   "e42700aa-3021-495e-9ff4-9e83377c9f99": {
    "folders": [
@@ -15312,7 +15332,7 @@
    "folders": [
     "GuildSalesLedger"
    ],
-   "version": "DevSandbox6-0.55.0-2026-12-08T183840"
+   "version": "DevSandbox6-0.56.8-2026-12-09T005354"
   },
   "ee217f7c-81b5-40dc-beb5-a6a184260d9d": {
    "folders": [
