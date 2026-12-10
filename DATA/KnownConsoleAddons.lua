@@ -59,7 +59,7 @@ Andy	101100	1.1.2	101048	AddonAnalyzer (ANDY) - Checks for malicious, stolen, or
 AntiAllCaps		1.1	101045 101046	Anti All Caps	Dolgubon	556512a1-fb7c-4558-9572-f7cf6fd8b171
 AntiDismount	1	1.0.0	101049	Anti Dismount	Dolgubon	1da0a275-fc2d-43cc-869f-a8103095dc29
 AntiDK	1.0.0	1.0.1	101048	AntiDK	Vixen_Hunny	1f552d57-81fb-407f-b9f2-f45228e2a171
-AntiDK2	20	1.8.0 HOTFIX	101049 101050	AntiDK2	Vixen_Hunny	282c4ce3-9c61-409b-913c-b7bec357586d
+AntiDK2	20	1.9.0	101049 101050	AntiDK2	Vixen_Hunny	282c4ce3-9c61-409b-913c-b7bec357586d
 AntiquarianCodex	15107	1.51.07	101051	Antiquarian's Codex	xbutch	09fedb91-c1d9-4f3b-8882-b8c9e36bda36
 AntiquityTracker		2.3.6	101047	Antiquities Tracker	Eldibabalo	c26064b6-d685-492c-b750-3bc59f315109
 APH-Broker	26120901	2026.12.09.01.04	101051 101052	APH Broker (Guild Trader Auto List)	APH0NlC	1360f84c-1b05-4dc3-bd53-06c5ba4927be
@@ -156,7 +156,7 @@ CombatFPSBooster	10505	1.5.5	101050 101051	Tetsu's Combat FPS Booster	Tetsurion	
 CombatIntel	206	v0.8	101051 101052	Combat Intel	m1lkst3ak	3cf277b0-912b-487a-8849-fed141b66e38
 CombatMascot	32	V6.1	101048 101049 101050 101051	Combat Mascot	Bucketmore	1496058e-eb41-4f99-bc99-591195752a8e
 CombatRecap	9	1.0.2	101050 101051	Combat Recap	TheGreyWolf98	989b1df5-3c15-479c-b13d-a42ed8b45214
-CombatStatMonitor	111	v1.1.1	101050	Combat Stat Monitor	Bucketmore	a0ab5fa7-1bf9-45fa-9722-72d1292ebcbf
+CombatStatMonitor	123	v1.2.3	101050	Combat Stat Monitor	Bucketmore	a0ab5fa7-1bf9-45fa-9722-72d1292ebcbf
 CombatStatus-Console	0.1	0.1	101040	CombatStatus-Console	The_SkyNomad	669db721-3682-4957-9a09-a06172f0b3e0
 CombatTopHealthbar		2025.05.29	101046	CombatTopHealthbar	Masteroshi430	7c18ff01-65ca-424a-9797-987227ea3ac6
 CompanionPerkTracker		1	101042	CompanionPerkTracker	thewizadt	2ba17e7a-2f45-4f82-a82a-681663f5063e
@@ -297,7 +297,7 @@ GroupUltimateReadyTracker	223	19	101051	Group ulti Tracker	DaveeMafiaa	6cd30839-
 GrumpysLarcenistTracker		1.1.0	101050	Grumpy's Larcenist Tracker	ethilin	247c8a28-fdfb-4ffc-9bb8-21c4fd1a01da
 GrumpysSimplePlayTimeConsole		1.0.4	101049 101050	Grumpy's Simple Playtime	ethilin	118c6c05-d955-4eff-b2de-a1e171ee1215
 GuildActivityTracker		4.2.2	101047	Guild Activity Tracker	Eldibabalo	f0873593-4222-438e-8d90-019fa403178b
-GuildMarket	143	DevSandbox7-0.1.43-2026-12-10T001420	101051 101052	dev sandbox 7	clubwratt	982ca695-d9e5-4825-84f3-5ff2f5de785a
+GuildMarket	145	DevSandbox7-0.1.45-2026-12-10T022637	101051 101052	dev sandbox 7	clubwratt	982ca695-d9e5-4825-84f3-5ff2f5de785a
 GuildMarketScannerDev	300	v1.3.0	101051	Tamriel Collections – Guild Market Scanner	MajesticMinxi	f419b0e2-e53c-4875-bcf2-5bf0e372218b
 GuildNameTicker		GuildNameTicker-0.5.0-2026-10-17T152007	101050	Guild Name Ticker	clubwratt	cfca5ccd-3799-4e8b-9607-99f4f175a2df
 GuildSalesJournal		0.2.26	101049 101050	GuildSalesJournal	SugaComa	13c6152d-1296-46e6-8b14-b42b77bb68df
@@ -709,7 +709,7 @@ TraitCraft	243	2.4.3	101050 101051	TraitCraft	saranicole1980	6214b947-f6ff-4d1b-
 TraitScout	1	1.0	101050	TraitScout	dicen9	4b83f722-f447-4d05-a262-1f0427f9fca2
 TransmuteSaver		1.0.3	101046	Transmute Saver	Dolgubon	1006e4e4-396e-4dec-9923-d80c541614d5
 TravelWheel		TravelWheel-0.17.0-2026-12-03T163127	101050 101051	dev sandbox 5	clubwratt	a981c79d-3b39-400d-94d1-e164bdd88393
-trialAlerts		1.5.0	101051	Trial Alerts	codeWarrior82	33dade9d-fea9-47fc-a90d-9c52b2a21a1b
+trialAlerts		1.5.4	101051	Trial Alerts	codeWarrior82	33dade9d-fea9-47fc-a90d-9c52b2a21a1b
 TrialArenaTracker		2.0.3	101047	Trials & Arenas Tracker	Eldibabalo	49b41fa8-a5b3-4249-ae8d-44d7381651f4
 TrialTagger	1	0.1.1	101050 101051	Discord Trial Tagger	greeneca	097d0094-d2c0-4e8c-be4e-016e8046d655
 TrueCombatText		1.3	101051	True Combat Text	Toudidef	9c4d5a13-410a-4a89-9024-319578ddd3a4

@@ -1700,13 +1700,13 @@
    "apiVersion": "101049 101050",
    "author": "Vixen_Hunny",
    "dependsOn": "LibFights>=10000 LibESQL>=10000 LibAddonMenu-2.0",
-   "downloads": 4082,
+   "downloads": 4180,
    "folder": "AntiDK2",
    "isLibrary": "",
    "optionalDependsOn": "",
    "title": "AntiDK2",
-   "updatedAt": 1796548023,
-   "version": "1.8.0 HOTFIX"
+   "updatedAt": 1796909099,
+   "version": "1.9.0"
   },
   "28cfc719-5113-4b1f-aab6-570be159ab81/AwesomeGuildStore": {
    "addOnVersion": "3282",
@@ -2232,13 +2232,13 @@
    "apiVersion": "101051",
    "author": "codeWarrior82",
    "dependsOn": "LibAddonMenu-2.0>=42 LibChatMessage",
-   "downloads": 49,
+   "downloads": 53,
    "folder": "trialAlerts",
    "isLibrary": "",
    "optionalDependsOn": "LibNotify",
    "title": "Trial Alerts",
-   "updatedAt": 1796864651,
-   "version": "1.5.0"
+   "updatedAt": 1796901835,
+   "version": "1.5.4"
   },
   "35674482-a2ce-4dfb-86f8-519b941a350a/LibLoreLibraryCesarska": {
    "addOnVersion": "",
@@ -6329,18 +6329,18 @@
    "version": "SatchelExchange-0.14.0-2026-12-09T224733"
   },
   "982ca695-d9e5-4825-84f3-5ff2f5de785a/GuildMarket": {
-   "addOnVersion": "143",
+   "addOnVersion": "145",
    "addonId": "982ca695-d9e5-4825-84f3-5ff2f5de785a",
    "apiVersion": "101051 101052",
    "author": "clubwratt",
    "dependsOn": "",
-   "downloads": 26,
+   "downloads": 27,
    "folder": "GuildMarket",
    "isLibrary": "",
    "optionalDependsOn": "LibConsoleLogger TSCPriceFetcher2 SmartTrader",
    "title": "dev sandbox 7",
-   "updatedAt": 1796890469,
-   "version": "DevSandbox7-0.1.43-2026-12-10T001420"
+   "updatedAt": 1796898408,
+   "version": "DevSandbox7-0.1.45-2026-12-10T022637"
   },
   "989b1df5-3c15-479c-b13d-a42ed8b45214/CombatRecap": {
    "addOnVersion": "9",
@@ -6679,18 +6679,18 @@
    "version": "2.3"
   },
   "a0ab5fa7-1bf9-45fa-9722-72d1292ebcbf/CombatStatMonitor": {
-   "addOnVersion": "111",
+   "addOnVersion": "123",
    "addonId": "a0ab5fa7-1bf9-45fa-9722-72d1292ebcbf",
    "apiVersion": "101050",
    "author": "Bucketmore",
    "dependsOn": "",
-   "downloads": 1,
+   "downloads": 5,
    "folder": "CombatStatMonitor",
    "isLibrary": "",
    "optionalDependsOn": "LibAddonMenu-2.0",
    "title": "Combat Stat Monitor",
-   "updatedAt": 1796859224,
-   "version": "v1.1.1"
+   "updatedAt": 1796902319,
+   "version": "v1.2.3"
   },
   "a10a8862-6862-4916-a685-c75f5a098637/LeadReminder": {
    "addOnVersion": "002",
@@ -11734,7 +11734,7 @@
    "folders": [
     "AntiDK2"
    ],
-   "version": "1.8.0 HOTFIX"
+   "version": "1.9.0"
   },
   "28cfc719-5113-4b1f-aab6-570be159ab81": {
    "folders": [
@@ -11969,7 +11969,7 @@
    "folders": [
     "trialAlerts"
    ],
-   "version": "1.5.0"
+   "version": "1.5.4"
   },
   "35674482-a2ce-4dfb-86f8-519b941a350a": {
    "folders": [
@@ -13750,7 +13750,7 @@
    "folders": [
     "GuildMarket"
    ],
-   "version": "DevSandbox7-0.1.43-2026-12-10T001420"
+   "version": "DevSandbox7-0.1.45-2026-12-10T022637"
   },
   "989b1df5-3c15-479c-b13d-a42ed8b45214": {
    "folders": [
@@ -13900,7 +13900,7 @@
    "folders": [
     "CombatStatMonitor"
    ],
-   "version": "v1.1.1"
+   "version": "v1.2.3"
   },
   "a10a8862-6862-4916-a685-c75f5a098637": {
    "folders": [
