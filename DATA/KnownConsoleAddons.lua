@@ -38,7 +38,7 @@ AdvancedCruxTracker		v1.5	101050	Advanced Crux Tracker	j.hhh	7c2543a8-c08b-4c48-
 advancingYokedaTracker		1.3.3	101051	Advancing Yokeda Tracker	codeWarrior82	3cd8f841-6502-49d4-866c-a49b12a16460
 AdventurersToolkit	652	14.12.652	101048	Adventurer's Toolkit	Tekatsu	8ba040d8-fba0-4a01-aa63-4ee74dd2d1d6
 aeriesCryTracker		1.3.3	101051	Aerie's Cry Tracker	codeWarrior82	ad7a6e1f-ea28-463b-819f-fd0ce5f2395d
-AeternalGroupTools		1.6	101051	Aeternal Group Tools	Toudidef	e3fd2115-d944-4ad2-8694-31ddb87ddc08
+AeternalGroupTools		1.8	101051	Aeternal Group Tools	Toudidef	e3fd2115-d944-4ad2-8694-31ddb87ddc08
 ALCBenchmark	26120901	2026.12.09.01.04	101051 101052	ALC Benchmark	APH0NlC	e96f0d83-b3f0-47a8-a59a-2d6020816550
 AlchemyOpener	1	1.0.2	101046	Alchemy Opener	Vixen_Hunny	8f125308-c2a5-40e6-b249-d29e85f81020
 AlchemySurveyReroller	801	AlchemySurveyReroller-0.8.1-2026-12-04T012929	101051 101052	Alchemy Survey Reroller	clubwratt	a197319b-1e83-4063-8e11-b1e2351077a1
@@ -46,7 +46,7 @@ AldrensGrandmasterWorkshop		2.0.1	101050	Aldrens Grandmaster Workshop	Rhyojaan	7
 AldrensWorldEvents		0.4.4	101050	Aldrens World Events	Rhyojaan	1314f50c-ef2d-47b1-a8e8-18bf28416980
 AlkoshSynergyTracker	10	1.01.9	101050	Alkosh Timer	Eldibabalo	e1b107d5-082e-4ed1-9cfc-81b9a42e0528
 AllAP		1.3.3	101046	AllAP	Ace.r	c0c82f16-9b5b-4707-bf96-be0f3c78a77a
-AllinOne		19	101048 101049 101050 101051	All In One	user562x	7b985ca5-bafc-42c9-be94-041c712725d9
+AllinOne		19.9	101048 101049 101050 101051	All In One	user562x	7b985ca5-bafc-42c9-be94-041c712725d9
 AlreadyListed	101	1.1	101050	AlreadyListed	svammy	66e34000-1a7c-4b71-9c6b-18742fa714c5
 AltAttributes	2100	v2.7	101050	Alternative Attribute Bars (PS5)	j.hhh	e522328f-332e-4144-96c3-273d59d58ab6
 AltBossBar		v3.4	101050 101051	Alternative Boss Bar	j.hhh	ab71c694-e122-4792-9268-fe2c2595f986
@@ -156,7 +156,7 @@ CombatFPSBooster	10505	1.5.5	101050 101051	Tetsu's Combat FPS Booster	Tetsurion	
 CombatIntel	206	v0.8	101051 101052	Combat Intel	m1lkst3ak	3cf277b0-912b-487a-8849-fed141b66e38
 CombatMascot	32	V6.1	101048 101049 101050 101051	Combat Mascot	Bucketmore	1496058e-eb41-4f99-bc99-591195752a8e
 CombatRecap	9	1.0.2	101050 101051	Combat Recap	TheGreyWolf98	989b1df5-3c15-479c-b13d-a42ed8b45214
-CombatStatMonitor	100	v1.0.0	101050	Combat Stat Monitor	Bucketmore	a0ab5fa7-1bf9-45fa-9722-72d1292ebcbf
+CombatStatMonitor	111	v1.1.1	101050	Combat Stat Monitor	Bucketmore	a0ab5fa7-1bf9-45fa-9722-72d1292ebcbf
 CombatStatus-Console	0.1	0.1	101040	CombatStatus-Console	The_SkyNomad	669db721-3682-4957-9a09-a06172f0b3e0
 CombatTopHealthbar		2025.05.29	101046	CombatTopHealthbar	Masteroshi430	7c18ff01-65ca-424a-9797-987227ea3ac6
 CompanionPerkTracker		1	101042	CompanionPerkTracker	thewizadt	2ba17e7a-2f45-4f82-a82a-681663f5063e
@@ -297,7 +297,7 @@ GroupUltimateReadyTracker	223	19	101051	Group ulti Tracker	DaveeMafiaa	6cd30839-
 GrumpysLarcenistTracker		1.1.0	101050	Grumpy's Larcenist Tracker	ethilin	247c8a28-fdfb-4ffc-9bb8-21c4fd1a01da
 GrumpysSimplePlayTimeConsole		1.0.4	101049 101050	Grumpy's Simple Playtime	ethilin	118c6c05-d955-4eff-b2de-a1e171ee1215
 GuildActivityTracker		4.2.2	101047	Guild Activity Tracker	Eldibabalo	f0873593-4222-438e-8d90-019fa403178b
-GuildMarket	100	DevSandbox7-0.1.0-2026-12-09T080432	101051 101052	dev sandbox 7	clubwratt	982ca695-d9e5-4825-84f3-5ff2f5de785a
+GuildMarket	109	DevSandbox7-0.1.9-2026-12-09T162054	101051 101052	dev sandbox 7	clubwratt	982ca695-d9e5-4825-84f3-5ff2f5de785a
 GuildMarketScannerDev	300	v1.3.0	101051	Tamriel Collections – Guild Market Scanner	MajesticMinxi	f419b0e2-e53c-4875-bcf2-5bf0e372218b
 GuildNameTicker		GuildNameTicker-0.5.0-2026-10-17T152007	101050	Guild Name Ticker	clubwratt	cfca5ccd-3799-4e8b-9607-99f4f175a2df
 GuildSalesJournal		0.2.26	101049 101050	GuildSalesJournal	SugaComa	13c6152d-1296-46e6-8b14-b42b77bb68df
@@ -340,13 +340,13 @@ ItalianScrollsOnline		1.75	101046	ItalianScrollsOnline	dusty82	5d612b95-1149-48f
 ItemHound	10	0.8.2	101050 101051	ItemHound	TheGreyWolf98	70b691c1-ae82-42c5-ad2d-4dad6bd53b36
 ItemStackSplitter		1.0.1	101050	Item Stack Splitter	Eldibabalo	fd260c09-574e-4494-9d13-dad835b05662
 IWouldLikeAutoRunOnConsole	1	1.0.0	101048 101049 101050	I Would Like Auto Run on Console	Vixen_Hunny	47d6c0f1-6f87-46d0-b1a3-3b896b0e2d56
-JHUI		v1.6	101050 101051	UI	j.hhh	686d0a52-1411-4237-b145-1151fbd812e7
+JHUI		v2.2	101050 101051	UI	j.hhh	686d0a52-1411-4237-b145-1151fbd812e7
 JumpToSearch	301	JumpToSearch-0.3.1-2026-11-23T162702	101050	Jump to Search	clubwratt	65eefa37-d12c-4876-bdb9-aa547f7a070a
 KDRTracker		1	101050 101051	DaveeKDR	DaveeMafiaa	84fad8c0-9712-446a-9fff-e8bf44ad6d40
 KhajiitFengShui	137	1.3.7	101050 101051	Khajiit Feng Shui	Dack.Janiels	cae51d07-5b11-4feb-ab79-11e17ca47dca
 KhajiitVoice		4.2	101049	Speak Like Khajiit	YFNatey	8edcdae2-d71b-4fb8-b99c-7d1fca55bfb2
 KillCount	3100	new	101049 101050	Kill Count	Dreadazar	29b689fc-d75c-432c-adfa-691d46ddf847
-LastRites	10014	1.0.14	101050 101051	Last Rites	SugaComa	e5420ffd-20f0-4b92-b30a-d74e81cd5e28
+LastRites	10105	1.1.5	101050 101051	Last Rites	SugaComa	e5420ffd-20f0-4b92-b30a-d74e81cd5e28
 LazyAlchemyLearner	116.1	4	101051 101052	Beta Dolg Alch	Dolgubon	2711aec8-a92b-4dae-97c9-096e8d72bf16
 LazyConfirm		1.0.4	101045 101046	Lazy Confirm (and delete)	Dolgubon	8fbbe7ae-8178-4e35-9755-3cafefd42095
 LazyConfirmPatch	100	LazyConfirmPatch-0.1.0-2026-11-24T163208	101050 101051	Lazy Confirm (Patch)	clubwratt	a2a9a715-4e28-49e9-9b50-446b33917287
@@ -421,7 +421,7 @@ LibTextFilter	13	1.0.7	101045 101046	LibTextFilter	sirinsidiator	e2dbb014-9ae4-4
 LibTextFormat	019	0.1.9	101050 101051	LibTextFormat	saranicole1980	cec7b602-5dc0-4af0-a949-cd5483dc7329
 LibTraitResearch	105	1.05	101049 101050	LibTraitResearch	Delte	deb4d4a9-52ea-4c0d-b446-dbcf31a7d437
 LibUndauntedPledges	102020	1.2.2	101046 101047	LibUndauntedPledges	code65536	9a183ede-4e80-4f0b-bf0c-13843831d603
-LibUser562	33	4.2	101048 101049 101050 101051	LibUser562	user562x	18ff75b0-417f-4d65-99dc-c7f5a842ee73
+LibUser562	34	4.3	101048 101049 101050 101051	LibUser562	user562x	18ff75b0-417f-4d65-99dc-c7f5a842ee73
 LibVotansAddonList	11001	1.10.1	101051 101052	Votan's Addon List	votan73	e0ba98a7-7f17-4c46-8ef2-b2dfc1a2f1e1
 LibZone	0901	9.01	101051 101052	LibZone	Baertram_ESOUI	271c1d87-b92b-4c7e-b1c6-199f8a56c776
 LiveAchiever		1.0.7	101048 101049	LiveAchiever	tomkolp	25add1be-e5d5-4983-be9d-98b3739bd22c
@@ -432,7 +432,7 @@ LootLog		0.7.20	101047	Loot Log	ReliktKoala	d527acdc-07b2-453a-9519-d34261e02e5c
 LoreBooks	96	96	101045 101046	Lorebooks	Sharlikran	d324f223-1cd9-40d2-8e37-8cf302dde557
 LoreLibrary	01000136	1.0.136	101051 101050	Lore Book Locations	Shinni42	ca0d62e7-58ab-4ea4-9729-f139cb28a64d
 LoreTooltips		1.0.1	101049	LoreTooltips	tomkolp	39fc7c26-2635-417b-b2e4-1a071c50d41d
-LucentLightningTimer	8	0.3.4	101051 101052	Lucent	FiNk3F13	85e8d9ac-97a5-4f7f-ba9f-0d38fa8fd721
+LucentLightningTimer	9	0.4.0	101052	Lucent	FiNk3F13	85e8d9ac-97a5-4f7f-ba9f-0d38fa8fd721
 LuiData	7231	7.2.3.1	101051 101052	LuiData	Dack.Janiels	9bb39b20-896b-4b23-a901-0c9d110edac7
 LuiExecuteIcon	10001	1.0.0.1	101049 101050	LuiExecuteIcon	Dack.Janiels	7121f08a-1fe7-4a77-b582-ad1815dcb6e6
 LuiExtended	7282	7.2.8.2	101051 101052	LuiExtended	Dack.Janiels	198814e6-46ba-4bb3-b368-ba1a2af67c52
@@ -708,15 +708,16 @@ TraitCraft	243	2.4.3	101050 101051	TraitCraft	saranicole1980	6214b947-f6ff-4d1b-
 TraitScout	1	1.0	101050	TraitScout	dicen9	4b83f722-f447-4d05-a262-1f0427f9fca2
 TransmuteSaver		1.0.3	101046	Transmute Saver	Dolgubon	1006e4e4-396e-4dec-9923-d80c541614d5
 TravelWheel		TravelWheel-0.17.0-2026-12-03T163127	101050 101051	dev sandbox 5	clubwratt	a981c79d-3b39-400d-94d1-e164bdd88393
-trialAlerts		1.4.6	101051	Trial Alerts	codeWarrior82	33dade9d-fea9-47fc-a90d-9c52b2a21a1b
+trialAlerts		1.4.7	101051	Trial Alerts	codeWarrior82	33dade9d-fea9-47fc-a90d-9c52b2a21a1b
 TrialArenaTracker		2.0.3	101047	Trials & Arenas Tracker	Eldibabalo	49b41fa8-a5b3-4249-ae8d-44d7381651f4
 TrialTagger	1	0.1.1	101050 101051	Discord Trial Tagger	greeneca	097d0094-d2c0-4e8c-be4e-016e8046d655
 TrueCombatText		1.3	101051	True Combat Text	Toudidef	9c4d5a13-410a-4a89-9024-319578ddd3a4
 TrueDarkConvergencetimer		1.5	101048	True DarkConvergence timer	Toudidef	b73a092a-bcf8-4b42-9833-97402a32ed87
-TrueDeathStalker		1.2	101051	True Death Stalker	Toudidef	f37f4ff0-234f-4447-9240-7e21298e6a89
-TrueDebuffsBars		2.13	101051	True (De)Buffs Bars	Toudidef	c3d7fa6e-9024-4480-a02b-a9672c9da86e
+TrueDeathStalker		1.3	101051	True Death Stalker	Toudidef	f37f4ff0-234f-4447-9240-7e21298e6a89
+TrueDebuffsBars		2.14	101051	True (De)Buffs Bars	Toudidef	c3d7fa6e-9024-4480-a02b-a9672c9da86e
 TrueExploration	203	2.3	101046	True Exploration	Shinni42	a095f0da-9f45-4dde-a150-2c9b09ba7317
 TrueFlagCaptureMover		1.2	101051	True Flag Capture Mover	Toudidef	4c1cca0d-7e48-40ed-bd8f-1c87ac158341
+TrueImperialCity		0.3	101051	True Imperial City	Toudidef	c40020bb-db86-45ee-a1cc-09c84b39be29
 TrueOptionsPannelMover		1.1	101051	True Options Pannel Mover	Toudidef	e432e963-6c1d-4e4c-b9b9-491f51ff8d07
 TruePvPAlert		0.2	101051	True PvP Alert	Toudidef	b350c4f1-bcd0-475f-9e3e-2e12732fa9fc
 TruePvPRatio		1.15	101051	True PvP Ratio	Toudidef	309e8628-9a7c-45a6-8a1d-c87738ff8757

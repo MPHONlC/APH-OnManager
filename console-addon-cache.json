@@ -1023,18 +1023,18 @@
    "version": "SnipersFriend-0.9.0-2026-11-29T171008"
   },
   "18ff75b0-417f-4d65-99dc-c7f5a842ee73/LibUser562": {
-   "addOnVersion": "33",
+   "addOnVersion": "34",
    "addonId": "18ff75b0-417f-4d65-99dc-c7f5a842ee73",
    "apiVersion": "101048 101049 101050 101051",
    "author": "user562x",
    "dependsOn": "",
-   "downloads": 685,
+   "downloads": 1075,
    "folder": "LibUser562",
    "isLibrary": "true",
    "optionalDependsOn": "LibGroupBroadcast",
    "title": "LibUser562",
-   "updatedAt": 1796623807,
-   "version": "4.2"
+   "updatedAt": 1796846981,
+   "version": "4.3"
   },
   "1987390f-3dbd-407c-996d-aa3ef3ad9773/YeOldeInfos": {
    "addOnVersion": "202",
@@ -2232,13 +2232,13 @@
    "apiVersion": "101051",
    "author": "codeWarrior82",
    "dependsOn": "LibAddonMenu-2.0>=42 LibChatMessage",
-   "downloads": 45,
+   "downloads": 46,
    "folder": "trialAlerts",
    "isLibrary": "",
    "optionalDependsOn": "LibNotify",
    "title": "Trial Alerts",
-   "updatedAt": 1796825952,
-   "version": "1.4.6"
+   "updatedAt": 1796855251,
+   "version": "1.4.7"
   },
   "35674482-a2ce-4dfb-86f8-519b941a350a/LibLoreLibraryCesarska": {
    "addOnVersion": "",
@@ -4444,13 +4444,13 @@
    "apiVersion": "101050 101051",
    "author": "j.hhh",
    "dependsOn": "",
-   "downloads": 7,
+   "downloads": 13,
    "folder": "JHUI",
    "isLibrary": "",
-   "optionalDependsOn": "LibAddonMenu-2.0 LibStub LibGamepad CrutchAlerts",
+   "optionalDependsOn": "LibAddonMenu-2.0 LibStub LibGamepad CrutchAlerts FCOItemSaver",
    "title": "UI",
-   "updatedAt": 1796772418,
-   "version": "v1.6"
+   "updatedAt": 1796857900,
+   "version": "v2.2"
   },
   "68d33b7d-c5e1-4b2e-a1f2-52275806fc62/MailHistoryConsole": {
    "addOnVersion": "1",
@@ -5144,13 +5144,13 @@
    "apiVersion": "101048 101049 101050 101051",
    "author": "user562x",
    "dependsOn": "LibUser562>=33",
-   "downloads": 48,
+   "downloads": 49,
    "folder": "AllinOne",
    "isLibrary": "",
    "optionalDependsOn": "LibRadialMenu AutoConsume VerticalBuffsDebuffs",
    "title": "All In One",
-   "updatedAt": 1796623772,
-   "version": "19"
+   "updatedAt": 1796861463,
+   "version": "19.9"
   },
   "7b985ca5-bafc-42c9-be94-041c712725d9/MyExtras": {
    "addOnVersion": "",
@@ -5517,18 +5517,18 @@
    "version": "1.1.4.3"
   },
   "85e8d9ac-97a5-4f7f-ba9f-0d38fa8fd721/LucentLightningTimer": {
-   "addOnVersion": "8",
+   "addOnVersion": "9",
    "addonId": "85e8d9ac-97a5-4f7f-ba9f-0d38fa8fd721",
-   "apiVersion": "101051 101052",
+   "apiVersion": "101052",
    "author": "FiNk3F13",
    "dependsOn": "LibHarvensAddonSettings>=20201",
-   "downloads": 5,
+   "downloads": 7,
    "folder": "LucentLightningTimer",
    "isLibrary": "",
    "optionalDependsOn": "",
    "title": "Lucent",
-   "updatedAt": 1796823709,
-   "version": "0.3.4"
+   "updatedAt": 1796843419,
+   "version": "0.4.0"
   },
   "863227c7-d9fe-4803-b842-d9fb1aa79f16/ChampionXPBar": {
    "addOnVersion": "",
@@ -6315,18 +6315,18 @@
    "version": "SatchelExchange-0.13.0-2026-11-29T155848"
   },
   "982ca695-d9e5-4825-84f3-5ff2f5de785a/GuildMarket": {
-   "addOnVersion": "100",
+   "addOnVersion": "109",
    "addonId": "982ca695-d9e5-4825-84f3-5ff2f5de785a",
    "apiVersion": "101051 101052",
    "author": "clubwratt",
    "dependsOn": "",
-   "downloads": 0,
+   "downloads": 7,
    "folder": "GuildMarket",
    "isLibrary": "",
    "optionalDependsOn": "LibConsoleLogger TSCPriceFetcher2 SmartTrader",
    "title": "dev sandbox 7",
-   "updatedAt": 1796832283,
-   "version": "DevSandbox7-0.1.0-2026-12-09T080432"
+   "updatedAt": 1796862063,
+   "version": "DevSandbox7-0.1.9-2026-12-09T162054"
   },
   "989b1df5-3c15-479c-b13d-a42ed8b45214/CombatRecap": {
    "addOnVersion": "9",
@@ -6665,18 +6665,18 @@
    "version": "2.3"
   },
   "a0ab5fa7-1bf9-45fa-9722-72d1292ebcbf/CombatStatMonitor": {
-   "addOnVersion": "100",
+   "addOnVersion": "111",
    "addonId": "a0ab5fa7-1bf9-45fa-9722-72d1292ebcbf",
    "apiVersion": "101050",
    "author": "Bucketmore",
    "dependsOn": "",
-   "downloads": 0,
+   "downloads": 1,
    "folder": "CombatStatMonitor",
    "isLibrary": "",
    "optionalDependsOn": "LibAddonMenu-2.0",
    "title": "Combat Stat Monitor",
-   "updatedAt": 1796812428,
-   "version": "v1.0.0"
+   "updatedAt": 1796859224,
+   "version": "v1.1.1"
   },
   "a10a8862-6862-4916-a685-c75f5a098637/LeadReminder": {
    "addOnVersion": "002",
@@ -8126,13 +8126,27 @@
    "apiVersion": "101051",
    "author": "Toudidef",
    "dependsOn": "LibAddonMenu-2.0",
-   "downloads": 147,
+   "downloads": 156,
    "folder": "TrueDebuffsBars",
    "isLibrary": "",
    "optionalDependsOn": "",
    "title": "True (De)Buffs Bars",
-   "updatedAt": 1796829328,
-   "version": "2.13"
+   "updatedAt": 1796851869,
+   "version": "2.14"
+  },
+  "c40020bb-db86-45ee-a1cc-09c84b39be29/TrueImperialCity": {
+   "addOnVersion": "",
+   "addonId": "c40020bb-db86-45ee-a1cc-09c84b39be29",
+   "apiVersion": "101051",
+   "author": "Toudidef",
+   "dependsOn": "",
+   "downloads": 4,
+   "folder": "TrueImperialCity",
+   "isLibrary": "",
+   "optionalDependsOn": "LibAddonMenu-2.0",
+   "title": "True Imperial City",
+   "updatedAt": 1796858956,
+   "version": "0.3"
   },
   "c41f5a50-974f-45e6-a218-e99590da3841/M0RMarkers": {
    "addOnVersion": "222",
@@ -9582,13 +9596,13 @@
    "apiVersion": "101051",
    "author": "Toudidef",
    "dependsOn": "LibAddonMenu-2.0 LibGroupBroadcast LibGroupCombatStats LibGroupResources",
-   "downloads": 25,
+   "downloads": 36,
    "folder": "AeternalGroupTools",
    "isLibrary": "",
    "optionalDependsOn": "",
    "title": "Aeternal Group Tools",
-   "updatedAt": 1796826397,
-   "version": "1.6"
+   "updatedAt": 1796850577,
+   "version": "1.8"
   },
   "e42700aa-3021-495e-9ff4-9e83377c9f99/ContainerHighlighter": {
    "addOnVersion": "651",
@@ -9661,18 +9675,18 @@
    "version": "v2.7"
   },
   "e5420ffd-20f0-4b92-b30a-d74e81cd5e28/LastRites": {
-   "addOnVersion": "10014",
+   "addOnVersion": "10105",
    "addonId": "e5420ffd-20f0-4b92-b30a-d74e81cd5e28",
    "apiVersion": "101050 101051",
    "author": "SugaComa",
    "dependsOn": "",
-   "downloads": 11,
+   "downloads": 15,
    "folder": "LastRites",
    "isLibrary": "False",
    "optionalDependsOn": "LibHarvensAddonSettings",
    "title": "Last Rites",
-   "updatedAt": 1795530224,
-   "version": "1.0.14"
+   "updatedAt": 1796855486,
+   "version": "1.1.5"
   },
   "e54271d9-a6d8-4004-8e2a-6f8ddb3a4045/LibGPS": {
    "addOnVersion": "73",
@@ -10352,13 +10366,13 @@
    "apiVersion": "101051",
    "author": "Toudidef",
    "dependsOn": "",
-   "downloads": 53,
+   "downloads": 67,
    "folder": "TrueDeathStalker",
    "isLibrary": "",
    "optionalDependsOn": "LibAddonMenu-2.0",
    "title": "True Death Stalker",
-   "updatedAt": 1795467125,
-   "version": "1.2"
+   "updatedAt": 1796849497,
+   "version": "1.3"
   },
   "f386385b-2805-4720-8481-1d87d1cd1d0c/PinAutoResizer": {
    "addOnVersion": "",
@@ -11418,7 +11432,7 @@
    "folders": [
     "LibUser562"
    ],
-   "version": "4.2"
+   "version": "4.3"
   },
   "1987390f-3dbd-407c-996d-aa3ef3ad9773": {
    "folders": [
@@ -11941,7 +11955,7 @@
    "folders": [
     "trialAlerts"
    ],
-   "version": "1.4.6"
+   "version": "1.4.7"
   },
   "35674482-a2ce-4dfb-86f8-519b941a350a": {
    "folders": [
@@ -12892,7 +12906,7 @@
    "folders": [
     "JHUI"
    ],
-   "version": "v1.6"
+   "version": "v2.2"
   },
   "68d33b7d-c5e1-4b2e-a1f2-52275806fc62": {
    "folders": [
@@ -13205,7 +13219,7 @@
    "folders": [
     "AllinOne"
    ],
-   "version": "19"
+   "version": "19.9"
   },
   "7c18ff01-65ca-424a-9797-987227ea3ac6": {
    "folders": [
@@ -13356,7 +13370,7 @@
    "folders": [
     "LucentLightningTimer"
    ],
-   "version": "0.3.4"
+   "version": "0.4.0"
   },
   "863227c7-d9fe-4803-b842-d9fb1aa79f16": {
    "folders": [
@@ -13716,7 +13730,7 @@
    "folders": [
     "GuildMarket"
    ],
-   "version": "DevSandbox7-0.1.0-2026-12-09T080432"
+   "version": "DevSandbox7-0.1.9-2026-12-09T162054"
   },
   "989b1df5-3c15-479c-b13d-a42ed8b45214": {
    "folders": [
@@ -13866,7 +13880,7 @@
    "folders": [
     "CombatStatMonitor"
    ],
-   "version": "v1.0.0"
+   "version": "v1.1.1"
   },
   "a10a8862-6862-4916-a685-c75f5a098637": {
    "folders": [
@@ -14505,7 +14519,13 @@
    "folders": [
     "TrueDebuffsBars"
    ],
-   "version": "2.13"
+   "version": "2.14"
+  },
+  "c40020bb-db86-45ee-a1cc-09c84b39be29": {
+   "folders": [
+    "TrueImperialCity"
+   ],
+   "version": "0.3"
   },
   "c41f5a50-974f-45e6-a218-e99590da3841": {
    "folders": [
@@ -15162,7 +15182,7 @@
    "folders": [
     "AeternalGroupTools"
    ],
-   "version": "1.6"
+   "version": "1.8"
   },
   "e42700aa-3021-495e-9ff4-9e83377c9f99": {
    "folders": [
@@ -15199,7 +15219,7 @@
    "folders": [
     "LastRites"
    ],
-   "version": "1.0.14"
+   "version": "1.1.5"
   },
   "e54271d9-a6d8-4004-8e2a-6f8ddb3a4045": {
    "folders": [
@@ -15512,7 +15532,7 @@
    "folders": [
     "TrueDeathStalker"
    ],
-   "version": "1.2"
+   "version": "1.3"
   },
   "f386385b-2805-4720-8481-1d87d1cd1d0c": {
    "folders": [

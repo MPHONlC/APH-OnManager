@@ -149,7 +149,7 @@ IAHelper	LibDataShare
 InsatiableHungerBlocker	LibAddonMenu-2.0
 IsItTaunted	LibAddonMenu-2.0
 IWouldLikeAutoRunOnConsole	LibAddonMenu-2.0
-JHUI	CrutchAlerts	LibAddonMenu-2.0	LibGamepad	LibStub
+JHUI	CrutchAlerts	FCOItemSaver	LibAddonMenu-2.0	LibGamepad	LibStub
 JumpToSearch	LibConsoleLogger
 KDRTracker	LibHarvensAddonSettings
 KhajiitFengShui	LuiExtended
@@ -322,6 +322,7 @@ TrialTagger	LibAddonMenu-2.0
 TrueCombatText	LibAddonMenu-2.0
 TrueDeathStalker	LibAddonMenu-2.0
 TrueExploration	AUI	LibDebugLogger
+TrueImperialCity	LibAddonMenu-2.0
 TruePvPAlert	LibAddonMenu-2.0
 TrueStatsDisplayer	LibAddonMenu-2.0
 turningTideTracker	LibNotify
