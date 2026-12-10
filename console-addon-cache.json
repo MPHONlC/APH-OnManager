@@ -2232,13 +2232,13 @@
    "apiVersion": "101051",
    "author": "codeWarrior82",
    "dependsOn": "LibAddonMenu-2.0>=42 LibChatMessage",
-   "downloads": 46,
+   "downloads": 49,
    "folder": "trialAlerts",
    "isLibrary": "",
    "optionalDependsOn": "LibNotify",
    "title": "Trial Alerts",
-   "updatedAt": 1796855251,
-   "version": "1.4.7"
+   "updatedAt": 1796864651,
+   "version": "1.5.0"
   },
   "35674482-a2ce-4dfb-86f8-519b941a350a/LibLoreLibraryCesarska": {
    "addOnVersion": "",
@@ -2716,6 +2716,20 @@
    "updatedAt": 1772511653,
    "version": "Recovery Convergence update"
   },
+  "40451140-7f6d-486b-8ea0-143c162e2fd2/InstantAddOnBrowser": {
+   "addOnVersion": "10000",
+   "addonId": "40451140-7f6d-486b-8ea0-143c162e2fd2",
+   "apiVersion": "101051 101052",
+   "author": "clubwratt",
+   "dependsOn": "",
+   "downloads": 2,
+   "folder": "InstantAddOnBrowser",
+   "isLibrary": "",
+   "optionalDependsOn": "",
+   "title": "Instant Add-On Browser",
+   "updatedAt": 1796865769,
+   "version": "InstantAddOnBrowser-1.0.0-2026-12-09T172236"
+  },
   "416eb892-aa32-4a10-8d1a-7ba7cf27cedf/PBsChatAssistant": {
    "addOnVersion": "",
    "addonId": "416eb892-aa32-4a10-8d1a-7ba7cf27cedf",
@@ -2960,13 +2974,13 @@
    "apiVersion": "101048 101049 101050 101051",
    "author": "user562x",
    "dependsOn": "LibUser562",
-   "downloads": 4351,
+   "downloads": 4407,
    "folder": "WhereIsIt",
    "isLibrary": "",
    "optionalDependsOn": "TSCPriceFetcher2",
    "title": "Where Is It?",
-   "updatedAt": 1795416180,
-   "version": "1.8"
+   "updatedAt": 1796869614,
+   "version": "1.9"
   },
   "46afefc4-e422-4c9f-a163-3b7ed6c11a84/TradeQR": {
    "addOnVersion": "6",
@@ -5144,13 +5158,13 @@
    "apiVersion": "101048 101049 101050 101051",
    "author": "user562x",
    "dependsOn": "LibUser562>=33",
-   "downloads": 49,
+   "downloads": 52,
    "folder": "AllinOne",
    "isLibrary": "",
    "optionalDependsOn": "LibRadialMenu AutoConsume VerticalBuffsDebuffs",
    "title": "All In One",
-   "updatedAt": 1796861463,
-   "version": "19.9"
+   "updatedAt": 1796875011,
+   "version": "20.7"
   },
   "7b985ca5-bafc-42c9-be94-041c712725d9/MyExtras": {
    "addOnVersion": "",
@@ -6315,18 +6329,18 @@
    "version": "SatchelExchange-0.13.0-2026-11-29T155848"
   },
   "982ca695-d9e5-4825-84f3-5ff2f5de785a/GuildMarket": {
-   "addOnVersion": "109",
+   "addOnVersion": "132",
    "addonId": "982ca695-d9e5-4825-84f3-5ff2f5de785a",
    "apiVersion": "101051 101052",
    "author": "clubwratt",
    "dependsOn": "",
-   "downloads": 7,
+   "downloads": 20,
    "folder": "GuildMarket",
    "isLibrary": "",
    "optionalDependsOn": "LibConsoleLogger TSCPriceFetcher2 SmartTrader",
    "title": "dev sandbox 7",
-   "updatedAt": 1796862063,
-   "version": "DevSandbox7-0.1.9-2026-12-09T162054"
+   "updatedAt": 1796879440,
+   "version": "DevSandbox7-0.1.32-2026-12-09T211031"
   },
   "989b1df5-3c15-479c-b13d-a42ed8b45214/CombatRecap": {
    "addOnVersion": "9",
@@ -7888,13 +7902,13 @@
    "apiVersion": "101051",
    "author": "codeWarrior82",
    "dependsOn": "LibChatMessage",
-   "downloads": 27,
+   "downloads": 31,
    "folder": "DataCollection",
    "isLibrary": "",
    "optionalDependsOn": "",
    "title": "Data Collection",
-   "updatedAt": 1796703906,
-   "version": "1.3.1"
+   "updatedAt": 1796862446,
+   "version": "1.3.2"
   },
   "be74c988-2267-4f01-a4e5-c54cbf6aba19/SurveyResetter": {
    "addOnVersion": "",
@@ -8429,18 +8443,18 @@
    "version": "4.2 - Online logs hotfix"
   },
   "ca0d62e7-58ab-4ea4-9729-f139cb28a64d/LoreLibrary": {
-   "addOnVersion": "01000136",
+   "addOnVersion": "01000137",
    "addonId": "ca0d62e7-58ab-4ea4-9729-f139cb28a64d",
    "apiVersion": "101051 101050",
    "author": "Shinni42",
    "dependsOn": "LibHarvensAddonSettings",
-   "downloads": 26074,
+   "downloads": 26365,
    "folder": "LoreLibrary",
    "isLibrary": "",
    "optionalDependsOn": "MiniMap VotansMiniMap AUI LibHarvensAddonSettings",
    "title": "Lore Book Locations",
-   "updatedAt": 1796788815,
-   "version": "1.0.136"
+   "updatedAt": 1796875215,
+   "version": "1.0.137"
   },
   "cae51d07-5b11-4feb-ab79-11e17ca47dca/KhajiitFengShui": {
    "addOnVersion": "137",
@@ -11955,7 +11969,7 @@
    "folders": [
     "trialAlerts"
    ],
-   "version": "1.4.7"
+   "version": "1.5.0"
   },
   "35674482-a2ce-4dfb-86f8-519b941a350a": {
    "folders": [
@@ -12171,6 +12185,12 @@
    ],
    "version": "Recovery Convergence update"
   },
+  "40451140-7f6d-486b-8ea0-143c162e2fd2": {
+   "folders": [
+    "InstantAddOnBrowser"
+   ],
+   "version": "InstantAddOnBrowser-1.0.0-2026-12-09T172236"
+  },
   "416eb892-aa32-4a10-8d1a-7ba7cf27cedf": {
    "folders": [
     "PBsChatAssistant"
@@ -12253,7 +12273,7 @@
    "folders": [
     "WhereIsIt"
    ],
-   "version": "1.8"
+   "version": "1.9"
   },
   "46afefc4-e422-4c9f-a163-3b7ed6c11a84": {
    "folders": [
@@ -13219,7 +13239,7 @@
    "folders": [
     "AllinOne"
    ],
-   "version": "19.9"
+   "version": "20.7"
   },
   "7c18ff01-65ca-424a-9797-987227ea3ac6": {
    "folders": [
@@ -13730,7 +13750,7 @@
    "folders": [
     "GuildMarket"
    ],
-   "version": "DevSandbox7-0.1.9-2026-12-09T162054"
+   "version": "DevSandbox7-0.1.32-2026-12-09T211031"
   },
   "989b1df5-3c15-479c-b13d-a42ed8b45214": {
    "folders": [
@@ -14408,7 +14428,7 @@
    "folders": [
     "DataCollection"
    ],
-   "version": "1.3.1"
+   "version": "1.3.2"
   },
   "be74c988-2267-4f01-a4e5-c54cbf6aba19": {
    "folders": [
@@ -14659,7 +14679,7 @@
    "folders": [
     "LoreLibrary"
    ],
-   "version": "1.0.136"
+   "version": "1.0.137"
   },
   "cae51d07-5b11-4feb-ab79-11e17ca47dca": {
    "folders": [
