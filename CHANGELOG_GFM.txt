@@ -1,0 +1,4 @@
+### Version 2026.12.09.08.13 <sub>*(12/09/2026)*</sub>
+
+#### Add-Ons Menu
+* Removed extra checks for <kbd>LibAPH</kbd>'s save functions.

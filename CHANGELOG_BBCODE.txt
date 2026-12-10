@@ -1,0 +1,47 @@
+[b][COLOR="Orange"]Version 2026.12.09.08.13[/COLOR]: [COLOR="Gray"][i](12/09/2026)[/i][/COLOR][/b]
+
+[SIZE="2"][b][COLOR="RoyalBlue"]Add-Ons Menu:[/COLOR][/b][/SIZE]
+[LIST]
+[*] [COLOR="#FF4500"]Removed[/COLOR] [COLOR="#FF4500"]extra checks[/COLOR] for [COLOR="#FF69B4"]LibAPH[/COLOR]'s save functions.
+[/LIST]
+
+[b][COLOR="Orange"]Version 2026.12.09.01.04[/COLOR]: [COLOR="Gray"][i](12/09/2026)[/i][/COLOR][/b]
+
+[SIZE="2"][b][COLOR="RoyalBlue"]Gamepad:[/COLOR][/b][/SIZE]
+[LIST]
+[*] [COLOR="Lime"]Added[/COLOR] [COLOR="Lime"]options entries and keybinds[/COLOR] on [COLOR="#FF69B4"]PC[/COLOR] in gamepad mode.
+[*] [COLOR="Lime"]Added[/COLOR] [COLOR="Lime"]By Author[/COLOR] to the Filter picker in gamepad mode.
+[*] Add-ons with a broken dependency [COLOR="Gray"][i](missing, disabled, out of date)[/i][/COLOR] show red on keyboard and gamepad; the toggle still works.
+[*] Save size, library and add-on counts moved above the Add-Ons title in gamepad mode, clear of the keybind buttons.
+[*] The right stick reaches the screen behind the category name dialog, as in the game's own dialogs.
+[/LIST]
+
+[SIZE="2"][b][COLOR="RoyalBlue"]Add-Ons Menu:[/COLOR][/b][/SIZE]
+[LIST]
+[*] [COLOR="Gray"][i](Potential fix for [COLOR="#FF69B4"]@daimon[/COLOR]'s report I still need more info here as it doesn't really happen on my environment.)[/i][/COLOR]
+[*] [COLOR="#FF6347"]Fixed[/COLOR] a [COLOR="#FF6347"]possible freeze opening the Add-Ons menu[/COLOR]. [COLOR="Gray"][i](bottom checkboxes moved inside the game's layout event)[/i][/COLOR]
+[*] Opens faster with many add-ons, since finding one by name no longer walks the whole list.
+[*] Each add-on's known data is looked up once per check, not twice.
+[*] With PerfectPixel, the red Custom Keybinds Set count sits on its Add-ons, Libraries and Save Size line, in its font.
+[/LIST]
+
+[SIZE="2"][b][COLOR="RoyalBlue"]Bug Report:[/COLOR][/b][/SIZE]
+[LIST]
+[*] [COLOR="Lime"]Added[/COLOR] [COLOR="Lime"]Settings section[/COLOR]: Auto Disable Unused, Suppress Lua Errors, Priority Save On Demand, Saved Variable Alerts and Enable Switching.
+[*] [COLOR="Lime"]Added[/COLOR] [COLOR="Lime"]Add-on Data section[/COLOR]: the data tables' build date and add-on and library counts. [COLOR="Gray"][i]([COLOR="#FF69B4"]PC[/COLOR], [COLOR="#FF69B4"]console[/COLOR] and total)[/i][/COLOR]
+[*] Works in gamepad mode on [COLOR="#FF69B4"]PC[/COLOR], with button hints, sticks to move and resize it, and Options on Y.
+[*] [COLOR="#00FFFF"]/aombugreport[/COLOR] works on [COLOR="#FF69B4"]console[/COLOR] too, with the same controller options.
+[/LIST]
+
+[SIZE="2"][b][COLOR="RoyalBlue"]Error Alerts:[/COLOR][/b][/SIZE]
+[LIST]
+[*] An error that repeats every frame shows at most 3 alerts per add-on every [COLOR="Orange"]10 seconds[/COLOR] and counts as one bug.
+[*] An error in code another add-on runs, such as an APH-CodeRunner box, names that code and leaves the add-on unmarked.
+[*] Error capture starts once APH-On Manager has loaded, not while its file loads.
+[/LIST]
+
+[b][COLOR="Orange"]Version 2026.10.18.01.41[/COLOR]: [COLOR="Gray"][i](10/18/2026)[/i][/COLOR][/b]
+
+[LIST]
+[*] Initial public release.
+[/LIST]

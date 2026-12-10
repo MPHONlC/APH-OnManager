@@ -1,0 +1,11 @@
+libraries = {
+    "LibAPH",
+}
+
+globals = {
+    "APHOnManagerCore",
+}
+
+compatible_addons = {
+    "AddonSelector*",
+}
