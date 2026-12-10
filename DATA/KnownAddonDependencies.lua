@@ -253,6 +253,7 @@ AoM.KnownAddonDependencies = {
 	["GearOverview"] = { "IIfA", "LibAddonMenu-2.0", "LibDebugLogger" },
 	["GeurtsBuildSnapshot"] = { "LibAddonMenu-2.0", "LibDebugLogger" },
 	["GeurtsESOBeastMinimap"] = { "GeurtsWoodlandHUD", "LibAddonMenu-2.0", "LibDebugLogger", "LibGPS", "LibQuestData" },
+	["GeurtsESOBeastPerformance"] = { "LibDebugLogger" },
 	["GeurtsWoodlandHUD"] = { "CQuestTracker", "LibAddonMenu-2.0", "LibDebugLogger", "LibFoodDrinkBuff" },
 	["GoldHouseFinder"] = { "LibAddonMenu-2.0" },
 	["GoliathTimer"] = { "LibGroupCombatStats" },
