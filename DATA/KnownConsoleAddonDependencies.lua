@@ -340,6 +340,7 @@ warmaskTracker	LibNotify
 WarmasktrackerByJH	LibAddonMenu-2.0
 WhatsMissing	LibRadialMenu
 WhereIsIt	TSCPriceFetcher2
+WhichBar	LibHarvensAddonSettings
 WizardsHelper	LibRadialMenu
 wretchedVitalityTracker	LibNotify
 WritReady	LibAddonMenu-2.0

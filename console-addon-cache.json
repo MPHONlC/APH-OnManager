@@ -1373,18 +1373,18 @@
    "version": "1.0.0"
   },
   "21a2a61f-e085-4a88-b299-587a33bff1f5/WWDpad": {
-   "addOnVersion": "22",
+   "addOnVersion": "24",
    "addonId": "21a2a61f-e085-4a88-b299-587a33bff1f5",
    "apiVersion": "101052",
    "author": "FiNk3F13",
    "dependsOn": "WizardsWardrobe LibRadialMenu",
-   "downloads": 24,
+   "downloads": 28,
    "folder": "WWDpad",
    "isLibrary": "",
    "optionalDependsOn": "",
-   "title": "DontD",
-   "updatedAt": 1796666609,
-   "version": "0.7.7"
+   "title": "WWDpad",
+   "updatedAt": 1796923235,
+   "version": "0.7.9"
   },
   "21f0cc83-5ba3-4776-ac75-a5a266fde574/CrutchAlerts": {
    "addOnVersion": "22900",
@@ -3822,6 +3822,20 @@
    "updatedAt": 1784319285,
    "version": "1.3"
   },
+  "5a4c4018-30a5-4e74-a5ea-f55ab5321c55/WhichBar": {
+   "addOnVersion": "1",
+   "addonId": "5a4c4018-30a5-4e74-a5ea-f55ab5321c55",
+   "apiVersion": "101047 101051",
+   "author": "Hopthings",
+   "dependsOn": "",
+   "downloads": 1,
+   "folder": "WhichBar",
+   "isLibrary": "",
+   "optionalDependsOn": "LibHarvensAddonSettings",
+   "title": "WhichBar",
+   "updatedAt": 1796912648,
+   "version": "1.0.0"
+  },
   "5aa01879-0f7a-42e6-a52d-979261f97cf1/WhispersBeyond": {
    "addOnVersion": "",
    "addonId": "5aa01879-0f7a-42e6-a52d-979261f97cf1",
@@ -4463,8 +4477,8 @@
    "isLibrary": "",
    "optionalDependsOn": "LibAddonMenu-2.0 LibStub LibGamepad CrutchAlerts FCOItemSaver",
    "title": "UI",
-   "updatedAt": 1796857900,
-   "version": "v2.2"
+   "updatedAt": 1796934129,
+   "version": "v2.4"
   },
   "68d33b7d-c5e1-4b2e-a1f2-52275806fc62/MailHistoryConsole": {
    "addOnVersion": "1",
@@ -9689,18 +9703,18 @@
    "version": "v2.7"
   },
   "e5420ffd-20f0-4b92-b30a-d74e81cd5e28/LastRites": {
-   "addOnVersion": "10105",
+   "addOnVersion": "10106",
    "addonId": "e5420ffd-20f0-4b92-b30a-d74e81cd5e28",
    "apiVersion": "101050 101051",
    "author": "SugaComa",
    "dependsOn": "",
-   "downloads": 15,
+   "downloads": 18,
    "folder": "LastRites",
    "isLibrary": "False",
    "optionalDependsOn": "LibHarvensAddonSettings",
    "title": "Last Rites",
-   "updatedAt": 1796855486,
-   "version": "1.1.5"
+   "updatedAt": 1796932878,
+   "version": "1.1.6"
   },
   "e54271d9-a6d8-4004-8e2a-6f8ddb3a4045/LibGPS": {
    "addOnVersion": "73",
@@ -11595,7 +11609,7 @@
    "folders": [
     "WWDpad"
    ],
-   "version": "0.7.7"
+   "version": "0.7.9"
   },
   "21f0cc83-5ba3-4776-ac75-a5a266fde574": {
    "folders": [
@@ -12647,6 +12661,12 @@
    ],
    "version": "1.3"
   },
+  "5a4c4018-30a5-4e74-a5ea-f55ab5321c55": {
+   "folders": [
+    "WhichBar"
+   ],
+   "version": "1.0.0"
+  },
   "5aa01879-0f7a-42e6-a52d-979261f97cf1": {
    "folders": [
     "WhispersBeyond"
@@ -12926,7 +12946,7 @@
    "folders": [
     "JHUI"
    ],
-   "version": "v2.2"
+   "version": "v2.4"
   },
   "68d33b7d-c5e1-4b2e-a1f2-52275806fc62": {
    "folders": [
@@ -15239,7 +15259,7 @@
    "folders": [
     "LastRites"
    ],
-   "version": "1.1.5"
+   "version": "1.1.6"
   },
   "e54271d9-a6d8-4004-8e2a-6f8ddb3a4045": {
    "folders": [
