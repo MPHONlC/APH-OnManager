@@ -430,6 +430,7 @@ AoM.KnownAddonDependencies = {
 	["LoudLockpick"] = { "LibAddonMenu-2.0" },
 	["LT-VotansKeybinder"] = { "libAddonKeybinds" },
 	["LT_ShutYerTrap"] = { "pChat", "rchat" },
+	["LT_SimpleDailyCraft"] = { "TamrielTradeCentre", "WritWorthy" },
 	["LucentCitadel"] = { "OdySupportIcons" },
 	["LucentCitadelHelper"] = { "OdySupportIcons" },
 	["LuiExtended"] = { "CombatMetrics", "CrutchAlerts", "DebugLogViewer", "DolgubonsLazyWritCreator", "GamepadMiniChatTabs", "HarvestMap", "LibChatMessage", "LibCombat", "LibCombat2", "LibCustomIcons", "LibCustomNames", "LibDebugLogger", "LibGroupCombatStats", "LibGroupPotionCooldowns", "LibGroupResources", "LibLazyCrafting", "LibMapPins-1.0", "LibSlashCommander", "LootLog", "Pre101046UI", "Taneth", "pChat", "rChat" },
