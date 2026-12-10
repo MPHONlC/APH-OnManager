@@ -262,7 +262,11 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v7
         with:
+          fetch-depth: 0
           ref: main
+
+      - name: Use the released code with only the new data
+        run: python3 .github/scripts/data_only_tree.py
 
       - name: Decide what this run does
         id: mode
@@ -356,7 +360,11 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v7
         with:
+          fetch-depth: 0
           ref: main
+
+      - name: Use the released code with only the new data
+        run: python3 .github/scripts/data_only_tree.py
 
       - name: Decide what this run does
         id: mode
@@ -437,7 +445,11 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v7
         with:
+          fetch-depth: 0
           ref: main
+
+      - name: Use the released code with only the new data
+        run: python3 .github/scripts/data_only_tree.py
 
       - name: Decide what this run does
         id: mode
@@ -472,7 +484,7 @@ jobs:
         with:
           addon_name: 'APH-OnManager'
 
-      - name: Build addon zip (excludes anything in .build-ignore and .build-ignore-console)
+      - name: Build addon zip (manifest files, BuildHash.lua, CHANGELOG.md, LICENSE.md)
         run: |
           mkdir -p /tmp/build/APH-OnManager
           python3 .github/scripts/build_zip.py ./ /tmp/build/APH-OnManager
