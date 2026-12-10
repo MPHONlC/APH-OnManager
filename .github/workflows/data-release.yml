@@ -297,10 +297,10 @@ jobs:
         with:
           addon_name: 'APH-OnManager'
 
-      - name: Build addon zip (excludes anything in .build-ignore)
+      - name: Build addon zip (manifest files, BuildHash.lua, CHANGELOG.md, LICENSE.md)
         run: |
           mkdir -p /tmp/build/APH-OnManager
-          rsync -a --exclude-from=.build-ignore --exclude='.*' --exclude='__*' ./ /tmp/build/APH-OnManager/
+          python3 .github/scripts/build_zip.py ./ /tmp/build/APH-OnManager
           cd /tmp/build && zip -r APH-OnManager-${{ needs.prepare.outputs.version }}.zip APH-OnManager
           echo "zip_file=/tmp/build/APH-OnManager-${{ needs.prepare.outputs.version }}.zip" >> "$GITHUB_ENV"
 
@@ -391,10 +391,10 @@ jobs:
         with:
           addon_name: 'APH-OnManager'
 
-      - name: Build addon zip (excludes anything in .build-ignore)
+      - name: Build addon zip (manifest files, BuildHash.lua, CHANGELOG.md, LICENSE.md)
         run: |
           mkdir -p /tmp/build/APH-OnManager
-          rsync -a --exclude-from=.build-ignore --exclude='.*' --exclude='__*' ./ /tmp/build/APH-OnManager/
+          python3 .github/scripts/build_zip.py ./ /tmp/build/APH-OnManager
           cd /tmp/build && zip -r APH-OnManager-${{ needs.prepare.outputs.version }}.zip APH-OnManager
           echo "zip_file=/tmp/build/APH-OnManager-${{ needs.prepare.outputs.version }}.zip" >> "$GITHUB_ENV"
 
@@ -475,7 +475,7 @@ jobs:
       - name: Build addon zip (excludes anything in .build-ignore and .build-ignore-console)
         run: |
           mkdir -p /tmp/build/APH-OnManager
-          rsync -a --exclude-from=.build-ignore --exclude-from=.build-ignore-console --exclude='.*' --exclude='__*' ./ /tmp/build/APH-OnManager/
+          python3 .github/scripts/build_zip.py ./ /tmp/build/APH-OnManager
           cd /tmp/build && zip -r APH-OnManager-${{ needs.prepare.outputs.version }}.zip APH-OnManager
           echo "zip_file=/tmp/build/APH-OnManager-${{ needs.prepare.outputs.version }}.zip" >> "$GITHUB_ENV"
 

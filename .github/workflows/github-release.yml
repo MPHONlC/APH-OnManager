@@ -101,10 +101,10 @@ jobs:
         with:
           addon_name: 'APH-OnManager'
 
-      - name: Build addon zip (excludes anything in .build-ignore)
+      - name: Build addon zip (manifest files, BuildHash.lua, CHANGELOG.md, LICENSE.md)
         run: |
           mkdir -p /tmp/build/APH-OnManager
-          rsync -a --exclude-from=.build-ignore --exclude='.*' --exclude='__*' ./ /tmp/build/APH-OnManager/
+          python3 .github/scripts/build_zip.py ./ /tmp/build/APH-OnManager
           cd /tmp/build && zip -r APH-OnManager-${{ steps.version.outputs.display_version }}.zip APH-OnManager
           echo "zip_file=/tmp/build/APH-OnManager-${{ steps.version.outputs.display_version }}.zip" >> "$GITHUB_ENV"
 
