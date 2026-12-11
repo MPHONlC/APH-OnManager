@@ -6693,18 +6693,18 @@
    "version": "2.3"
   },
   "a0ab5fa7-1bf9-45fa-9722-72d1292ebcbf/CombatStatMonitor": {
-   "addOnVersion": "123",
+   "addOnVersion": "127",
    "addonId": "a0ab5fa7-1bf9-45fa-9722-72d1292ebcbf",
    "apiVersion": "101050",
    "author": "Bucketmore",
    "dependsOn": "",
-   "downloads": 5,
+   "downloads": 10,
    "folder": "CombatStatMonitor",
    "isLibrary": "",
    "optionalDependsOn": "LibAddonMenu-2.0",
    "title": "Combat Stat Monitor",
-   "updatedAt": 1796902319,
-   "version": "v1.2.3"
+   "updatedAt": 1796991066,
+   "version": "v1.2.7"
   },
   "a10a8862-6862-4916-a685-c75f5a098637/LeadReminder": {
    "addOnVersion": "002",
@@ -8792,6 +8792,20 @@
    "updatedAt": 1792275615,
    "version": "GuildNameTicker-0.5.0-2026-10-17T152007"
   },
+  "d04959ed-589a-4467-bfb0-94548f5ccb79/ESOCGuildDues": {
+   "addOnVersion": "2",
+   "addonId": "d04959ed-589a-4467-bfb0-94548f5ccb79",
+   "apiVersion": "101051",
+   "author": "Khazaril",
+   "dependsOn": "LibHarvensAddonSettings",
+   "downloads": 0,
+   "folder": "ESOCGuildDues",
+   "isLibrary": "",
+   "optionalDependsOn": "",
+   "title": "Guild Dues",
+   "updatedAt": 1796995643,
+   "version": "0.2.0"
+  },
   "d081d271-bda5-4b78-a18c-251878246156/MapPinsTextureFix": {
    "addOnVersion": "",
    "addonId": "d081d271-bda5-4b78-a18c-251878246156",
@@ -9913,18 +9927,18 @@
    "version": "1.0.1"
   },
   "e7fa5b62-6312-4a1b-80ea-b30ff284595a/CombatBar": {
-   "addOnVersion": "30300",
+   "addOnVersion": "30400",
    "addonId": "e7fa5b62-6312-4a1b-80ea-b30ff284595a",
    "apiVersion": "101050",
    "author": "Bucketmore",
    "dependsOn": "",
-   "downloads": 16,
+   "downloads": 19,
    "folder": "CombatBar",
    "isLibrary": "",
    "optionalDependsOn": "FancyActionBar+ ActionBarSkillStyles",
    "title": "Combat Bar",
-   "updatedAt": 1796469402,
-   "version": "v3.3.0"
+   "updatedAt": 1796992673,
+   "version": "v3.4.0"
   },
   "e7fb3635-63a3-4bf5-a669-428406309868/NProgress": {
    "addOnVersion": "6",
@@ -13920,7 +13934,7 @@
    "folders": [
     "CombatStatMonitor"
    ],
-   "version": "v1.2.3"
+   "version": "v1.2.7"
   },
   "a10a8862-6862-4916-a685-c75f5a098637": {
    "folders": [
@@ -14839,6 +14853,12 @@
    ],
    "version": "GuildNameTicker-0.5.0-2026-10-17T152007"
   },
+  "d04959ed-589a-4467-bfb0-94548f5ccb79": {
+   "folders": [
+    "ESOCGuildDues"
+   ],
+   "version": "0.2.0"
+  },
   "d081d271-bda5-4b78-a18c-251878246156": {
    "folders": [
     "MapPinsTextureFix"
@@ -15349,7 +15369,7 @@
    "folders": [
     "CombatBar"
    ],
-   "version": "v3.3.0"
+   "version": "v3.4.0"
   },
   "e7fb3635-63a3-4bf5-a669-428406309868": {
    "folders": [

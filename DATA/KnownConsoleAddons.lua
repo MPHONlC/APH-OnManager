@@ -151,12 +151,12 @@ ClearSight		1.2.6	101050	ClearSight	SugaComa	c720ddc7-a982-4027-ac83-204540d2b01
 CollectablesTesting		1.0.8	101047	CollectablesTesting	brossin13	9cb042d4-e427-4f0c-9c9c-48e1a355c970
 CollectThemAll		1.2.2	101048 101049 101050	Collect Them All	Springpeace2575	75167780-fb8c-479c-86be-c0a208443b97
 CombatAlerts	207040	2.7.4	101051 101052	Code's Combat Alerts	code65536	fe065445-3217-4a76-8932-23a0a1c9c16c
-CombatBar	30300	v3.3.0	101050	Combat Bar	Bucketmore	e7fa5b62-6312-4a1b-80ea-b30ff284595a
+CombatBar	30400	v3.4.0	101050	Combat Bar	Bucketmore	e7fa5b62-6312-4a1b-80ea-b30ff284595a
 CombatFPSBooster	10505	1.5.5	101050 101051	Tetsu's Combat FPS Booster	Tetsurion	2edefdf7-97a0-476e-98a0-f76c40976159
 CombatIntel	206	v0.8	101051 101052	Combat Intel	m1lkst3ak	3cf277b0-912b-487a-8849-fed141b66e38
 CombatMascot	32	V6.1	101048 101049 101050 101051	Combat Mascot	Bucketmore	1496058e-eb41-4f99-bc99-591195752a8e
 CombatRecap	9	1.0.2	101050 101051	Combat Recap	TheGreyWolf98	989b1df5-3c15-479c-b13d-a42ed8b45214
-CombatStatMonitor	123	v1.2.3	101050	Combat Stat Monitor	Bucketmore	a0ab5fa7-1bf9-45fa-9722-72d1292ebcbf
+CombatStatMonitor	127	v1.2.7	101050	Combat Stat Monitor	Bucketmore	a0ab5fa7-1bf9-45fa-9722-72d1292ebcbf
 CombatStatus-Console	0.1	0.1	101040	CombatStatus-Console	The_SkyNomad	669db721-3682-4957-9a09-a06172f0b3e0
 CombatTopHealthbar		2025.05.29	101046	CombatTopHealthbar	Masteroshi430	7c18ff01-65ca-424a-9797-987227ea3ac6
 CompanionPerkTracker		1	101042	CompanionPerkTracker	thewizadt	2ba17e7a-2f45-4f82-a82a-681663f5063e
@@ -222,6 +222,7 @@ EsoBuildCompanion	8	0.6.0	101047 101051	ESO Build Companion	Hopthings	5fd04a8a-6
 ESOBuildTracker	4	0.3.0	101050	ESO Build Tracker - Prototype	ItsCraniBaby1	23c4dbd3-8273-4fc3-8416-f6c79eeb76ab
 ESOCCPPresets	6	1.0.5	101051	CP Presets	Khazaril	365347f8-e16a-45e1-9416-68b2cd63ad06
 ESOCGoldDigger	19	0.9.3	101051	Gold Digger	Khazaril	e739c3a3-b9ea-4ac4-afff-0962e63338c6
+ESOCGuildDues	2	0.2.0	101051	Guild Dues	Khazaril	d04959ed-589a-4467-bfb0-94548f5ccb79
 ESOCHighAchiever	2	0.2.0	101051	High Achiever	Khazaril	acff27a7-c726-484e-a8a2-5f2d1c9dfbf0
 ESOCKeepMyCrafts	35	2.15.0	101051	Quartermaster	Khazaril	1a7bde87-8418-49dc-accc-d7b6cc6313bd
 ESOCompanionQRTest	18	0.9.1	101051	ESO Companion	Khazaril	cbd43537-05b7-405f-b75d-511a3ceb083b
