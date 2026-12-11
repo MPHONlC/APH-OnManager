@@ -287,7 +287,7 @@ SavedChatMessages	LibHarvensAddonSettings	LibRadialMenu-ConsoleLibrary
 ScoreboardRemastered	LibAddonMenu-2.0	LibFights	LibHarvensAddonSettings
 ScryersLedger	LibHarvensAddonSettings
 Seamstress	LibHarvensAddonSettings
-SetTracker	LibHarvensAddonSettings-1.0
+SetTracker	LibHarvensAddonSettings
 ShogrinUI	LibAddonMenu-2.0	LibSlashCommander
 ShoppingList	LibConsoleLogger	LibHarvensAddonSettings
 ShowEquipped	LibHarvensAddonSettings

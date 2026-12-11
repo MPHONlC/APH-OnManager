@@ -1890,6 +1890,20 @@
    "updatedAt": 1793330831,
    "version": "1.7.0"
   },
+  "2c2744d5-acf2-46ce-a034-9a883845a8c8/ShoppingList": {
+   "addOnVersion": "100",
+   "addonId": "2c2744d5-acf2-46ce-a034-9a883845a8c8",
+   "apiVersion": "101051 101052",
+   "author": "clubwratt",
+   "dependsOn": "",
+   "downloads": 0,
+   "folder": "ShoppingList",
+   "isLibrary": "",
+   "optionalDependsOn": "LibHarvensAddonSettings LibConsoleLogger",
+   "title": "dev sandbox 8",
+   "updatedAt": 1797022854,
+   "version": "DevSandbox8-0.1.0-2026-12-11T130046"
+  },
   "2c6301b6-2c09-4282-9496-84ffcb7577ce/LibNotify": {
    "addOnVersion": "",
    "addonId": "2c6301b6-2c09-4282-9496-84ffcb7577ce",
@@ -6334,27 +6348,27 @@
    "apiVersion": "101050",
    "author": "clubwratt",
    "dependsOn": "",
-   "downloads": 814,
+   "downloads": 882,
    "folder": "SatchelExchange",
    "isLibrary": "",
    "optionalDependsOn": "LibConsoleLogger LibRadialMenu",
    "title": "Satchel Exchange",
-   "updatedAt": 1796885267,
-   "version": "SatchelExchange-0.14.0-2026-12-09T224733"
+   "updatedAt": 1797014263,
+   "version": "SatchelExchange-0.14.1-2026-12-11T103526"
   },
   "982ca695-d9e5-4825-84f3-5ff2f5de785a/GuildMarket": {
-   "addOnVersion": "160",
+   "addOnVersion": "164",
    "addonId": "982ca695-d9e5-4825-84f3-5ff2f5de785a",
    "apiVersion": "101051 101052",
    "author": "clubwratt",
    "dependsOn": "",
-   "downloads": 39,
+   "downloads": 41,
    "folder": "GuildMarket",
    "isLibrary": "",
    "optionalDependsOn": "LibConsoleLogger TSCPriceFetcher2 SmartTrader",
    "title": "dev sandbox 7",
-   "updatedAt": 1796977481,
-   "version": "DevSandbox7-0.1.60-2026-12-11T002430"
+   "updatedAt": 1797021980,
+   "version": "DevSandbox7-0.1.64-2026-12-11T124610"
   },
   "989b1df5-3c15-479c-b13d-a42ed8b45214/CombatRecap": {
    "addOnVersion": "9",
@@ -6583,16 +6597,16 @@
   "9e3a7462-c06e-4ee2-a7da-ac5279f979c8/SetTracker": {
    "addOnVersion": "",
    "addonId": "9e3a7462-c06e-4ee2-a7da-ac5279f979c8",
-   "apiVersion": "101051",
+   "apiVersion": "101050 101051",
    "author": "SugaComa",
    "dependsOn": "",
-   "downloads": 68,
+   "downloads": 77,
    "folder": "SetTracker",
    "isLibrary": "",
-   "optionalDependsOn": "LibHarvensAddonSettings-1.0",
+   "optionalDependsOn": "LibHarvensAddonSettings",
    "title": "Set Perk Tracker",
-   "updatedAt": 1793739318,
-   "version": "0.3.0"
+   "updatedAt": 1797017460,
+   "version": "0.4.4"
   },
   "9e55edc2-32f8-4c75-b87c-e921fd53e9cf/AlternateDeathRecap": {
    "addOnVersion": "30200",
@@ -8168,13 +8182,13 @@
    "apiVersion": "101051",
    "author": "Toudidef",
    "dependsOn": "",
-   "downloads": 4,
+   "downloads": 6,
    "folder": "TrueImperialCity",
    "isLibrary": "",
    "optionalDependsOn": "LibAddonMenu-2.0",
    "title": "True Imperial City",
-   "updatedAt": 1796858956,
-   "version": "0.3"
+   "updatedAt": 1797020241,
+   "version": "1.0"
   },
   "c41f5a50-974f-45e6-a218-e99590da3841/M0RMarkers": {
    "addOnVersion": "222",
@@ -9638,13 +9652,13 @@
    "apiVersion": "101051",
    "author": "Toudidef",
    "dependsOn": "LibAddonMenu-2.0 LibGroupBroadcast LibGroupCombatStats LibGroupResources",
-   "downloads": 36,
+   "downloads": 46,
    "folder": "AeternalGroupTools",
    "isLibrary": "",
    "optionalDependsOn": "",
    "title": "Aeternal Group Tools",
-   "updatedAt": 1796850577,
-   "version": "1.8"
+   "updatedAt": 1797022253,
+   "version": "1.9"
   },
   "e42700aa-3021-495e-9ff4-9e83377c9f99/ContainerHighlighter": {
    "addOnVersion": "651",
@@ -9717,18 +9731,18 @@
    "version": "v2.7"
   },
   "e5420ffd-20f0-4b92-b30a-d74e81cd5e28/LastRites": {
-   "addOnVersion": "10106",
+   "addOnVersion": "10107",
    "addonId": "e5420ffd-20f0-4b92-b30a-d74e81cd5e28",
    "apiVersion": "101050 101051",
    "author": "SugaComa",
    "dependsOn": "",
-   "downloads": 18,
+   "downloads": 22,
    "folder": "LastRites",
    "isLibrary": "False",
    "optionalDependsOn": "LibHarvensAddonSettings",
    "title": "Last Rites",
-   "updatedAt": 1796932878,
-   "version": "1.1.6"
+   "updatedAt": 1797011094,
+   "version": "1.1.7"
   },
   "e54271d9-a6d8-4004-8e2a-6f8ddb3a4045/LibGPS": {
    "addOnVersion": "73",
@@ -10150,6 +10164,20 @@
    "updatedAt": 1796806443,
    "version": "DevSandbox6-0.56.8-2026-12-09T005354"
   },
+  "ed37afd4-6e96-4c8d-8142-813ef111c2c8/SatchelExchange": {
+   "addOnVersion": "",
+   "addonId": "ed37afd4-6e96-4c8d-8142-813ef111c2c8",
+   "apiVersion": "101050",
+   "author": "clubwratt",
+   "dependsOn": "",
+   "downloads": 66,
+   "folder": "SatchelExchange",
+   "isLibrary": "",
+   "optionalDependsOn": "LibConsoleLogger LibRadialMenu",
+   "title": "dev sandbox 6",
+   "updatedAt": 1797022457,
+   "version": "SatchelExchange-0.15.0-2026-12-11T125409"
+  },
   "ee217f7c-81b5-40dc-beb5-a6a184260d9d/Zaji": {
    "addOnVersion": "3",
    "addonId": "ee217f7c-81b5-40dc-beb5-a6a184260d9d",
@@ -10359,20 +10387,6 @@
    "title": "dev sandbox 4",
    "updatedAt": 1795591316,
    "version": "HomeStationMarker-0.1.0-2026-11-24T232149"
-  },
-  "f1ff5991-4d9f-4a14-9f81-0a1f8c323837/ShoppingList": {
-   "addOnVersion": "100",
-   "addonId": "f1ff5991-4d9f-4a14-9f81-0a1f8c323837",
-   "apiVersion": "101051 101052",
-   "author": "clubwratt",
-   "dependsOn": "",
-   "downloads": 7,
-   "folder": "ShoppingList",
-   "isLibrary": "",
-   "optionalDependsOn": "LibHarvensAddonSettings LibConsoleLogger",
-   "title": "Shopping List",
-   "updatedAt": 1796529176,
-   "version": "ShoppingList-0.1.0-2026-12-05T195248"
   },
   "f2495833-84b0-4142-8a25-f2063d0f0a23/GuildTraderTracker": {
    "addOnVersion": "",
@@ -11846,6 +11860,12 @@
     "PBsTargetPlayer"
    ],
    "version": "1.7.0"
+  },
+  "2c2744d5-acf2-46ce-a034-9a883845a8c8": {
+   "folders": [
+    "ShoppingList"
+   ],
+   "version": "DevSandbox8-0.1.0-2026-12-11T130046"
   },
   "2c6301b6-2c09-4282-9496-84ffcb7577ce": {
    "folders": [
@@ -13778,13 +13798,13 @@
    "folders": [
     "SatchelExchange"
    ],
-   "version": "SatchelExchange-0.14.0-2026-12-09T224733"
+   "version": "SatchelExchange-0.14.1-2026-12-11T103526"
   },
   "982ca695-d9e5-4825-84f3-5ff2f5de785a": {
    "folders": [
     "GuildMarket"
    ],
-   "version": "DevSandbox7-0.1.60-2026-12-11T002430"
+   "version": "DevSandbox7-0.1.64-2026-12-11T124610"
   },
   "989b1df5-3c15-479c-b13d-a42ed8b45214": {
    "folders": [
@@ -13886,7 +13906,7 @@
    "folders": [
     "SetTracker"
    ],
-   "version": "0.3.0"
+   "version": "0.4.4"
   },
   "9e55edc2-32f8-4c75-b87c-e921fd53e9cf": {
    "folders": [
@@ -14579,7 +14599,7 @@
    "folders": [
     "TrueImperialCity"
    ],
-   "version": "0.3"
+   "version": "1.0"
   },
   "c41f5a50-974f-45e6-a218-e99590da3841": {
    "folders": [
@@ -15242,7 +15262,7 @@
    "folders": [
     "AeternalGroupTools"
    ],
-   "version": "1.8"
+   "version": "1.9"
   },
   "e42700aa-3021-495e-9ff4-9e83377c9f99": {
    "folders": [
@@ -15279,7 +15299,7 @@
    "folders": [
     "LastRites"
    ],
-   "version": "1.1.6"
+   "version": "1.1.7"
   },
   "e54271d9-a6d8-4004-8e2a-6f8ddb3a4045": {
    "folders": [
@@ -15470,9 +15490,9 @@
   },
   "ed37afd4-6e96-4c8d-8142-813ef111c2c8": {
    "folders": [
-    "GuildSalesLedger"
+    "SatchelExchange"
    ],
-   "version": "DevSandbox6-0.56.8-2026-12-09T005354"
+   "version": "SatchelExchange-0.15.0-2026-12-11T125409"
   },
   "ee217f7c-81b5-40dc-beb5-a6a184260d9d": {
    "folders": [
@@ -15565,12 +15585,6 @@
     "HomeStationMarker"
    ],
    "version": "HomeStationMarker-0.1.0-2026-11-24T232149"
-  },
-  "f1ff5991-4d9f-4a14-9f81-0a1f8c323837": {
-   "folders": [
-    "ShoppingList"
-   ],
-   "version": "ShoppingList-0.1.0-2026-12-05T195248"
   },
   "f2495833-84b0-4142-8a25-f2063d0f0a23": {
    "folders": [
