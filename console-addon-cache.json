@@ -2232,13 +2232,13 @@
    "apiVersion": "101051",
    "author": "codeWarrior82",
    "dependsOn": "LibAddonMenu-2.0>=42 LibChatMessage",
-   "downloads": 53,
+   "downloads": 54,
    "folder": "trialAlerts",
    "isLibrary": "",
    "optionalDependsOn": "LibNotify",
    "title": "Trial Alerts",
-   "updatedAt": 1796901835,
-   "version": "1.5.4"
+   "updatedAt": 1796957843,
+   "version": "1.5.5"
   },
   "35674482-a2ce-4dfb-86f8-519b941a350a/LibLoreLibraryCesarska": {
    "addOnVersion": "",
@@ -2867,8 +2867,8 @@
    "isLibrary": "",
    "optionalDependsOn": "LibGroupBroadcast LibConsoleLogger",
    "title": "dev sandbox",
-   "updatedAt": 1796602945,
-   "version": "PvPUAPatch-5.29.0-2026-12-06T162212"
+   "updatedAt": 1796971787,
+   "version": "PvPUAPatch-5.32.0-2026-12-10T224938"
   },
   "438e8153-db0e-4264-87cb-29c1d97e20ef/PullCard": {
    "addOnVersion": "20",
@@ -3505,14 +3505,14 @@
    "addonId": "5079d9ce-7098-43fd-8b50-42b172512fd7",
    "apiVersion": "101048 101049 101050 101051",
    "author": "clubwratt",
-   "dependsOn": "",
-   "downloads": 587,
+   "dependsOn": "LibHarvensAddonSettings",
+   "downloads": 630,
    "folder": "PvPUAPatch",
    "isLibrary": "",
    "optionalDependsOn": "LibGroupBroadcast LibConsoleLogger",
    "title": "PvP UA (Patch)",
-   "updatedAt": 1794550046,
-   "version": "PvPUAPatch-5.7.1-2026-11-12T220718"
+   "updatedAt": 1796971662,
+   "version": "PvPUAPatch-5.31.0-2026-12-10T224733"
   },
   "50a4c919-aff0-4475-8614-eb2576d6b6d9/Update47Tweaker": {
    "addOnVersion": "",
@@ -5172,13 +5172,13 @@
    "apiVersion": "101048 101049 101050 101051",
    "author": "user562x",
    "dependsOn": "LibUser562>=33",
-   "downloads": 52,
+   "downloads": 53,
    "folder": "AllinOne",
    "isLibrary": "",
    "optionalDependsOn": "LibRadialMenu AutoConsume VerticalBuffsDebuffs",
    "title": "All In One",
-   "updatedAt": 1796875011,
-   "version": "20.7"
+   "updatedAt": 1796967245,
+   "version": "21.1"
   },
   "7b985ca5-bafc-42c9-be94-041c712725d9/MyExtras": {
    "addOnVersion": "",
@@ -6203,18 +6203,18 @@
    "version": "1.0.18"
   },
   "94bc4d4b-c591-40ac-9ac2-67a222c55f83/BadBatch": {
-   "addOnVersion": "502",
+   "addOnVersion": "506",
    "addonId": "94bc4d4b-c591-40ac-9ac2-67a222c55f83",
    "apiVersion": "101051 101052",
    "author": "RustedHulk",
    "dependsOn": "",
-   "downloads": 22,
+   "downloads": 44,
    "folder": "BadBatch",
    "isLibrary": "",
    "optionalDependsOn": "LibHarvensAddonSettings LibVotans",
    "title": "The Bad Batch",
-   "updatedAt": 1796665815,
-   "version": " 0.5.2"
+   "updatedAt": 1796969838,
+   "version": "0.5.6"
   },
   "9526cff9-d7f1-4c3c-a96b-aecfb0daa347/feedingFrenzyTracker": {
    "addOnVersion": "",
@@ -6343,18 +6343,18 @@
    "version": "SatchelExchange-0.14.0-2026-12-09T224733"
   },
   "982ca695-d9e5-4825-84f3-5ff2f5de785a/GuildMarket": {
-   "addOnVersion": "152",
+   "addOnVersion": "159",
    "addonId": "982ca695-d9e5-4825-84f3-5ff2f5de785a",
    "apiVersion": "101051 101052",
    "author": "clubwratt",
    "dependsOn": "",
-   "downloads": 34,
+   "downloads": 39,
    "folder": "GuildMarket",
    "isLibrary": "",
    "optionalDependsOn": "LibConsoleLogger TSCPriceFetcher2 SmartTrader",
    "title": "dev sandbox 7",
-   "updatedAt": 1796956341,
-   "version": "DevSandbox7-0.1.52-2026-12-10T183212"
+   "updatedAt": 1796971542,
+   "version": "DevSandbox7-0.1.59-2026-12-10T224533"
   },
   "989b1df5-3c15-479c-b13d-a42ed8b45214/CombatRecap": {
    "addOnVersion": "9",
@@ -8457,18 +8457,18 @@
    "version": "4.2 - Online logs hotfix"
   },
   "ca0d62e7-58ab-4ea4-9729-f139cb28a64d/LoreLibrary": {
-   "addOnVersion": "01000137",
+   "addOnVersion": "01000138",
    "addonId": "ca0d62e7-58ab-4ea4-9729-f139cb28a64d",
    "apiVersion": "101051 101050",
    "author": "Shinni42",
    "dependsOn": "LibHarvensAddonSettings",
-   "downloads": 26365,
+   "downloads": 26655,
    "folder": "LoreLibrary",
    "isLibrary": "",
    "optionalDependsOn": "MiniMap VotansMiniMap AUI LibHarvensAddonSettings",
    "title": "Lore Book Locations",
-   "updatedAt": 1796875215,
-   "version": "1.0.137"
+   "updatedAt": 1796961614,
+   "version": "1.0.138"
   },
   "cae51d07-5b11-4feb-ab79-11e17ca47dca/KhajiitFengShui": {
    "addOnVersion": "137",
@@ -11983,7 +11983,7 @@
    "folders": [
     "trialAlerts"
    ],
-   "version": "1.5.4"
+   "version": "1.5.5"
   },
   "35674482-a2ce-4dfb-86f8-519b941a350a": {
    "folders": [
@@ -12233,7 +12233,7 @@
    "folders": [
     "PvPUAPatch"
    ],
-   "version": "PvPUAPatch-5.29.0-2026-12-06T162212"
+   "version": "PvPUAPatch-5.32.0-2026-12-10T224938"
   },
   "438e8153-db0e-4264-87cb-29c1d97e20ef": {
    "folders": [
@@ -12522,7 +12522,7 @@
    "folders": [
     "PvPUAPatch"
    ],
-   "version": "PvPUAPatch-5.7.1-2026-11-12T220718"
+   "version": "PvPUAPatch-5.31.0-2026-12-10T224733"
   },
   "50a4c919-aff0-4475-8614-eb2576d6b6d9": {
    "folders": [
@@ -13259,7 +13259,7 @@
    "folders": [
     "AllinOne"
    ],
-   "version": "20.7"
+   "version": "21.1"
   },
   "7c18ff01-65ca-424a-9797-987227ea3ac6": {
    "folders": [
@@ -13708,7 +13708,7 @@
    "folders": [
     "BadBatch"
    ],
-   "version": " 0.5.2"
+   "version": "0.5.6"
   },
   "9526cff9-d7f1-4c3c-a96b-aecfb0daa347": {
    "folders": [
@@ -13770,7 +13770,7 @@
    "folders": [
     "GuildMarket"
    ],
-   "version": "DevSandbox7-0.1.52-2026-12-10T183212"
+   "version": "DevSandbox7-0.1.59-2026-12-10T224533"
   },
   "989b1df5-3c15-479c-b13d-a42ed8b45214": {
    "folders": [
@@ -14699,7 +14699,7 @@
    "folders": [
     "LoreLibrary"
    ],
-   "version": "1.0.137"
+   "version": "1.0.138"
   },
   "cae51d07-5b11-4feb-ab79-11e17ca47dca": {
    "folders": [
