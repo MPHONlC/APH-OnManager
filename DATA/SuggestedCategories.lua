@@ -1021,6 +1021,7 @@ AoM.SuggestedCategories = {
 	["Killz"] = "PvP",
 	["KillZaeler"] = "Data Mods",
 	["KindlerBeggarLiarThief"] = "Info, Plug-in Bars",
+	["KingOfTheKill"] = "PvP",
 	["KMailMaterials"] = "Utility Mods",
 	["KnownVendorFilter"] = "Auction House & Vendors",
 	["KozyEsoBuildPort"] = "Utility Mods",
