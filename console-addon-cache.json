@@ -5951,18 +5951,18 @@
    "version": "1.0.4"
   },
   "907d1030-3b91-4fa4-a87d-05125dec0012/PBsCombatAssistant": {
-   "addOnVersion": "10",
+   "addOnVersion": "11",
    "addonId": "907d1030-3b91-4fa4-a87d-05125dec0012",
    "apiVersion": "101050 101051",
    "author": "PinkBanther",
    "dependsOn": "",
-   "downloads": 10,
+   "downloads": 17,
    "folder": "PBsCombatAssistant",
    "isLibrary": "",
    "optionalDependsOn": "LibHarvensAddonSettings>=20106",
    "title": "PinkB's CombatAssistant Original by Meru-Sawa",
-   "updatedAt": 1796890463,
-   "version": "0.6.0"
+   "updatedAt": 1796980185,
+   "version": "0.7.0"
   },
   "90c97baa-6170-421f-bd23-7fd88500168d/LibMessagePlugin": {
    "addOnVersion": "110",
@@ -6343,7 +6343,7 @@
    "version": "SatchelExchange-0.14.0-2026-12-09T224733"
   },
   "982ca695-d9e5-4825-84f3-5ff2f5de785a/GuildMarket": {
-   "addOnVersion": "159",
+   "addOnVersion": "160",
    "addonId": "982ca695-d9e5-4825-84f3-5ff2f5de785a",
    "apiVersion": "101051 101052",
    "author": "clubwratt",
@@ -6353,8 +6353,8 @@
    "isLibrary": "",
    "optionalDependsOn": "LibConsoleLogger TSCPriceFetcher2 SmartTrader",
    "title": "dev sandbox 7",
-   "updatedAt": 1796971542,
-   "version": "DevSandbox7-0.1.59-2026-12-10T224533"
+   "updatedAt": 1796977481,
+   "version": "DevSandbox7-0.1.60-2026-12-11T002430"
   },
   "989b1df5-3c15-479c-b13d-a42ed8b45214/CombatRecap": {
    "addOnVersion": "9",
@@ -7216,13 +7216,13 @@
    "apiVersion": "101050",
    "author": "BLKx777",
    "dependsOn": "",
-   "downloads": 193,
+   "downloads": 204,
    "folder": "UnchainedHelper",
    "isLibrary": "",
-   "optionalDependsOn": "LibAddonMenu-2.0",
+   "optionalDependsOn": "LibAddonMenu-2.0 LibGroupBroadcast",
    "title": "Unchained Helper",
-   "updatedAt": 1795662426,
-   "version": "4"
+   "updatedAt": 1796974344,
+   "version": "5"
   },
   "acff27a7-c726-484e-a8a2-5f2d1c9dfbf0/ESOCHighAchiever": {
    "addOnVersion": "2",
@@ -13599,7 +13599,7 @@
    "folders": [
     "PBsCombatAssistant"
    ],
-   "version": "0.6.0"
+   "version": "0.7.0"
   },
   "90c97baa-6170-421f-bd23-7fd88500168d": {
    "folders": [
@@ -13770,7 +13770,7 @@
    "folders": [
     "GuildMarket"
    ],
-   "version": "DevSandbox7-0.1.59-2026-12-10T224533"
+   "version": "DevSandbox7-0.1.60-2026-12-11T002430"
   },
   "989b1df5-3c15-479c-b13d-a42ed8b45214": {
    "folders": [
@@ -14146,7 +14146,7 @@
    "folders": [
     "UnchainedHelper"
    ],
-   "version": "4"
+   "version": "5"
   },
   "acff27a7-c726-484e-a8a2-5f2d1c9dfbf0": {
    "folders": [

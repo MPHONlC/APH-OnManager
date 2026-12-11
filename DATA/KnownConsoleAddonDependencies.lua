@@ -326,7 +326,7 @@ TrueImperialCity	LibAddonMenu-2.0
 TruePvPAlert	LibAddonMenu-2.0
 TrueStatsDisplayer	LibAddonMenu-2.0
 turningTideTracker	LibNotify
-UnchainedHelper	LibAddonMenu-2.0
+UnchainedHelper	LibAddonMenu-2.0	LibGroupBroadcast
 UniversalEffectTracker	LibHarvensAddonSettings	LibRadialMenu
 ValknarrTheme	LibAddonMenu-2.0	ValknarrUIE
 ValknarrUIE	LibHarvensAddonSettings	LibRadialMenu
