@@ -4472,13 +4472,13 @@
    "apiVersion": "101050 101051",
    "author": "j.hhh",
    "dependsOn": "",
-   "downloads": 13,
+   "downloads": 18,
    "folder": "JHUI",
    "isLibrary": "",
    "optionalDependsOn": "LibAddonMenu-2.0 LibStub LibGamepad CrutchAlerts FCOItemSaver",
    "title": "UI",
-   "updatedAt": 1796934129,
-   "version": "v2.4"
+   "updatedAt": 1796943248,
+   "version": "v2.7"
   },
   "68d33b7d-c5e1-4b2e-a1f2-52275806fc62/MailHistoryConsole": {
    "addOnVersion": "1",
@@ -6343,18 +6343,18 @@
    "version": "SatchelExchange-0.14.0-2026-12-09T224733"
   },
   "982ca695-d9e5-4825-84f3-5ff2f5de785a/GuildMarket": {
-   "addOnVersion": "145",
+   "addOnVersion": "152",
    "addonId": "982ca695-d9e5-4825-84f3-5ff2f5de785a",
    "apiVersion": "101051 101052",
    "author": "clubwratt",
    "dependsOn": "",
-   "downloads": 27,
+   "downloads": 34,
    "folder": "GuildMarket",
    "isLibrary": "",
    "optionalDependsOn": "LibConsoleLogger TSCPriceFetcher2 SmartTrader",
    "title": "dev sandbox 7",
-   "updatedAt": 1796898408,
-   "version": "DevSandbox7-0.1.45-2026-12-10T022637"
+   "updatedAt": 1796956341,
+   "version": "DevSandbox7-0.1.52-2026-12-10T183212"
   },
   "989b1df5-3c15-479c-b13d-a42ed8b45214/CombatRecap": {
    "addOnVersion": "9",
@@ -12946,7 +12946,7 @@
    "folders": [
     "JHUI"
    ],
-   "version": "v2.4"
+   "version": "v2.7"
   },
   "68d33b7d-c5e1-4b2e-a1f2-52275806fc62": {
    "folders": [
@@ -13770,7 +13770,7 @@
    "folders": [
     "GuildMarket"
    ],
-   "version": "DevSandbox7-0.1.45-2026-12-10T022637"
+   "version": "DevSandbox7-0.1.52-2026-12-10T183212"
   },
   "989b1df5-3c15-479c-b13d-a42ed8b45214": {
    "folders": [
