@@ -530,6 +530,7 @@ AoM.SuggestedCategories = {
 	["DryzlerElderGeekNetTaunt"] = "Buff, Debuff, Spell",
 	["DsRGuildHall"] = "Group, Guild & Friends",
 	["DsRPlayerDBData"] = "Libraries",
+	["DualBarSkills"] = "Graphic UI Mods",
 	["DungeonChampions"] = "Map, Coords, Compasses",
 	["DungeonFinderPlus"] = "Graphic UI Mods",
 	["DungeonGear"] = "Character Advancement",
