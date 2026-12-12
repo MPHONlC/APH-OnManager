@@ -14,6 +14,20 @@
    "updatedAt": 1792910297,
    "version": "1.3.0"
   },
+  "01931420-b794-49a6-b4ae-4947d58a439d/WhichBar": {
+   "addOnVersion": "1",
+   "addonId": "01931420-b794-49a6-b4ae-4947d58a439d",
+   "apiVersion": "101047 101051",
+   "author": "Hopthings",
+   "dependsOn": "",
+   "downloads": 0,
+   "folder": "WhichBar",
+   "isLibrary": "",
+   "optionalDependsOn": "LibHarvensAddonSettings",
+   "title": "WhichBar",
+   "updatedAt": 1797058301,
+   "version": "1.0.0"
+  },
   "0308c3b9-4770-4548-939d-cc4550f58fcc/PBsReticle": {
    "addOnVersion": "110",
    "addonId": "0308c3b9-4770-4548-939d-cc4550f58fcc",
@@ -1891,18 +1905,18 @@
    "version": "1.7.0"
   },
   "2c2744d5-acf2-46ce-a034-9a883845a8c8/ShoppingList": {
-   "addOnVersion": "100",
+   "addOnVersion": "200",
    "addonId": "2c2744d5-acf2-46ce-a034-9a883845a8c8",
    "apiVersion": "101051 101052",
    "author": "clubwratt",
    "dependsOn": "",
-   "downloads": 0,
+   "downloads": 2,
    "folder": "ShoppingList",
    "isLibrary": "",
    "optionalDependsOn": "LibHarvensAddonSettings LibConsoleLogger",
    "title": "dev sandbox 8",
-   "updatedAt": 1797022854,
-   "version": "DevSandbox8-0.1.0-2026-12-11T130046"
+   "updatedAt": 1797044035,
+   "version": "DevSandbox8-0.2.0-2026-12-11T185347"
   },
   "2c6301b6-2c09-4282-9496-84ffcb7577ce/LibNotify": {
    "addOnVersion": "",
@@ -3836,20 +3850,6 @@
    "updatedAt": 1784319285,
    "version": "1.3"
   },
-  "5a4c4018-30a5-4e74-a5ea-f55ab5321c55/WhichBar": {
-   "addOnVersion": "1",
-   "addonId": "5a4c4018-30a5-4e74-a5ea-f55ab5321c55",
-   "apiVersion": "101047 101051",
-   "author": "Hopthings",
-   "dependsOn": "",
-   "downloads": 1,
-   "folder": "WhichBar",
-   "isLibrary": "",
-   "optionalDependsOn": "LibHarvensAddonSettings",
-   "title": "WhichBar",
-   "updatedAt": 1796912648,
-   "version": "1.0.0"
-  },
   "5aa01879-0f7a-42e6-a52d-979261f97cf1/WhispersBeyond": {
    "addOnVersion": "",
    "addonId": "5aa01879-0f7a-42e6-a52d-979261f97cf1",
@@ -5191,8 +5191,8 @@
    "isLibrary": "",
    "optionalDependsOn": "LibRadialMenu AutoConsume VerticalBuffsDebuffs",
    "title": "All In One",
-   "updatedAt": 1797042040,
-   "version": "21.5"
+   "updatedAt": 1797053185,
+   "version": "22.5"
   },
   "7b985ca5-bafc-42c9-be94-041c712725d9/MyExtras": {
    "addOnVersion": "",
@@ -5263,6 +5263,20 @@
    "title": "Murf's Timer",
    "updatedAt": 1789821137,
    "version": "1.2.7"
+  },
+  "7cf5ea66-39a9-4b42-b487-f90eea4ab202/BetterCharacterOverview": {
+   "addOnVersion": "20101",
+   "addonId": "7cf5ea66-39a9-4b42-b487-f90eea4ab202",
+   "apiVersion": "101050 101051",
+   "author": "clubwratt",
+   "dependsOn": "",
+   "downloads": 1,
+   "folder": "BetterCharacterOverview",
+   "isLibrary": "",
+   "optionalDependsOn": "LibConsoleLogger JumpToSearch",
+   "title": "dev sandbox 9",
+   "updatedAt": 1797049124,
+   "version": "BetterCharacterOverview-2.1.1-2026-12-11T201837"
   },
   "7d3a20ff-160a-4988-b8d0-991681394db8/ShowEquipped": {
    "addOnVersion": "10601",
@@ -5391,18 +5405,18 @@
    "version": "FurnishingCatalog-1.8.1-2026-11-23T145959"
   },
   "820bf213-25cc-40e3-beb4-b1502ba33b95/ConfirmButtonFix": {
-   "addOnVersion": "300",
+   "addOnVersion": "400",
    "addonId": "820bf213-25cc-40e3-beb4-b1502ba33b95",
    "apiVersion": "101051 101052",
    "author": "clubwratt",
    "dependsOn": "",
-   "downloads": 5,
+   "downloads": 9,
    "folder": "ConfirmButtonFix",
    "isLibrary": "",
    "optionalDependsOn": "LibConsoleLogger",
    "title": "Confirm Button Fix",
-   "updatedAt": 1796463511,
-   "version": "ConfirmButtonFix-0.3.0-2026-12-05T013823"
+   "updatedAt": 1797047434,
+   "version": "ConfirmButtonFix-0.4.0-2026-12-11T195025"
   },
   "8289722e-8e80-4a3d-ba1a-31ae1194ffce/CanITravelBack": {
    "addOnVersion": "1",
@@ -6357,18 +6371,18 @@
    "version": "SatchelExchange-0.14.1-2026-12-11T103526"
   },
   "982ca695-d9e5-4825-84f3-5ff2f5de785a/GuildMarket": {
-   "addOnVersion": "175",
+   "addOnVersion": "189",
    "addonId": "982ca695-d9e5-4825-84f3-5ff2f5de785a",
    "apiVersion": "101051 101052",
    "author": "clubwratt",
    "dependsOn": "",
-   "downloads": 47,
+   "downloads": 56,
    "folder": "GuildMarket",
    "isLibrary": "",
-   "optionalDependsOn": "LibConsoleLogger TSCPriceFetcher2 SmartTrader",
+   "optionalDependsOn": "LibConsoleLogger TSCPriceFetcher2 SmartTrader ShoppingList",
    "title": "dev sandbox 7",
-   "updatedAt": 1797042959,
-   "version": "DevSandbox7-0.1.75-2026-12-11T183550"
+   "updatedAt": 1797059332,
+   "version": "DevSandbox7-0.1.89-2026-12-11T230843"
   },
   "989b1df5-3c15-479c-b13d-a42ed8b45214/CombatRecap": {
    "addOnVersion": "9",
@@ -7083,6 +7097,20 @@
    "title": "Tetsu's Raid Lead Assistant development",
    "updatedAt": 1789233704,
    "version": "1.9.3"
+  },
+  "a981c79d-3b39-400d-94d1-e164bdd88393/CooldownTracker": {
+   "addOnVersion": "",
+   "addonId": "a981c79d-3b39-400d-94d1-e164bdd88393",
+   "apiVersion": "101049",
+   "author": "clubwratt",
+   "dependsOn": "",
+   "downloads": 18,
+   "folder": "CooldownTracker",
+   "isLibrary": "",
+   "optionalDependsOn": "",
+   "title": "dev sandbox 5",
+   "updatedAt": 1797044490,
+   "version": "CooldownTracker-1.1.2-2026-12-11T190122"
   },
   "a981c79d-3b39-400d-94d1-e164bdd88393/TravelWheel": {
    "addOnVersion": "",
@@ -7896,6 +7924,20 @@
    "updatedAt": 1796452733,
    "version": "BetterCharacterOverview-2.1.1-2026-12-04T223843"
   },
+  "bc6b3b76-f701-4533-9492-c50acb1783bc/FurnishingCatalog": {
+   "addOnVersion": "10000",
+   "addonId": "bc6b3b76-f701-4533-9492-c50acb1783bc",
+   "apiVersion": "101050 101051",
+   "author": "clubwratt",
+   "dependsOn": "",
+   "downloads": 332,
+   "folder": "FurnishingCatalog",
+   "isLibrary": "",
+   "optionalDependsOn": "LibConsoleLogger JumpToSearch ShoppingList",
+   "title": "dev sandbox 2",
+   "updatedAt": 1797047480,
+   "version": "FurnishingCatalog-1.9.0-2026-12-11T195112"
+  },
   "bc6b3b76-f701-4533-9492-c50acb1783bc/PreviewAnywhere": {
    "addOnVersion": "",
    "addonId": "bc6b3b76-f701-4533-9492-c50acb1783bc",
@@ -7930,13 +7972,13 @@
    "apiVersion": "101051",
    "author": "codeWarrior82",
    "dependsOn": "LibChatMessage",
-   "downloads": 32,
+   "downloads": 36,
    "folder": "DataCollection",
    "isLibrary": "",
    "optionalDependsOn": "",
    "title": "Data Collection",
-   "updatedAt": 1797035651,
-   "version": "1.3.4"
+   "updatedAt": 1797051624,
+   "version": "1.3.9"
   },
   "be74c988-2267-4f01-a4e5-c54cbf6aba19/SurveyResetter": {
    "addOnVersion": "",
@@ -8224,13 +8266,13 @@
    "apiVersion": "101050 101051",
    "author": "PinkBanther",
    "dependsOn": "",
-   "downloads": 1006,
+   "downloads": 1089,
    "folder": "PBsTranslate",
    "isLibrary": "",
    "optionalDependsOn": "LibHarvensAddonSettings>=20106 LibGroupBroadcast",
    "title": "PinkB's Translator",
-   "updatedAt": 1796821616,
-   "version": "1.9.2-dev"
+   "updatedAt": 1797054763,
+   "version": "1.10.0-dev"
   },
   "c49eb98c-6821-47de-9cb2-10b972d1a55f/FurnishingTracker": {
    "addOnVersion": "",
@@ -8301,6 +8343,20 @@
    "title": "Vault Tracker",
    "updatedAt": 1773016884,
    "version": "LAM UPDATE 1.0.0"
+  },
+  "c718f278-f7aa-474d-b7e8-609e37d15364/LazyWritPatch": {
+   "addOnVersion": "201",
+   "addonId": "c718f278-f7aa-474d-b7e8-609e37d15364",
+   "apiVersion": "101051",
+   "author": "clubwratt",
+   "dependsOn": "DolgubonsLazyWritCreator",
+   "downloads": 3,
+   "folder": "LazyWritPatch",
+   "isLibrary": "",
+   "optionalDependsOn": "",
+   "title": "Lazy Writ Crafter (Memory Patch)",
+   "updatedAt": 1797047461,
+   "version": "LazyWritPatch-0.2.1-2026-12-11T195048"
   },
   "c720ddc7-a982-4027-ac83-204540d2b013/ClearSight": {
    "addOnVersion": "",
@@ -8471,18 +8527,18 @@
    "version": "4.2 - Online logs hotfix"
   },
   "ca0d62e7-58ab-4ea4-9729-f139cb28a64d/LoreLibrary": {
-   "addOnVersion": "01000138",
+   "addOnVersion": "01000139",
    "addonId": "ca0d62e7-58ab-4ea4-9729-f139cb28a64d",
    "apiVersion": "101051 101050",
    "author": "Shinni42",
    "dependsOn": "LibHarvensAddonSettings",
-   "downloads": 26655,
+   "downloads": 26965,
    "folder": "LoreLibrary",
    "isLibrary": "",
    "optionalDependsOn": "MiniMap VotansMiniMap AUI LibHarvensAddonSettings",
    "title": "Lore Book Locations",
-   "updatedAt": 1796961614,
-   "version": "1.0.138"
+   "updatedAt": 1797048013,
+   "version": "1.0.139"
   },
   "cae51d07-5b11-4feb-ab79-11e17ca47dca/KhajiitFengShui": {
    "addOnVersion": "137",
@@ -9057,6 +9113,20 @@
    "title": "RolePlay Mod",
    "updatedAt": 1794403083,
    "version": "1.2.3-alpha.25-ps5.2"
+  },
+  "d74c35db-4fb7-408b-9636-36bcb00a113e/VerticalCooldown": {
+   "addOnVersion": "1",
+   "addonId": "d74c35db-4fb7-408b-9636-36bcb00a113e",
+   "apiVersion": "101047 101051",
+   "author": "Hopthings",
+   "dependsOn": "",
+   "downloads": 0,
+   "folder": "VerticalCooldown",
+   "isLibrary": "",
+   "optionalDependsOn": "LibHarvensAddonSettings",
+   "title": "VerticalCooldown",
+   "updatedAt": 1797058147,
+   "version": "1.0.0"
   },
   "d85860ca-4b0a-47c6-8a0b-45472e2f1878/LibItemSets": {
    "addOnVersion": "100010",
@@ -10375,18 +10445,18 @@
    "version": "0.31"
   },
   "f16394fb-891b-4101-b0ac-d3611ec1b527/HomeStationMarker": {
-   "addOnVersion": "100",
+   "addOnVersion": "201",
    "addonId": "f16394fb-891b-4101-b0ac-d3611ec1b527",
    "apiVersion": "101050 101051",
    "author": "clubwratt",
    "dependsOn": "ErrorCatcher",
-   "downloads": 3,
+   "downloads": 5,
    "folder": "HomeStationMarker",
    "isLibrary": "true",
    "optionalDependsOn": "",
    "title": "dev sandbox 4",
-   "updatedAt": 1795591316,
-   "version": "HomeStationMarker-0.1.0-2026-11-24T232149"
+   "updatedAt": 1797049190,
+   "version": "HomeStationMarker-0.2.1-2026-12-11T201943"
   },
   "f2495833-84b0-4142-8a25-f2063d0f0a23/GuildTraderTracker": {
    "addOnVersion": "",
@@ -10864,6 +10934,20 @@
    "updatedAt": 1783029453,
    "version": "1.0.1"
   },
+  "fd63c1f0-87e1-48da-b239-9ac887aae90a/TravelWheel": {
+   "addOnVersion": "",
+   "addonId": "fd63c1f0-87e1-48da-b239-9ac887aae90a",
+   "apiVersion": "101050 101051",
+   "author": "clubwratt",
+   "dependsOn": "LibHarvensAddonSettings LibRadialMenu",
+   "downloads": 2,
+   "folder": "TravelWheel",
+   "isLibrary": "",
+   "optionalDependsOn": "LibConsoleLogger",
+   "title": "Travel Wheel",
+   "updatedAt": 1797046184,
+   "version": "TravelWheel-0.17.1-2026-12-11T192930"
+  },
   "fda40288-dadf-45a1-a4c5-005fa0319b93/BattleStats": {
    "addOnVersion": "",
    "addonId": "fda40288-dadf-45a1-a4c5-005fa0319b93",
@@ -11025,6 +11109,12 @@
     "CanCraftMasterWrit"
    ],
    "version": "1.3.0"
+  },
+  "01931420-b794-49a6-b4ae-4947d58a439d": {
+   "folders": [
+    "WhichBar"
+   ],
+   "version": "1.0.0"
   },
   "0308c3b9-4770-4548-939d-cc4550f58fcc": {
    "folders": [
@@ -11865,7 +11955,7 @@
    "folders": [
     "ShoppingList"
    ],
-   "version": "DevSandbox8-0.1.0-2026-12-11T130046"
+   "version": "DevSandbox8-0.2.0-2026-12-11T185347"
   },
   "2c6301b6-2c09-4282-9496-84ffcb7577ce": {
    "folders": [
@@ -12695,12 +12785,6 @@
    ],
    "version": "1.3"
   },
-  "5a4c4018-30a5-4e74-a5ea-f55ab5321c55": {
-   "folders": [
-    "WhichBar"
-   ],
-   "version": "1.0.0"
-  },
   "5aa01879-0f7a-42e6-a52d-979261f97cf1": {
    "folders": [
     "WhispersBeyond"
@@ -13293,7 +13377,7 @@
    "folders": [
     "AllinOne"
    ],
-   "version": "21.5"
+   "version": "22.5"
   },
   "7c18ff01-65ca-424a-9797-987227ea3ac6": {
    "folders": [
@@ -13312,6 +13396,12 @@
     "MurfTimer"
    ],
    "version": "1.2.7"
+  },
+  "7cf5ea66-39a9-4b42-b487-f90eea4ab202": {
+   "folders": [
+    "BetterCharacterOverview"
+   ],
+   "version": "BetterCharacterOverview-2.1.1-2026-12-11T201837"
   },
   "7d3a20ff-160a-4988-b8d0-991681394db8": {
    "folders": [
@@ -13371,7 +13461,7 @@
    "folders": [
     "ConfirmButtonFix"
    ],
-   "version": "ConfirmButtonFix-0.3.0-2026-12-05T013823"
+   "version": "ConfirmButtonFix-0.4.0-2026-12-11T195025"
   },
   "8289722e-8e80-4a3d-ba1a-31ae1194ffce": {
    "folders": [
@@ -13804,7 +13894,7 @@
    "folders": [
     "GuildMarket"
    ],
-   "version": "DevSandbox7-0.1.75-2026-12-11T183550"
+   "version": "DevSandbox7-0.1.89-2026-12-11T230843"
   },
   "989b1df5-3c15-479c-b13d-a42ed8b45214": {
    "folders": [
@@ -14116,9 +14206,9 @@
   },
   "a981c79d-3b39-400d-94d1-e164bdd88393": {
    "folders": [
-    "TravelWheel"
+    "CooldownTracker"
    ],
-   "version": "TravelWheel-0.17.0-2026-12-03T163127"
+   "version": "CooldownTracker-1.1.2-2026-12-11T190122"
   },
   "aa271fb4-3ce5-4584-ac5c-338617e92f62": {
    "folders": [
@@ -14468,9 +14558,9 @@
   },
   "bc6b3b76-f701-4533-9492-c50acb1783bc": {
    "folders": [
-    "BetterCharacterOverview"
+    "FurnishingCatalog"
    ],
-   "version": "BetterCharacterOverview-2.1.1-2026-12-04T223843"
+   "version": "FurnishingCatalog-1.9.0-2026-12-11T195112"
   },
   "bcbbd5b5-03d6-4958-a225-2c9f4b63cfa8": {
    "folders": [
@@ -14482,7 +14572,7 @@
    "folders": [
     "DataCollection"
    ],
-   "version": "1.3.4"
+   "version": "1.3.9"
   },
   "be74c988-2267-4f01-a4e5-c54cbf6aba19": {
    "folders": [
@@ -14617,7 +14707,7 @@
    "folders": [
     "PBsTranslate"
    ],
-   "version": "1.9.2-dev"
+   "version": "1.10.0-dev"
   },
   "c49eb98c-6821-47de-9cb2-10b972d1a55f": {
    "folders": [
@@ -14648,6 +14738,12 @@
     "VaultTracker"
    ],
    "version": "LAM UPDATE 1.0.0"
+  },
+  "c718f278-f7aa-474d-b7e8-609e37d15364": {
+   "folders": [
+    "LazyWritPatch"
+   ],
+   "version": "LazyWritPatch-0.2.1-2026-12-11T195048"
   },
   "c720ddc7-a982-4027-ac83-204540d2b013": {
    "folders": [
@@ -14733,7 +14829,7 @@
    "folders": [
     "LoreLibrary"
    ],
-   "version": "1.0.138"
+   "version": "1.0.139"
   },
   "cae51d07-5b11-4feb-ab79-11e17ca47dca": {
    "folders": [
@@ -14990,6 +15086,12 @@
     "RolePlayMod"
    ],
    "version": "1.2.3-alpha.25-ps5.2"
+  },
+  "d74c35db-4fb7-408b-9636-36bcb00a113e": {
+   "folders": [
+    "VerticalCooldown"
+   ],
+   "version": "1.0.0"
   },
   "d85860ca-4b0a-47c6-8a0b-45472e2f1878": {
    "folders": [
@@ -15584,7 +15686,7 @@
    "folders": [
     "HomeStationMarker"
    ],
-   "version": "HomeStationMarker-0.1.0-2026-11-24T232149"
+   "version": "HomeStationMarker-0.2.1-2026-12-11T201943"
   },
   "f2495833-84b0-4142-8a25-f2063d0f0a23": {
    "folders": [
@@ -15794,6 +15896,12 @@
     "ItemStackSplitter"
    ],
    "version": "1.0.1"
+  },
+  "fd63c1f0-87e1-48da-b239-9ac887aae90a": {
+   "folders": [
+    "TravelWheel"
+   ],
+   "version": "TravelWheel-0.17.1-2026-12-11T192930"
   },
   "fda40288-dadf-45a1-a4c5-005fa0319b93": {
    "folders": [

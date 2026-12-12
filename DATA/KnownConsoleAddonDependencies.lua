@@ -125,7 +125,7 @@ FishMap	LibHarvensAddonSettings
 FlexibleBars	LibCombatAlerts
 Forpl-KDA-Bar	LibAddonMenu-2.0
 FrenziedMomentumTracker	LibNotify
-FurnishingCatalog	JumpToSearch	LibConsoleLogger
+FurnishingCatalog	JumpToSearch	LibConsoleLogger	ShoppingList
 FurnitureFinder	LibCharacterKnowledge
 FurnitureFinderLite	FurnitureFinder	LibConsoleLogger
 GamePadHelper	LibPriceCache	TSCPriceDataAPIPSEU	TSCPriceDataAPIPSNA	TSCPriceDataAPIXBEU	TSCPriceDataAPIXBNA	TamrielTradeCentre
@@ -135,7 +135,7 @@ GamepadUITweaks	LibGamepad
 GoldStandard	LibAddonMenu-2.0	TSCPriceDataAPI	TSCPriceDataLite
 gorethiefTracker	LibNotify
 GroupFrames	LibGroupBroadcast	LibGroupCombatStats	LibGroupResources	LibHarvensAddonSettings
-GuildMarket	LibConsoleLogger	SmartTrader	TSCPriceFetcher2
+GuildMarket	LibConsoleLogger	ShoppingList	SmartTrader	TSCPriceFetcher2
 GuildSalesLedger	LibConsoleLogger	PreviewAnywhere	SmartTrader	TSCPriceFetcher2
 H8Ball	LibHarvensAddonSettings
 HarvestMapConsole	AUI	LibMapPins-1.0	MiniMap	VotansMiniMap
@@ -332,6 +332,7 @@ ValknarrTheme	LibAddonMenu-2.0	ValknarrUIE
 ValknarrUIE	LibHarvensAddonSettings	LibRadialMenu
 VampireStageReminder_v2	LibHarvensAddonSettings
 VCAP2	LibHarvensAddonSettings
+VerticalCooldown	LibHarvensAddonSettings
 vigorTracker	LibNotify
 VotansFisherman	MiniMap	RareFishTracker	WaypointIt
 VotansMiniMap	LibDebugLogger	LibGPS	TrueExploration	TweakIt
