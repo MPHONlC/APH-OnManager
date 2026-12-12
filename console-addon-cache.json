@@ -6371,18 +6371,18 @@
    "version": "SatchelExchange-0.14.1-2026-12-11T103526"
   },
   "982ca695-d9e5-4825-84f3-5ff2f5de785a/GuildMarket": {
-   "addOnVersion": "189",
+   "addOnVersion": "191",
    "addonId": "982ca695-d9e5-4825-84f3-5ff2f5de785a",
    "apiVersion": "101051 101052",
    "author": "clubwratt",
    "dependsOn": "",
-   "downloads": 56,
+   "downloads": 58,
    "folder": "GuildMarket",
    "isLibrary": "",
    "optionalDependsOn": "LibConsoleLogger TSCPriceFetcher2 SmartTrader ShoppingList",
    "title": "dev sandbox 7",
-   "updatedAt": 1797059332,
-   "version": "DevSandbox7-0.1.89-2026-12-11T230843"
+   "updatedAt": 1797067223,
+   "version": "DevSandbox7-0.1.91-2026-12-12T012013"
   },
   "989b1df5-3c15-479c-b13d-a42ed8b45214/CombatRecap": {
    "addOnVersion": "9",
@@ -13894,7 +13894,7 @@
    "folders": [
     "GuildMarket"
    ],
-   "version": "DevSandbox7-0.1.89-2026-12-11T230843"
+   "version": "DevSandbox7-0.1.91-2026-12-12T012013"
   },
   "989b1df5-3c15-479c-b13d-a42ed8b45214": {
    "folders": [
