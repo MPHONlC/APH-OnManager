@@ -6371,7 +6371,7 @@
    "version": "SatchelExchange-0.14.1-2026-12-11T103526"
   },
   "982ca695-d9e5-4825-84f3-5ff2f5de785a/GuildMarket": {
-   "addOnVersion": "191",
+   "addOnVersion": "194",
    "addonId": "982ca695-d9e5-4825-84f3-5ff2f5de785a",
    "apiVersion": "101051 101052",
    "author": "clubwratt",
@@ -6381,8 +6381,8 @@
    "isLibrary": "",
    "optionalDependsOn": "LibConsoleLogger TSCPriceFetcher2 SmartTrader ShoppingList",
    "title": "dev sandbox 7",
-   "updatedAt": 1797067223,
-   "version": "DevSandbox7-0.1.91-2026-12-12T012013"
+   "updatedAt": 1797076324,
+   "version": "DevSandbox7-0.1.94-2026-12-12T035153"
   },
   "989b1df5-3c15-479c-b13d-a42ed8b45214/CombatRecap": {
    "addOnVersion": "9",
@@ -8266,13 +8266,13 @@
    "apiVersion": "101050 101051",
    "author": "PinkBanther",
    "dependsOn": "",
-   "downloads": 1089,
+   "downloads": 1159,
    "folder": "PBsTranslate",
    "isLibrary": "",
    "optionalDependsOn": "LibHarvensAddonSettings>=20106 LibGroupBroadcast",
    "title": "PinkB's Translator",
-   "updatedAt": 1797054763,
-   "version": "1.10.0-dev"
+   "updatedAt": 1797072784,
+   "version": "1.11.0-dev"
   },
   "c49eb98c-6821-47de-9cb2-10b972d1a55f/FurnishingTracker": {
    "addOnVersion": "",
@@ -13894,7 +13894,7 @@
    "folders": [
     "GuildMarket"
    ],
-   "version": "DevSandbox7-0.1.91-2026-12-12T012013"
+   "version": "DevSandbox7-0.1.94-2026-12-12T035153"
   },
   "989b1df5-3c15-479c-b13d-a42ed8b45214": {
    "folders": [
@@ -14707,7 +14707,7 @@
    "folders": [
     "PBsTranslate"
    ],
-   "version": "1.10.0-dev"
+   "version": "1.11.0-dev"
   },
   "c49eb98c-6821-47de-9cb2-10b972d1a55f": {
    "folders": [
