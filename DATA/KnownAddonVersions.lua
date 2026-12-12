@@ -18,7 +18,7 @@ assert(APHOnManagerCore, "APH-OnManager.lua must be loaded before this file")
 local AoM = APHOnManagerCore
 AoM.KnownAddonVersions = AoM.CreateKnownTable([==[
 !AntiquityTooltipFix	1	1	4792	101050
-!PerfWatch	2	1.0	5212	101050 101051
+!PerfWatch	1	1.0	5211	101050 101051
 !SlashFinder	100	1.0.0	4714	101050
 AAQ		1.28	1994	101045 101046
 AbilityIconsFramework	210	2.1.0	4061	101051 101052
@@ -54,7 +54,7 @@ AdvancedMemberTooltip	238	2.38	2972	101044 101045
 AdvancedNameplates	234	2.34	2558	101045 101046
 AetherChat	10303	1.3.3	4798	101050 101051
 AethlunaAntiquariansEyeHelper		1.1.1	4646	101050
-AethlunaAntiquitiesAssistant	10003	1.0.3	5208	101051
+AethlunaAntiquitiesAssistant	10100	1.1.0	5208	101051
 AF_FCOBoundItemsFilter	125	1.25	1385	101041 101042
 AF_FCOCraftedSetFilters	5	0.0.5	2240	101041 101042
 AF_FCOMonsterSetFilters	9	0.0.9	2242	101041 101042
@@ -86,6 +86,7 @@ AlternatingEquip	3	1.2	5204	101051 101052
 AltGroupFrames	16	1.6.42	3053	101051
 AltGroupFramesBuffTracker	13	1.6.42	3053	101051
 ALTHI	20202	2.2.2	4984	101051
+ALTHIGuildHouseCompass	100	1.0.0	5217	101051
 AlwaysCompass		0.0.2	4107	101045
 AlwaysExpandedAttributeBars		4.0	2979	101051
 AlwaysLogging		v3.1.12.1.0	4081	101051 101050
@@ -972,7 +973,7 @@ KillFeedFilter		1.4.5	4268	101041
 Killz	118	1.10.7	3572	101050
 KillZaeler	16	1.7.0	4543	101042
 KindlerBeggarLiarThief		1.2.1	4321	101051 101052
-KingOfTheKill	141	14.1	5201	101051 101052
+KingOfTheKill	143	14.3	5201	101051 101052
 KnownVendorFilter	14	1.1	5049	101051
 KozyEsoBuildPort	1002	0.10.2	4938	101051 101052
 KwibusRandomThings		1.5.0	4450	101050 101051
@@ -1015,7 +1016,8 @@ LFRuneCrafter	15	0.1.14	5177	101051
 LFSettlementMaps-InkAndVellum	9	0.4.0	5198	101051
 LFSurveyInfo	3	0.1.2	5195	101051
 LFTamrielMap-ColourWash	9	0.1.8	5193	101051
-LFZoneMaps-InkAndVellum	9	0.4.0	5197	101051
+LFTamrielMap-InkAndVellum	12	0.5.0	5216	101051 101052
+LFZoneMaps-InkAndVellum	12	0.5.0	5197	101051 101052
 LibGuildHistory		2.0	1423	100015 1000016
 LibVotansAddonList	11001	1.10.1	2094	101051 101052
 LightsOut		2.1.0	4550	101049
@@ -1025,7 +1027,7 @@ LiveCyrodiilMap		1.0	3920	101042
 LMB		1.4.2	3994	101050
 LMP_jpFontFI	20200	2.2.0	2936	101046
 LMP_zhFontFI	20000	2.0.1	3750	101040
-LockedGear	6	1.4.1	5168	101051
+LockedGear	9	1.5.2	5168	101051
 LockedItemsTab	103	1.3	3420	101034
 LockpickNotifier		1.6	3085	101038
 LogBoard	104	1.0.4	4256	101049
@@ -1628,7 +1630,7 @@ TamrielTrashCentre	21000	2.1.0	3724	101050
 Tank		1.1.42	1192	101041 101042
 TargetFrameLine	4	1.2.1	5095	101051 101052
 Targets		2.0	2946	101045
-TAT		0.1.10	5191	101050 101051
+TAT	1011	0.1.11	5191	101050 101051
 TauntHelper		1.5.3	3754	101043
 TauntIndicator		0.9	4429	101048
 TauntTracker		3.0.0	4554	101049
