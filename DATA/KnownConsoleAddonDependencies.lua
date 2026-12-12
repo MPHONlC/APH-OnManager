@@ -43,6 +43,7 @@ ArdysBuffTracker	LibHarvensAddonSettings	LibVotans
 AsylumTimers	LibHarvensAddonSettings
 atronachTracker	LibNotify
 AutoComplete	pChat
+AutoGlyph	LibHarvensAddonSettings
 AutoLuaMemoryCleaner	LibAddonMenu-2.0	LibHarvensAddonSettings
 AutoMasterWrits	LibHarvensAddonSettings	LibRadialMenu
 AutoRechargeAndRepair	LibHarvensAddonSettings

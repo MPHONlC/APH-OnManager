@@ -1107,18 +1107,18 @@
    "version": "Beta"
   },
   "1a7bde87-8418-49dc-accc-d7b6cc6313bd/ESOCKeepMyCrafts": {
-   "addOnVersion": "35",
+   "addOnVersion": "36",
    "addonId": "1a7bde87-8418-49dc-accc-d7b6cc6313bd",
    "apiVersion": "101051",
    "author": "Khazaril",
    "dependsOn": "",
-   "downloads": 116,
+   "downloads": 130,
    "folder": "ESOCKeepMyCrafts",
    "isLibrary": "",
    "optionalDependsOn": "LibHarvensAddonSettings",
    "title": "Quartermaster",
-   "updatedAt": 1795531659,
-   "version": "2.15.0"
+   "updatedAt": 1797103698,
+   "version": "2.15.1"
   },
   "1ac2188b-1200-476b-a90c-6561a7d3b52a/LibSideQuestPins": {
    "addOnVersion": "",
@@ -4101,6 +4101,20 @@
    "title": "Banner Status",
    "updatedAt": 1762306236,
    "version": "1.0.6"
+  },
+  "60a6d469-d3fc-4f91-ab05-72fb092ca30c/ESOCGuildManager": {
+   "addOnVersion": "2",
+   "addonId": "60a6d469-d3fc-4f91-ab05-72fb092ca30c",
+   "apiVersion": "101051",
+   "author": "Khazaril",
+   "dependsOn": "LibHarvensAddonSettings",
+   "downloads": 1,
+   "folder": "ESOCGuildManager",
+   "isLibrary": "",
+   "optionalDependsOn": "",
+   "title": "Guild Manager",
+   "updatedAt": 1797102590,
+   "version": "0.1.1"
   },
   "60c046e9-d8e1-4cb9-8df9-fafeebb3c000/LibLazyCrafting": {
    "addOnVersion": "4042",
@@ -8266,13 +8280,13 @@
    "apiVersion": "101050 101051",
    "author": "PinkBanther",
    "dependsOn": "",
-   "downloads": 1159,
+   "downloads": 1170,
    "folder": "PBsTranslate",
    "isLibrary": "",
    "optionalDependsOn": "LibHarvensAddonSettings>=20106 LibGroupBroadcast",
    "title": "PinkB's Translator",
-   "updatedAt": 1797072784,
-   "version": "1.11.0-dev"
+   "updatedAt": 1797103774,
+   "version": "1.10.1"
   },
   "c49eb98c-6821-47de-9cb2-10b972d1a55f/FurnishingTracker": {
    "addOnVersion": "",
@@ -10206,6 +10220,20 @@
    "updatedAt": 1790804169,
    "version": "6.0.1"
   },
+  "ecce3508-3447-438e-a0ba-5cdbd60eb4cd/AutoGlyph": {
+   "addOnVersion": "1",
+   "addonId": "ecce3508-3447-438e-a0ba-5cdbd60eb4cd",
+   "apiVersion": "101047 101051",
+   "author": "Hopthings",
+   "dependsOn": "",
+   "downloads": 1,
+   "folder": "AutoGlyph",
+   "isLibrary": "",
+   "optionalDependsOn": "LibHarvensAddonSettings",
+   "title": "AutoGlyph",
+   "updatedAt": 1797090469,
+   "version": "1.0.0"
+  },
   "ecd02472-565e-4f7f-83ce-812e8a5b0bde/BetterBuffs": {
    "addOnVersion": "317",
    "addonId": "ecd02472-565e-4f7f-83ce-812e8a5b0bde",
@@ -11612,7 +11640,7 @@
    "folders": [
     "ESOCKeepMyCrafts"
    ],
-   "version": "2.15.0"
+   "version": "2.15.1"
   },
   "1ac2188b-1200-476b-a90c-6561a7d3b52a": {
    "folders": [
@@ -12893,6 +12921,12 @@
     "BannerStatus"
    ],
    "version": "1.0.6"
+  },
+  "60a6d469-d3fc-4f91-ab05-72fb092ca30c": {
+   "folders": [
+    "ESOCGuildManager"
+   ],
+   "version": "0.1.1"
   },
   "60c046e9-d8e1-4cb9-8df9-fafeebb3c000": {
    "folders": [
@@ -14707,7 +14741,7 @@
    "folders": [
     "PBsTranslate"
    ],
-   "version": "1.11.0-dev"
+   "version": "1.10.1"
   },
   "c49eb98c-6821-47de-9cb2-10b972d1a55f": {
    "folders": [
@@ -15583,6 +15617,12 @@
     "BattleScrolls"
    ],
    "version": "6.0.1"
+  },
+  "ecce3508-3447-438e-a0ba-5cdbd60eb4cd": {
+   "folders": [
+    "AutoGlyph"
+   ],
+   "version": "1.0.0"
   },
   "ecd02472-565e-4f7f-83ce-812e8a5b0bde": {
    "folders": [
