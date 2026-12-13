@@ -99,7 +99,7 @@ AutoRoll	1.0.0	AR 1.0.0 LAM UPDATE	101046	bugfixxxxx	Vixen_Hunny	b057d22b-1ffd-4
 AwesomeGuildStore	3282	1.7.8	101050	AwesomeGuildStore	sirinsidiator	28cfc719-5113-4b1f-aab6-570be159ab81
 BaasWritCrafter	4057	v1.1	101049 101050	Baas-Writ-Crafter	D5rkSh5dow	173a593f-d0c6-473b-a865-5c8961942c06
 BackBarTimer		2.1.4	101049 101050 101051	BackBarTimer	SugaComa	ae6c1833-5a02-4baf-8bf6-d18c7c8d33d8
-BadBatch	600	0.6.0	101051 101052	The Bad Batch	RustedHulk	94bc4d4b-c591-40ac-9ac2-67a222c55f83
+BadBatch	602	0.6.2	101051 101052	The Bad Batch	RustedHulk	94bc4d4b-c591-40ac-9ac2-67a222c55f83
 BagSpaceIndicator		3.52.0	101051 101052	Bag Space Indicator	lordrichter	5af6522d-980d-4335-9328-4e5077cee058
 BAHelp		3.0.0	101045 101046	Bound Armaments Help	dacu	6681b779-77ba-4212-ba6d-2d20e6e08ee7
 BannerStatus		1.0.6	101047	Banner Status	Phamo1000	608b7ab5-db64-423a-af5c-2438027f0eed
@@ -377,7 +377,7 @@ LibCombatAlerts	010000	0.10.0	101051 101052	LibCombatAlerts	code65536	756d3118-7
 LibCombatSkills	1	1.0.13	101049 101050	LibCombatSkills	SugaComa	4500daea-ed3f-4071-822c-24329a5831e3
 LibCompression	26120901	2026.12.09.01.04	101051 101052	LibCompression	APH0NlC	c31e32f9-2e2f-4c05-81f8-c132887ffb79
 LibConsoleDialogs	10004	1.0.4.2c	101048 101049	LibConsoleDialogs	votan73	73752f6e-3ac5-4ecd-9bfe-b71c1b926c3b
-LibConsoleLogger	801	LibConsoleLogger-0.8.1-2026-12-07T025828	101050	LibConsoleLogger	clubwratt	6bd5f4ac-b518-489a-b1b8-31811650b446
+LibConsoleLogger	900	LibConsoleLogger-0.9.0-2026-12-12T225938	101051 101052	LibConsoleLogger	clubwratt	6bd5f4ac-b518-489a-b1b8-31811650b446
 LibConsoleMenu	115	0.15.12	101050 101051	LibConsoleMenu	Fluazinam	dec0fe25-b1d4-4adf-b351-101e44def098
 LibCovetousCountess	103	1.03	101049 101050	LibCovetousCountess	Delte	29f1ad04-65ea-4a2b-9e23-8ccb597a8556
 LibCustomMenu	730	7.3.1	101048	LibCustomMenu	mYoda01	fff7f7e3-b518-4545-9e96-a4f6c2a28dea

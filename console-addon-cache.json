@@ -4649,18 +4649,18 @@
    "version": "1.9.10"
   },
   "6bd5f4ac-b518-489a-b1b8-31811650b446/LibConsoleLogger": {
-   "addOnVersion": "801",
+   "addOnVersion": "900",
    "addonId": "6bd5f4ac-b518-489a-b1b8-31811650b446",
-   "apiVersion": "101050",
+   "apiVersion": "101051 101052",
    "author": "clubwratt",
    "dependsOn": "",
-   "downloads": 199,
+   "downloads": 203,
    "folder": "LibConsoleLogger",
    "isLibrary": "true",
    "optionalDependsOn": "LibHarvensAddonSettings ErrorCatcher",
    "title": "LibConsoleLogger",
-   "updatedAt": 1796641118,
-   "version": "LibConsoleLogger-0.8.1-2026-12-07T025828"
+   "updatedAt": 1797145192,
+   "version": "LibConsoleLogger-0.9.0-2026-12-12T225938"
   },
   "6c2f0adf-9ca4-4dc4-bd4f-e1f6f5059665/StaggerTracker": {
    "addOnVersion": "",
@@ -6245,18 +6245,18 @@
    "version": "1.0.18"
   },
   "94bc4d4b-c591-40ac-9ac2-67a222c55f83/BadBatch": {
-   "addOnVersion": "600",
+   "addOnVersion": "602",
    "addonId": "94bc4d4b-c591-40ac-9ac2-67a222c55f83",
    "apiVersion": "101051 101052",
    "author": "RustedHulk",
    "dependsOn": "",
-   "downloads": 77,
+   "downloads": 82,
    "folder": "BadBatch",
    "isLibrary": "",
    "optionalDependsOn": "LibHarvensAddonSettings LibVotans",
    "title": "The Bad Batch",
-   "updatedAt": 1797132694,
-   "version": "0.6.0"
+   "updatedAt": 1797141059,
+   "version": " 0.6.2"
   },
   "9526cff9-d7f1-4c3c-a96b-aecfb0daa347/feedingFrenzyTracker": {
    "addOnVersion": "",
@@ -13179,7 +13179,7 @@
    "folders": [
     "LibConsoleLogger"
    ],
-   "version": "LibConsoleLogger-0.8.1-2026-12-07T025828"
+   "version": "LibConsoleLogger-0.9.0-2026-12-12T225938"
   },
   "6c2f0adf-9ca4-4dc4-bd4f-e1f6f5059665": {
    "folders": [
@@ -13881,7 +13881,7 @@
    "folders": [
     "BadBatch"
    ],
-   "version": "0.6.0"
+   "version": " 0.6.2"
   },
   "9526cff9-d7f1-4c3c-a96b-aecfb0daa347": {
    "folders": [
