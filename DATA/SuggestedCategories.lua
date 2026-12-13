@@ -1955,6 +1955,7 @@ AoM.SuggestedCategories = {
 	["traduzioneitaeso"] = "Beta-version AddOns",
 	["TraitBuddy"] = "TradeSkill Mods",
 	["TraitCraft"] = "TradeSkill Mods",
+	["TraitResearchPro"] = "Character Advancement",
 	["TraitTimer"] = "Info, Plug-in Bars",
 	["tralceCollectibles"] = "Miscellaneous",
 	["tralceVanity"] = "Miscellaneous",
