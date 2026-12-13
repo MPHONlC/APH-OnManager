@@ -1722,6 +1722,20 @@
    "updatedAt": 1796909099,
    "version": "1.9.0"
   },
+  "28a68eef-f9d0-479b-ae34-d24f7c5c4c90/EsoAR": {
+   "addOnVersion": "",
+   "addonId": "28a68eef-f9d0-479b-ae34-d24f7c5c4c90",
+   "apiVersion": "101050 101051",
+   "author": "Lofand",
+   "dependsOn": "",
+   "downloads": 3,
+   "folder": "EsoAR",
+   "isLibrary": "",
+   "optionalDependsOn": "",
+   "title": ".",
+   "updatedAt": 1797109136,
+   "version": "1"
+  },
   "28cfc719-5113-4b1f-aab6-570be159ab81/AwesomeGuildStore": {
    "addOnVersion": "3282",
    "addonId": "28cfc719-5113-4b1f-aab6-570be159ab81",
@@ -1905,18 +1919,18 @@
    "version": "1.7.0"
   },
   "2c2744d5-acf2-46ce-a034-9a883845a8c8/ShoppingList": {
-   "addOnVersion": "200",
+   "addOnVersion": "202",
    "addonId": "2c2744d5-acf2-46ce-a034-9a883845a8c8",
    "apiVersion": "101051 101052",
    "author": "clubwratt",
    "dependsOn": "",
-   "downloads": 2,
+   "downloads": 3,
    "folder": "ShoppingList",
    "isLibrary": "",
    "optionalDependsOn": "LibHarvensAddonSettings LibConsoleLogger",
-   "title": "dev sandbox 8",
-   "updatedAt": 1797044035,
-   "version": "DevSandbox8-0.2.0-2026-12-11T185347"
+   "title": "Shopping List",
+   "updatedAt": 1797124810,
+   "version": "ShoppingList-1.0.0-2026-12-12T171957"
   },
   "2c6301b6-2c09-4282-9496-84ffcb7577ce/LibNotify": {
    "addOnVersion": "",
@@ -5407,16 +5421,16 @@
   "8124da21-73b8-4387-a07f-9e01e44fc052/FurnishingCatalog": {
    "addOnVersion": "10000",
    "addonId": "8124da21-73b8-4387-a07f-9e01e44fc052",
-   "apiVersion": "101050 101051",
+   "apiVersion": "101051 101052",
    "author": "clubwratt",
    "dependsOn": "",
-   "downloads": 45,
+   "downloads": 50,
    "folder": "FurnishingCatalog",
    "isLibrary": "",
-   "optionalDependsOn": "LibConsoleLogger JumpToSearch",
+   "optionalDependsOn": "LibConsoleLogger JumpToSearch ShoppingList",
    "title": "Furnishing Catalog",
-   "updatedAt": 1795474813,
-   "version": "FurnishingCatalog-1.8.1-2026-11-23T145959"
+   "updatedAt": 1797124882,
+   "version": "FurnishingCatalog-1.9.0-2026-12-12T172109"
   },
   "820bf213-25cc-40e3-beb4-b1502ba33b95/ConfirmButtonFix": {
    "addOnVersion": "400",
@@ -5587,18 +5601,18 @@
    "version": "1.1.4.3"
   },
   "85e8d9ac-97a5-4f7f-ba9f-0d38fa8fd721/LucentLightningTimer": {
-   "addOnVersion": "9",
+   "addOnVersion": "11",
    "addonId": "85e8d9ac-97a5-4f7f-ba9f-0d38fa8fd721",
    "apiVersion": "101052",
    "author": "FiNk3F13",
    "dependsOn": "LibHarvensAddonSettings>=20201",
-   "downloads": 7,
+   "downloads": 9,
    "folder": "LucentLightningTimer",
    "isLibrary": "",
    "optionalDependsOn": "",
    "title": "Lucent",
-   "updatedAt": 1796843419,
-   "version": "0.4.0"
+   "updatedAt": 1797110507,
+   "version": "0.4.2"
   },
   "863227c7-d9fe-4803-b842-d9fb1aa79f16/ChampionXPBar": {
    "addOnVersion": "",
@@ -6245,18 +6259,18 @@
    "version": "1.0.18"
   },
   "94bc4d4b-c591-40ac-9ac2-67a222c55f83/BadBatch": {
-   "addOnVersion": "506",
+   "addOnVersion": "508",
    "addonId": "94bc4d4b-c591-40ac-9ac2-67a222c55f83",
    "apiVersion": "101051 101052",
    "author": "RustedHulk",
    "dependsOn": "",
-   "downloads": 44,
+   "downloads": 70,
    "folder": "BadBatch",
    "isLibrary": "",
    "optionalDependsOn": "LibHarvensAddonSettings LibVotans",
    "title": "The Bad Batch",
-   "updatedAt": 1796969838,
-   "version": "0.5.6"
+   "updatedAt": 1797124347,
+   "version": " 0.5.8"
   },
   "9526cff9-d7f1-4c3c-a96b-aecfb0daa347/feedingFrenzyTracker": {
    "addOnVersion": "",
@@ -6385,18 +6399,18 @@
    "version": "SatchelExchange-0.14.1-2026-12-11T103526"
   },
   "982ca695-d9e5-4825-84f3-5ff2f5de785a/GuildMarket": {
-   "addOnVersion": "194",
+   "addOnVersion": "207",
    "addonId": "982ca695-d9e5-4825-84f3-5ff2f5de785a",
    "apiVersion": "101051 101052",
    "author": "clubwratt",
    "dependsOn": "",
-   "downloads": 58,
+   "downloads": 66,
    "folder": "GuildMarket",
    "isLibrary": "",
    "optionalDependsOn": "LibConsoleLogger TSCPriceFetcher2 SmartTrader ShoppingList",
    "title": "dev sandbox 7",
-   "updatedAt": 1797076324,
-   "version": "DevSandbox7-0.1.94-2026-12-12T035153"
+   "updatedAt": 1797125191,
+   "version": "DevSandbox7-0.1.107-2026-12-12T172622"
   },
   "989b1df5-3c15-479c-b13d-a42ed8b45214/CombatRecap": {
    "addOnVersion": "9",
@@ -7588,6 +7602,20 @@
    "updatedAt": 1782578422,
    "version": "1.0"
   },
+  "b2c26533-74fd-43e9-9eed-70c5380ec0b3/EsoAR": {
+   "addOnVersion": "162",
+   "addonId": "b2c26533-74fd-43e9-9eed-70c5380ec0b3",
+   "apiVersion": "101050 101049",
+   "author": "Lofand",
+   "dependsOn": "LibMediaProvider>=32",
+   "downloads": 1,
+   "folder": "EsoAR",
+   "isLibrary": "",
+   "optionalDependsOn": "LibAddonMenu-2.0>=43 LibHarvensAddonSettings>=20108",
+   "title": "arabic 2",
+   "updatedAt": 1797109896,
+   "version": "1.2"
+  },
   "b344faa0-0b93-431e-ae22-befcaaa36333/ImprovedNightMarketHUD": {
    "addOnVersion": "100030",
    "addonId": "b344faa0-0b93-431e-ae22-befcaaa36333",
@@ -7944,13 +7972,13 @@
    "apiVersion": "101050 101051",
    "author": "clubwratt",
    "dependsOn": "",
-   "downloads": 332,
+   "downloads": 335,
    "folder": "FurnishingCatalog",
    "isLibrary": "",
    "optionalDependsOn": "LibConsoleLogger JumpToSearch ShoppingList",
    "title": "dev sandbox 2",
-   "updatedAt": 1797047480,
-   "version": "FurnishingCatalog-1.9.0-2026-12-11T195112"
+   "updatedAt": 1797121830,
+   "version": "FurnishingCatalog-1.9.0-2026-12-12T163021"
   },
   "bc6b3b76-f701-4533-9492-c50acb1783bc/PreviewAnywhere": {
    "addOnVersion": "",
@@ -8280,13 +8308,13 @@
    "apiVersion": "101050 101051",
    "author": "PinkBanther",
    "dependsOn": "",
-   "downloads": 1170,
+   "downloads": 1198,
    "folder": "PBsTranslate",
    "isLibrary": "",
    "optionalDependsOn": "LibHarvensAddonSettings>=20106 LibGroupBroadcast",
    "title": "PinkB's Translator",
-   "updatedAt": 1797103774,
-   "version": "1.10.1"
+   "updatedAt": 1797123795,
+   "version": "1.12.0"
   },
   "c49eb98c-6821-47de-9cb2-10b972d1a55f/FurnishingTracker": {
    "addOnVersion": "",
@@ -11896,6 +11924,13 @@
    ],
    "version": "1.9.0"
   },
+  "28a68eef-f9d0-479b-ae34-d24f7c5c4c90": {
+   "folders": [
+    "EsoAR",
+    "EsoAR"
+   ],
+   "version": "1"
+  },
   "28cfc719-5113-4b1f-aab6-570be159ab81": {
    "folders": [
     "AwesomeGuildStore"
@@ -11983,7 +12018,7 @@
    "folders": [
     "ShoppingList"
    ],
-   "version": "DevSandbox8-0.2.0-2026-12-11T185347"
+   "version": "ShoppingList-1.0.0-2026-12-12T171957"
   },
   "2c6301b6-2c09-4282-9496-84ffcb7577ce": {
    "folders": [
@@ -13489,7 +13524,7 @@
    "folders": [
     "FurnishingCatalog"
    ],
-   "version": "FurnishingCatalog-1.8.1-2026-11-23T145959"
+   "version": "FurnishingCatalog-1.9.0-2026-12-12T172109"
   },
   "820bf213-25cc-40e3-beb4-b1502ba33b95": {
    "folders": [
@@ -13568,7 +13603,7 @@
    "folders": [
     "LucentLightningTimer"
    ],
-   "version": "0.4.0"
+   "version": "0.4.2"
   },
   "863227c7-d9fe-4803-b842-d9fb1aa79f16": {
    "folders": [
@@ -13866,7 +13901,7 @@
    "folders": [
     "BadBatch"
    ],
-   "version": "0.5.6"
+   "version": " 0.5.8"
   },
   "9526cff9-d7f1-4c3c-a96b-aecfb0daa347": {
    "folders": [
@@ -13928,7 +13963,7 @@
    "folders": [
     "GuildMarket"
    ],
-   "version": "DevSandbox7-0.1.94-2026-12-12T035153"
+   "version": "DevSandbox7-0.1.107-2026-12-12T172622"
   },
   "989b1df5-3c15-479c-b13d-a42ed8b45214": {
    "folders": [
@@ -14438,6 +14473,12 @@
    ],
    "version": "1.0"
   },
+  "b2c26533-74fd-43e9-9eed-70c5380ec0b3": {
+   "folders": [
+    "EsoAR"
+   ],
+   "version": "1.2"
+  },
   "b2d38492-3b20-43e0-9262-af382d04fb04": {
    "folders": [],
    "version": "1.2.14"
@@ -14594,7 +14635,7 @@
    "folders": [
     "FurnishingCatalog"
    ],
-   "version": "FurnishingCatalog-1.9.0-2026-12-11T195112"
+   "version": "FurnishingCatalog-1.9.0-2026-12-12T163021"
   },
   "bcbbd5b5-03d6-4958-a225-2c9f4b63cfa8": {
    "folders": [
@@ -14741,7 +14782,7 @@
    "folders": [
     "PBsTranslate"
    ],
-   "version": "1.10.1"
+   "version": "1.12.0"
   },
   "c49eb98c-6821-47de-9cb2-10b972d1a55f": {
    "folders": [
