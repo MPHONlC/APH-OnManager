@@ -2279,8 +2279,8 @@
    "isLibrary": "",
    "optionalDependsOn": "LibNotify",
    "title": "Trial Alerts",
-   "updatedAt": 1796957843,
-   "version": "1.5.5"
+   "updatedAt": 1797160587,
+   "version": "1.5.6"
   },
   "35674482-a2ce-4dfb-86f8-519b941a350a/LibLoreLibraryCesarska": {
    "addOnVersion": "",
@@ -8294,13 +8294,13 @@
    "apiVersion": "101050 101051",
    "author": "PinkBanther",
    "dependsOn": "",
-   "downloads": 1230,
+   "downloads": 1296,
    "folder": "PBsTranslate",
    "isLibrary": "",
    "optionalDependsOn": "LibHarvensAddonSettings>=20106 LibGroupBroadcast",
    "title": "PinkB's Translator",
-   "updatedAt": 1797130946,
-   "version": "1.12.1"
+   "updatedAt": 1797153893,
+   "version": "1.15.0"
   },
   "c49eb98c-6821-47de-9cb2-10b972d1a55f/FurnishingTracker": {
    "addOnVersion": "",
@@ -9143,18 +9143,18 @@
    "version": "1.2.3-alpha.25-ps5.2"
   },
   "d74c35db-4fb7-408b-9636-36bcb00a113e/VerticalCooldown": {
-   "addOnVersion": "1",
+   "addOnVersion": "2",
    "addonId": "d74c35db-4fb7-408b-9636-36bcb00a113e",
    "apiVersion": "101047 101051",
    "author": "Hopthings",
    "dependsOn": "",
-   "downloads": 0,
+   "downloads": 2,
    "folder": "VerticalCooldown",
    "isLibrary": "",
    "optionalDependsOn": "LibHarvensAddonSettings",
    "title": "VerticalCooldown",
-   "updatedAt": 1797058147,
-   "version": "1.0.0"
+   "updatedAt": 1797149670,
+   "version": "1.0.1"
   },
   "d85860ca-4b0a-47c6-8a0b-45472e2f1878/LibItemSets": {
    "addOnVersion": "100010",
@@ -10235,18 +10235,18 @@
    "version": "6.0.1"
   },
   "ecce3508-3447-438e-a0ba-5cdbd60eb4cd/AutoGlyph": {
-   "addOnVersion": "1",
+   "addOnVersion": "2",
    "addonId": "ecce3508-3447-438e-a0ba-5cdbd60eb4cd",
    "apiVersion": "101047 101051",
    "author": "Hopthings",
    "dependsOn": "",
-   "downloads": 1,
+   "downloads": 2,
    "folder": "AutoGlyph",
    "isLibrary": "",
    "optionalDependsOn": "LibHarvensAddonSettings",
    "title": "AutoGlyph",
-   "updatedAt": 1797090469,
-   "version": "1.0.0"
+   "updatedAt": 1797149676,
+   "version": "1.0.1"
   },
   "ecd02472-565e-4f7f-83ce-812e8a5b0bde/BetterBuffs": {
    "addOnVersion": "317",
@@ -12156,7 +12156,7 @@
    "folders": [
     "trialAlerts"
    ],
-   "version": "1.5.5"
+   "version": "1.5.6"
   },
   "35674482-a2ce-4dfb-86f8-519b941a350a": {
    "folders": [
@@ -12245,7 +12245,7 @@
   },
   "384135b6-4bca-4589-8b05-ebf91afd43ee": {
    "folders": [],
-   "version": "0.0.610"
+   "version": "0.0.611"
   },
   "3880ed7f-304b-4af0-a403-83a982df9091": {
    "folders": [
@@ -14762,7 +14762,7 @@
    "folders": [
     "PBsTranslate"
    ],
-   "version": "1.12.1"
+   "version": "1.15.0"
   },
   "c49eb98c-6821-47de-9cb2-10b972d1a55f": {
    "folders": [
@@ -15146,7 +15146,7 @@
    "folders": [
     "VerticalCooldown"
    ],
-   "version": "1.0.0"
+   "version": "1.0.1"
   },
   "d85860ca-4b0a-47c6-8a0b-45472e2f1878": {
    "folders": [
@@ -15643,7 +15643,7 @@
    "folders": [
     "AutoGlyph"
    ],
-   "version": "1.0.0"
+   "version": "1.0.1"
   },
   "ecd02472-565e-4f7f-83ce-812e8a5b0bde": {
    "folders": [
