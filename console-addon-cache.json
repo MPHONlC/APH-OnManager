@@ -3584,20 +3584,6 @@
    "updatedAt": 1792568776,
    "version": "1.27.18"
   },
-  "51fb03da-e425-4b29-8ad7-082c2e005745/DLCDungeonFinder": {
-   "addOnVersion": "100",
-   "addonId": "51fb03da-e425-4b29-8ad7-082c2e005745",
-   "apiVersion": "101051",
-   "author": "BLKx777",
-   "dependsOn": "",
-   "downloads": 0,
-   "folder": "DLCDungeonFinder",
-   "isLibrary": "",
-   "optionalDependsOn": "",
-   "title": "DLC DungeonFinder",
-   "updatedAt": 1795745396,
-   "version": "0.1"
-  },
   "529cf85a-e597-4945-86c4-654d2a32a7bc/LycanMeter": {
    "addOnVersion": "",
    "addonId": "529cf85a-e597-4945-86c4-654d2a32a7bc",
@@ -6007,18 +5993,18 @@
    "version": "1.0.4"
   },
   "907d1030-3b91-4fa4-a87d-05125dec0012/PBsCombatAssistant": {
-   "addOnVersion": "11",
+   "addOnVersion": "12",
    "addonId": "907d1030-3b91-4fa4-a87d-05125dec0012",
    "apiVersion": "101050 101051",
    "author": "PinkBanther",
    "dependsOn": "",
-   "downloads": 17,
+   "downloads": 26,
    "folder": "PBsCombatAssistant",
    "isLibrary": "",
    "optionalDependsOn": "LibHarvensAddonSettings>=20106",
    "title": "PinkB's CombatAssistant Original by Meru-Sawa",
-   "updatedAt": 1796980185,
-   "version": "0.7.0"
+   "updatedAt": 1797132345,
+   "version": "0.8.0"
   },
   "90c97baa-6170-421f-bd23-7fd88500168d/LibMessagePlugin": {
    "addOnVersion": "110",
@@ -6259,18 +6245,18 @@
    "version": "1.0.18"
   },
   "94bc4d4b-c591-40ac-9ac2-67a222c55f83/BadBatch": {
-   "addOnVersion": "508",
+   "addOnVersion": "600",
    "addonId": "94bc4d4b-c591-40ac-9ac2-67a222c55f83",
    "apiVersion": "101051 101052",
    "author": "RustedHulk",
    "dependsOn": "",
-   "downloads": 70,
+   "downloads": 77,
    "folder": "BadBatch",
    "isLibrary": "",
    "optionalDependsOn": "LibHarvensAddonSettings LibVotans",
    "title": "The Bad Batch",
-   "updatedAt": 1797124347,
-   "version": " 0.5.8"
+   "updatedAt": 1797132694,
+   "version": "0.6.0"
   },
   "9526cff9-d7f1-4c3c-a96b-aecfb0daa347/feedingFrenzyTracker": {
    "addOnVersion": "",
@@ -6399,18 +6385,18 @@
    "version": "SatchelExchange-0.14.1-2026-12-11T103526"
   },
   "982ca695-d9e5-4825-84f3-5ff2f5de785a/GuildMarket": {
-   "addOnVersion": "207",
+   "addOnVersion": "209",
    "addonId": "982ca695-d9e5-4825-84f3-5ff2f5de785a",
    "apiVersion": "101051 101052",
    "author": "clubwratt",
    "dependsOn": "",
-   "downloads": 66,
+   "downloads": 68,
    "folder": "GuildMarket",
    "isLibrary": "",
    "optionalDependsOn": "LibConsoleLogger TSCPriceFetcher2 SmartTrader ShoppingList",
    "title": "dev sandbox 7",
-   "updatedAt": 1797125191,
-   "version": "DevSandbox7-0.1.107-2026-12-12T172622"
+   "updatedAt": 1797138896,
+   "version": "DevSandbox7-0.1.109-2026-12-12T211446"
   },
   "989b1df5-3c15-479c-b13d-a42ed8b45214/CombatRecap": {
    "addOnVersion": "9",
@@ -7286,13 +7272,13 @@
    "apiVersion": "101050",
    "author": "BLKx777",
    "dependsOn": "",
-   "downloads": 204,
+   "downloads": 232,
    "folder": "UnchainedHelper",
    "isLibrary": "",
    "optionalDependsOn": "LibAddonMenu-2.0 LibGroupBroadcast",
    "title": "Unchained Helper",
-   "updatedAt": 1796974344,
-   "version": "5"
+   "updatedAt": 1797126847,
+   "version": "5.1"
   },
   "acff27a7-c726-484e-a8a2-5f2d1c9dfbf0/ESOCHighAchiever": {
    "addOnVersion": "2",
@@ -8308,13 +8294,13 @@
    "apiVersion": "101050 101051",
    "author": "PinkBanther",
    "dependsOn": "",
-   "downloads": 1198,
+   "downloads": 1230,
    "folder": "PBsTranslate",
    "isLibrary": "",
    "optionalDependsOn": "LibHarvensAddonSettings>=20106 LibGroupBroadcast",
    "title": "PinkB's Translator",
-   "updatedAt": 1797123795,
-   "version": "1.12.0"
+   "updatedAt": 1797130946,
+   "version": "1.12.1"
   },
   "c49eb98c-6821-47de-9cb2-10b972d1a55f/FurnishingTracker": {
    "addOnVersion": "",
@@ -8569,18 +8555,18 @@
    "version": "4.2 - Online logs hotfix"
   },
   "ca0d62e7-58ab-4ea4-9729-f139cb28a64d/LoreLibrary": {
-   "addOnVersion": "01000139",
+   "addOnVersion": "01000140",
    "addonId": "ca0d62e7-58ab-4ea4-9729-f139cb28a64d",
    "apiVersion": "101051 101050",
    "author": "Shinni42",
    "dependsOn": "LibHarvensAddonSettings",
-   "downloads": 26965,
+   "downloads": 27212,
    "folder": "LoreLibrary",
    "isLibrary": "",
    "optionalDependsOn": "MiniMap VotansMiniMap AUI LibHarvensAddonSettings",
    "title": "Lore Book Locations",
-   "updatedAt": 1797048013,
-   "version": "1.0.139"
+   "updatedAt": 1797134414,
+   "version": "1.0.140"
   },
   "cae51d07-5b11-4feb-ab79-11e17ca47dca/KhajiitFengShui": {
    "addOnVersion": "137",
@@ -12723,12 +12709,6 @@
    ],
    "version": "1.27.18"
   },
-  "51fb03da-e425-4b29-8ad7-082c2e005745": {
-   "folders": [
-    "DLCDungeonFinder"
-   ],
-   "version": "0.1"
-  },
   "52520d7f-b02f-4dd5-a337-d24e924354c9": {
    "folders": [],
    "version": "1.2.1"
@@ -13792,7 +13772,7 @@
    "folders": [
     "PBsCombatAssistant"
    ],
-   "version": "0.7.0"
+   "version": "0.8.0"
   },
   "90c97baa-6170-421f-bd23-7fd88500168d": {
    "folders": [
@@ -13901,7 +13881,7 @@
    "folders": [
     "BadBatch"
    ],
-   "version": " 0.5.8"
+   "version": "0.6.0"
   },
   "9526cff9-d7f1-4c3c-a96b-aecfb0daa347": {
    "folders": [
@@ -13963,7 +13943,7 @@
    "folders": [
     "GuildMarket"
    ],
-   "version": "DevSandbox7-0.1.107-2026-12-12T172622"
+   "version": "DevSandbox7-0.1.109-2026-12-12T211446"
   },
   "989b1df5-3c15-479c-b13d-a42ed8b45214": {
    "folders": [
@@ -14339,7 +14319,7 @@
    "folders": [
     "UnchainedHelper"
    ],
-   "version": "5"
+   "version": "5.1"
   },
   "acff27a7-c726-484e-a8a2-5f2d1c9dfbf0": {
    "folders": [
@@ -14782,7 +14762,7 @@
    "folders": [
     "PBsTranslate"
    ],
-   "version": "1.12.0"
+   "version": "1.12.1"
   },
   "c49eb98c-6821-47de-9cb2-10b972d1a55f": {
    "folders": [
@@ -14904,7 +14884,7 @@
    "folders": [
     "LoreLibrary"
    ],
-   "version": "1.0.139"
+   "version": "1.0.140"
   },
   "cae51d07-5b11-4feb-ab79-11e17ca47dca": {
    "folders": [
