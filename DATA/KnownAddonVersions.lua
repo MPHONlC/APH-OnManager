@@ -849,7 +849,7 @@ HouseAndWayshrine		1.0.3	4068	101047
 HouseClick		1.2	2962	101044
 HouseHotkey	183	1.8.3	4185	101051 101052
 HousePreviewHotkey	10	1.0	4391	101048
-HousersEphemera	123	1.2.4	5170	101051
+HousersEphemera	124	1.2.4	5170	101051
 HousingHub		1776	1959	101050
 HoustonSkillPath		1.7	4051	101046
 HoverPreview		1.2	5112	101051 101052
@@ -974,7 +974,7 @@ KillFeedFilter		1.4.5	4268	101041
 Killz	118	1.10.7	3572	101050
 KillZaeler	16	1.7.0	4543	101042
 KindlerBeggarLiarThief		1.2.1	4321	101051 101052
-KingOfTheKill	181	18.1	5201	101051 101052
+KingOfTheKill	182	18.2	5201	101051 101052
 KnownVendorFilter	14	1.1	5049	101051
 KozyEsoBuildPort	1002	0.10.2	4938	101051 101052
 KwibusRandomThings		1.5.0	4450	101050 101051
