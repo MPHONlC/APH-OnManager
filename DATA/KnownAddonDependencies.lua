@@ -347,6 +347,7 @@ AoM.KnownAddonDependencies = {
 	["LeoTrainer"] = { "DolgubonsLazyWritCreator", "FCOItemSaver", "LibFeedback", "PersonalAssistant" },
 	["LethalPVPInsights"] = { "LibChatMessage" },
 	["LetsFurnish"] = { "LetsFurnish_Inbox", "TamrielTradeCentre" },
+	["LFDeconstructor"] = { "FCOItemSaver" },
 	["LFGrimFocus"] = { "LibAddonMenu-2.0" },
 	["LFGroupFrames"] = { "LuiMedia" },
 	["LFPlayerFrames"] = { "LuiMedia" },
