@@ -111,7 +111,7 @@ LibDungeonFinder	120	1.2.0	4600	101049 101050	LibDungeonFinder	LibDungeonFinder
 LibDynamicMail	24	0.2.4	4379	101050 101051	LibDynamicMail	LibDynamicMail
 LibEmote	1013	1.13	3715	101049	LibEmote	LibEmote
 LibEnchantingStation	234	2.3.5	2437	100033 100034	LibEnchantingStation	LibEnchantingStation
-LibEsoHubPrices	20	2026.12.07.02.55	4095	101051	LibEsoHubPrices	LibEsoHubPrices
+LibEsoHubPrices	20	2026.12.14.02.54	4095	101051	LibEsoHubPrices	LibEsoHubPrices
 LibESQL	10000	4.0.0	5073	101049 101050	LibESQL	LibESQL
 LibEventHandler	1314	1.3.14	1452	101050 101051	LorePlay Forever	LibEventHandler
 LibExecuteSkills	110	1.1.0	5098	101051	LibExecuteSkills	LibExecuteSkills
