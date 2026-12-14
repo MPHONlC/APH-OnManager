@@ -47,7 +47,7 @@ AldrensGrandmasterWorkshop		2.0.1	101050	Aldrens Grandmaster Workshop	Rhyojaan	7
 AldrensWorldEvents		0.4.4	101050	Aldrens World Events	Rhyojaan	1314f50c-ef2d-47b1-a8e8-18bf28416980
 AlkoshSynergyTracker	10	1.01.9	101050	Alkosh Timer	Eldibabalo	e1b107d5-082e-4ed1-9cfc-81b9a42e0528
 AllAP		1.3.3	101046	AllAP	Ace.r	c0c82f16-9b5b-4707-bf96-be0f3c78a77a
-AllinOne		22.5	101048 101049 101050 101051	All In One	user562x	7b985ca5-bafc-42c9-be94-041c712725d9
+AllinOne		22.6	101048 101049 101050 101051	All In One	user562x	7b985ca5-bafc-42c9-be94-041c712725d9
 AlreadyListed	101	1.1	101050	AlreadyListed	svammy	66e34000-1a7c-4b71-9c6b-18742fa714c5
 AltAttributes	2100	v2.7	101050	Alternative Attribute Bars (PS5)	j.hhh	e522328f-332e-4144-96c3-273d59d58ab6
 AltBossBar		v3.4	101050 101051	Alternative Boss Bar	j.hhh	ab71c694-e122-4792-9268-fe2c2595f986
@@ -187,7 +187,7 @@ CyroAlerts		3.4.0	101051	Cyrodiil Alerts	codeWarrior82	37bd7159-8611-4d29-8767-0
 DailyQuestTracker		3.3.7	101050	Daily Quest Tracker	Eldibabalo	a84f8a0c-210f-481a-b8a7-6dc95bff7664
 DarkConvergenceTimer	1.0.4	1.0.4	101049 101050	Dark Convergence Timer	SaintAres97	2709a81d-caea-4f77-a89d-0d83661bf7ee
 darkConvergenceTracker		1.0.9	101051	Dark Convergence Tracker	codeWarrior82	8dff29ed-8886-46e4-ad37-c73add153c3f
-DataCollection		1.4.4	101051	Data Collection	codeWarrior82	bd26405b-4978-4991-a94a-fb698a45b25c
+DataCollection		1.4.7	101051	Data Collection	codeWarrior82	bd26405b-4978-4991-a94a-fb698a45b25c
 DeadMarker2	10203	1.2.3	101048 101047	DeadMarker2	Fredgu3	6f38e877-6d9e-464c-a1c8-83de0f7f3d88
 DeadMarker_Holodeck	59	0.0.59	101048 101047	DeadMarker Holodeck	Fredgu3	87237de2-d657-4844-8498-ed9136ff45cc
 DeskUI	6	0.6.0	101050 101051	Xbox-PCUI	ItsCraniBaby1	8e0c89af-87a5-4154-b9cd-1d1e5ed943a5
@@ -300,7 +300,7 @@ GroupUltimateReadyTracker	223	19	101051	Group ulti Tracker	DaveeMafiaa	6cd30839-
 GrumpysLarcenistTracker		1.1.0	101050	Grumpy's Larcenist Tracker	ethilin	247c8a28-fdfb-4ffc-9bb8-21c4fd1a01da
 GrumpysSimplePlayTimeConsole		1.0.4	101049 101050	Grumpy's Simple Playtime	ethilin	118c6c05-d955-4eff-b2de-a1e171ee1215
 GuildActivityTracker		4.2.2	101047	Guild Activity Tracker	Eldibabalo	f0873593-4222-438e-8d90-019fa403178b
-GuildMarket	209	DevSandbox7-0.1.109-2026-12-12T211446	101051 101052	dev sandbox 7	clubwratt	982ca695-d9e5-4825-84f3-5ff2f5de785a
+GuildMarket	212	DevSandbox7-0.1.112-2026-12-13T165044	101051 101052	dev sandbox 7	clubwratt	982ca695-d9e5-4825-84f3-5ff2f5de785a
 GuildMarketScannerDev	300	v1.3.0	101051	Tamriel Collections – Guild Market Scanner	MajesticMinxi	f419b0e2-e53c-4875-bcf2-5bf0e372218b
 GuildNameTicker		GuildNameTicker-0.5.0-2026-10-17T152007	101050	Guild Name Ticker	clubwratt	cfca5ccd-3799-4e8b-9607-99f4f175a2df
 GuildSalesJournal		0.2.26	101049 101050	GuildSalesJournal	SugaComa	13c6152d-1296-46e6-8b14-b42b77bb68df
@@ -344,7 +344,7 @@ ItalianScrollsOnline		1.75	101046	ItalianScrollsOnline	dusty82	5d612b95-1149-48f
 ItemHound	10	0.8.2	101050 101051	ItemHound	TheGreyWolf98	70b691c1-ae82-42c5-ad2d-4dad6bd53b36
 ItemStackSplitter		1.0.1	101050	Item Stack Splitter	Eldibabalo	fd260c09-574e-4494-9d13-dad835b05662
 IWouldLikeAutoRunOnConsole	1	1.0.0	101048 101049 101050	I Would Like Auto Run on Console	Vixen_Hunny	47d6c0f1-6f87-46d0-b1a3-3b896b0e2d56
-JHUI		v2.9	101050 101051	UI	j.hhh	686d0a52-1411-4237-b145-1151fbd812e7
+JHUI		3.1	101050 101051	UI	j.hhh	686d0a52-1411-4237-b145-1151fbd812e7
 JumpToSearch	301	JumpToSearch-0.3.1-2026-11-23T162702	101050	Jump to Search	clubwratt	65eefa37-d12c-4876-bdb9-aa547f7a070a
 KDRTracker		1	101050 101051	DaveeKDR	DaveeMafiaa	84fad8c0-9712-446a-9fff-e8bf44ad6d40
 KhajiitFengShui	137	1.3.7	101050 101051	Khajiit Feng Shui	Dack.Janiels	cae51d07-5b11-4feb-ab79-11e17ca47dca
@@ -467,6 +467,7 @@ MeterskullConsole		1.1	101050	Meterskull Console	j.hhh	90fcc3e4-279e-4654-834d-5
 MiatsTickTracker	11303	v1.2	101051	Recovery Tick Tracker	j.hhh	eff02a68-b788-4269-be3d-78283a26f306
 MicToggle	1	1.5	101050	Talk Toggle	dicen9	cda29292-5e10-4045-9219-10ff1a9444fe
 MissingFoodDrinkCSA	1	1.1	101049 101050	Missing Food/Drink Buff CSA	Dack.Janiels	a8df6914-51e2-4059-8c77-a773a30bee81
+MissingIngredients	4	1.2.1	101047 101051	MissingIngredients	Hopthings	da832e2d-19c2-49d4-9a20-522a3c3cf7e1
 MoreTargetInformation		3.52.0	101051 101052	More Target Information	lordrichter	b2507553-0888-4fae-9f69-5b1f89f1b266
 MovableAddonMemory	100	1.0	101049	Movable Addon Memory	M0R	acf1ef04-4ec0-400b-86c6-98b7dd9d2f72
 MovableHUD	20411	2.4.11	101050 101051	Aldrens Movable UI	Rhyojaan	a25448d4-0fb6-421f-bdb2-d9cf32a397d5

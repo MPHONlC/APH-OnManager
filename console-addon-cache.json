@@ -4500,13 +4500,13 @@
    "apiVersion": "101050 101051",
    "author": "j.hhh",
    "dependsOn": "",
-   "downloads": 19,
+   "downloads": 22,
    "folder": "JHUI",
    "isLibrary": "",
    "optionalDependsOn": "LibAddonMenu-2.0 LibStub LibGamepad CrutchAlerts FCOItemSaver",
    "title": "UI",
-   "updatedAt": 1797189568,
-   "version": "v2.9"
+   "updatedAt": 1797195192,
+   "version": "3.1"
   },
   "68d33b7d-c5e1-4b2e-a1f2-52275806fc62/MailHistoryConsole": {
    "addOnVersion": "1",
@@ -5200,13 +5200,13 @@
    "apiVersion": "101048 101049 101050 101051",
    "author": "user562x",
    "dependsOn": "LibUser562>=33",
-   "downloads": 55,
+   "downloads": 56,
    "folder": "AllinOne",
    "isLibrary": "",
    "optionalDependsOn": "LibRadialMenu AutoConsume VerticalBuffsDebuffs",
    "title": "All In One",
-   "updatedAt": 1797053185,
-   "version": "22.5"
+   "updatedAt": 1797209289,
+   "version": "22.6"
   },
   "7b985ca5-bafc-42c9-be94-041c712725d9/MyExtras": {
    "addOnVersion": "",
@@ -6385,18 +6385,18 @@
    "version": "SatchelExchange-0.14.1-2026-12-11T103526"
   },
   "982ca695-d9e5-4825-84f3-5ff2f5de785a/GuildMarket": {
-   "addOnVersion": "209",
+   "addOnVersion": "212",
    "addonId": "982ca695-d9e5-4825-84f3-5ff2f5de785a",
    "apiVersion": "101051 101052",
    "author": "clubwratt",
    "dependsOn": "",
-   "downloads": 68,
+   "downloads": 71,
    "folder": "GuildMarket",
    "isLibrary": "",
    "optionalDependsOn": "LibConsoleLogger TSCPriceFetcher2 SmartTrader ShoppingList",
    "title": "dev sandbox 7",
-   "updatedAt": 1797138896,
-   "version": "DevSandbox7-0.1.109-2026-12-12T211446"
+   "updatedAt": 1797209454,
+   "version": "DevSandbox7-0.1.112-2026-12-13T165044"
   },
   "989b1df5-3c15-479c-b13d-a42ed8b45214/CombatRecap": {
    "addOnVersion": "9",
@@ -8014,13 +8014,13 @@
    "apiVersion": "101051",
    "author": "codeWarrior82",
    "dependsOn": "LibChatMessage",
-   "downloads": 42,
+   "downloads": 45,
    "folder": "DataCollection",
    "isLibrary": "",
    "optionalDependsOn": "",
    "title": "Data Collection",
-   "updatedAt": 1797172138,
-   "version": "1.4.4"
+   "updatedAt": 1797198825,
+   "version": "1.4.7"
   },
   "be74c988-2267-4f01-a4e5-c54cbf6aba19/SurveyResetter": {
    "addOnVersion": "",
@@ -9323,6 +9323,20 @@
    "title": "Skill Point Finder",
    "updatedAt": 1795620970,
    "version": "0.1.6"
+  },
+  "da832e2d-19c2-49d4-9a20-522a3c3cf7e1/MissingIngredients": {
+   "addOnVersion": "4",
+   "addonId": "da832e2d-19c2-49d4-9a20-522a3c3cf7e1",
+   "apiVersion": "101047 101051",
+   "author": "Hopthings",
+   "dependsOn": "",
+   "downloads": 1,
+   "folder": "MissingIngredients",
+   "isLibrary": "",
+   "optionalDependsOn": "LibHarvensAddonSettings",
+   "title": "MissingIngredients",
+   "updatedAt": 1797193745,
+   "version": "1.2.1"
   },
   "da882875-d281-47d4-b525-aa19f4f40875/GroupBuffPanels": {
    "addOnVersion": "203030",
@@ -13127,7 +13141,7 @@
    "folders": [
     "JHUI"
    ],
-   "version": "v2.9"
+   "version": "3.1"
   },
   "68d33b7d-c5e1-4b2e-a1f2-52275806fc62": {
    "folders": [
@@ -13440,7 +13454,7 @@
    "folders": [
     "AllinOne"
    ],
-   "version": "22.5"
+   "version": "22.6"
   },
   "7c18ff01-65ca-424a-9797-987227ea3ac6": {
    "folders": [
@@ -13957,7 +13971,7 @@
    "folders": [
     "GuildMarket"
    ],
-   "version": "DevSandbox7-0.1.109-2026-12-12T211446"
+   "version": "DevSandbox7-0.1.112-2026-12-13T165044"
   },
   "989b1df5-3c15-479c-b13d-a42ed8b45214": {
    "folders": [
@@ -14647,7 +14661,7 @@
    "folders": [
     "DataCollection"
    ],
-   "version": "1.4.4"
+   "version": "1.4.7"
   },
   "be74c988-2267-4f01-a4e5-c54cbf6aba19": {
    "folders": [
@@ -15233,6 +15247,12 @@
     "ESOCSkillPointFinder"
    ],
    "version": "0.1.6"
+  },
+  "da832e2d-19c2-49d4-9a20-522a3c3cf7e1": {
+   "folders": [
+    "MissingIngredients"
+   ],
+   "version": "1.2.1"
   },
   "da882875-d281-47d4-b525-aa19f4f40875": {
    "folders": [

@@ -204,6 +204,7 @@ MARA	WizardsWardrobe
 mechAcuityTracker	LibNotify
 MiatsTickTracker	LibGamepad
 MicToggle	LibAddonMenu-2.0
+MissingIngredients	LibHarvensAddonSettings
 MSPAINTUI	AbilityIconsFramework
 MuchSmarterAutoLoot	ArkadiusTradeTools	LibCharacterKnowledge	LibCustomMenu	LibRadialMenu	LibSavedVars	MasterMerchant	PerfectPixel	TSCPriceFetcher2	TamrielTradeCentre
 MultiMark	LibAddonMenu-2.0
