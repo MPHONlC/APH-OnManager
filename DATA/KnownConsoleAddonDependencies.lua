@@ -24,6 +24,7 @@ AddOnAddOff	LibNotification
 advancingYokedaTracker	LibNotify
 AdventurersToolkit	LibAddonMenu-2.0	LibQRCode
 aeriesCryTracker	LibNotify
+AeternalGroupTools	LibMapPins	LibMapPins-1.0
 ALCBenchmark	AutoLuaMemoryCleaner
 AlchemySurveyReroller	LibConsoleLogger	LibHarvensAddonSettings	TSCPriceFetcher2
 AllinOne	AutoConsume	LibRadialMenu	VerticalBuffsDebuffs
@@ -43,7 +44,9 @@ ArdysBuffTracker	LibHarvensAddonSettings	LibVotans
 AsylumTimers	LibHarvensAddonSettings
 atronachTracker	LibNotify
 AutoComplete	pChat
+AutoDialogue	LibHarvensAddonSettings
 AutoGlyph	LibHarvensAddonSettings
+AutoLearn	LibHarvensAddonSettings
 AutoLuaMemoryCleaner	LibAddonMenu-2.0	LibHarvensAddonSettings
 AutoMasterWrits	LibHarvensAddonSettings	LibRadialMenu
 AutoRechargeAndRepair	LibHarvensAddonSettings
@@ -151,6 +154,7 @@ IAHelper	LibDataShare
 InsatiableHungerBlocker	LibAddonMenu-2.0
 IsItTaunted	LibAddonMenu-2.0
 IWouldLikeAutoRunOnConsole	LibAddonMenu-2.0
+JHAttributeBars	LibAddonMenu-2.0	LibGamepad	LibStub
 JHUI	CrutchAlerts	FCOItemSaver	LibAddonMenu-2.0	LibGamepad	LibStub
 JumpToSearch	LibConsoleLogger
 KDRTracker	LibHarvensAddonSettings

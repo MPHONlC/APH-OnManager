@@ -14,6 +14,20 @@
    "updatedAt": 1792910297,
    "version": "1.3.0"
   },
+  "00ecd42f-613d-49f4-87f5-4aade889441d/AutoDialogue": {
+   "addOnVersion": "1",
+   "addonId": "00ecd42f-613d-49f4-87f5-4aade889441d",
+   "apiVersion": "101047 101051",
+   "author": "Hopthings",
+   "dependsOn": "",
+   "downloads": 1,
+   "folder": "AutoDialogue",
+   "isLibrary": "",
+   "optionalDependsOn": "LibHarvensAddonSettings",
+   "title": "AutoDialogue",
+   "updatedAt": 1797263853,
+   "version": "1.0.0"
+  },
   "01931420-b794-49a6-b4ae-4947d58a439d/WhichBar": {
    "addOnVersion": "1",
    "addonId": "01931420-b794-49a6-b4ae-4947d58a439d",
@@ -1288,6 +1302,20 @@
    "updatedAt": 1773774383,
    "version": "1.0.1"
   },
+  "1f552d57-81fb-407f-b9f2-f45228e2a171/AntiDK2": {
+   "addOnVersion": "20",
+   "addonId": "1f552d57-81fb-407f-b9f2-f45228e2a171",
+   "apiVersion": "101049 101050",
+   "author": "Vixen_Hunny",
+   "dependsOn": "LibFights>=10000 LibESQL>=10000 LibAddonMenu-2.0",
+   "downloads": 2162,
+   "folder": "AntiDK2",
+   "isLibrary": "",
+   "optionalDependsOn": "",
+   "title": "AntiDK",
+   "updatedAt": 1797280452,
+   "version": "2.0.0"
+  },
   "1f8d805e-a54a-4b23-b91b-e92bd4ac3488/TetsuArcanistCrux": {
    "addOnVersion": "10015",
    "addonId": "1f8d805e-a54a-4b23-b91b-e92bd4ac3488",
@@ -1714,13 +1742,13 @@
    "apiVersion": "101049 101050",
    "author": "Vixen_Hunny",
    "dependsOn": "LibFights>=10000 LibESQL>=10000 LibAddonMenu-2.0",
-   "downloads": 4180,
+   "downloads": 4607,
    "folder": "AntiDK2",
    "isLibrary": "",
    "optionalDependsOn": "",
    "title": "AntiDK2",
-   "updatedAt": 1796909099,
-   "version": "1.9.0"
+   "updatedAt": 1797280209,
+   "version": "3.0.0"
   },
   "28a68eef-f9d0-479b-ae34-d24f7c5c4c90/EsoAR": {
    "addOnVersion": "",
@@ -3990,6 +4018,20 @@
    "updatedAt": 1781969223,
    "version": "1.0.8"
   },
+  "5e12493e-2c6d-41b3-9b32-947c0c295c9c/AutoLearn": {
+   "addOnVersion": "1",
+   "addonId": "5e12493e-2c6d-41b3-9b32-947c0c295c9c",
+   "apiVersion": "101047 101051",
+   "author": "Hopthings",
+   "dependsOn": "",
+   "downloads": 1,
+   "folder": "AutoLearn",
+   "isLibrary": "",
+   "optionalDependsOn": "LibHarvensAddonSettings",
+   "title": "AutoLearn",
+   "updatedAt": 1797264147,
+   "version": "1.0.0"
+  },
   "5e1a067b-7af6-4752-bbb0-3de588e8587e/ChatSkipper": {
    "addOnVersion": "100",
    "addonId": "5e1a067b-7af6-4752-bbb0-3de588e8587e",
@@ -4500,13 +4542,13 @@
    "apiVersion": "101050 101051",
    "author": "j.hhh",
    "dependsOn": "",
-   "downloads": 22,
+   "downloads": 29,
    "folder": "JHUI",
    "isLibrary": "",
    "optionalDependsOn": "LibAddonMenu-2.0 LibStub LibGamepad CrutchAlerts FCOItemSaver",
    "title": "UI",
-   "updatedAt": 1797195192,
-   "version": "3.1"
+   "updatedAt": 1797276466,
+   "version": "v3.8"
   },
   "68d33b7d-c5e1-4b2e-a1f2-52275806fc62/MailHistoryConsole": {
    "addOnVersion": "1",
@@ -5279,18 +5321,18 @@
    "version": "1.2.7"
   },
   "7cf5ea66-39a9-4b42-b487-f90eea4ab202/BetterCharacterOverview": {
-   "addOnVersion": "20101",
+   "addOnVersion": "20200",
    "addonId": "7cf5ea66-39a9-4b42-b487-f90eea4ab202",
    "apiVersion": "101050 101051",
    "author": "clubwratt",
    "dependsOn": "",
-   "downloads": 1,
+   "downloads": 2,
    "folder": "BetterCharacterOverview",
    "isLibrary": "",
    "optionalDependsOn": "LibConsoleLogger JumpToSearch",
    "title": "dev sandbox 9",
-   "updatedAt": 1797049124,
-   "version": "BetterCharacterOverview-2.1.1-2026-12-11T201837"
+   "updatedAt": 1797283165,
+   "version": "BetterCharacterOverview-2.2.0-2026-12-14T131915"
   },
   "7d3a20ff-160a-4988-b8d0-991681394db8/ShowEquipped": {
    "addOnVersion": "10601",
@@ -5489,18 +5531,18 @@
    "version": "0.0.7"
   },
   "842f6e57-44cf-436d-b2fb-b38615f20346/NGear-dev": {
-   "addOnVersion": "43",
+   "addOnVersion": "44",
    "addonId": "842f6e57-44cf-436d-b2fb-b38615f20346",
    "apiVersion": "101050 101051",
    "author": "unacntble",
    "dependsOn": "",
-   "downloads": 33,
+   "downloads": 34,
    "folder": "NGear-dev",
    "isLibrary": "",
    "optionalDependsOn": "LibHarvensAddonSettings>=20109",
    "title": "NGear-dev",
-   "updatedAt": 1796653166,
-   "version": "43"
+   "updatedAt": 1797262290,
+   "version": "44"
   },
   "844b3c4f-aa76-42d6-8ef7-dcf6dec3b447/Forpl-KDA-Bar": {
    "addOnVersion": "100",
@@ -6385,18 +6427,18 @@
    "version": "SatchelExchange-0.15.0-2026-12-13T205350"
   },
   "982ca695-d9e5-4825-84f3-5ff2f5de785a/GuildMarket": {
-   "addOnVersion": "220",
+   "addOnVersion": "221",
    "addonId": "982ca695-d9e5-4825-84f3-5ff2f5de785a",
    "apiVersion": "101051 101052",
    "author": "clubwratt",
    "dependsOn": "SmartTrader ShoppingList",
-   "downloads": 73,
+   "downloads": 74,
    "folder": "GuildMarket",
    "isLibrary": "",
    "optionalDependsOn": "LibConsoleLogger TSCPriceFetcher2",
    "title": "dev sandbox 7",
-   "updatedAt": 1797224531,
-   "version": "DevSandbox7-1.0.1-2026-12-13T210201"
+   "updatedAt": 1797278885,
+   "version": "DevSandbox7-1.0.2-2026-12-14T120754"
   },
   "989b1df5-3c15-479c-b13d-a42ed8b45214/CombatRecap": {
    "addOnVersion": "9",
@@ -7421,18 +7463,18 @@
    "version": "2.3.0"
   },
   "b01467fe-4030-4ba1-9a9b-9d8fc8e0404f/DailiesTracker": {
-   "addOnVersion": "1",
+   "addOnVersion": "3",
    "addonId": "b01467fe-4030-4ba1-9a9b-9d8fc8e0404f",
    "apiVersion": "101047 101051",
    "author": "Hopthings",
    "dependsOn": "",
-   "downloads": 0,
+   "downloads": 2,
    "folder": "DailiesTracker",
    "isLibrary": "",
    "optionalDependsOn": "LibHarvensAddonSettings",
    "title": "DailiesTracker",
-   "updatedAt": 1797256109,
-   "version": "1.0.0"
+   "updatedAt": 1797263789,
+   "version": "1.2.0"
   },
   "b057d22b-1ffd-455c-834a-af582e3e270a/AutoRoll": {
    "addOnVersion": "1.0.0",
@@ -8322,13 +8364,13 @@
    "apiVersion": "101050 101051",
    "author": "PinkBanther",
    "dependsOn": "",
-   "downloads": 1365,
+   "downloads": 1439,
    "folder": "PBsTranslate",
    "isLibrary": "",
    "optionalDependsOn": "LibHarvensAddonSettings>=20106 LibGroupBroadcast",
    "title": "PinkB's Translator",
-   "updatedAt": 1797233285,
-   "version": "1.18.0"
+   "updatedAt": 1797260518,
+   "version": "1.21.0"
   },
   "c49eb98c-6821-47de-9cb2-10b972d1a55f/FurnishingTracker": {
    "addOnVersion": "",
@@ -9226,6 +9268,20 @@
    "updatedAt": 1765047668,
    "version": "1.0.3"
   },
+  "d942b048-6401-4d0f-92bd-521e8bc2f7c5/JHAttributeBars": {
+   "addOnVersion": "10000",
+   "addonId": "d942b048-6401-4d0f-92bd-521e8bc2f7c5",
+   "apiVersion": "101050 101051",
+   "author": "j.hhh",
+   "dependsOn": "",
+   "downloads": 2,
+   "folder": "JHAttributeBars",
+   "isLibrary": "",
+   "optionalDependsOn": "LibAddonMenu-2.0 LibStub LibGamepad",
+   "title": "JH Attributes",
+   "updatedAt": 1797270523,
+   "version": "v1"
+  },
   "d9742ac5-f315-4712-8383-b1a170801ba9/SmartTrader": {
    "addOnVersion": "20200",
    "addonId": "d9742ac5-f315-4712-8383-b1a170801ba9",
@@ -9792,13 +9848,13 @@
    "apiVersion": "101051",
    "author": "Toudidef",
    "dependsOn": "LibAddonMenu-2.0 LibGroupBroadcast LibGroupCombatStats LibGroupResources",
-   "downloads": 46,
+   "downloads": 73,
    "folder": "AeternalGroupTools",
    "isLibrary": "",
-   "optionalDependsOn": "",
+   "optionalDependsOn": "LibMapPins-1.0 LibMapPins",
    "title": "Aeternal Group Tools",
-   "updatedAt": 1797022253,
-   "version": "1.9"
+   "updatedAt": 1797270417,
+   "version": "1.11"
   },
   "e42700aa-3021-495e-9ff4-9e83377c9f99/ContainerHighlighter": {
    "addOnVersion": "651",
@@ -9862,13 +9918,13 @@
    "apiVersion": "101050",
    "author": "j.hhh",
    "dependsOn": "",
-   "downloads": 41,
+   "downloads": 205,
    "folder": "AltAttributes",
    "isLibrary": "",
    "optionalDependsOn": "LibAddonMenu-2.0 LibGamepad LibHarvensAddonSettings LibVotans Azurah",
    "title": "Alternative Attribute Bars (PS5)",
-   "updatedAt": 1789763803,
-   "version": "v2.7"
+   "updatedAt": 1797270343,
+   "version": "v1"
   },
   "e5420ffd-20f0-4b92-b30a-d74e81cd5e28/LastRites": {
    "addOnVersion": "10107",
@@ -10445,18 +10501,18 @@
    "version": "1.3.1"
   },
   "f076557a-c4b7-4a9f-afb9-952e430dcdcc/GuildMarket": {
-   "addOnVersion": "220",
+   "addOnVersion": "221",
    "addonId": "f076557a-c4b7-4a9f-afb9-952e430dcdcc",
    "apiVersion": "101051 101052",
    "author": "clubwratt",
    "dependsOn": "SmartTrader ShoppingList",
-   "downloads": 0,
+   "downloads": 3,
    "folder": "GuildMarket",
    "isLibrary": "",
    "optionalDependsOn": "LibConsoleLogger TSCPriceFetcher2",
    "title": "Guild Market",
-   "updatedAt": 1797224560,
-   "version": "GuildMarket-1.0.1-2026-12-13T210226"
+   "updatedAt": 1797278916,
+   "version": "GuildMarket-1.0.2-2026-12-14T120821"
   },
   "f0873593-4222-438e-8d90-019fa403178b/GuildActivityTracker": {
    "addOnVersion": "",
@@ -10823,18 +10879,18 @@
    "version": "2.8.0"
   },
   "f82fbe8f-39a8-4cad-b1ba-8e3a586c41a0/NGear": {
-   "addOnVersion": "43",
+   "addOnVersion": "44",
    "addonId": "f82fbe8f-39a8-4cad-b1ba-8e3a586c41a0",
    "apiVersion": "101050 101051",
    "author": "unacntble",
    "dependsOn": "",
-   "downloads": 425,
+   "downloads": 494,
    "folder": "NGear",
    "isLibrary": "",
    "optionalDependsOn": "LibHarvensAddonSettings>=20109",
    "title": "NGear",
-   "updatedAt": 1796653278,
-   "version": "43"
+   "updatedAt": 1797262620,
+   "version": "44"
   },
   "f8e59501-116b-422a-90e9-f57cf2dc7b9d/RoaringOpportunist": {
    "addOnVersion": "020501",
@@ -11179,6 +11235,12 @@
     "CanCraftMasterWrit"
    ],
    "version": "1.3.0"
+  },
+  "00ecd42f-613d-49f4-87f5-4aade889441d": {
+   "folders": [
+    "AutoDialogue"
+   ],
+   "version": "1.0.0"
   },
   "01931420-b794-49a6-b4ae-4947d58a439d": {
    "folders": [
@@ -11747,9 +11809,9 @@
   },
   "1f552d57-81fb-407f-b9f2-f45228e2a171": {
    "folders": [
-    "AntiDK"
+    "AntiDK2"
    ],
-   "version": "1.0.1"
+   "version": "2.0.0"
   },
   "1f8d805e-a54a-4b23-b91b-e92bd4ac3488": {
    "folders": [
@@ -11936,7 +11998,7 @@
    "folders": [
     "AntiDK2"
    ],
-   "version": "1.9.0"
+   "version": "3.0.0"
   },
   "28a68eef-f9d0-479b-ae34-d24f7c5c4c90": {
    "folders": [
@@ -12273,7 +12335,7 @@
   },
   "384135b6-4bca-4589-8b05-ebf91afd43ee": {
    "folders": [],
-   "version": "0.0.612"
+   "version": "0.0.613"
   },
   "3880ed7f-304b-4af0-a403-83a982df9091": {
    "folders": [
@@ -12917,6 +12979,12 @@
    ],
    "version": "1.0.8"
   },
+  "5e12493e-2c6d-41b3-9b32-947c0c295c9c": {
+   "folders": [
+    "AutoLearn"
+   ],
+   "version": "1.0.0"
+  },
   "5e1a067b-7af6-4752-bbb0-3de588e8587e": {
    "folders": [
     "ChatSkipper"
@@ -13141,7 +13209,7 @@
    "folders": [
     "JHUI"
    ],
-   "version": "3.1"
+   "version": "v3.8"
   },
   "68d33b7d-c5e1-4b2e-a1f2-52275806fc62": {
    "folders": [
@@ -13478,7 +13546,7 @@
    "folders": [
     "BetterCharacterOverview"
    ],
-   "version": "BetterCharacterOverview-2.1.1-2026-12-11T201837"
+   "version": "BetterCharacterOverview-2.2.0-2026-12-14T131915"
   },
   "7d3a20ff-160a-4988-b8d0-991681394db8": {
    "folders": [
@@ -13568,7 +13636,7 @@
    "folders": [
     "NGear-dev"
    ],
-   "version": "43"
+   "version": "44"
   },
   "844b3c4f-aa76-42d6-8ef7-dcf6dec3b447": {
    "folders": [
@@ -13971,7 +14039,7 @@
    "folders": [
     "GuildMarket"
    ],
-   "version": "DevSandbox7-1.0.1-2026-12-13T210201"
+   "version": "DevSandbox7-1.0.2-2026-12-14T120754"
   },
   "989b1df5-3c15-479c-b13d-a42ed8b45214": {
    "folders": [
@@ -14413,7 +14481,7 @@
    "folders": [
     "DailiesTracker"
    ],
-   "version": "1.0.0"
+   "version": "1.2.0"
   },
   "b057d22b-1ffd-455c-834a-af582e3e270a": {
    "folders": [
@@ -14802,7 +14870,7 @@
    "folders": [
     "PBsTranslate"
    ],
-   "version": "1.18.0"
+   "version": "1.21.0"
   },
   "c49eb98c-6821-47de-9cb2-10b972d1a55f": {
    "folders": [
@@ -15206,6 +15274,12 @@
    ],
    "version": "1.0.3"
   },
+  "d942b048-6401-4d0f-92bd-521e8bc2f7c5": {
+   "folders": [
+    "JHAttributeBars"
+   ],
+   "version": "v1"
+  },
   "d9742ac5-f315-4712-8383-b1a170801ba9": {
    "folders": [
     "SmartTrader"
@@ -15465,7 +15539,7 @@
    "folders": [
     "AeternalGroupTools"
    ],
-   "version": "1.9"
+   "version": "1.11"
   },
   "e42700aa-3021-495e-9ff4-9e83377c9f99": {
    "folders": [
@@ -15496,7 +15570,7 @@
    "folders": [
     "AltAttributes"
    ],
-   "version": "v2.7"
+   "version": "v1"
   },
   "e5420ffd-20f0-4b92-b30a-d74e81cd5e28": {
    "folders": [
@@ -15756,7 +15830,7 @@
    "folders": [
     "GuildMarket"
    ],
-   "version": "GuildMarket-1.0.1-2026-12-13T210226"
+   "version": "GuildMarket-1.0.2-2026-12-14T120821"
   },
   "f0873593-4222-438e-8d90-019fa403178b": {
    "folders": [
@@ -15923,7 +15997,7 @@
    "folders": [
     "NGear"
    ],
-   "version": "43"
+   "version": "44"
   },
   "f8e59501-116b-422a-90e9-f57cf2dc7b9d": {
    "folders": [
