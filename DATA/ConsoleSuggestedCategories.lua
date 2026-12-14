@@ -69,7 +69,6 @@ DolgubonsLazySetCrafter	TradeSkill Mods
 DolgubonsLazyWritCreator	TradeSkill Mods
 DryzlerElderGeekNetLore	Map, Coords, Compasses
 DWAllianceRankProgress	Character Advancement
-ErrorCatcher	Libraries
 EsoAR	Unofficial game translations
 EsoKR	Unofficial game translations
 EsoTR	Unofficial game translations
@@ -92,7 +91,6 @@ GrumpysLarcenistTracker	Utility Mods
 HideAntiquariansEyePrompt	Miscellaneous
 HideGroupNecro	Graphic UI Mods
 HodorReflexes	Combat Mods
-HomeStationMarker	Libraries
 HouseHotkey	Miscellaneous
 HoverPreview	Character Advancement
 IAHelper	Combat Mods
@@ -225,6 +223,7 @@ StoneTalker	Casting Bars, Cooldowns
 SulXan	Buff, Debuff, Spell
 SurveyResetMarker	Map, Coords, Compasses
 SurveyResetter	TradeSkill Mods
+SurvivalMode	RolePlay
 SynergyCooldown	Combat Mods
 SynergyPriority	Combat Mods
 TorigaCam	Miscellaneous
