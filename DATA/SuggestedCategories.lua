@@ -125,6 +125,7 @@ AoM.SuggestedCategories = {
 	["ArchiveAdvisor"] = "Character Advancement",
 	["ArchiveHelper"] = "Buff, Debuff, Spell",
 	["ArclightTaunt"] = "Combat Mods",
+	["ArdysAlchemicalAssistant"] = "TradeSkill Mods",
 	["ArdysBuffTrackerPC"] = "Combat Mods",
 	["ArdysOBTracker"] = "Combat Mods",
 	["ArdysTether"] = "Combat Mods",
