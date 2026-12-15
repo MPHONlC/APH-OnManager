@@ -6278,13 +6278,13 @@
    "apiVersion": "101051",
    "author": "FiNk3F13",
    "dependsOn": "LibHarvensAddonSettings",
-   "downloads": 13,
+   "downloads": 17,
    "folder": "LiveBuffUptime2",
    "isLibrary": "",
    "optionalDependsOn": "",
    "title": "Testo",
-   "updatedAt": 1797179644,
-   "version": "2.4.19"
+   "updatedAt": 1797345252,
+   "version": "2.4.20"
   },
   "949980bd-b411-4102-82d7-4e64ba17bc3a/CraftMaterialAssistant": {
    "addOnVersion": "",
@@ -6677,20 +6677,6 @@
    "title": "Wizard's Helper",
    "updatedAt": 1793563640,
    "version": "0.1.1"
-  },
-  "9e178194-9264-45bd-b4d7-43cdb64923d7/AddonMemoryWatch": {
-   "addOnVersion": "2",
-   "addonId": "9e178194-9264-45bd-b4d7-43cdb64923d7",
-   "apiVersion": "101052",
-   "author": "FiNk3F13",
-   "dependsOn": "LibHarvensAddonSettings>=20201",
-   "downloads": 2,
-   "folder": "AddonMemoryWatch",
-   "isLibrary": "",
-   "optionalDependsOn": "",
-   "title": "Memory",
-   "updatedAt": 1797178103,
-   "version": "1.0.1"
   },
   "9e3a7462-c06e-4ee2-a7da-ac5279f979c8/SetTracker": {
    "addOnVersion": "",
@@ -14027,7 +14013,7 @@
    "folders": [
     "LiveBuffUptime2"
    ],
-   "version": "2.4.19"
+   "version": "2.4.20"
   },
   "949980bd-b411-4102-82d7-4e64ba17bc3a": {
    "folders": [
@@ -14198,12 +14184,6 @@
     "WizardsHelper"
    ],
    "version": "0.1.1"
-  },
-  "9e178194-9264-45bd-b4d7-43cdb64923d7": {
-   "folders": [
-    "AddonMemoryWatch"
-   ],
-   "version": "1.0.1"
   },
   "9e3a7462-c06e-4ee2-a7da-ac5279f979c8": {
    "folders": [
