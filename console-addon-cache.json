@@ -1079,18 +1079,18 @@
    "version": "2.0.2"
   },
   "198814e6-46ba-4bb3-b368-ba1a2af67c52/LuiExtended": {
-   "addOnVersion": "7282",
+   "addOnVersion": "7283",
    "addonId": "198814e6-46ba-4bb3-b368-ba1a2af67c52",
    "apiVersion": "101051 101052",
    "author": "Dack.Janiels",
-   "dependsOn": "LuiMedia>=7134 LuiData>=7231",
-   "downloads": 27569,
+   "dependsOn": "LuiMedia>=7134 LuiData>=7232",
+   "downloads": 27729,
    "folder": "LuiExtended",
    "isLibrary": "",
-   "optionalDependsOn": "LibCustomNames>=20261019 LibCustomIcons>=20261019",
+   "optionalDependsOn": "LibCustomNames LibCustomIcons",
    "title": "LuiExtended",
-   "updatedAt": 1795017299,
-   "version": "7.2.8.2"
+   "updatedAt": 1797326984,
+   "version": "7.2.8.3"
   },
   "1a29fcf8-992f-4334-bf0a-088cc4ac73a7/GamepadInventoryTweaks": {
    "addOnVersion": "041",
@@ -4816,6 +4816,20 @@
    "updatedAt": 1792946675,
    "version": "0.8.2"
   },
+  "70c1fc76-3d3a-4d68-a275-f59dc8a11a05/MissingBuffs": {
+   "addOnVersion": "2",
+   "addonId": "70c1fc76-3d3a-4d68-a275-f59dc8a11a05",
+   "apiVersion": "101047 101051",
+   "author": "Hopthings",
+   "dependsOn": "",
+   "downloads": 1,
+   "folder": "MissingBuffs",
+   "isLibrary": "",
+   "optionalDependsOn": "LibHarvensAddonSettings",
+   "title": "MissingBuffs",
+   "updatedAt": 1797324443,
+   "version": "1.1.0"
+  },
   "7108ffcd-1a85-402c-a049-0559f5e1996e/PBsCraftAssistant": {
    "addOnVersion": "11",
    "addonId": "7108ffcd-1a85-402c-a049-0559f5e1996e",
@@ -6539,18 +6553,18 @@
    "version": "1.0 Stable"
   },
   "9bb39b20-896b-4b23-a901-0c9d110edac7/LuiData": {
-   "addOnVersion": "7231",
+   "addOnVersion": "7232",
    "addonId": "9bb39b20-896b-4b23-a901-0c9d110edac7",
    "apiVersion": "101051 101052",
    "author": "Dack.Janiels",
-   "dependsOn": "LuiMedia>=7133",
-   "downloads": 26662,
+   "dependsOn": "LuiMedia>=7134",
+   "downloads": 29447,
    "folder": "LuiData",
    "isLibrary": "true",
    "optionalDependsOn": "",
    "title": "LuiData",
-   "updatedAt": 1791899756,
-   "version": "7.2.3.1"
+   "updatedAt": 1797326978,
+   "version": "7.2.3.2"
   },
   "9c4d5a13-410a-4a89-9024-319578ddd3a4/TrueCombatText": {
    "addOnVersion": "",
@@ -7888,13 +7902,13 @@
    "apiVersion": "101051",
    "author": "codeWarrior82",
    "dependsOn": "LibAddonMenu-2.0>=42 LibChatMessage",
-   "downloads": 9355,
+   "downloads": 9573,
    "folder": "warmaskTracker",
    "isLibrary": "",
    "optionalDependsOn": "LibNotify",
    "title": "Warmask Tracker",
-   "updatedAt": 1795693461,
-   "version": "1.5.9"
+   "updatedAt": 1797331690,
+   "version": "1.6.0"
   },
   "b95c419b-3f27-4214-aaae-c39bc4cbbeab/AsylumTimers": {
    "addOnVersion": "10303",
@@ -11764,7 +11778,7 @@
    "folders": [
     "LuiExtended"
    ],
-   "version": "7.2.8.2"
+   "version": "7.2.8.3"
   },
   "19ce6fa1-98c2-458e-b92b-c47fc6f55b55": {
    "folders": [],
@@ -13369,6 +13383,12 @@
    ],
    "version": "0.8.2"
   },
+  "70c1fc76-3d3a-4d68-a275-f59dc8a11a05": {
+   "folders": [
+    "MissingBuffs"
+   ],
+   "version": "1.1.0"
+  },
   "7108ffcd-1a85-402c-a049-0559f5e1996e": {
    "folders": [
     "PBsCraftAssistant"
@@ -14129,7 +14149,7 @@
    "folders": [
     "LuiData"
    ],
-   "version": "7.2.3.1"
+   "version": "7.2.3.2"
   },
   "9c4d5a13-410a-4a89-9024-319578ddd3a4": {
    "folders": [
@@ -14711,7 +14731,7 @@
    "folders": [
     "warmaskTracker"
    ],
-   "version": "1.5.9"
+   "version": "1.6.0"
   },
   "b95c419b-3f27-4214-aaae-c39bc4cbbeab": {
    "folders": [
