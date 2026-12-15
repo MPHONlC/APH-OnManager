@@ -6301,18 +6301,18 @@
    "version": "1.0.18"
   },
   "94bc4d4b-c591-40ac-9ac2-67a222c55f83/BadBatch": {
-   "addOnVersion": "608",
+   "addOnVersion": "706",
    "addonId": "94bc4d4b-c591-40ac-9ac2-67a222c55f83",
    "apiVersion": "101051 101052",
    "author": "RustedHulk",
    "dependsOn": "",
-   "downloads": 147,
+   "downloads": 172,
    "folder": "BadBatch",
    "isLibrary": "",
    "optionalDependsOn": "LibHarvensAddonSettings LibVotans",
    "title": "The Bad Batch",
-   "updatedAt": 1797312926,
-   "version": " 0.6.8"
+   "updatedAt": 1797358637,
+   "version": " 0.7.6"
   },
   "9526cff9-d7f1-4c3c-a96b-aecfb0daa347/feedingFrenzyTracker": {
    "addOnVersion": "",
@@ -9913,18 +9913,18 @@
    "version": "LAB 7.0.0"
   },
   "e4eb48bf-8903-4e63-b182-92e1c3f7f74b/AllInventories": {
-   "addOnVersion": "101",
+   "addOnVersion": "103",
    "addonId": "e4eb48bf-8903-4e63-b182-92e1c3f7f74b",
    "apiVersion": "101051 101052",
    "author": "clubwratt",
    "dependsOn": "LibConsoleLogger",
-   "downloads": 0,
+   "downloads": 1,
    "folder": "AllInventories",
    "isLibrary": "",
    "optionalDependsOn": "",
    "title": "dev sandbox 11",
-   "updatedAt": 1797303972,
-   "version": "DevSandbox11-0.2.0-2026-12-14T190603"
+   "updatedAt": 1797362334,
+   "version": "DevSandbox11-0.3.1-2026-12-15T111844"
   },
   "e4f41108-4101-452e-8607-b469bc8eb4b0/VersesAndVisions": {
    "addOnVersion": "",
@@ -14025,7 +14025,7 @@
    "folders": [
     "BadBatch"
    ],
-   "version": " 0.6.8"
+   "version": " 0.7.6"
   },
   "9526cff9-d7f1-4c3c-a96b-aecfb0daa347": {
    "folders": [
@@ -15612,7 +15612,7 @@
    "folders": [
     "AllInventories"
    ],
-   "version": "DevSandbox11-0.2.0-2026-12-14T190603"
+   "version": "DevSandbox11-0.3.1-2026-12-15T111844"
   },
   "e4f41108-4101-452e-8607-b469bc8eb4b0": {
    "folders": [
