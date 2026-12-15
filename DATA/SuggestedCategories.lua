@@ -774,6 +774,7 @@ AoM.SuggestedCategories = {
 	["GrimSuite"] = "Combat Mods",
 	["GrimUI"] = "Graphic UI Mods",
 	["GrindTimer"] = "Character Advancement",
+	["GroundHealMarkers"] = "Buff, Debuff, Spell",
 	["GroundPaint"] = "Buff, Debuff, Spell",
 	["GroupActivityFinderExtensions"] = "Character Advancement",
 	["Groupbound"] = "Group, Guild & Friends",

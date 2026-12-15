@@ -262,6 +262,7 @@ AoM.KnownAddonDependencies = {
 	["GravvyShoppingList"] = { "ArkadiusTradeToolsSales", "AwesomeGuildStore", "LibCustomMenu", "LibEsoHubPrices", "LibPrice", "MasterMerchant", "TamrielTradeCentre", "WritWorthy" },
 	["GridBags"] = { "AdvancedFilters", "BankManagerRevived", "CharacterKnowledge", "CraftStoreFixedAndImproved", "LibAddonMenu-2.0", "LibCustomMenu", "LibFilters-3.0", "ResearchAssistant" },
 	["GridList"] = { "AutoCategory", "LibAddonMenu-2.0", "PerfectPixel" },
+	["GroundHealMarkers"] = { "LibGroupBroadcast" },
 	["GroupActivityFinderExtensions"] = { "AwesomeGuildStore", "MasterMerchant", "TamrielTradeCentre" },
 	["Groupbound"] = { "LibAddonMenu-2.0" },
 	["GroupHistory"] = { "LibAddonMenu-2.0" },
