@@ -257,6 +257,7 @@ AoM.SuggestedCategories = {
 	["BiggerTitleList"] = "Graphic UI Mods",
 	["BindAsJunk"] = "Bags, Bank, Inventory",
 	["BiteAlert"] = "Miscellaneous",
+	["BlacklistedCollections"] = "Miscellaneous",
 	["BlacklistSync"] = "Group, Guild & Friends",
 	["BlastbonesCounter"] = "Necromancer",
 	["BlindRun"] = "Graphic UI Mods",
