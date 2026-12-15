@@ -735,6 +735,7 @@ AoM.SuggestedCategories = {
 	["GamepadUITweaks"] = "Game Controller",
 	["GammaScry"] = "Utility Mods",
 	["GankProbability"] = "Libraries",
+	["GarageSale"] = "Auction House & Vendors",
 	["GatherBuddy"] = "Utility Mods",
 	["GatherUp"] = "Group, Guild & Friends",
 	["GCDMonitor"] = "Casting Bars, Cooldowns",

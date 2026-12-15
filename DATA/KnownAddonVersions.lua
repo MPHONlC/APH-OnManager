@@ -242,7 +242,7 @@ BiggerChatWindow		1.6.3	657	101040
 BiggerTitleList	4	1.03	5205	101051
 BindAsJunk	3	1.03	4608	101050
 BiteAlert	1	1.0.0	5180	101051
-BlacklistedCollections	1000	1.0.0	5234	101051 101052
+BlacklistedCollections	1001	1.0.1	5234	101051 101052
 BlacklistSync		1.3.0	4175	101046
 BlastbonesCounter	1	1.1	3788	101040
 BlindRun	1	1.0	4553	101050
@@ -390,7 +390,7 @@ ContentHelper	2	2.2.0	3944	101041 101042
 ControllerTweaks		7	2517	101042
 Cooldowns	20501	2.5.1	4603
 CoralAerieHelper		1.0.2	3554	101040
-CorpseTracker	403	0.4.3	4941	101051
+CorpseTracker	505	0.5.5	4941	101051
 COTUGuildhall		1.12	3463	101050
 CountessTravel	4	1.1.0	2623	100030
 CourteousDungeoneer	52	0.52	4160	101046
@@ -702,6 +702,7 @@ GamepadStayMounted	10100	1.1.0	3951	101045 101046
 GamepadToggle	2	1.1	4977	101050 101051
 GamepadUITweaks	107	1.0.6	4442	101049
 GammaScry		1.0.2	3991	101044
+GarageSale		0.6.2	5232	101051
 GatherBuddy		1.3	4791	101050 101051
 GatherUp	2	0.20	3906	101042
 GCDMonitor	20001	2.01	4050	101049 101050
@@ -1165,8 +1166,8 @@ NearSkillBlocker	3100	3.10.0	3483	101045
 NearSkillBlockerBanner	102	1.0.2	4066	101046
 NearSkillRanks	140	1.4.0	3745	101047
 NeatExperienceInfo		1.15.1	1581	101045
-NecroCat	30301	3.3.1	4174	101051 101052
-NecroCatIcons	10600	1.6.0	4835	101051 101052
+NecroCat	30302	3.3.2	4174	101051 101052
+NecroCatIcons	10601	1.6.1	4835	101051 101052
 NecromancerTracker		1.3.3.1	2795	101045
 NeltharionsCamControl	15	1.14	3480	101046
 NeltharionsHealer	33	2.22	2955	101046
@@ -1259,7 +1260,7 @@ PDT	101	1.0.1	4214	101046
 PenTest	27	27	1933	101043
 PerfectExtendedJournal		2.0.0	3942	101042 101043
 PerfectJournalQuestLog		1.0.0	3662	101038
-PerfectPixel	1341	0.13.41	2103	101051 101052
+PerfectPixel	1343	0.13.43	2103	101051 101052
 PerfectRockgrove		1.0.7	3238	101034
 PerfectWeave	9	0.9	4468	101049
 PerfStatz	10013	1.0.13	3458	101050
@@ -1340,7 +1341,7 @@ QcellDreadsailReefHelper		2.0.3	3354	101041
 QcellRockgroveHelper		6.8.2	3060	101041
 QualitySort		2.6.1	677	101043 101044
 QuestArrow	202	0.2.2	4833	101050
-QuestBoard	100	1.0.1	5224	101051
+QuestBoard	100	1.0.2	5224	101051
 Questbound	3	1.1.0	4893	101050 101051
 QuestCycleHotKeys		2026-09-30	4896	101050 101051
 QuestMap	329	3.29	1022	101047 101048
@@ -1619,7 +1620,7 @@ SwissKnife	1067	1.06.7	3349	101050
 SynergyCooldown	20101	2.1.1	3141	101050
 SynergyPriority	1	1.1	4292	101048
 SynergyToggle		1.12.0	2673	101040
-TacticalDisplay		0.5.1	5048	101051
+TacticalDisplay		0.6.0	5048	101051
 TaichouIconHighlight		1.1.0	4599	101049 101050
 TakeOne		1.3.0	3076	101051 101052
 TamrielAmbulance		1.2.11	3124	101044

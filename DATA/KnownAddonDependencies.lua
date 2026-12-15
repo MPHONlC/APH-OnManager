@@ -251,6 +251,7 @@ AoM.KnownAddonDependencies = {
 	["GamePadHelper_TooltipPrice"] = { "TamrielTradeCentre" },
 	["GamepadInventoryTweaks"] = { "LibDebugLogger", "LibGamepad" },
 	["GamepadUITweaks"] = { "LibGamepad" },
+	["GarageSale"] = { "LibGuildStore", "MasterMerchant", "TamrielTradeCentre" },
 	["GearOverview"] = { "IIfA", "LibAddonMenu-2.0", "LibDebugLogger" },
 	["GeurtsBuildSnapshot"] = { "LibAddonMenu-2.0", "LibDebugLogger" },
 	["GeurtsESOBeastMinimap"] = { "GeurtsWoodlandHUD", "LibAddonMenu-2.0", "LibDebugLogger", "LibGPS", "LibQuestData" },
