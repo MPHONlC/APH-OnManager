@@ -6455,18 +6455,18 @@
    "version": "SatchelExchange-0.15.0-2026-12-13T205350"
   },
   "982ca695-d9e5-4825-84f3-5ff2f5de785a/GuildMarket": {
-   "addOnVersion": "223",
+   "addOnVersion": "227",
    "addonId": "982ca695-d9e5-4825-84f3-5ff2f5de785a",
    "apiVersion": "101051 101052",
    "author": "clubwratt",
    "dependsOn": "SmartTrader ShoppingList",
-   "downloads": 76,
+   "downloads": 78,
    "folder": "GuildMarket",
    "isLibrary": "",
    "optionalDependsOn": "LibConsoleLogger TSCPriceFetcher2",
    "title": "dev sandbox 7",
-   "updatedAt": 1797374419,
-   "version": "GuildMarketDev-1.0.4-2026-12-15T144009"
+   "updatedAt": 1797394513,
+   "version": "GuildMarketDev-1.0.8-2026-12-15T201503"
   },
   "989b1df5-3c15-479c-b13d-a42ed8b45214/CombatRecap": {
    "addOnVersion": "9",
@@ -7286,13 +7286,13 @@
    "apiVersion": "101051 101052",
    "author": "clubwratt",
    "dependsOn": "LibHarvensAddonSettings",
-   "downloads": 1,
+   "downloads": 2,
    "folder": "AutoScreenshotMode",
    "isLibrary": "",
    "optionalDependsOn": "LibRadialMenu LibConsoleLogger",
    "title": "dev sandbox 12",
-   "updatedAt": 1797379735,
-   "version": "AutoScreenshotMode-0.2.0-2026-12-15T160847"
+   "updatedAt": 1797387095,
+   "version": "AutoScreenshotMode-0.3.0-2026-12-15T181126"
   },
   "ac816501-4787-4c8b-942f-574aa8ea6c01/TorigaHUD": {
    "addOnVersion": "",
@@ -14135,7 +14135,7 @@
    "folders": [
     "GuildMarket"
    ],
-   "version": "GuildMarketDev-1.0.4-2026-12-15T144009"
+   "version": "GuildMarketDev-1.0.8-2026-12-15T201503"
   },
   "989b1df5-3c15-479c-b13d-a42ed8b45214": {
    "folders": [
@@ -14486,7 +14486,7 @@
    "folders": [
     "AutoScreenshotMode"
    ],
-   "version": "AutoScreenshotMode-0.2.0-2026-12-15T160847"
+   "version": "AutoScreenshotMode-0.3.0-2026-12-15T181126"
   },
   "ac816501-4787-4c8b-942f-574aa8ea6c01": {
    "folders": [
