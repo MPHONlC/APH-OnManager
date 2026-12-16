@@ -6343,18 +6343,18 @@
    "version": "1.0.18"
   },
   "94bc4d4b-c591-40ac-9ac2-67a222c55f83/BadBatch": {
-   "addOnVersion": "706",
+   "addOnVersion": "908",
    "addonId": "94bc4d4b-c591-40ac-9ac2-67a222c55f83",
    "apiVersion": "101051 101052",
    "author": "RustedHulk",
    "dependsOn": "",
-   "downloads": 172,
+   "downloads": 208,
    "folder": "BadBatch",
    "isLibrary": "",
    "optionalDependsOn": "LibHarvensAddonSettings LibVotans",
    "title": "The Bad Batch",
-   "updatedAt": 1797358637,
-   "version": " 0.7.6"
+   "updatedAt": 1797458954,
+   "version": "0.9.8"
   },
   "9526cff9-d7f1-4c3c-a96b-aecfb0daa347/feedingFrenzyTracker": {
    "addOnVersion": "",
@@ -8168,13 +8168,13 @@
    "apiVersion": "101051",
    "author": "codeWarrior82",
    "dependsOn": "LibChatMessage",
-   "downloads": 45,
+   "downloads": 46,
    "folder": "DataCollection",
    "isLibrary": "",
    "optionalDependsOn": "",
    "title": "Data Collection",
-   "updatedAt": 1797198825,
-   "version": "1.4.7"
+   "updatedAt": 1797455960,
+   "version": "1.4.8"
   },
   "be74c988-2267-4f01-a4e5-c54cbf6aba19/SurveyResetter": {
    "addOnVersion": "",
@@ -14127,7 +14127,7 @@
    "folders": [
     "BadBatch"
    ],
-   "version": " 0.7.6"
+   "version": "0.9.8"
   },
   "9526cff9-d7f1-4c3c-a96b-aecfb0daa347": {
    "folders": [
@@ -14891,7 +14891,7 @@
    "folders": [
     "DataCollection"
    ],
-   "version": "1.4.7"
+   "version": "1.4.8"
   },
   "be74c988-2267-4f01-a4e5-c54cbf6aba19": {
    "folders": [
