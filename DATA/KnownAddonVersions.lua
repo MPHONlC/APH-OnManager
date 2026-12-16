@@ -23,7 +23,6 @@ AoM.KnownAddonVersions = AoM.CreateKnownTable([==[
 AAQ		1.28	1994	101045 101046
 AbilityIconsFramework	210	2.1.0	4061	101051 101052
 AcceptDeclineGroupInvites		1.1	4371	101048
-AccountCataloger	220	2.2.0	5239	101043 101044 101045 101046 101047 101048 101049 101050 101051
 AccountSettings		2026.09.28	3418	101051
 AccurateWorldMap	2310	2.3.1	4471	101050
 AchievementBar		1.0.4	4227	101050
@@ -449,6 +448,7 @@ DailyDeeds		2.0	4504	101051
 DailyMail		v.1.1.2	4406	101050 101051
 DailyPledgeManager		1.2.9	4336	101050
 DailyProvisioning		1.5.3	1901	101038
+DailyTracker	100000	1.0.0	5240	101051 101052
 DamageCrit	16	0.2.1	5156	101051 101052
 DarkBrotherhoodSpree		1.5	4309	101048
 DarkConvergenceTracker	4	1.0.3	4770	101051 101052
@@ -1704,6 +1704,7 @@ TrampleMount		1.0	4210	101046
 TransmuteSetCrafter	10000	1.0.9	4581	101049
 TreasureBox		1.08	3178	101040
 TrialCompletionCount	150	1.5	3186	101047
+TrialFinderScanner		0.51.35	5241	101051
 TrialTeleport	206	2.6	4994	101051
 TripleTriadESO		1.0	4407	101048
 TSCPriceFetcher		0.0.1	4097	101045
