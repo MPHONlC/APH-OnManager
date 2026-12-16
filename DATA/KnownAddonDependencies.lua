@@ -616,6 +616,7 @@ AoM.KnownAddonDependencies = {
 	["TamrielTrashCentre"] = { "ArkadiusTradeTools", "AwesomeGuildStore", "LibEsoHubPrices", "MasterMerchant", "TamrielTradeCentre" },
 	["TargetTaunt"] = { "LibAddonMenu-2.0" },
 	["TAT"] = { "LibAddonMenu-2.0" },
+	["TauntBars"] = { "LibAddonMenu-2.0" },
 	["TauntHelper"] = { "LibZone" },
 	["TauntTracker"] = { "LibGroupBroadcast" },
 	["TCL"] = { "LockedGear" },
