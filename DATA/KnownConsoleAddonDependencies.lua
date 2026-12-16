@@ -26,7 +26,7 @@ AdventurersToolkit	LibAddonMenu-2.0	LibQRCode
 aeriesCryTracker	LibNotify
 AeternalGroupTools	LibMapPins	LibMapPins-1.0
 ALCBenchmark	AutoLuaMemoryCleaner
-AlchemySurveyReroller	LibConsoleLogger	LibHarvensAddonSettings	TSCPriceFetcher2
+AlchemySurveyReroller	LibHarvensAddonSettings	TSCPriceFetcher2
 AllinOne	AutoConsume	LibRadialMenu	VerticalBuffsDebuffs
 AltAttributes	Azurah	LibAddonMenu-2.0	LibGamepad	LibHarvensAddonSettings	LibVotans
 AlternateDeathRecap	LibHarvensAddonSettings
@@ -79,6 +79,7 @@ CombatBar	ActionBarSkillStyles	FancyActionBar+
 CombatIntel	LibAddonMenu-2.0	LibGroupCombatStats	LibRadialMenu	LibSetDetection
 CombatMascot	LibAddonMenu-2.0
 CombatStatMonitor	LibAddonMenu-2.0
+CompanionCheck	LibHarvensAddonSettings
 CompanionPerkTracker	LibAddonMenu-2.0
 ConfirmButtonFix	LibConsoleLogger
 ConsoleMetrics	LMB	LibAddonMenu-2.0	LibConsoleDialogs	LibFights	LibHarvensAddonSettings	PvPCooldownTracker
@@ -133,7 +134,7 @@ Forpl-KDA-Bar	LibAddonMenu-2.0
 FrenziedMomentumTracker	LibNotify
 FurnishingCatalog	JumpToSearch	LibConsoleLogger	ShoppingList
 FurnitureFinder	LibCharacterKnowledge
-FurnitureFinderLite	FurnitureFinder	LibConsoleLogger
+FurnitureFinderLite	FurnitureFinder
 GamePadHelper	LibPriceCache	TSCPriceDataAPIPSEU	TSCPriceDataAPIPSNA	TSCPriceDataAPIXBEU	TSCPriceDataAPIXBNA	TamrielTradeCentre
 GamepadHUDCustomizer	LibAddonMenu-2.0	LibHarvensAddonSettings
 GamepadInventoryTweaks	LibDebugLogger	LibGamepad
@@ -289,7 +290,7 @@ RolePlayMod	LibGPS
 Rolodex	LibAddonMenu-2.0
 RotationHelper	LibAddonMenu-2.0
 rushOfAgonyTracker	LibNotify
-SatchelExchange	LibConsoleLogger	LibRadialMenu
+SatchelExchange	LibRadialMenu
 SatuveRotationTrainer	LibGamepad
 SatuveXboxUI	LibDebugLogger	LibStub
 SavedChatMessages	LibHarvensAddonSettings	LibRadialMenu-ConsoleLibrary
@@ -354,4 +355,5 @@ WhichBar	LibHarvensAddonSettings
 WizardsHelper	LibRadialMenu
 wretchedVitalityTracker	LibNotify
 WritReady	LibAddonMenu-2.0
+ZenMode	LibConsoleLogger	LibRadialMenu
 ]==])

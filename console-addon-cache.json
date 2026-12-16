@@ -2268,6 +2268,20 @@
    "updatedAt": 1787850882,
    "version": "1.0.14"
   },
+  "328cccc5-c71b-46b2-9d21-75d39cae6578/CompanionCheck": {
+   "addOnVersion": "1",
+   "addonId": "328cccc5-c71b-46b2-9d21-75d39cae6578",
+   "apiVersion": "101047 101051",
+   "author": "Hopthings",
+   "dependsOn": "",
+   "downloads": 0,
+   "folder": "CompanionCheck",
+   "isLibrary": "",
+   "optionalDependsOn": "LibHarvensAddonSettings",
+   "title": "CompanionCheck",
+   "updatedAt": 1797412565,
+   "version": "1.0.0"
+  },
   "32a3f239-09f4-4ed7-8603-ca78b6cf3587/NProgress-dev": {
    "addOnVersion": "5",
    "addonId": "32a3f239-09f4-4ed7-8603-ca78b6cf3587",
@@ -3590,13 +3604,13 @@
    "apiVersion": "101048 101049 101050 101051",
    "author": "clubwratt",
    "dependsOn": "LibHarvensAddonSettings",
-   "downloads": 630,
+   "downloads": 789,
    "folder": "PvPUAPatch",
    "isLibrary": "",
    "optionalDependsOn": "LibGroupBroadcast LibConsoleLogger",
    "title": "PvP UA (Patch)",
-   "updatedAt": 1796971662,
-   "version": "PvPUAPatch-5.31.0-2026-12-10T224733"
+   "updatedAt": 1797414074,
+   "version": "PvPUAPatch-5.32.0-2026-12-16T014105"
   },
   "50a4c919-aff0-4475-8614-eb2576d6b6d9/Update47Tweaker": {
    "addOnVersion": "",
@@ -3611,6 +3625,20 @@
    "title": "Update 47 Tweaker",
    "updatedAt": 1789822076,
    "version": "1.2.6"
+  },
+  "50f4bf90-eb23-4a49-bc11-f66647088d91/ZenMode": {
+   "addOnVersion": "",
+   "addonId": "50f4bf90-eb23-4a49-bc11-f66647088d91",
+   "apiVersion": "101051 101052",
+   "author": "clubwratt",
+   "dependsOn": "LibHarvensAddonSettings",
+   "downloads": 1,
+   "folder": "ZenMode",
+   "isLibrary": "",
+   "optionalDependsOn": "LibRadialMenu LibConsoleLogger",
+   "title": "Zen Mode",
+   "updatedAt": 1797417119,
+   "version": "ZenMode-0.4.0-2026-12-16T023145"
   },
   "51bd8b59-40b0-4e2f-b31d-527bb63f0bfc/PBsConsoleHudCustomizer": {
    "addOnVersion": "",
@@ -6446,27 +6474,27 @@
    "apiVersion": "101050",
    "author": "clubwratt",
    "dependsOn": "",
-   "downloads": 959,
+   "downloads": 1033,
    "folder": "SatchelExchange",
    "isLibrary": "",
-   "optionalDependsOn": "LibConsoleLogger LibRadialMenu",
+   "optionalDependsOn": "LibRadialMenu",
    "title": "Satchel Exchange",
-   "updatedAt": 1797224046,
-   "version": "SatchelExchange-0.15.0-2026-12-13T205350"
+   "updatedAt": 1797412768,
+   "version": "SatchelExchange-0.16.3-2026-12-16T011915"
   },
   "982ca695-d9e5-4825-84f3-5ff2f5de785a/GuildMarket": {
-   "addOnVersion": "231",
+   "addOnVersion": "240",
    "addonId": "982ca695-d9e5-4825-84f3-5ff2f5de785a",
    "apiVersion": "101051 101052",
    "author": "clubwratt",
    "dependsOn": "SmartTrader ShoppingList",
-   "downloads": 81,
+   "downloads": 84,
    "folder": "GuildMarket",
    "isLibrary": "",
    "optionalDependsOn": "LibConsoleLogger TSCPriceFetcher2",
    "title": "dev sandbox 7",
-   "updatedAt": 1797407919,
-   "version": "GuildMarketDev-1.0.12-2026-12-15T235829"
+   "updatedAt": 1797419736,
+   "version": "GuildMarketDev-1.0.21-2026-12-16T031526"
   },
   "989b1df5-3c15-479c-b13d-a42ed8b45214/CombatRecap": {
    "addOnVersion": "9",
@@ -6875,18 +6903,18 @@
    "version": "3.1.1"
   },
   "a197319b-1e83-4063-8e11-b1e2351077a1/AlchemySurveyReroller": {
-   "addOnVersion": "801",
+   "addOnVersion": "802",
    "addonId": "a197319b-1e83-4063-8e11-b1e2351077a1",
    "apiVersion": "101051 101052",
    "author": "clubwratt",
    "dependsOn": "",
-   "downloads": 12,
+   "downloads": 34,
    "folder": "AlchemySurveyReroller",
    "isLibrary": "",
-   "optionalDependsOn": "LibConsoleLogger LibHarvensAddonSettings TSCPriceFetcher2",
+   "optionalDependsOn": "LibHarvensAddonSettings TSCPriceFetcher2",
    "title": "Alchemy Survey Reroller",
-   "updatedAt": 1796376578,
-   "version": "AlchemySurveyReroller-0.8.1-2026-12-04T012929"
+   "updatedAt": 1797412192,
+   "version": "AlchemySurveyReroller-0.8.2-2026-12-16T010942"
   },
   "a213bf5d-d4a4-4bfb-bd6b-e10a127ea56e/PBsTradeGame": {
    "addOnVersion": "2502",
@@ -7293,6 +7321,20 @@
    "title": "dev sandbox 12",
    "updatedAt": 1797411239,
    "version": "AutoScreenshotMode-0.3.1-2026-12-16T005351"
+  },
+  "ac2d85ca-1d2d-4d30-9ceb-ccbdf4045063/ZenMode": {
+   "addOnVersion": "",
+   "addonId": "ac2d85ca-1d2d-4d30-9ceb-ccbdf4045063",
+   "apiVersion": "101051 101052",
+   "author": "clubwratt",
+   "dependsOn": "LibHarvensAddonSettings",
+   "downloads": 4,
+   "folder": "ZenMode",
+   "isLibrary": "",
+   "optionalDependsOn": "LibRadialMenu LibConsoleLogger",
+   "title": "dev sandbox 12",
+   "updatedAt": 1797415321,
+   "version": "ZenMode-0.4.0-2026-12-16T020151"
   },
   "ac816501-4787-4c8b-942f-574aa8ea6c01/TorigaHUD": {
    "addOnVersion": "",
@@ -8098,13 +8140,13 @@
    "apiVersion": "101050",
    "author": "clubwratt",
    "dependsOn": "",
-   "downloads": 336,
+   "downloads": 338,
    "folder": "SatchelExchange",
    "isLibrary": "",
-   "optionalDependsOn": "LibConsoleLogger LibRadialMenu",
+   "optionalDependsOn": "LibRadialMenu",
    "title": "dev sandbox 2",
-   "updatedAt": 1797380223,
-   "version": "SatchelExchange-0.16.2-2026-12-15T161654"
+   "updatedAt": 1797412205,
+   "version": "SatchelExchange-0.16.3-2026-12-16T010955"
   },
   "bcbbd5b5-03d6-4958-a225-2c9f4b63cfa8/CritTracker": {
    "addOnVersion": "",
@@ -8420,13 +8462,13 @@
    "apiVersion": "101050 101051",
    "author": "PinkBanther",
    "dependsOn": "",
-   "downloads": 1439,
+   "downloads": 1551,
    "folder": "PBsTranslate",
    "isLibrary": "",
    "optionalDependsOn": "LibHarvensAddonSettings>=20106 LibGroupBroadcast",
    "title": "PinkB's Translator",
-   "updatedAt": 1797260518,
-   "version": "1.21.0"
+   "updatedAt": 1797416950,
+   "version": "1.22.0"
   },
   "c49eb98c-6821-47de-9cb2-10b972d1a55f/FurnishingTracker": {
    "addOnVersion": "",
@@ -9535,18 +9577,18 @@
    "version": "1.7.9"
   },
   "db56a562-b091-41ec-b9e7-80b4523c8a69/FurnitureFinderLite": {
-   "addOnVersion": "10001",
+   "addOnVersion": "10002",
    "addonId": "db56a562-b091-41ec-b9e7-80b4523c8a69",
    "apiVersion": "101050 101051",
    "author": "clubwratt",
    "dependsOn": "",
-   "downloads": 22,
+   "downloads": 53,
    "folder": "FurnitureFinderLite",
    "isLibrary": "",
-   "optionalDependsOn": "LibConsoleLogger FurnitureFinder",
+   "optionalDependsOn": "FurnitureFinder",
    "title": "Furniture Finder Lite",
-   "updatedAt": 1794889865,
-   "version": "FurnitureFinderLite-1.0.1-2026-11-16T203052"
+   "updatedAt": 1797412785,
+   "version": "FurnitureFinderLite-1.0.2-2026-12-16T011932"
   },
   "dc420d92-00cf-428d-8c89-a7cb5ceecd44/BuildForge": {
    "addOnVersion": "1617",
@@ -11150,13 +11192,13 @@
    "apiVersion": "101050 101051",
    "author": "clubwratt",
    "dependsOn": "LibHarvensAddonSettings LibRadialMenu",
-   "downloads": 2,
+   "downloads": 4,
    "folder": "TravelWheel",
    "isLibrary": "",
    "optionalDependsOn": "LibConsoleLogger",
    "title": "Travel Wheel",
-   "updatedAt": 1797046184,
-   "version": "TravelWheel-0.17.1-2026-12-11T192930"
+   "updatedAt": 1797412801,
+   "version": "TravelWheel-0.17.2-2026-12-16T011948"
   },
   "fda40288-dadf-45a1-a4c5-005fa0319b93/BattleStats": {
    "addOnVersion": "",
@@ -12314,6 +12356,12 @@
    ],
    "version": "1.0.14"
   },
+  "328cccc5-c71b-46b2-9d21-75d39cae6578": {
+   "folders": [
+    "CompanionCheck"
+   ],
+   "version": "1.0.0"
+  },
   "32a3f239-09f4-4ed7-8603-ca78b6cf3587": {
    "folders": [
     "NProgress-dev"
@@ -12875,13 +12923,19 @@
    "folders": [
     "PvPUAPatch"
    ],
-   "version": "PvPUAPatch-5.31.0-2026-12-10T224733"
+   "version": "PvPUAPatch-5.32.0-2026-12-16T014105"
   },
   "50a4c919-aff0-4475-8614-eb2576d6b6d9": {
    "folders": [
     "Update47Tweaker"
    ],
    "version": "1.2.6"
+  },
+  "50f4bf90-eb23-4a49-bc11-f66647088d91": {
+   "folders": [
+    "ZenMode"
+   ],
+   "version": "ZenMode-0.4.0-2026-12-16T023145"
   },
   "51bd8b59-40b0-4e2f-b31d-527bb63f0bfc": {
    "folders": [
@@ -14129,13 +14183,13 @@
    "folders": [
     "SatchelExchange"
    ],
-   "version": "SatchelExchange-0.15.0-2026-12-13T205350"
+   "version": "SatchelExchange-0.16.3-2026-12-16T011915"
   },
   "982ca695-d9e5-4825-84f3-5ff2f5de785a": {
    "folders": [
     "GuildMarket"
    ],
-   "version": "GuildMarketDev-1.0.12-2026-12-15T235829"
+   "version": "GuildMarketDev-1.0.21-2026-12-16T031526"
   },
   "989b1df5-3c15-479c-b13d-a42ed8b45214": {
    "folders": [
@@ -14315,7 +14369,7 @@
    "folders": [
     "AlchemySurveyReroller"
    ],
-   "version": "AlchemySurveyReroller-0.8.1-2026-12-04T012929"
+   "version": "AlchemySurveyReroller-0.8.2-2026-12-16T010942"
   },
   "a213bf5d-d4a4-4bfb-bd6b-e10a127ea56e": {
    "folders": [
@@ -14484,9 +14538,9 @@
   },
   "ac2d85ca-1d2d-4d30-9ceb-ccbdf4045063": {
    "folders": [
-    "AutoScreenshotMode"
+    "ZenMode"
    ],
-   "version": "AutoScreenshotMode-0.3.1-2026-12-16T005351"
+   "version": "ZenMode-0.4.0-2026-12-16T020151"
   },
   "ac816501-4787-4c8b-942f-574aa8ea6c01": {
    "folders": [
@@ -14825,7 +14879,7 @@
    "folders": [
     "SatchelExchange"
    ],
-   "version": "SatchelExchange-0.16.2-2026-12-15T161654"
+   "version": "SatchelExchange-0.16.3-2026-12-16T010955"
   },
   "bcbbd5b5-03d6-4958-a225-2c9f4b63cfa8": {
    "folders": [
@@ -14972,7 +15026,7 @@
    "folders": [
     "PBsTranslate"
    ],
-   "version": "1.21.0"
+   "version": "1.22.0"
   },
   "c49eb98c-6821-47de-9cb2-10b972d1a55f": {
    "folders": [
@@ -15470,7 +15524,7 @@
    "folders": [
     "FurnitureFinderLite"
    ],
-   "version": "FurnitureFinderLite-1.0.1-2026-11-16T203052"
+   "version": "FurnitureFinderLite-1.0.2-2026-12-16T011932"
   },
   "dc420d92-00cf-428d-8c89-a7cb5ceecd44": {
    "folders": [
@@ -16190,7 +16244,7 @@
    "folders": [
     "TravelWheel"
    ],
-   "version": "TravelWheel-0.17.1-2026-12-11T192930"
+   "version": "TravelWheel-0.17.2-2026-12-16T011948"
   },
   "fda40288-dadf-45a1-a4c5-005fa0319b93": {
    "folders": [
