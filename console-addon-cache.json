@@ -924,6 +924,20 @@
    "updatedAt": 1752685579,
    "version": "3.1 Stable"
   },
+  "167ff6ab-0d5c-4582-83cc-0ec8ced35cc1/Tamriel-Races": {
+   "addOnVersion": "",
+   "addonId": "167ff6ab-0d5c-4582-83cc-0ec8ced35cc1",
+   "apiVersion": "101051 101052",
+   "author": "SugaComa",
+   "dependsOn": "DragonWall",
+   "downloads": 23,
+   "folder": "Tamriel-Races",
+   "isLibrary": "",
+   "optionalDependsOn": "",
+   "title": "Tamriel Races",
+   "updatedAt": 1797367982,
+   "version": "0.9.4"
+  },
   "16d4e42f-4a91-4dbc-bdc4-31abcd5d5640/HUDMoveUI": {
    "addOnVersion": "10101",
    "addonId": "16d4e42f-4a91-4dbc-bdc4-31abcd5d5640",
@@ -1079,18 +1093,18 @@
    "version": "2.0.2"
   },
   "198814e6-46ba-4bb3-b368-ba1a2af67c52/LuiExtended": {
-   "addOnVersion": "7283",
+   "addOnVersion": "7284",
    "addonId": "198814e6-46ba-4bb3-b368-ba1a2af67c52",
    "apiVersion": "101051 101052",
    "author": "Dack.Janiels",
    "dependsOn": "LuiMedia>=7134 LuiData>=7232",
-   "downloads": 27729,
+   "downloads": 27925,
    "folder": "LuiExtended",
    "isLibrary": "",
    "optionalDependsOn": "LibCustomNames LibCustomIcons",
    "title": "LuiExtended",
-   "updatedAt": 1797326984,
-   "version": "7.2.8.3"
+   "updatedAt": 1797364675,
+   "version": "7.2.8.4"
   },
   "1a29fcf8-992f-4334-bf0a-088cc4ac73a7/GamepadInventoryTweaks": {
    "addOnVersion": "041",
@@ -4547,8 +4561,8 @@
    "isLibrary": "",
    "optionalDependsOn": "LibAddonMenu-2.0 LibStub LibGamepad CrutchAlerts FCOItemSaver",
    "title": "UI",
-   "updatedAt": 1797276466,
-   "version": "v3.8"
+   "updatedAt": 1797374938,
+   "version": "v3.9"
   },
   "68d33b7d-c5e1-4b2e-a1f2-52275806fc62/MailHistoryConsole": {
    "addOnVersion": "1",
@@ -6441,18 +6455,18 @@
    "version": "SatchelExchange-0.15.0-2026-12-13T205350"
   },
   "982ca695-d9e5-4825-84f3-5ff2f5de785a/GuildMarket": {
-   "addOnVersion": "222",
+   "addOnVersion": "223",
    "addonId": "982ca695-d9e5-4825-84f3-5ff2f5de785a",
    "apiVersion": "101051 101052",
    "author": "clubwratt",
    "dependsOn": "SmartTrader ShoppingList",
-   "downloads": 74,
+   "downloads": 76,
    "folder": "GuildMarket",
    "isLibrary": "",
    "optionalDependsOn": "LibConsoleLogger TSCPriceFetcher2",
    "title": "dev sandbox 7",
-   "updatedAt": 1797291915,
-   "version": "DevSandbox7-1.0.3-2026-12-14T154506"
+   "updatedAt": 1797374419,
+   "version": "GuildMarketDev-1.0.4-2026-12-15T144009"
   },
   "989b1df5-3c15-479c-b13d-a42ed8b45214/CombatRecap": {
    "addOnVersion": "9",
@@ -6684,13 +6698,13 @@
    "apiVersion": "101050 101051",
    "author": "SugaComa",
    "dependsOn": "",
-   "downloads": 77,
+   "downloads": 101,
    "folder": "SetTracker",
    "isLibrary": "",
    "optionalDependsOn": "LibHarvensAddonSettings",
    "title": "Set Perk Tracker",
-   "updatedAt": 1797017460,
-   "version": "0.4.4"
+   "updatedAt": 1797364117,
+   "version": "0.4.5"
   },
   "9e55edc2-32f8-4c75-b87c-e921fd53e9cf/AlternateDeathRecap": {
    "addOnVersion": "30200",
@@ -7265,6 +7279,20 @@
    "title": "Alternative Boss Bar",
    "updatedAt": 1790877272,
    "version": "v3.4"
+  },
+  "ac2d85ca-1d2d-4d30-9ceb-ccbdf4045063/AutoScreenshotMode": {
+   "addOnVersion": "",
+   "addonId": "ac2d85ca-1d2d-4d30-9ceb-ccbdf4045063",
+   "apiVersion": "101051 101052",
+   "author": "clubwratt",
+   "dependsOn": "LibHarvensAddonSettings",
+   "downloads": 1,
+   "folder": "AutoScreenshotMode",
+   "isLibrary": "",
+   "optionalDependsOn": "LibRadialMenu LibConsoleLogger",
+   "title": "dev sandbox 12",
+   "updatedAt": 1797379735,
+   "version": "AutoScreenshotMode-0.2.0-2026-12-15T160847"
   },
   "ac816501-4787-4c8b-942f-574aa8ea6c01/TorigaHUD": {
    "addOnVersion": "",
@@ -8063,6 +8091,20 @@
    "title": "dev sandbox 2",
    "updatedAt": 1786840262,
    "version": "PreviewAnywhere-0.1.1-2026-08-15T173053"
+  },
+  "bc6b3b76-f701-4533-9492-c50acb1783bc/SatchelExchange": {
+   "addOnVersion": "",
+   "addonId": "bc6b3b76-f701-4533-9492-c50acb1783bc",
+   "apiVersion": "101050",
+   "author": "clubwratt",
+   "dependsOn": "",
+   "downloads": 336,
+   "folder": "SatchelExchange",
+   "isLibrary": "",
+   "optionalDependsOn": "LibConsoleLogger LibRadialMenu",
+   "title": "dev sandbox 2",
+   "updatedAt": 1797380223,
+   "version": "SatchelExchange-0.16.2-2026-12-15T161654"
   },
   "bcbbd5b5-03d6-4958-a225-2c9f4b63cfa8/CritTracker": {
    "addOnVersion": "",
@@ -9913,18 +9955,18 @@
    "version": "LAB 7.0.0"
   },
   "e4eb48bf-8903-4e63-b182-92e1c3f7f74b/AllInventories": {
-   "addOnVersion": "103",
+   "addOnVersion": "110",
    "addonId": "e4eb48bf-8903-4e63-b182-92e1c3f7f74b",
    "apiVersion": "101051 101052",
    "author": "clubwratt",
    "dependsOn": "LibConsoleLogger",
-   "downloads": 1,
+   "downloads": 6,
    "folder": "AllInventories",
    "isLibrary": "",
    "optionalDependsOn": "",
    "title": "dev sandbox 11",
-   "updatedAt": 1797362334,
-   "version": "DevSandbox11-0.3.1-2026-12-15T111844"
+   "updatedAt": 1797378150,
+   "version": "AllInventoriesDev-0.3.8-2026-12-15T154221"
   },
   "e4f41108-4101-452e-8607-b469bc8eb4b0/VersesAndVisions": {
    "addOnVersion": "",
@@ -11694,6 +11736,12 @@
    ],
    "version": "3.1 Stable"
   },
+  "167ff6ab-0d5c-4582-83cc-0ec8ced35cc1": {
+   "folders": [
+    "Tamriel-Races"
+   ],
+   "version": "0.9.4"
+  },
   "16d4e42f-4a91-4dbc-bdc4-31abcd5d5640": {
    "folders": [
     "HUDMoveUI"
@@ -11764,7 +11812,7 @@
    "folders": [
     "LuiExtended"
    ],
-   "version": "7.2.8.3"
+   "version": "7.2.8.4"
   },
   "19ce6fa1-98c2-458e-b92b-c47fc6f55b55": {
    "folders": [],
@@ -13251,7 +13299,7 @@
    "folders": [
     "JHUI"
    ],
-   "version": "v3.8"
+   "version": "v3.9"
   },
   "68d33b7d-c5e1-4b2e-a1f2-52275806fc62": {
    "folders": [
@@ -14087,7 +14135,7 @@
    "folders": [
     "GuildMarket"
    ],
-   "version": "DevSandbox7-1.0.3-2026-12-14T154506"
+   "version": "GuildMarketDev-1.0.4-2026-12-15T144009"
   },
   "989b1df5-3c15-479c-b13d-a42ed8b45214": {
    "folders": [
@@ -14189,7 +14237,7 @@
    "folders": [
     "SetTracker"
    ],
-   "version": "0.4.4"
+   "version": "0.4.5"
   },
   "9e55edc2-32f8-4c75-b87c-e921fd53e9cf": {
    "folders": [
@@ -14433,6 +14481,12 @@
     "AltBossBar"
    ],
    "version": "v3.4"
+  },
+  "ac2d85ca-1d2d-4d30-9ceb-ccbdf4045063": {
+   "folders": [
+    "AutoScreenshotMode"
+   ],
+   "version": "AutoScreenshotMode-0.2.0-2026-12-15T160847"
   },
   "ac816501-4787-4c8b-942f-574aa8ea6c01": {
    "folders": [
@@ -14769,9 +14823,9 @@
   },
   "bc6b3b76-f701-4533-9492-c50acb1783bc": {
    "folders": [
-    "FurnishingCatalog"
+    "SatchelExchange"
    ],
-   "version": "FurnishingCatalog-1.9.0-2026-12-12T163021"
+   "version": "SatchelExchange-0.16.2-2026-12-15T161654"
   },
   "bcbbd5b5-03d6-4958-a225-2c9f4b63cfa8": {
    "folders": [
@@ -15612,7 +15666,7 @@
    "folders": [
     "AllInventories"
    ],
-   "version": "DevSandbox11-0.3.1-2026-12-15T111844"
+   "version": "AllInventoriesDev-0.3.8-2026-12-15T154221"
   },
   "e4f41108-4101-452e-8607-b469bc8eb4b0": {
    "folders": [

@@ -51,6 +51,7 @@ AutoLuaMemoryCleaner	LibAddonMenu-2.0	LibHarvensAddonSettings
 AutoMasterWrits	LibHarvensAddonSettings	LibRadialMenu
 AutoRechargeAndRepair	LibHarvensAddonSettings
 AutoResearch	DolgubonsLazyWritCreator	FCOItemSaver	LibLazyCrafting	LibSets
+AutoScreenshotMode	LibConsoleLogger	LibRadialMenu
 AwesomeGuildStore	CraftedPotions	LibFilters-3.0
 BaasWritCrafter	ArkadiusTradeToolsSales	LibCustomMenu	LibFeedback	LibHistoire	LibRadialMenu	LibStub	pChat
 BackBarTimer	LibHarvensAddonSettings
