@@ -23,6 +23,7 @@ AoM.KnownAddonVersions = AoM.CreateKnownTable([==[
 AAQ		1.28	1994	101045 101046
 AbilityIconsFramework	210	2.1.0	4061	101051 101052
 AcceptDeclineGroupInvites		1.1	4371	101048
+AccountCataloger	220	2.2.0	5239	101043 101044 101045 101046 101047 101048 101049 101050 101051
 AccountSettings		2026.09.28	3418	101051
 AccurateWorldMap	2310	2.3.1	4471	101050
 AchievementBar		1.0.4	4227	101050
@@ -401,7 +402,6 @@ CraftAutoLootUpgrade		1.0	4299	101047 101048
 CraftBagExtended		3.0.13	1419	101046 101047
 CraftCostCalculator		1.1.0	4731	101049
 CraftingBuildAlert		1.2.0	3246	101042 101043
-CraftingDailyNotification		1.2	4808	101051
 CraftingHouse		1.4	3492	101039 101040
 CraftingStations	45	1.19.7	668	101050
 CraftingStationSpCpDisplayNinja	2025031100	2.0	4007	101044 101045
@@ -591,7 +591,7 @@ EssentialHousingCommunity		1776	1959	101050
 EssentialHousingTools		1776	1959	101050
 EssentialHousingToolsSaver		1776	1959
 Eventor		1049.260402	2793	101049 101050
-EventTracker	2440	2.440	2504	101051
+EventTracker	2450	2.450	2504	101051 101052
 ExcalibursMovableInventory	10100	1.1	4794	101050 101051
 ExecuteBlocker	260	2.6.0	5082	101051
 ExecuteNow		0.5.0	4067	101045

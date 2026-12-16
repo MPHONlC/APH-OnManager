@@ -23,6 +23,7 @@ AoM.SuggestedCategories = {
 	["AAQ"] = "Character Advancement",
 	["AbilityIconsFramework"] = "Graphic UI Mods",
 	["AcceptDeclineGroupInvites"] = "Utility Mods",
+	["AccountCataloger"] = "Data Mods",
 	["AccountSettings"] = "Utility Mods",
 	["AccurateWorldMap"] = "Plug-Ins & Patches",
 	["AchievementBar"] = "Character Advancement",
