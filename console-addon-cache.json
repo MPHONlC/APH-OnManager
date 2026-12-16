@@ -6455,7 +6455,7 @@
    "version": "SatchelExchange-0.15.0-2026-12-13T205350"
   },
   "982ca695-d9e5-4825-84f3-5ff2f5de785a/GuildMarket": {
-   "addOnVersion": "227",
+   "addOnVersion": "230",
    "addonId": "982ca695-d9e5-4825-84f3-5ff2f5de785a",
    "apiVersion": "101051 101052",
    "author": "clubwratt",
@@ -6465,8 +6465,8 @@
    "isLibrary": "",
    "optionalDependsOn": "LibConsoleLogger TSCPriceFetcher2",
    "title": "dev sandbox 7",
-   "updatedAt": 1797394513,
-   "version": "GuildMarketDev-1.0.8-2026-12-15T201503"
+   "updatedAt": 1797403646,
+   "version": "GuildMarketDev-1.0.11-2026-12-15T224715"
   },
   "989b1df5-3c15-479c-b13d-a42ed8b45214/CombatRecap": {
    "addOnVersion": "9",
@@ -14135,7 +14135,7 @@
    "folders": [
     "GuildMarket"
    ],
-   "version": "GuildMarketDev-1.0.8-2026-12-15T201503"
+   "version": "GuildMarketDev-1.0.11-2026-12-15T224715"
   },
   "989b1df5-3c15-479c-b13d-a42ed8b45214": {
    "folders": [
