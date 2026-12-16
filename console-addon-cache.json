@@ -6483,18 +6483,18 @@
    "version": "SatchelExchange-0.16.3-2026-12-16T011915"
   },
   "982ca695-d9e5-4825-84f3-5ff2f5de785a/GuildMarket": {
-   "addOnVersion": "240",
+   "addOnVersion": "245",
    "addonId": "982ca695-d9e5-4825-84f3-5ff2f5de785a",
    "apiVersion": "101051 101052",
    "author": "clubwratt",
    "dependsOn": "SmartTrader ShoppingList",
-   "downloads": 84,
+   "downloads": 91,
    "folder": "GuildMarket",
    "isLibrary": "",
    "optionalDependsOn": "LibConsoleLogger TSCPriceFetcher2",
    "title": "dev sandbox 7",
-   "updatedAt": 1797419736,
-   "version": "GuildMarketDev-1.0.21-2026-12-16T031526"
+   "updatedAt": 1797428965,
+   "version": "GuildMarketDev-1.0.26-2026-12-16T054914"
   },
   "989b1df5-3c15-479c-b13d-a42ed8b45214/CombatRecap": {
    "addOnVersion": "9",
@@ -10627,18 +10627,18 @@
    "version": "1.3.1"
   },
   "f076557a-c4b7-4a9f-afb9-952e430dcdcc/GuildMarket": {
-   "addOnVersion": "222",
+   "addOnVersion": "245",
    "addonId": "f076557a-c4b7-4a9f-afb9-952e430dcdcc",
    "apiVersion": "101051 101052",
    "author": "clubwratt",
    "dependsOn": "SmartTrader ShoppingList",
-   "downloads": 6,
+   "downloads": 14,
    "folder": "GuildMarket",
    "isLibrary": "",
    "optionalDependsOn": "LibConsoleLogger TSCPriceFetcher2",
    "title": "Guild Market",
-   "updatedAt": 1797291936,
-   "version": "GuildMarket-1.0.3-2026-12-14T154521"
+   "updatedAt": 1797429915,
+   "version": "GuildMarket-1.0.26-2026-12-16T060500"
   },
   "f0873593-4222-438e-8d90-019fa403178b/GuildActivityTracker": {
    "addOnVersion": "",
@@ -14189,7 +14189,7 @@
    "folders": [
     "GuildMarket"
    ],
-   "version": "GuildMarketDev-1.0.21-2026-12-16T031526"
+   "version": "GuildMarketDev-1.0.26-2026-12-16T054914"
   },
   "989b1df5-3c15-479c-b13d-a42ed8b45214": {
    "folders": [
@@ -15998,7 +15998,7 @@
    "folders": [
     "GuildMarket"
    ],
-   "version": "GuildMarket-1.0.3-2026-12-14T154521"
+   "version": "GuildMarket-1.0.26-2026-12-16T060500"
   },
   "f0873593-4222-438e-8d90-019fa403178b": {
    "folders": [
