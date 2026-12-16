@@ -4360,13 +4360,13 @@
    "apiVersion": "101050",
    "author": "clubwratt",
    "dependsOn": "",
-   "downloads": 16,
+   "downloads": 20,
    "folder": "JumpToSearch",
    "isLibrary": "",
    "optionalDependsOn": "LibConsoleLogger",
    "title": "Jump to Search",
-   "updatedAt": 1795480029,
-   "version": "JumpToSearch-0.3.1-2026-11-23T162702"
+   "updatedAt": 1797411249,
+   "version": "JumpToSearch-0.3.2-2026-12-16T005402"
   },
   "66108dc4-7941-473d-8b4a-f129da12e33c/Leo_stats_panel": {
    "addOnVersion": "",
@@ -6455,18 +6455,18 @@
    "version": "SatchelExchange-0.15.0-2026-12-13T205350"
   },
   "982ca695-d9e5-4825-84f3-5ff2f5de785a/GuildMarket": {
-   "addOnVersion": "230",
+   "addOnVersion": "231",
    "addonId": "982ca695-d9e5-4825-84f3-5ff2f5de785a",
    "apiVersion": "101051 101052",
    "author": "clubwratt",
    "dependsOn": "SmartTrader ShoppingList",
-   "downloads": 78,
+   "downloads": 81,
    "folder": "GuildMarket",
    "isLibrary": "",
    "optionalDependsOn": "LibConsoleLogger TSCPriceFetcher2",
    "title": "dev sandbox 7",
-   "updatedAt": 1797403646,
-   "version": "GuildMarketDev-1.0.11-2026-12-15T224715"
+   "updatedAt": 1797407919,
+   "version": "GuildMarketDev-1.0.12-2026-12-15T235829"
   },
   "989b1df5-3c15-479c-b13d-a42ed8b45214/CombatRecap": {
    "addOnVersion": "9",
@@ -7286,13 +7286,13 @@
    "apiVersion": "101051 101052",
    "author": "clubwratt",
    "dependsOn": "LibHarvensAddonSettings",
-   "downloads": 2,
+   "downloads": 3,
    "folder": "AutoScreenshotMode",
    "isLibrary": "",
    "optionalDependsOn": "LibRadialMenu LibConsoleLogger",
    "title": "dev sandbox 12",
-   "updatedAt": 1797387095,
-   "version": "AutoScreenshotMode-0.3.0-2026-12-15T181126"
+   "updatedAt": 1797411239,
+   "version": "AutoScreenshotMode-0.3.1-2026-12-16T005351"
   },
   "ac816501-4787-4c8b-942f-574aa8ea6c01/TorigaHUD": {
    "addOnVersion": "",
@@ -8924,13 +8924,13 @@
    "apiVersion": "101048",
    "author": "clubwratt",
    "dependsOn": "",
-   "downloads": 1954,
+   "downloads": 1987,
    "folder": "ChatLogPreserver",
    "isLibrary": "",
    "optionalDependsOn": "LibConsoleLogger",
    "title": "Chat Log Preserver",
-   "updatedAt": 1796098963,
-   "version": "ChatLogPreserver-0.0.3-2026-11-30T202233"
+   "updatedAt": 1797410782,
+   "version": "ChatLogPreserver-0.0.4-2026-12-16T004609"
   },
   "cec19621-d3f2-4b43-b391-5d028918cfb4/rallyingCryTracker": {
    "addOnVersion": "",
@@ -13215,7 +13215,7 @@
    "folders": [
     "JumpToSearch"
    ],
-   "version": "JumpToSearch-0.3.1-2026-11-23T162702"
+   "version": "JumpToSearch-0.3.2-2026-12-16T005402"
   },
   "66108dc4-7941-473d-8b4a-f129da12e33c": {
    "folders": [
@@ -14135,7 +14135,7 @@
    "folders": [
     "GuildMarket"
    ],
-   "version": "GuildMarketDev-1.0.11-2026-12-15T224715"
+   "version": "GuildMarketDev-1.0.12-2026-12-15T235829"
   },
   "989b1df5-3c15-479c-b13d-a42ed8b45214": {
    "folders": [
@@ -14486,7 +14486,7 @@
    "folders": [
     "AutoScreenshotMode"
    ],
-   "version": "AutoScreenshotMode-0.3.0-2026-12-15T181126"
+   "version": "AutoScreenshotMode-0.3.1-2026-12-16T005351"
   },
   "ac816501-4787-4c8b-942f-574aa8ea6c01": {
    "folders": [
@@ -15196,7 +15196,7 @@
    "folders": [
     "ChatLogPreserver"
    ],
-   "version": "ChatLogPreserver-0.0.3-2026-11-30T202233"
+   "version": "ChatLogPreserver-0.0.4-2026-12-16T004609"
   },
   "cec19621-d3f2-4b43-b391-5d028918cfb4": {
    "folders": [
