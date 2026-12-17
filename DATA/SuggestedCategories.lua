@@ -1849,6 +1849,7 @@ AoM.SuggestedCategories = {
 	["SoraUltimatePair"] = "Action Bar Mods",
 	["SorcererMasteryTracker"] = "Sorcerer",
 	["SortByQuantity"] = "Bags, Bank, Inventory",
+	["SoulBeacon"] = "DPS",
 	["SoundBoard"] = "Developer Utilities",
 	["SousChef"] = "TradeSkill Mods",
 	["SowTravels"] = "Miscellaneous",
