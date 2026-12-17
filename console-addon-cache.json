@@ -10249,18 +10249,18 @@
    "version": "1.0.1"
   },
   "e7fa5b62-6312-4a1b-80ea-b30ff284595a/CombatBar": {
-   "addOnVersion": "30400",
+   "addOnVersion": "30500",
    "addonId": "e7fa5b62-6312-4a1b-80ea-b30ff284595a",
    "apiVersion": "101050",
    "author": "Bucketmore",
    "dependsOn": "",
-   "downloads": 19,
+   "downloads": 21,
    "folder": "CombatBar",
    "isLibrary": "",
    "optionalDependsOn": "FancyActionBar+ ActionBarSkillStyles",
    "title": "Combat Bar",
-   "updatedAt": 1796992673,
-   "version": "v3.4.0"
+   "updatedAt": 1797508754,
+   "version": "v3.5.0"
   },
   "e7fb3635-63a3-4bf5-a669-428406309868/NProgress": {
    "addOnVersion": "6",
@@ -15848,7 +15848,7 @@
    "folders": [
     "CombatBar"
    ],
-   "version": "v3.4.0"
+   "version": "v3.5.0"
   },
   "e7fb3635-63a3-4bf5-a669-428406309868": {
    "folders": [
