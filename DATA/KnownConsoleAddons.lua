@@ -47,7 +47,7 @@ AldrensWorldEvents		0.4.4	101050	Aldrens World Events	Rhyojaan	1314f50c-ef2d-47b
 AlkoshSynergyTracker	10	1.01.9	101050	Alkosh Timer	Eldibabalo	e1b107d5-082e-4ed1-9cfc-81b9a42e0528
 AllAP		1.3.3	101046	AllAP	Ace.r	c0c82f16-9b5b-4707-bf96-be0f3c78a77a
 AllinOne		23.4	101048 101049 101050 101051	All In One	user562x	7b985ca5-bafc-42c9-be94-041c712725d9
-AllInventories	110	AllInventoriesDev-0.3.8-2026-12-15T154221	101051 101052	dev sandbox 11	clubwratt	e4eb48bf-8903-4e63-b182-92e1c3f7f74b
+AllInventories	111	AllInventoriesDev-0.3.9-2026-12-16T164422	101051 101052	dev sandbox 11	clubwratt	e4eb48bf-8903-4e63-b182-92e1c3f7f74b
 AlreadyListed	101	1.1	101050	AlreadyListed	svammy	66e34000-1a7c-4b71-9c6b-18742fa714c5
 AltAttributes	2100	v1	101050	Alternative Attribute Bars (PS5)	j.hhh	e522328f-332e-4144-96c3-273d59d58ab6
 AltBossBar		v3.4	101050 101051	Alternative Boss Bar	j.hhh	ab71c694-e122-4792-9268-fe2c2595f986
@@ -99,11 +99,10 @@ AutoReadyCheck	241	v2.4.1	101049 101048	AutoReadyCheck	L_cky	be99bdeb-a9e3-4b63-
 AutoRechargeAndRepair	10503	1.5.5	101048 101049	Auto Repair and Recharge	Shienar	560a465f-d7b4-49ae-af7a-0558e1683ada
 AutoResearch		3.1.2	101046	Auto Research	Dolgubon	6694e6d4-7ae0-4eb8-9a61-e1c53ac5c187
 AutoRoll	1.0.0	AR 1.0.0 LAM UPDATE	101046	bugfixxxxx	Vixen_Hunny	b057d22b-1ffd-455c-834a-af582e3e270a
-AutoScreenshotMode		AutoScreenshotMode-0.3.1-2026-12-16T005351	101051 101052	dev sandbox 12	clubwratt	ac2d85ca-1d2d-4d30-9ceb-ccbdf4045063
 AwesomeGuildStore	3282	1.7.8	101050	AwesomeGuildStore	sirinsidiator	28cfc719-5113-4b1f-aab6-570be159ab81
 BaasWritCrafter	4057	v1.1	101049 101050	Baas-Writ-Crafter	D5rkSh5dow	173a593f-d0c6-473b-a865-5c8961942c06
 BackBarTimer		2.1.4	101049 101050 101051	BackBarTimer	SugaComa	ae6c1833-5a02-4baf-8bf6-d18c7c8d33d8
-BadBatch	908	0.9.8	101051 101052	The Bad Batch	RustedHulk	94bc4d4b-c591-40ac-9ac2-67a222c55f83
+BadBatch	1006	1.0.6	101051 101052	The Bad Batch	RustedHulk	94bc4d4b-c591-40ac-9ac2-67a222c55f83
 BagSpaceIndicator		3.52.0	101051 101052	Bag Space Indicator	lordrichter	5af6522d-980d-4335-9328-4e5077cee058
 BAHelp		3.0.0	101045 101046	Bound Armaments Help	dacu	6681b779-77ba-4212-ba6d-2d20e6e08ee7
 BannerStatus		1.0.6	101047	Banner Status	Phamo1000	608b7ab5-db64-423a-af5c-2438027f0eed
@@ -113,7 +112,7 @@ BeamMeUp	405031	4.0.5.031	101049 101050	BeamMeUp	beammeupbot	d2c9bb50-7161-423e-
 BETABars	1001	1.0.1	101050 101051	BetaBars	Tetsurion	1f95515e-9df4-487e-9e56-ab184190fd95
 BetterBars	2	v0.0.03	101050	Better Bars	BMGxSancho	784b8f46-2797-426a-ab85-f1e5b4776b01
 BetterBuffs	317	v0.3.17	101050	Better Buffs	BMGxSancho	ecd02472-565e-4f7f-83ce-812e8a5b0bde
-BetterCharacterOverview	20303	BetterCharacterOverview-2.3.3-2026-12-14T154654	101050 101051	dev sandbox 9	clubwratt	7cf5ea66-39a9-4b42-b487-f90eea4ab202
+BetterCharacterOverview	20101	BetterCharacterOverview-2.1.1-2026-12-04T223843	101050 101051	dev sandbox 2	clubwratt	bc6b3b76-f701-4533-9492-c50acb1783bc
 BetterEffectViewer	20	6.0.0	101048	Vixen's Effect Viewer	Vixen_Hunny	7a48fb7e-4903-4ff4-8d74-c6050c85363a
 BetterGroupFinderConsole	100	1.0.0	101049 101050	Better Group Finder	Vixen_Hunny	20837ea1-4531-40f4-b11b-d2658a48fa8e
 BetterPerformance	10	v0.0.10	101051	Better Performance	BMGxSancho	b1a53bbe-8efd-414c-9749-6cd05fea3f3c
@@ -147,7 +146,7 @@ ChampionXPBar		1.8	101051	ChampionXPBar	thewizadt	863227c7-d9fe-4803-b842-d9fb1a
 CharacterBoundItemHider	26120901	2026.12.09.01.04	101051 101052	Character Bound Item Hider	APH0NlC	49e5c9da-dc0d-4bf5-b60c-6e6e53784107
 ChatBeGone	10143	1.1.4.3	101050 101049 101048	Chat Be Gone	xPricee	85e2f419-414a-48a9-ad3b-4b713c098ca2
 ChatKeeper	13	1.0.2	101050 101051	Chat keeper	TheGreyWolf98	47608f50-4be4-46b1-833f-575274a7dbf2
-ChatLogPreserver		ChatLogPreserver-0.0.4-2026-12-16T004609	101048	Chat Log Preserver	clubwratt	cebfe41b-3168-432c-a3cf-795bbe56e54e
+ChatLogPreserver		ChatLogPreserverDev-0.0.5-2026-12-16T163010	101048	dev sandbox 13	clubwratt	fdf1aa00-6b69-4397-9f27-dbb4a7900071
 ChatPalette	3	1.0.1	101050 101051	Chat Palette	TheGreyWolf98	3ecd8aa0-ce2c-4b41-b059-214dad8bac4f
 ChatSkipper	100	1.0.1	101048 101049	Chat Skipper	mYoda01	5e1a067b-7af6-4752-bbb0-3de588e8587e
 CircularMinimap		2.0.1	101048 101049	Circular Votan's Mini Map	votan73	f5b8ee78-0ef3-4ee5-803c-79785f34173d
@@ -305,11 +304,10 @@ GroupUltimateReadyTracker	223	19	101051	Group ulti Tracker	DaveeMafiaa	6cd30839-
 GrumpysLarcenistTracker		1.1.0	101050	Grumpy's Larcenist Tracker	ethilin	247c8a28-fdfb-4ffc-9bb8-21c4fd1a01da
 GrumpysSimplePlayTimeConsole		1.0.4	101049 101050	Grumpy's Simple Playtime	ethilin	118c6c05-d955-4eff-b2de-a1e171ee1215
 GuildActivityTracker		4.2.2	101047	Guild Activity Tracker	Eldibabalo	f0873593-4222-438e-8d90-019fa403178b
-GuildMarket	245	GuildMarket-1.0.26-2026-12-16T060500	101051 101052	Guild Market	clubwratt	f076557a-c4b7-4a9f-afb9-952e430dcdcc
+GuildMarket	255	GuildMarketDev-1.0.36-2026-12-16T165353	101051 101052	dev sandbox 7	clubwratt	982ca695-d9e5-4825-84f3-5ff2f5de785a
 GuildMarketScannerDev	300	v1.3.0	101051	Tamriel Collections – Guild Market Scanner	MajesticMinxi	f419b0e2-e53c-4875-bcf2-5bf0e372218b
 GuildNameTicker		GuildNameTicker-0.5.0-2026-10-17T152007	101050	Guild Name Ticker	clubwratt	cfca5ccd-3799-4e8b-9607-99f4f175a2df
 GuildSalesJournal		0.2.26	101049 101050	GuildSalesJournal	SugaComa	13c6152d-1296-46e6-8b14-b42b77bb68df
-GuildSalesLedger	5608	DevSandbox6-0.56.8-2026-12-09T005354	101051 101052	dev sandbox 6	clubwratt	ed37afd4-6e96-4c8d-8142-813ef111c2c8
 GuildStacker		1.0.6	101047	Guild Items Stacker	Eldibabalo	97602269-0c8d-4bb7-aa31-33cde23e39b7
 GuildStoreTimeSort		1.5.7	101050 101051	Guild Store Time Sort	murphyx	a3a0c6d0-3d0a-4e8c-a79a-1e4d3ca82d10
 GuildTraderTracker		0.1.0	101047	Guild Trader Tracker	ReliktKoala	f2495833-84b0-4142-8a25-f2063d0f0a23

@@ -51,7 +51,6 @@ AutoLuaMemoryCleaner	LibAddonMenu-2.0	LibHarvensAddonSettings
 AutoMasterWrits	LibHarvensAddonSettings	LibRadialMenu
 AutoRechargeAndRepair	LibHarvensAddonSettings
 AutoResearch	DolgubonsLazyWritCreator	FCOItemSaver	LibLazyCrafting	LibSets
-AutoScreenshotMode	LibConsoleLogger	LibRadialMenu
 AwesomeGuildStore	CraftedPotions	LibFilters-3.0
 BaasWritCrafter	ArkadiusTradeToolsSales	LibCustomMenu	LibFeedback	LibHistoire	LibRadialMenu	LibStub	pChat
 BackBarTimer	LibHarvensAddonSettings
@@ -142,8 +141,7 @@ GamepadUITweaks	LibGamepad
 GoldStandard	LibAddonMenu-2.0	TSCPriceDataAPI	TSCPriceDataLite
 gorethiefTracker	LibNotify
 GroupFrames	LibGroupBroadcast	LibGroupCombatStats	LibGroupResources	LibHarvensAddonSettings
-GuildMarket	LibConsoleLogger	TSCPriceFetcher2
-GuildSalesLedger	LibConsoleLogger	PreviewAnywhere	SmartTrader	TSCPriceFetcher2
+GuildMarket	LibConsoleLogger	LibRadialMenu	TSCPriceFetcher2
 H8Ball	LibHarvensAddonSettings
 HarvestMapConsole	AUI	LibMapPins-1.0	MiniMap	VotansMiniMap
 Hazel	ArkadiusTradeToolsSales	LibCustomMenu	LibFeedback	LibHistoire	LibRadialMenu	LibStub	pChat

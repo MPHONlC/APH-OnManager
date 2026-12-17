@@ -5376,20 +5376,6 @@
    "updatedAt": 1789821137,
    "version": "1.2.7"
   },
-  "7cf5ea66-39a9-4b42-b487-f90eea4ab202/BetterCharacterOverview": {
-   "addOnVersion": "20303",
-   "addonId": "7cf5ea66-39a9-4b42-b487-f90eea4ab202",
-   "apiVersion": "101050 101051",
-   "author": "clubwratt",
-   "dependsOn": "",
-   "downloads": 6,
-   "folder": "BetterCharacterOverview",
-   "isLibrary": "",
-   "optionalDependsOn": "LibConsoleLogger JumpToSearch",
-   "title": "dev sandbox 9",
-   "updatedAt": 1797292023,
-   "version": "BetterCharacterOverview-2.3.3-2026-12-14T154654"
-  },
   "7d3a20ff-160a-4988-b8d0-991681394db8/ShowEquipped": {
    "addOnVersion": "10601",
    "addonId": "7d3a20ff-160a-4988-b8d0-991681394db8",
@@ -6343,18 +6329,18 @@
    "version": "1.0.18"
   },
   "94bc4d4b-c591-40ac-9ac2-67a222c55f83/BadBatch": {
-   "addOnVersion": "908",
+   "addOnVersion": "1006",
    "addonId": "94bc4d4b-c591-40ac-9ac2-67a222c55f83",
    "apiVersion": "101051 101052",
    "author": "RustedHulk",
    "dependsOn": "",
-   "downloads": 208,
+   "downloads": 237,
    "folder": "BadBatch",
    "isLibrary": "",
    "optionalDependsOn": "LibHarvensAddonSettings LibVotans",
    "title": "The Bad Batch",
-   "updatedAt": 1797458954,
-   "version": "0.9.8"
+   "updatedAt": 1797462185,
+   "version": "1.0.6 "
   },
   "9526cff9-d7f1-4c3c-a96b-aecfb0daa347/feedingFrenzyTracker": {
    "addOnVersion": "",
@@ -6483,18 +6469,18 @@
    "version": "SatchelExchange-0.16.3-2026-12-16T011915"
   },
   "982ca695-d9e5-4825-84f3-5ff2f5de785a/GuildMarket": {
-   "addOnVersion": "245",
+   "addOnVersion": "255",
    "addonId": "982ca695-d9e5-4825-84f3-5ff2f5de785a",
    "apiVersion": "101051 101052",
    "author": "clubwratt",
    "dependsOn": "SmartTrader ShoppingList",
-   "downloads": 91,
+   "downloads": 93,
    "folder": "GuildMarket",
    "isLibrary": "",
-   "optionalDependsOn": "LibConsoleLogger TSCPriceFetcher2",
+   "optionalDependsOn": "LibConsoleLogger TSCPriceFetcher2 LibRadialMenu",
    "title": "dev sandbox 7",
-   "updatedAt": 1797428965,
-   "version": "GuildMarketDev-1.0.26-2026-12-16T054914"
+   "updatedAt": 1797468844,
+   "version": "GuildMarketDev-1.0.36-2026-12-16T165353"
   },
   "989b1df5-3c15-479c-b13d-a42ed8b45214/CombatRecap": {
    "addOnVersion": "9",
@@ -7307,34 +7293,6 @@
    "title": "Alternative Boss Bar",
    "updatedAt": 1790877272,
    "version": "v3.4"
-  },
-  "ac2d85ca-1d2d-4d30-9ceb-ccbdf4045063/AutoScreenshotMode": {
-   "addOnVersion": "",
-   "addonId": "ac2d85ca-1d2d-4d30-9ceb-ccbdf4045063",
-   "apiVersion": "101051 101052",
-   "author": "clubwratt",
-   "dependsOn": "LibHarvensAddonSettings",
-   "downloads": 3,
-   "folder": "AutoScreenshotMode",
-   "isLibrary": "",
-   "optionalDependsOn": "LibRadialMenu LibConsoleLogger",
-   "title": "dev sandbox 12",
-   "updatedAt": 1797411239,
-   "version": "AutoScreenshotMode-0.3.1-2026-12-16T005351"
-  },
-  "ac2d85ca-1d2d-4d30-9ceb-ccbdf4045063/ZenMode": {
-   "addOnVersion": "",
-   "addonId": "ac2d85ca-1d2d-4d30-9ceb-ccbdf4045063",
-   "apiVersion": "101051 101052",
-   "author": "clubwratt",
-   "dependsOn": "LibHarvensAddonSettings",
-   "downloads": 4,
-   "folder": "ZenMode",
-   "isLibrary": "",
-   "optionalDependsOn": "LibRadialMenu LibConsoleLogger",
-   "title": "dev sandbox 12",
-   "updatedAt": 1797415321,
-   "version": "ZenMode-0.4.0-2026-12-16T020151"
   },
   "ac816501-4787-4c8b-942f-574aa8ea6c01/TorigaHUD": {
    "addOnVersion": "",
@@ -9997,18 +9955,18 @@
    "version": "LAB 7.0.0"
   },
   "e4eb48bf-8903-4e63-b182-92e1c3f7f74b/AllInventories": {
-   "addOnVersion": "110",
+   "addOnVersion": "111",
    "addonId": "e4eb48bf-8903-4e63-b182-92e1c3f7f74b",
    "apiVersion": "101051 101052",
    "author": "clubwratt",
    "dependsOn": "LibConsoleLogger",
-   "downloads": 6,
+   "downloads": 8,
    "folder": "AllInventories",
    "isLibrary": "",
    "optionalDependsOn": "",
    "title": "dev sandbox 11",
-   "updatedAt": 1797378150,
-   "version": "AllInventoriesDev-0.3.8-2026-12-15T154221"
+   "updatedAt": 1797468270,
+   "version": "AllInventoriesDev-0.3.9-2026-12-16T164422"
   },
   "e4f41108-4101-452e-8607-b469bc8eb4b0/VersesAndVisions": {
    "addOnVersion": "",
@@ -10472,34 +10430,6 @@
    "updatedAt": 1789229265,
    "version": "v0.3.17"
   },
-  "ed37afd4-6e96-4c8d-8142-813ef111c2c8/GuildSalesLedger": {
-   "addOnVersion": "5608",
-   "addonId": "ed37afd4-6e96-4c8d-8142-813ef111c2c8",
-   "apiVersion": "101051 101052",
-   "author": "clubwratt",
-   "dependsOn": "",
-   "downloads": 65,
-   "folder": "GuildSalesLedger",
-   "isLibrary": "",
-   "optionalDependsOn": "LibConsoleLogger TSCPriceFetcher2 PreviewAnywhere SmartTrader",
-   "title": "dev sandbox 6",
-   "updatedAt": 1796806443,
-   "version": "DevSandbox6-0.56.8-2026-12-09T005354"
-  },
-  "ed37afd4-6e96-4c8d-8142-813ef111c2c8/SatchelExchange": {
-   "addOnVersion": "",
-   "addonId": "ed37afd4-6e96-4c8d-8142-813ef111c2c8",
-   "apiVersion": "101050",
-   "author": "clubwratt",
-   "dependsOn": "",
-   "downloads": 66,
-   "folder": "SatchelExchange",
-   "isLibrary": "",
-   "optionalDependsOn": "LibConsoleLogger LibRadialMenu",
-   "title": "dev sandbox 6",
-   "updatedAt": 1797022457,
-   "version": "SatchelExchange-0.15.0-2026-12-11T125409"
-  },
   "ee217f7c-81b5-40dc-beb5-a6a184260d9d/Zaji": {
    "addOnVersion": "3",
    "addonId": "ee217f7c-81b5-40dc-beb5-a6a184260d9d",
@@ -10627,18 +10557,18 @@
    "version": "1.3.1"
   },
   "f076557a-c4b7-4a9f-afb9-952e430dcdcc/GuildMarket": {
-   "addOnVersion": "245",
+   "addOnVersion": "246",
    "addonId": "f076557a-c4b7-4a9f-afb9-952e430dcdcc",
    "apiVersion": "101051 101052",
    "author": "clubwratt",
    "dependsOn": "SmartTrader ShoppingList",
-   "downloads": 14,
+   "downloads": 17,
    "folder": "GuildMarket",
    "isLibrary": "",
    "optionalDependsOn": "LibConsoleLogger TSCPriceFetcher2",
    "title": "Guild Market",
-   "updatedAt": 1797429915,
-   "version": "GuildMarket-1.0.26-2026-12-16T060500"
+   "updatedAt": 1797464790,
+   "version": "GuildMarket-1.0.27-2026-12-16T154615"
   },
   "f0873593-4222-438e-8d90-019fa403178b/GuildActivityTracker": {
    "addOnVersion": "",
@@ -11213,6 +11143,20 @@
    "title": "Battle Stats",
    "updatedAt": 1781386796,
    "version": "1.2.51"
+  },
+  "fdf1aa00-6b69-4397-9f27-dbb4a7900071/ChatLogPreserver": {
+   "addOnVersion": "",
+   "addonId": "fdf1aa00-6b69-4397-9f27-dbb4a7900071",
+   "apiVersion": "101048",
+   "author": "clubwratt",
+   "dependsOn": "",
+   "downloads": 0,
+   "folder": "ChatLogPreserver",
+   "isLibrary": "",
+   "optionalDependsOn": "LibConsoleLogger",
+   "title": "dev sandbox 13",
+   "updatedAt": 1797467418,
+   "version": "ChatLogPreserverDev-0.0.5-2026-12-16T163010"
   },
   "fe065445-3217-4a76-8932-23a0a1c9c16c/CombatAlerts": {
    "addOnVersion": "207040",
@@ -13692,12 +13636,6 @@
    ],
    "version": "1.2.7"
   },
-  "7cf5ea66-39a9-4b42-b487-f90eea4ab202": {
-   "folders": [
-    "BetterCharacterOverview"
-   ],
-   "version": "BetterCharacterOverview-2.3.3-2026-12-14T154654"
-  },
   "7d3a20ff-160a-4988-b8d0-991681394db8": {
    "folders": [
     "ShowEquipped"
@@ -14127,7 +14065,7 @@
    "folders": [
     "BadBatch"
    ],
-   "version": "0.9.8"
+   "version": "1.0.6 "
   },
   "9526cff9-d7f1-4c3c-a96b-aecfb0daa347": {
    "folders": [
@@ -14189,7 +14127,7 @@
    "folders": [
     "GuildMarket"
    ],
-   "version": "GuildMarketDev-1.0.26-2026-12-16T054914"
+   "version": "GuildMarketDev-1.0.36-2026-12-16T165353"
   },
   "989b1df5-3c15-479c-b13d-a42ed8b45214": {
    "folders": [
@@ -14535,12 +14473,6 @@
     "AltBossBar"
    ],
    "version": "v3.4"
-  },
-  "ac2d85ca-1d2d-4d30-9ceb-ccbdf4045063": {
-   "folders": [
-    "ZenMode"
-   ],
-   "version": "ZenMode-0.4.0-2026-12-16T020151"
   },
   "ac816501-4787-4c8b-942f-574aa8ea6c01": {
    "folders": [
@@ -15720,7 +15652,7 @@
    "folders": [
     "AllInventories"
    ],
-   "version": "AllInventoriesDev-0.3.8-2026-12-15T154221"
+   "version": "AllInventoriesDev-0.3.9-2026-12-16T164422"
   },
   "e4f41108-4101-452e-8607-b469bc8eb4b0": {
    "folders": [
@@ -15933,12 +15865,6 @@
    ],
    "version": "v0.3.17"
   },
-  "ed37afd4-6e96-4c8d-8142-813ef111c2c8": {
-   "folders": [
-    "SatchelExchange"
-   ],
-   "version": "SatchelExchange-0.15.0-2026-12-11T125409"
-  },
   "ee217f7c-81b5-40dc-beb5-a6a184260d9d": {
    "folders": [
     "Zaji"
@@ -15998,7 +15924,7 @@
    "folders": [
     "GuildMarket"
    ],
-   "version": "GuildMarket-1.0.26-2026-12-16T060500"
+   "version": "GuildMarket-1.0.27-2026-12-16T154615"
   },
   "f0873593-4222-438e-8d90-019fa403178b": {
    "folders": [
@@ -16251,6 +16177,12 @@
     "BattleStats"
    ],
    "version": "1.2.51"
+  },
+  "fdf1aa00-6b69-4397-9f27-dbb4a7900071": {
+   "folders": [
+    "ChatLogPreserver"
+   ],
+   "version": "ChatLogPreserverDev-0.0.5-2026-12-16T163010"
   },
   "fe065445-3217-4a76-8932-23a0a1c9c16c": {
    "folders": [
