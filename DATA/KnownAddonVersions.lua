@@ -55,7 +55,6 @@ AdvancedMemberTooltip	238	2.38	2972	101044 101045
 AdvancedNameplates	234	2.34	2558	101045 101046
 AetherChat	10303	1.3.3	4798	101050 101051
 AethlunaAntiquariansEyeHelper		1.1.1	4646	101050
-AethlunaAntiquitiesAssistant	10101	1.1.1	5208	101051
 AF_FCOBoundItemsFilter	125	1.25	1385	101041 101042
 AF_FCOCraftedSetFilters	5	0.0.5	2240	101041 101042
 AF_FCOMonsterSetFilters	9	0.0.9	2242	101041 101042
@@ -1012,7 +1011,7 @@ Leaderboard2Chat	20082025	20.08.2025	4153	101047
 LeaderboardHighlights		1.9	1620	101040
 LeaderDistanceAlert		1.01	4465	101041
 LeadFilter		1.2.1	4469	101051
-LeadList		U51.0.1	4159	101051
+LeadList		U51.0.2	4159	101051
 LeadsOrganizer	102040	1.4.0	4585	101049 101050
 Leadz	10107	1.1.7	3771	101050
 LeoAltholic	11002	1.10.2	3596	101051 101052
@@ -1550,7 +1549,7 @@ SkillTags		1.2	4446	101047
 SkullIssue	4	1.2.0	5026	101050 101051
 SkyshardPathfinder		0.4.57	5127	101051
 SkyShards	1064	10.64	128	101047 101048
-SkyshardTracker		0.51.04	5169	101051
+SkyshardTracker		0.51.48	5169	101051
 SlashBindButtons		1.4.2	4626	101049
 Slasher	81	2.51	1887	101052 101051
 SlashHome		1.0.101047	2113	101047 101048
@@ -1713,7 +1712,7 @@ TrampleMount		1.0	4210	101046
 TransmuteSetCrafter	10000	1.0.9	4581	101049
 TreasureBox		1.08	3178	101040
 TrialCompletionCount	150	1.5	3186	101047
-TrialFinderScanner		0.51.42	5241	101051
+TrialFinderScanner		0.51.48	5241	101051
 TrialTeleport	206	2.6	4994	101051
 TripleTriadESO		1.0	4407	101048
 TSCPriceFetcher		0.0.1	4097	101045
