@@ -130,6 +130,7 @@ AoM.SuggestedCategories = {
 	["ArdysBuffTrackerPC"] = "Combat Mods",
 	["ArdysOBTracker"] = "Combat Mods",
 	["ArdysTether"] = "Combat Mods",
+	["Arena"] = "PvP",
 	["AreWeMounted"] = "PvP",
 	["AriesLogsEncounter"] = "Raid Mods",
 	["ArkaCruX"] = "Arcanist",
