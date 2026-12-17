@@ -1065,18 +1065,18 @@
    "version": "SnipersFriend-0.9.0-2026-11-29T171008"
   },
   "18ff75b0-417f-4d65-99dc-c7f5a842ee73/LibUser562": {
-   "addOnVersion": "37",
+   "addOnVersion": "38",
    "addonId": "18ff75b0-417f-4d65-99dc-c7f5a842ee73",
    "apiVersion": "101048 101049 101050 101051",
    "author": "user562x",
    "dependsOn": "",
-   "downloads": 2212,
+   "downloads": 3069,
    "folder": "LibUser562",
    "isLibrary": "true",
    "optionalDependsOn": "LibGroupBroadcast",
    "title": "LibUser562",
-   "updatedAt": 1797310972,
-   "version": "4.6"
+   "updatedAt": 1797473294,
+   "version": "4.7"
   },
   "1987390f-3dbd-407c-996d-aa3ef3ad9773/YeOldeInfos": {
    "addOnVersion": "202",
@@ -3635,10 +3635,10 @@
    "downloads": 1,
    "folder": "ZenMode",
    "isLibrary": "",
-   "optionalDependsOn": "LibRadialMenu LibConsoleLogger",
+   "optionalDependsOn": "LibRadialMenu",
    "title": "Zen Mode",
-   "updatedAt": 1797417119,
-   "version": "ZenMode-0.4.0-2026-12-16T023145"
+   "updatedAt": 1797485248,
+   "version": "ZenMode-0.4.1-2026-12-16T212715"
   },
   "51bd8b59-40b0-4e2f-b31d-527bb63f0bfc/PBsConsoleHudCustomizer": {
    "addOnVersion": "",
@@ -3709,6 +3709,20 @@
    "title": "eso Report",
    "updatedAt": 1796515380,
    "version": "1.6.5"
+  },
+  "53a25219-d928-4503-9bb8-3443e1186940/LibSalesHistory": {
+   "addOnVersion": "1",
+   "addonId": "53a25219-d928-4503-9bb8-3443e1186940",
+   "apiVersion": "101051 101052",
+   "author": "clubwratt",
+   "dependsOn": "",
+   "downloads": 3,
+   "folder": "LibSalesHistory",
+   "isLibrary": "true",
+   "optionalDependsOn": "LibConsoleLogger",
+   "title": "dev sandbox 14",
+   "updatedAt": 1797475840,
+   "version": "DevSandbox14-0.1.0-2026-12-16T185031"
   },
   "53c19565-2bb9-4872-a40f-90825e736a2f/GoldLedger": {
    "addOnVersion": "8",
@@ -4388,13 +4402,13 @@
    "apiVersion": "101050",
    "author": "clubwratt",
    "dependsOn": "",
-   "downloads": 20,
+   "downloads": 21,
    "folder": "JumpToSearch",
    "isLibrary": "",
    "optionalDependsOn": "LibConsoleLogger",
    "title": "Jump to Search",
-   "updatedAt": 1797411249,
-   "version": "JumpToSearch-0.3.2-2026-12-16T005402"
+   "updatedAt": 1797485139,
+   "version": "JumpToSearch-0.3.3-2026-12-16T212530"
   },
   "66108dc4-7941-473d-8b4a-f129da12e33c/Leo_stats_panel": {
    "addOnVersion": "",
@@ -5012,6 +5026,20 @@
    "updatedAt": 1794024924,
    "version": "1.9"
   },
+  "7454045b-23ca-4848-9230-b585e1aabe15/SaveGuard": {
+   "addOnVersion": "1",
+   "addonId": "7454045b-23ca-4848-9230-b585e1aabe15",
+   "apiVersion": "101051 101052",
+   "author": "clubwratt",
+   "dependsOn": "",
+   "downloads": 0,
+   "folder": "SaveGuard",
+   "isLibrary": "",
+   "optionalDependsOn": "LibConsoleLogger",
+   "title": "dev sandbox 15",
+   "updatedAt": 1797481073,
+   "version": "SaveGuardDev-0.1.0-2026-12-16T201744"
+  },
   "747e5279-71c7-4d0b-8db8-5c7552b2ed65/DryzlerElderGeekNetLore": {
    "addOnVersion": "",
    "addonId": "747e5279-71c7-4d0b-8db8-5c7552b2ed65",
@@ -5297,14 +5325,14 @@
    "addonId": "7b985ca5-bafc-42c9-be94-041c712725d9",
    "apiVersion": "101048 101049 101050 101051",
    "author": "user562x",
-   "dependsOn": "LibUser562>=37",
-   "downloads": 58,
+   "dependsOn": "LibUser562>=38",
+   "downloads": 59,
    "folder": "AllinOne",
    "isLibrary": "",
    "optionalDependsOn": "LibRadialMenu AutoConsume VerticalBuffsDebuffs",
    "title": "All In One",
-   "updatedAt": 1797312428,
-   "version": "23.4"
+   "updatedAt": 1797473320,
+   "version": "23.5"
   },
   "7b985ca5-bafc-42c9-be94-041c712725d9/MyExtras": {
    "addOnVersion": "",
@@ -6469,18 +6497,18 @@
    "version": "SatchelExchange-0.16.3-2026-12-16T011915"
   },
   "982ca695-d9e5-4825-84f3-5ff2f5de785a/GuildMarket": {
-   "addOnVersion": "255",
+   "addOnVersion": "264",
    "addonId": "982ca695-d9e5-4825-84f3-5ff2f5de785a",
    "apiVersion": "101051 101052",
    "author": "clubwratt",
    "dependsOn": "SmartTrader ShoppingList",
-   "downloads": 93,
+   "downloads": 98,
    "folder": "GuildMarket",
    "isLibrary": "",
-   "optionalDependsOn": "LibConsoleLogger TSCPriceFetcher2 LibRadialMenu",
+   "optionalDependsOn": "LibConsoleLogger TSCPriceFetcher2 LibRadialMenu LibSalesHistory",
    "title": "dev sandbox 7",
-   "updatedAt": 1797468844,
-   "version": "GuildMarketDev-1.0.36-2026-12-16T165353"
+   "updatedAt": 1797485546,
+   "version": "GuildMarketDev-1.0.45-2026-12-16T213214"
   },
   "989b1df5-3c15-479c-b13d-a42ed8b45214/CombatRecap": {
    "addOnVersion": "9",
@@ -7799,18 +7827,18 @@
    "version": "1.0.11"
   },
   "b5cc1fef-6afb-46ca-a772-f1b71c39530c/PreviewAnywhere": {
-   "addOnVersion": "10401",
+   "addOnVersion": "10402",
    "addonId": "b5cc1fef-6afb-46ca-a772-f1b71c39530c",
    "apiVersion": "101050 101051",
    "author": "clubwratt",
    "dependsOn": "",
-   "downloads": 387,
+   "downloads": 449,
    "folder": "PreviewAnywhere",
    "isLibrary": "",
    "optionalDependsOn": "LibConsoleLogger",
    "title": "Preview Anywhere",
-   "updatedAt": 1795591459,
-   "version": "PreviewAnywhere-1.4.1-2026-11-24T232406"
+   "updatedAt": 1797483310,
+   "version": "PreviewAnywhere-1.4.2-2026-12-16T205456"
   },
   "b630804a-0ccd-4828-8c9e-945790ec3774/AccountHold": {
    "addOnVersion": "26101700",
@@ -9955,18 +9983,18 @@
    "version": "LAB 7.0.0"
   },
   "e4eb48bf-8903-4e63-b182-92e1c3f7f74b/AllInventories": {
-   "addOnVersion": "111",
+   "addOnVersion": "115",
    "addonId": "e4eb48bf-8903-4e63-b182-92e1c3f7f74b",
    "apiVersion": "101051 101052",
    "author": "clubwratt",
    "dependsOn": "LibConsoleLogger",
-   "downloads": 8,
+   "downloads": 11,
    "folder": "AllInventories",
    "isLibrary": "",
-   "optionalDependsOn": "",
+   "optionalDependsOn": "JumpToSearch",
    "title": "dev sandbox 11",
-   "updatedAt": 1797468270,
-   "version": "AllInventoriesDev-0.3.9-2026-12-16T164422"
+   "updatedAt": 1797485208,
+   "version": "AllInventoriesDev-0.3.13-2026-12-16T212640"
   },
   "e4f41108-4101-452e-8607-b469bc8eb4b0/VersesAndVisions": {
    "addOnVersion": "",
@@ -11786,7 +11814,7 @@
    "folders": [
     "LibUser562"
    ],
-   "version": "4.6"
+   "version": "4.7"
   },
   "1987390f-3dbd-407c-996d-aa3ef3ad9773": {
    "folders": [
@@ -12879,7 +12907,7 @@
    "folders": [
     "ZenMode"
    ],
-   "version": "ZenMode-0.4.0-2026-12-16T023145"
+   "version": "ZenMode-0.4.1-2026-12-16T212715"
   },
   "51bd8b59-40b0-4e2f-b31d-527bb63f0bfc": {
    "folders": [
@@ -12914,6 +12942,12 @@
     "esoReport"
    ],
    "version": "1.6.5"
+  },
+  "53a25219-d928-4503-9bb8-3443e1186940": {
+   "folders": [
+    "LibSalesHistory"
+   ],
+   "version": "DevSandbox14-0.1.0-2026-12-16T185031"
   },
   "53c19565-2bb9-4872-a40f-90825e736a2f": {
    "folders": [
@@ -13213,7 +13247,7 @@
    "folders": [
     "JumpToSearch"
    ],
-   "version": "JumpToSearch-0.3.2-2026-12-16T005402"
+   "version": "JumpToSearch-0.3.3-2026-12-16T212530"
   },
   "66108dc4-7941-473d-8b4a-f129da12e33c": {
    "folders": [
@@ -13481,6 +13515,12 @@
    ],
    "version": "1.9"
   },
+  "7454045b-23ca-4848-9230-b585e1aabe15": {
+   "folders": [
+    "SaveGuard"
+   ],
+   "version": "SaveGuardDev-0.1.0-2026-12-16T201744"
+  },
   "747e5279-71c7-4d0b-8db8-5c7552b2ed65": {
    "folders": [
     "DryzlerElderGeekNetLore"
@@ -13616,7 +13656,7 @@
    "folders": [
     "AllinOne"
    ],
-   "version": "23.4"
+   "version": "23.5"
   },
   "7c18ff01-65ca-424a-9797-987227ea3ac6": {
    "folders": [
@@ -14127,7 +14167,7 @@
    "folders": [
     "GuildMarket"
    ],
-   "version": "GuildMarketDev-1.0.36-2026-12-16T165353"
+   "version": "GuildMarketDev-1.0.45-2026-12-16T213214"
   },
   "989b1df5-3c15-479c-b13d-a42ed8b45214": {
    "folders": [
@@ -14699,7 +14739,7 @@
    "folders": [
     "PreviewAnywhere"
    ],
-   "version": "PreviewAnywhere-1.4.1-2026-11-24T232406"
+   "version": "PreviewAnywhere-1.4.2-2026-12-16T205456"
   },
   "b5df6547-9de1-4e95-b67c-61a4cdd504e7": {
    "folders": [],
@@ -15652,7 +15692,7 @@
    "folders": [
     "AllInventories"
    ],
-   "version": "AllInventoriesDev-0.3.9-2026-12-16T164422"
+   "version": "AllInventoriesDev-0.3.13-2026-12-16T212640"
   },
   "e4f41108-4101-452e-8607-b469bc8eb4b0": {
    "folders": [

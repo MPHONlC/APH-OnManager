@@ -153,6 +153,7 @@ LibQRCode	Libraries
 LibQuestStatus	Libraries
 LibRadialMenu	Libraries
 LibRecipe	Libraries
+LibSalesHistory	Libraries
 LibSavedVars	Libraries
 LibServerResetTime	Libraries
 LibSideQuestPins	Libraries

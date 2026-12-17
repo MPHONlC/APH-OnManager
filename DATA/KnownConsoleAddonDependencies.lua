@@ -28,6 +28,7 @@ AeternalGroupTools	LibMapPins	LibMapPins-1.0
 ALCBenchmark	AutoLuaMemoryCleaner
 AlchemySurveyReroller	LibHarvensAddonSettings	TSCPriceFetcher2
 AllinOne	AutoConsume	LibRadialMenu	VerticalBuffsDebuffs
+AllInventories	JumpToSearch
 AltAttributes	Azurah	LibAddonMenu-2.0	LibGamepad	LibHarvensAddonSettings	LibVotans
 AlternateDeathRecap	LibHarvensAddonSettings
 APH-Broker	LibAddonMenu-2.0	LibEsoHubPrices	LibHarvensAddonSettings	LibHistoire	TSCPriceFetcher2	TamrielTradeCentre
@@ -141,7 +142,7 @@ GamepadUITweaks	LibGamepad
 GoldStandard	LibAddonMenu-2.0	TSCPriceDataAPI	TSCPriceDataLite
 gorethiefTracker	LibNotify
 GroupFrames	LibGroupBroadcast	LibGroupCombatStats	LibGroupResources	LibHarvensAddonSettings
-GuildMarket	LibConsoleLogger	LibRadialMenu	TSCPriceFetcher2
+GuildMarket	LibConsoleLogger	LibRadialMenu	LibSalesHistory	TSCPriceFetcher2
 H8Ball	LibHarvensAddonSettings
 HarvestMapConsole	AUI	LibMapPins-1.0	MiniMap	VotansMiniMap
 Hazel	ArkadiusTradeToolsSales	LibCustomMenu	LibFeedback	LibHistoire	LibRadialMenu	LibStub	pChat
@@ -186,6 +187,7 @@ LibLazyCrafting	HomeStationMarker	LibRecipe	LibStub	pChat
 LibPromises	LibDebugLogger	Taneth
 LibQuestStatus	LibAddonMenu-2.0
 LibRecipe	DebugLogViewer	LibDebugLogger
+LibSalesHistory	LibConsoleLogger
 LibTextFilter	Taneth
 LibUser562	LibGroupBroadcast
 LibVotansAddonList	AddonCategory	AddonSelector
@@ -292,6 +294,7 @@ SatchelExchange	LibRadialMenu
 SatuveRotationTrainer	LibGamepad
 SatuveXboxUI	LibDebugLogger	LibStub
 SavedChatMessages	LibHarvensAddonSettings	LibRadialMenu-ConsoleLibrary
+SaveGuard	LibConsoleLogger
 ScoreboardRemastered	LibAddonMenu-2.0	LibFights	LibHarvensAddonSettings
 ScryersLedger	LibHarvensAddonSettings
 Seamstress	LibHarvensAddonSettings
@@ -353,5 +356,5 @@ WhichBar	LibHarvensAddonSettings
 WizardsHelper	LibRadialMenu
 wretchedVitalityTracker	LibNotify
 WritReady	LibAddonMenu-2.0
-ZenMode	LibConsoleLogger	LibRadialMenu
+ZenMode	LibRadialMenu
 ]==])
