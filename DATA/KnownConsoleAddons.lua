@@ -191,7 +191,7 @@ DailiesTracker	3	1.2.0	101047 101051	DailiesTracker	Hopthings	b01467fe-4030-4ba1
 DailyQuestTracker		3.3.7	101050	Daily Quest Tracker	Eldibabalo	a84f8a0c-210f-481a-b8a7-6dc95bff7664
 DarkConvergenceTimer	1.0.4	1.0.4	101049 101050	Dark Convergence Timer	SaintAres97	2709a81d-caea-4f77-a89d-0d83661bf7ee
 darkConvergenceTracker		1.0.9	101051	Dark Convergence Tracker	codeWarrior82	8dff29ed-8886-46e4-ad37-c73add153c3f
-DataCollection		1.4.8	101051	Data Collection	codeWarrior82	bd26405b-4978-4991-a94a-fb698a45b25c
+DataCollection		1.4.9	101051	Data Collection	codeWarrior82	bd26405b-4978-4991-a94a-fb698a45b25c
 DeadMarker2	10203	1.2.3	101048 101047	DeadMarker2	Fredgu3	6f38e877-6d9e-464c-a1c8-83de0f7f3d88
 DeadMarker_Holodeck	59	0.0.59	101048 101047	DeadMarker Holodeck	Fredgu3	87237de2-d657-4844-8498-ed9136ff45cc
 DeskUI	6	0.6.0	101050 101051	Xbox-PCUI	ItsCraniBaby1	8e0c89af-87a5-4154-b9cd-1d1e5ed943a5
@@ -347,7 +347,7 @@ ItemHound	10	0.8.2	101050 101051	ItemHound	TheGreyWolf98	70b691c1-ae82-42c5-ad2d
 ItemStackSplitter		1.0.1	101050	Item Stack Splitter	Eldibabalo	fd260c09-574e-4494-9d13-dad835b05662
 IWouldLikeAutoRunOnConsole	1	1.0.0	101048 101049 101050	I Would Like Auto Run on Console	Vixen_Hunny	47d6c0f1-6f87-46d0-b1a3-3b896b0e2d56
 JHAttributeBars	10000	v1	101050 101051	JH Attributes	j.hhh	d942b048-6401-4d0f-92bd-521e8bc2f7c5
-JHUI		v3.9	101050 101051	UI	j.hhh	686d0a52-1411-4237-b145-1151fbd812e7
+JHUI		v4.0	101050 101051	UI	j.hhh	686d0a52-1411-4237-b145-1151fbd812e7
 JumpToSearch	304	JumpToSearch-0.3.4-2026-12-17T024625	101051 101052	Jump to Search	clubwratt	65eefa37-d12c-4876-bdb9-aa547f7a070a
 KDRTracker		1	101050 101051	DaveeKDR	DaveeMafiaa	84fad8c0-9712-446a-9fff-e8bf44ad6d40
 KhajiitFengShui	137	1.3.7	101050 101051	Khajiit Feng Shui	Dack.Janiels	cae51d07-5b11-4feb-ab79-11e17ca47dca
