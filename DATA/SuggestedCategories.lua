@@ -1319,6 +1319,7 @@ AoM.SuggestedCategories = {
 	["LT-VotansKeybinder"] = "Plug-Ins & Patches",
 	["LT_ShutYerTrap"] = "Chat Mods",
 	["LT_SimpleDailyCraft"] = "Plug-Ins & Patches",
+	["LT_ZoneLabel"] = "RolePlay",
 	["LucentCitadel"] = "Raid Mods",
 	["LucentCitadelHelper"] = "Raid Mods",
 	["LuiData"] = "Libraries",
