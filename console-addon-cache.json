@@ -2366,6 +2366,20 @@
    "updatedAt": 1797160587,
    "version": "1.5.6"
   },
+  "34dd2c26-eade-48fc-a1d0-4838faaeae0e/Nemesis": {
+   "addOnVersion": "100",
+   "addonId": "34dd2c26-eade-48fc-a1d0-4838faaeae0e",
+   "apiVersion": "101050",
+   "author": "Rogue0rbit",
+   "dependsOn": "",
+   "downloads": 6100,
+   "folder": "Nemesis",
+   "isLibrary": "",
+   "optionalDependsOn": "LibHarvensAddonSettings LibVotans",
+   "title": "Dark Mode ESO",
+   "updatedAt": 1797539151,
+   "version": "1.0.0"
+  },
   "35674482-a2ce-4dfb-86f8-519b941a350a/LibLoreLibraryCesarska": {
    "addOnVersion": "",
    "addonId": "35674482-a2ce-4dfb-86f8-519b941a350a",
@@ -3109,18 +3123,18 @@
    "version": "1.9"
   },
   "46afefc4-e422-4c9f-a163-3b7ed6c11a84/TradeQR": {
-   "addOnVersion": "6",
+   "addOnVersion": "7",
    "addonId": "46afefc4-e422-4c9f-a163-3b7ed6c11a84",
    "apiVersion": "101051",
    "author": "RereRongonui",
    "dependsOn": "",
-   "downloads": 39,
+   "downloads": 42,
    "folder": "TradeQR",
    "isLibrary": "",
    "optionalDependsOn": "",
    "title": "TradeQR",
-   "updatedAt": 1796077077,
-   "version": "0.5.0"
+   "updatedAt": 1797547477,
+   "version": "0.6.0"
   },
   "4700c5de-fb02-411e-b563-1f326352b4ed/CooldownTracker": {
    "addOnVersion": "",
@@ -4626,13 +4640,13 @@
    "apiVersion": "101050 101051",
    "author": "j.hhh",
    "dependsOn": "",
-   "downloads": 30,
+   "downloads": 36,
    "folder": "JHUI",
    "isLibrary": "",
    "optionalDependsOn": "LibAddonMenu-2.0 LibStub LibGamepad CrutchAlerts FCOItemSaver",
    "title": "UI",
-   "updatedAt": 1797534498,
-   "version": "v4.0"
+   "updatedAt": 1797541214,
+   "version": "v4.5"
   },
   "68d33b7d-c5e1-4b2e-a1f2-52275806fc62/MailHistoryConsole": {
    "addOnVersion": "1",
@@ -5936,6 +5950,20 @@
    "updatedAt": 1782578592,
    "version": "1.0.0"
   },
+  "8d586c14-a6bd-4b95-8693-82e79cb64129/Arena": {
+   "addOnVersion": "300",
+   "addonId": "8d586c14-a6bd-4b95-8693-82e79cb64129",
+   "apiVersion": "101051 101052",
+   "author": "Hey-Jensen",
+   "dependsOn": "",
+   "downloads": 0,
+   "folder": "Arena",
+   "isLibrary": "",
+   "optionalDependsOn": "",
+   "title": "Arena - 1v1 Ranked and Unranked Duels",
+   "updatedAt": 1797535420,
+   "version": "0.3.0"
+  },
   "8dc100fb-6c43-4ea7-ba01-1a23d306e216/RareFishTracker": {
    "addOnVersion": "",
    "addonId": "8dc100fb-6c43-4ea7-ba01-1a23d306e216",
@@ -6525,18 +6553,18 @@
    "version": "SatchelExchange-0.16.3-2026-12-16T011915"
   },
   "982ca695-d9e5-4825-84f3-5ff2f5de785a/GuildMarket": {
-   "addOnVersion": "269",
+   "addOnVersion": "271",
    "addonId": "982ca695-d9e5-4825-84f3-5ff2f5de785a",
    "apiVersion": "101051 101052",
    "author": "clubwratt",
    "dependsOn": "SmartTrader ShoppingList LibSalesHistory>=2",
-   "downloads": 101,
+   "downloads": 102,
    "folder": "GuildMarket",
    "isLibrary": "",
    "optionalDependsOn": "LibConsoleLogger TSCPriceFetcher2 LibRadialMenu",
    "title": "dev sandbox 7",
-   "updatedAt": 1797498316,
-   "version": "GuildMarketDev-1.0.50-2026-12-17T010506"
+   "updatedAt": 1797546805,
+   "version": "GuildMarketDev-1.0.52-2026-12-17T143315"
   },
   "989b1df5-3c15-479c-b13d-a42ed8b45214/CombatRecap": {
    "addOnVersion": "9",
@@ -7972,13 +8000,13 @@
    "apiVersion": "101051",
    "author": "codeWarrior82",
    "dependsOn": "LibAddonMenu-2.0>=42 LibChatMessage",
-   "downloads": 9573,
+   "downloads": 10101,
    "folder": "warmaskTracker",
    "isLibrary": "",
    "optionalDependsOn": "LibNotify",
    "title": "Warmask Tracker",
-   "updatedAt": 1797331690,
-   "version": "1.6.0"
+   "updatedAt": 1797547693,
+   "version": "1.6.1"
   },
   "b95c419b-3f27-4214-aaae-c39bc4cbbeab/AsylumTimers": {
    "addOnVersion": "10303",
@@ -8182,13 +8210,13 @@
    "apiVersion": "101051",
    "author": "codeWarrior82",
    "dependsOn": "LibChatMessage",
-   "downloads": 46,
+   "downloads": 48,
    "folder": "DataCollection",
    "isLibrary": "",
    "optionalDependsOn": "",
    "title": "Data Collection",
-   "updatedAt": 1797532808,
-   "version": "1.4.9"
+   "updatedAt": 1797539269,
+   "version": "1.5.0"
   },
   "be74c988-2267-4f01-a4e5-c54cbf6aba19/SurveyResetter": {
    "addOnVersion": "",
@@ -8497,6 +8525,20 @@
    "title": "Furnishing Tracker",
    "updatedAt": 1783029496,
    "version": "1.0.18"
+  },
+  "c4de2daa-9d9b-4dbb-acd7-08ba095db57e/WritLedger": {
+   "addOnVersion": "10200",
+   "addonId": "c4de2daa-9d9b-4dbb-acd7-08ba095db57e",
+   "apiVersion": "101051 101052",
+   "author": "Rogue0rbit",
+   "dependsOn": "LibHarvensAddonSettings",
+   "downloads": 0,
+   "folder": "WritLedger",
+   "isLibrary": "",
+   "optionalDependsOn": "TSCPriceDataAPI TSCPriceFetcher2 LibPrice",
+   "title": "AW Test",
+   "updatedAt": 1797540369,
+   "version": "t"
   },
   "c68a988b-e050-4ab0-8cfe-4f7f9e5f5f50/MyFontSwitcher": {
    "addOnVersion": "",
@@ -9395,18 +9437,18 @@
    "version": "v1"
   },
   "d9742ac5-f315-4712-8383-b1a170801ba9/SmartTrader": {
-   "addOnVersion": "20200",
+   "addOnVersion": "20201",
    "addonId": "d9742ac5-f315-4712-8383-b1a170801ba9",
    "apiVersion": "101051 101052",
    "author": "clubwratt",
    "dependsOn": "",
-   "downloads": 12885,
+   "downloads": 13324,
    "folder": "SmartTrader",
    "isLibrary": "",
-   "optionalDependsOn": "LibConsoleLogger",
+   "optionalDependsOn": "",
    "title": "Smart Trader",
-   "updatedAt": 1796625920,
-   "version": "SmartTrader-2.2.0-2026-12-06T224506"
+   "updatedAt": 1797546517,
+   "version": "SmartTrader-2.2.1-2026-12-17T142823"
   },
   "d978b81f-b679-4aa8-b9a2-6d1b0511c3b3/warHornTracker": {
    "addOnVersion": "",
@@ -12412,6 +12454,12 @@
    ],
    "version": "1.5.6"
   },
+  "34dd2c26-eade-48fc-a1d0-4838faaeae0e": {
+   "folders": [
+    "Nemesis"
+   ],
+   "version": "1.0.0"
+  },
   "35674482-a2ce-4dfb-86f8-519b941a350a": {
    "folders": [
     "LibLoreLibraryCesarska"
@@ -12720,7 +12768,7 @@
    "folders": [
     "TradeQR"
    ],
-   "version": "0.5.0"
+   "version": "0.6.0"
   },
   "4700c5de-fb02-411e-b563-1f326352b4ed": {
    "folders": [
@@ -13385,7 +13433,7 @@
    "folders": [
     "JHUI"
    ],
-   "version": "v4.0"
+   "version": "v4.5"
   },
   "68d33b7d-c5e1-4b2e-a1f2-52275806fc62": {
    "folders": [
@@ -13958,6 +14006,13 @@
    ],
    "version": "1.0.0"
   },
+  "8d586c14-a6bd-4b95-8693-82e79cb64129": {
+   "folders": [
+    "Arena",
+    "Arena"
+   ],
+   "version": "0.3.0"
+  },
   "8dc100fb-6c43-4ea7-ba01-1a23d306e216": {
    "folders": [
     "RareFishTracker"
@@ -14221,7 +14276,7 @@
    "folders": [
     "GuildMarket"
    ],
-   "version": "GuildMarketDev-1.0.50-2026-12-17T010506"
+   "version": "GuildMarketDev-1.0.52-2026-12-17T143315"
   },
   "989b1df5-3c15-479c-b13d-a42ed8b45214": {
    "folders": [
@@ -14845,7 +14900,7 @@
    "folders": [
     "warmaskTracker"
    ],
-   "version": "1.6.0"
+   "version": "1.6.1"
   },
   "b95c419b-3f27-4214-aaae-c39bc4cbbeab": {
    "folders": [
@@ -14917,7 +14972,7 @@
    "folders": [
     "DataCollection"
    ],
-   "version": "1.4.9"
+   "version": "1.5.0"
   },
   "be74c988-2267-4f01-a4e5-c54cbf6aba19": {
    "folders": [
@@ -15059,6 +15114,12 @@
     "FurnishingTracker"
    ],
    "version": "1.0.18"
+  },
+  "c4de2daa-9d9b-4dbb-acd7-08ba095db57e": {
+   "folders": [
+    "WritLedger"
+   ],
+   "version": "t"
   },
   "c68a988b-e050-4ab0-8cfe-4f7f9e5f5f50": {
    "folders": [
@@ -15466,7 +15527,7 @@
    "folders": [
     "SmartTrader"
    ],
-   "version": "SmartTrader-2.2.0-2026-12-06T224506"
+   "version": "SmartTrader-2.2.1-2026-12-17T142823"
   },
   "d978b81f-b679-4aa8-b9a2-6d1b0511c3b3": {
    "folders": [

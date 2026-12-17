@@ -348,6 +348,7 @@ WhereIsIt	TSCPriceFetcher2
 WhichBar	LibHarvensAddonSettings
 WizardsHelper	LibRadialMenu
 wretchedVitalityTracker	LibNotify
+WritLedger	LibPrice	TSCPriceDataAPI	TSCPriceFetcher2
 WritReady	LibAddonMenu-2.0
 ZenMode	LibRadialMenu
 ]==])

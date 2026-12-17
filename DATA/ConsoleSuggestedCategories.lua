@@ -36,6 +36,7 @@ APH-Profiler	Utility Mods
 APH-Search	Utility Mods
 APH-Stats	Info, Plug-in Bars
 ArchdruidTracker	Casting Bars, Cooldowns
+Arena	PvP
 ArmoryRoleSwitcher	Character Advancement
 ArtaeumGroupTool	PvP
 Atlas	Map, Coords, Compasses
