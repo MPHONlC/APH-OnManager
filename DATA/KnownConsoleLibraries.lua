@@ -29,7 +29,7 @@ LibCombat2	8	8	101046	LibCombat2	SolinurAddons	96103ec3-3c4e-4865-be32-cc3b57df0
 LibCombatAlerts	010000	0.10.0	101051 101052	LibCombatAlerts	code65536	756d3118-70ee-4ed7-a49e-5217da36e5fe
 LibCompression	26120901	2026.12.09.01.04	101051 101052	LibCompression	APH0NlC	c31e32f9-2e2f-4c05-81f8-c132887ffb79
 LibConsoleDialogs	10004	1.0.4.2c	101048 101049	LibConsoleDialogs	votan73	73752f6e-3ac5-4ecd-9bfe-b71c1b926c3b
-LibConsoleLogger	900	LibConsoleLogger-0.9.0-2026-12-12T225938	101051 101052	LibConsoleLogger	clubwratt	6bd5f4ac-b518-489a-b1b8-31811650b446
+LibConsoleLogger	901	LibConsoleLogger-0.9.1-2026-12-16T231714	101051 101052	LibConsoleLogger	clubwratt	6bd5f4ac-b518-489a-b1b8-31811650b446
 LibConsoleMenu	115	0.15.12	101050 101051	LibConsoleMenu	Fluazinam	dec0fe25-b1d4-4adf-b351-101e44def098
 LibCovetousCountess	103	1.03	101049 101050	LibCovetousCountess	Delte	29f1ad04-65ea-4a2b-9e23-8ccb597a8556
 LibCustomMenu	730	7.3.1	101048	LibCustomMenu	mYoda01	fff7f7e3-b518-4545-9e96-a4f6c2a28dea
@@ -68,7 +68,7 @@ LibQRCode	046	1.0.8	101046	LibQRCode	RoyalTonberry	da93c9ce-04e0-4acf-a62a-16e23
 LibQuestStatus	100020	1.0.2	101050 101051	LibQuestStatus	code65536	df55d66d-d19b-41dd-99a2-8d385916f4a1
 LibRadialMenu	9	9	101050	LibRadialMenu	M0R	f3dd1d3e-85df-448d-8d84-fdf6545dbebb
 LibRecipe	103	1.03	101045 101046	LibRecipe	Sharlikran	17071a4b-f373-41fa-8874-778672bae73c
-LibSalesHistory	1	DevSandbox14-0.1.0-2026-12-16T185031	101051 101052	dev sandbox 14	clubwratt	53a25219-d928-4503-9bb8-3443e1186940
+LibSalesHistory	5	LibSalesHistory-0.2.3-2026-12-17T003508	101051 101052	LibSalesHistory	clubwratt	ed22aa69-ba04-4e31-a49f-5a08a3ba1d2c
 LibSavedVars	60100	6.1-beta1	101050 101051	LibSavedVars	Shadowfen7	d1a95060-4ee7-4fc9-a0f1-681fe479c5b9
 LibServerResetTime	200000	2.0.0	101049 101050	LibServerResetTime	code65536	d1e62d86-1a34-4727-8221-e23b1c5b7616
 LibSideQuestPins		v4	101048	Side Quests	0mniX	1ac2188b-1200-476b-a90c-6561a7d3b52a

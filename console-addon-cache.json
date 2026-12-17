@@ -168,6 +168,20 @@
    "updatedAt": 1762972838,
    "version": "1.1.2"
   },
+  "05371631-0f6c-4d8c-8655-dd2bf32439ba/SmartTrader": {
+   "addOnVersion": "20201",
+   "addonId": "05371631-0f6c-4d8c-8655-dd2bf32439ba",
+   "apiVersion": "101051 101052",
+   "author": "clubwratt",
+   "dependsOn": "",
+   "downloads": 0,
+   "folder": "SmartTrader",
+   "isLibrary": "",
+   "optionalDependsOn": "",
+   "title": "dev sandbox 17",
+   "updatedAt": 1797504840,
+   "version": "SmartTraderDev-2.2.1-2026-12-17T025352"
+  },
   "05de6273-f39c-4bd4-a38a-ee75245118af/CraftMaster": {
    "addOnVersion": "",
    "addonId": "05de6273-f39c-4bd4-a38a-ee75245118af",
@@ -1053,16 +1067,16 @@
   "18d399f0-14ef-40a3-8f08-1aaa8cd0a5de/SnipersFriend": {
    "addOnVersion": "",
    "addonId": "18d399f0-14ef-40a3-8f08-1aaa8cd0a5de",
-   "apiVersion": "101049 101050",
+   "apiVersion": "101051 101052",
    "author": "clubwratt",
    "dependsOn": "",
-   "downloads": 242,
+   "downloads": 266,
    "folder": "SnipersFriend",
    "isLibrary": "",
    "optionalDependsOn": "LibHarvensAddonSettings",
    "title": "Snipers Friend",
-   "updatedAt": 1796001022,
-   "version": "SnipersFriend-0.9.0-2026-11-29T171008"
+   "updatedAt": 1797504536,
+   "version": "SnipersFriend-0.9.1-2026-12-17T024843"
   },
   "18ff75b0-417f-4d65-99dc-c7f5a842ee73/LibUser562": {
    "addOnVersion": "38",
@@ -1527,18 +1541,18 @@
    "version": "V 0.1"
   },
   "23989a49-5901-4ccb-9b71-6e848d4bceee/BetterCharacterOverview": {
-   "addOnVersion": "11802",
+   "addOnVersion": "11803",
    "addonId": "23989a49-5901-4ccb-9b71-6e848d4bceee",
-   "apiVersion": "101050 101051",
+   "apiVersion": "101051 101052",
    "author": "clubwratt",
    "dependsOn": "",
-   "downloads": 154,
+   "downloads": 160,
    "folder": "BetterCharacterOverview",
    "isLibrary": "",
    "optionalDependsOn": "",
    "title": "BetterCharacterOverview (Patch)",
-   "updatedAt": 1796053972,
-   "version": "BetterCharacterOverview-1.18.2-2026-11-30T075238"
+   "updatedAt": 1797494537,
+   "version": "BetterCharacterOverview-1.18.3-2026-12-17T000203"
   },
   "23c4dbd3-8273-4fc3-8416-f6c79eeb76ab/ESOBuildTracker": {
    "addOnVersion": "4",
@@ -1904,6 +1918,20 @@
    "updatedAt": 1793136542,
    "version": "2.3.1"
   },
+  "2b0de121-1291-4256-8a2d-8f764aa7e71c/AllInventories": {
+   "addOnVersion": "119",
+   "addonId": "2b0de121-1291-4256-8a2d-8f764aa7e71c",
+   "apiVersion": "101051 101052",
+   "author": "clubwratt",
+   "dependsOn": "",
+   "downloads": 2,
+   "folder": "AllInventories",
+   "isLibrary": "",
+   "optionalDependsOn": "JumpToSearch LibSalesHistory LibConsoleLogger",
+   "title": "All Inventories",
+   "updatedAt": 1797496553,
+   "version": "AllInventories-0.3.17-2026-12-17T003539"
+  },
   "2b591c30-b518-46da-978a-c1a788963735/FurnitureFinder": {
    "addOnVersion": "3",
    "addonId": "2b591c30-b518-46da-978a-c1a788963735",
@@ -1961,18 +1989,18 @@
    "version": "1.7.0"
   },
   "2c2744d5-acf2-46ce-a034-9a883845a8c8/ShoppingList": {
-   "addOnVersion": "203",
+   "addOnVersion": "204",
    "addonId": "2c2744d5-acf2-46ce-a034-9a883845a8c8",
    "apiVersion": "101051 101052",
    "author": "clubwratt",
    "dependsOn": "",
-   "downloads": 29,
+   "downloads": 74,
    "folder": "ShoppingList",
    "isLibrary": "",
-   "optionalDependsOn": "LibHarvensAddonSettings LibConsoleLogger",
+   "optionalDependsOn": "LibHarvensAddonSettings",
    "title": "Shopping List",
-   "updatedAt": 1797220054,
-   "version": "ShoppingList-1.1.0-2026-12-13T194720"
+   "updatedAt": 1797504437,
+   "version": "ShoppingList-1.1.1-2026-12-17T024704"
   },
   "2c6301b6-2c09-4282-9496-84ffcb7577ce/LibNotify": {
    "addOnVersion": "",
@@ -3601,16 +3629,16 @@
   "5079d9ce-7098-43fd-8b50-42b172512fd7/PvPUAPatch": {
    "addOnVersion": "",
    "addonId": "5079d9ce-7098-43fd-8b50-42b172512fd7",
-   "apiVersion": "101048 101049 101050 101051",
+   "apiVersion": "101051 101052",
    "author": "clubwratt",
    "dependsOn": "LibHarvensAddonSettings",
-   "downloads": 789,
+   "downloads": 878,
    "folder": "PvPUAPatch",
    "isLibrary": "",
-   "optionalDependsOn": "LibGroupBroadcast LibConsoleLogger",
+   "optionalDependsOn": "LibGroupBroadcast",
    "title": "PvP UA (Patch)",
-   "updatedAt": 1797414074,
-   "version": "PvPUAPatch-5.32.0-2026-12-16T014105"
+   "updatedAt": 1797504509,
+   "version": "PvPUAPatch-5.32.1-2026-12-17T024821"
   },
   "50a4c919-aff0-4475-8614-eb2576d6b6d9/Update47Tweaker": {
    "addOnVersion": "",
@@ -3632,13 +3660,13 @@
    "apiVersion": "101051 101052",
    "author": "clubwratt",
    "dependsOn": "LibHarvensAddonSettings",
-   "downloads": 1,
+   "downloads": 3,
    "folder": "ZenMode",
    "isLibrary": "",
    "optionalDependsOn": "LibRadialMenu",
    "title": "Zen Mode",
-   "updatedAt": 1797485248,
-   "version": "ZenMode-0.4.1-2026-12-16T212715"
+   "updatedAt": 1797486471,
+   "version": "ZenMode-0.4.2-2026-12-16T214737"
   },
   "51bd8b59-40b0-4e2f-b31d-527bb63f0bfc/PBsConsoleHudCustomizer": {
    "addOnVersion": "",
@@ -3711,18 +3739,18 @@
    "version": "1.6.5"
   },
   "53a25219-d928-4503-9bb8-3443e1186940/LibSalesHistory": {
-   "addOnVersion": "1",
+   "addOnVersion": "4",
    "addonId": "53a25219-d928-4503-9bb8-3443e1186940",
    "apiVersion": "101051 101052",
    "author": "clubwratt",
    "dependsOn": "",
-   "downloads": 3,
+   "downloads": 4,
    "folder": "LibSalesHistory",
    "isLibrary": "true",
    "optionalDependsOn": "LibConsoleLogger",
    "title": "dev sandbox 14",
-   "updatedAt": 1797475840,
-   "version": "DevSandbox14-0.1.0-2026-12-16T185031"
+   "updatedAt": 1797492543,
+   "version": "DevSandbox14-0.2.2-2026-12-16T232855"
   },
   "53c19565-2bb9-4872-a40f-90825e736a2f/GoldLedger": {
    "addOnVersion": "8",
@@ -4397,18 +4425,18 @@
    "version": "1.0.8"
   },
   "65eefa37-d12c-4876-bdb9-aa547f7a070a/JumpToSearch": {
-   "addOnVersion": "301",
+   "addOnVersion": "304",
    "addonId": "65eefa37-d12c-4876-bdb9-aa547f7a070a",
-   "apiVersion": "101050",
+   "apiVersion": "101051 101052",
    "author": "clubwratt",
    "dependsOn": "",
-   "downloads": 21,
+   "downloads": 22,
    "folder": "JumpToSearch",
    "isLibrary": "",
-   "optionalDependsOn": "LibConsoleLogger",
+   "optionalDependsOn": "",
    "title": "Jump to Search",
-   "updatedAt": 1797485139,
-   "version": "JumpToSearch-0.3.3-2026-12-16T212530"
+   "updatedAt": 1797504393,
+   "version": "JumpToSearch-0.3.4-2026-12-17T024625"
   },
   "66108dc4-7941-473d-8b4a-f129da12e33c/Leo_stats_panel": {
    "addOnVersion": "",
@@ -4747,18 +4775,18 @@
    "version": "1.9.10"
   },
   "6bd5f4ac-b518-489a-b1b8-31811650b446/LibConsoleLogger": {
-   "addOnVersion": "900",
+   "addOnVersion": "901",
    "addonId": "6bd5f4ac-b518-489a-b1b8-31811650b446",
    "apiVersion": "101051 101052",
    "author": "clubwratt",
    "dependsOn": "",
-   "downloads": 203,
+   "downloads": 218,
    "folder": "LibConsoleLogger",
    "isLibrary": "true",
-   "optionalDependsOn": "LibHarvensAddonSettings ErrorCatcher",
+   "optionalDependsOn": "LibHarvensAddonSettings",
    "title": "LibConsoleLogger",
-   "updatedAt": 1797145192,
-   "version": "LibConsoleLogger-0.9.0-2026-12-12T225938"
+   "updatedAt": 1797491850,
+   "version": "LibConsoleLogger-0.9.1-2026-12-16T231714"
   },
   "6c2f0adf-9ca4-4dc4-bd4f-e1f6f5059665/StaggerTracker": {
    "addOnVersion": "",
@@ -5027,7 +5055,7 @@
    "version": "1.9"
   },
   "7454045b-23ca-4848-9230-b585e1aabe15/SaveGuard": {
-   "addOnVersion": "1",
+   "addOnVersion": "2",
    "addonId": "7454045b-23ca-4848-9230-b585e1aabe15",
    "apiVersion": "101051 101052",
    "author": "clubwratt",
@@ -5037,8 +5065,8 @@
    "isLibrary": "",
    "optionalDependsOn": "LibConsoleLogger",
    "title": "dev sandbox 15",
-   "updatedAt": 1797481073,
-   "version": "SaveGuardDev-0.1.0-2026-12-16T201744"
+   "updatedAt": 1797491604,
+   "version": "SaveGuardDev-0.1.1-2026-12-16T231316"
   },
   "747e5279-71c7-4d0b-8db8-5c7552b2ed65/DryzlerElderGeekNetLore": {
    "addOnVersion": "",
@@ -5517,32 +5545,32 @@
    "version": "3.2.0"
   },
   "8124da21-73b8-4387-a07f-9e01e44fc052/FurnishingCatalog": {
-   "addOnVersion": "10000",
+   "addOnVersion": "10901",
    "addonId": "8124da21-73b8-4387-a07f-9e01e44fc052",
    "apiVersion": "101051 101052",
    "author": "clubwratt",
    "dependsOn": "",
-   "downloads": 50,
+   "downloads": 87,
    "folder": "FurnishingCatalog",
    "isLibrary": "",
-   "optionalDependsOn": "LibConsoleLogger JumpToSearch ShoppingList",
+   "optionalDependsOn": "JumpToSearch ShoppingList",
    "title": "Furnishing Catalog",
-   "updatedAt": 1797124882,
-   "version": "FurnishingCatalog-1.9.0-2026-12-12T172109"
+   "updatedAt": 1797504458,
+   "version": "FurnishingCatalog-1.9.1-2026-12-17T024723"
   },
   "820bf213-25cc-40e3-beb4-b1502ba33b95/ConfirmButtonFix": {
-   "addOnVersion": "400",
+   "addOnVersion": "401",
    "addonId": "820bf213-25cc-40e3-beb4-b1502ba33b95",
    "apiVersion": "101051 101052",
    "author": "clubwratt",
    "dependsOn": "",
-   "downloads": 9,
+   "downloads": 10,
    "folder": "ConfirmButtonFix",
    "isLibrary": "",
-   "optionalDependsOn": "LibConsoleLogger",
+   "optionalDependsOn": "",
    "title": "Confirm Button Fix",
-   "updatedAt": 1797047434,
-   "version": "ConfirmButtonFix-0.4.0-2026-12-11T195025"
+   "updatedAt": 1797504378,
+   "version": "ConfirmButtonFix-0.4.1-2026-12-17T024609"
   },
   "8289722e-8e80-4a3d-ba1a-31ae1194ffce/CanITravelBack": {
    "addOnVersion": "1",
@@ -6497,18 +6525,18 @@
    "version": "SatchelExchange-0.16.3-2026-12-16T011915"
   },
   "982ca695-d9e5-4825-84f3-5ff2f5de785a/GuildMarket": {
-   "addOnVersion": "264",
+   "addOnVersion": "269",
    "addonId": "982ca695-d9e5-4825-84f3-5ff2f5de785a",
    "apiVersion": "101051 101052",
    "author": "clubwratt",
-   "dependsOn": "SmartTrader ShoppingList",
-   "downloads": 98,
+   "dependsOn": "SmartTrader ShoppingList LibSalesHistory>=2",
+   "downloads": 101,
    "folder": "GuildMarket",
    "isLibrary": "",
-   "optionalDependsOn": "LibConsoleLogger TSCPriceFetcher2 LibRadialMenu LibSalesHistory",
+   "optionalDependsOn": "LibConsoleLogger TSCPriceFetcher2 LibRadialMenu",
    "title": "dev sandbox 7",
-   "updatedAt": 1797485546,
-   "version": "GuildMarketDev-1.0.45-2026-12-16T213214"
+   "updatedAt": 1797498316,
+   "version": "GuildMarketDev-1.0.50-2026-12-17T010506"
   },
   "989b1df5-3c15-479c-b13d-a42ed8b45214/CombatRecap": {
    "addOnVersion": "9",
@@ -7827,18 +7855,18 @@
    "version": "1.0.11"
   },
   "b5cc1fef-6afb-46ca-a772-f1b71c39530c/PreviewAnywhere": {
-   "addOnVersion": "10402",
+   "addOnVersion": "10403",
    "addonId": "b5cc1fef-6afb-46ca-a772-f1b71c39530c",
-   "apiVersion": "101050 101051",
+   "apiVersion": "101051 101052",
    "author": "clubwratt",
    "dependsOn": "",
-   "downloads": 449,
+   "downloads": 459,
    "folder": "PreviewAnywhere",
    "isLibrary": "",
-   "optionalDependsOn": "LibConsoleLogger",
+   "optionalDependsOn": "",
    "title": "Preview Anywhere",
-   "updatedAt": 1797483310,
-   "version": "PreviewAnywhere-1.4.2-2026-12-16T205456"
+   "updatedAt": 1797504482,
+   "version": "PreviewAnywhere-1.4.3-2026-12-17T024747"
   },
   "b630804a-0ccd-4828-8c9e-945790ec3774/AccountHold": {
    "addOnVersion": "26101700",
@@ -8949,16 +8977,16 @@
   "cebfe41b-3168-432c-a3cf-795bbe56e54e/ChatLogPreserver": {
    "addOnVersion": "",
    "addonId": "cebfe41b-3168-432c-a3cf-795bbe56e54e",
-   "apiVersion": "101048",
+   "apiVersion": "101051 101052",
    "author": "clubwratt",
    "dependsOn": "",
-   "downloads": 1987,
+   "downloads": 2053,
    "folder": "ChatLogPreserver",
    "isLibrary": "",
-   "optionalDependsOn": "LibConsoleLogger",
+   "optionalDependsOn": "",
    "title": "Chat Log Preserver",
-   "updatedAt": 1797410782,
-   "version": "ChatLogPreserver-0.0.4-2026-12-16T004609"
+   "updatedAt": 1797488393,
+   "version": "ChatLogPreserver-0.0.6-2026-12-16T221937"
   },
   "cec19621-d3f2-4b43-b391-5d028918cfb4/rallyingCryTracker": {
    "addOnVersion": "",
@@ -9983,18 +10011,18 @@
    "version": "LAB 7.0.0"
   },
   "e4eb48bf-8903-4e63-b182-92e1c3f7f74b/AllInventories": {
-   "addOnVersion": "115",
+   "addOnVersion": "119",
    "addonId": "e4eb48bf-8903-4e63-b182-92e1c3f7f74b",
    "apiVersion": "101051 101052",
    "author": "clubwratt",
-   "dependsOn": "LibConsoleLogger",
-   "downloads": 11,
+   "dependsOn": "",
+   "downloads": 13,
    "folder": "AllInventories",
    "isLibrary": "",
-   "optionalDependsOn": "JumpToSearch",
+   "optionalDependsOn": "JumpToSearch LibSalesHistory LibConsoleLogger",
    "title": "dev sandbox 11",
-   "updatedAt": 1797485208,
-   "version": "AllInventoriesDev-0.3.13-2026-12-16T212640"
+   "updatedAt": 1797495536,
+   "version": "AllInventoriesDev-0.3.17-2026-12-17T001847"
   },
   "e4f41108-4101-452e-8607-b469bc8eb4b0/VersesAndVisions": {
    "addOnVersion": "",
@@ -10139,16 +10167,16 @@
   "e6c08a97-e33e-4716-83c6-a46ad3c43fbb/RideAlong": {
    "addOnVersion": "",
    "addonId": "e6c08a97-e33e-4716-83c6-a46ad3c43fbb",
-   "apiVersion": "101050",
+   "apiVersion": "101051 101052",
    "author": "clubwratt",
    "dependsOn": "",
-   "downloads": 184,
+   "downloads": 341,
    "folder": "RideAlong",
    "isLibrary": "",
-   "optionalDependsOn": "LibConsoleLogger",
+   "optionalDependsOn": "",
    "title": "Ride Along",
-   "updatedAt": 1786822264,
-   "version": "RideAlong-0.1.0-2026-08-15T123050"
+   "updatedAt": 1797504411,
+   "version": "RideAlong-0.1.1-2026-12-17T024638"
   },
   "e70d154c-5225-4f3c-b69e-c6ae1c0d5b84/EasyWrits": {
    "addOnVersion": "",
@@ -10457,6 +10485,20 @@
    "title": "Better Buffs",
    "updatedAt": 1789229265,
    "version": "v0.3.17"
+  },
+  "ed22aa69-ba04-4e31-a49f-5a08a3ba1d2c/LibSalesHistory": {
+   "addOnVersion": "5",
+   "addonId": "ed22aa69-ba04-4e31-a49f-5a08a3ba1d2c",
+   "apiVersion": "101051 101052",
+   "author": "clubwratt",
+   "dependsOn": "",
+   "downloads": 1,
+   "folder": "LibSalesHistory",
+   "isLibrary": "true",
+   "optionalDependsOn": "LibConsoleLogger",
+   "title": "LibSalesHistory",
+   "updatedAt": 1797496522,
+   "version": "LibSalesHistory-0.2.3-2026-12-17T003508"
   },
   "ee217f7c-81b5-40dc-beb5-a6a184260d9d/Zaji": {
    "addOnVersion": "3",
@@ -11147,16 +11189,16 @@
   "fd63c1f0-87e1-48da-b239-9ac887aae90a/TravelWheel": {
    "addOnVersion": "",
    "addonId": "fd63c1f0-87e1-48da-b239-9ac887aae90a",
-   "apiVersion": "101050 101051",
+   "apiVersion": "101051 101052",
    "author": "clubwratt",
    "dependsOn": "LibHarvensAddonSettings LibRadialMenu",
-   "downloads": 4,
+   "downloads": 6,
    "folder": "TravelWheel",
    "isLibrary": "",
-   "optionalDependsOn": "LibConsoleLogger",
+   "optionalDependsOn": "",
    "title": "Travel Wheel",
-   "updatedAt": 1797412801,
-   "version": "TravelWheel-0.17.2-2026-12-16T011948"
+   "updatedAt": 1797504356,
+   "version": "TravelWheel-0.17.3-2026-12-17T024540"
   },
   "fda40288-dadf-45a1-a4c5-005fa0319b93/BattleStats": {
    "addOnVersion": "",
@@ -11403,6 +11445,12 @@
   "053412e8-989a-4dce-9551-7011dc3096ac": {
    "folders": [],
    "version": "1.0.8"
+  },
+  "05371631-0f6c-4d8c-8655-dd2bf32439ba": {
+   "folders": [
+    "SmartTrader"
+   ],
+   "version": "SmartTraderDev-2.2.1-2026-12-17T025352"
   },
   "05de6273-f39c-4bd4-a38a-ee75245118af": {
    "folders": [
@@ -11808,7 +11856,7 @@
    "folders": [
     "SnipersFriend"
    ],
-   "version": "SnipersFriend-0.9.0-2026-11-29T171008"
+   "version": "SnipersFriend-0.9.1-2026-12-17T024843"
   },
   "18ff75b0-417f-4d65-99dc-c7f5a842ee73": {
    "folders": [
@@ -12005,7 +12053,7 @@
    "folders": [
     "BetterCharacterOverview"
    ],
-   "version": "BetterCharacterOverview-1.18.2-2026-11-30T075238"
+   "version": "BetterCharacterOverview-1.18.3-2026-12-17T000203"
   },
   "23c4dbd3-8273-4fc3-8416-f6c79eeb76ab": {
    "folders": [
@@ -12166,6 +12214,12 @@
    ],
    "version": "2.3.1"
   },
+  "2b0de121-1291-4256-8a2d-8f764aa7e71c": {
+   "folders": [
+    "AllInventories"
+   ],
+   "version": "AllInventories-0.3.17-2026-12-17T003539"
+  },
   "2b323144-77d2-41bc-9e3e-d016c4dd0f30": {
    "folders": [],
    "version": "1.7.8"
@@ -12198,7 +12252,7 @@
    "folders": [
     "ShoppingList"
    ],
-   "version": "ShoppingList-1.1.0-2026-12-13T194720"
+   "version": "ShoppingList-1.1.1-2026-12-17T024704"
   },
   "2c6301b6-2c09-4282-9496-84ffcb7577ce": {
    "folders": [
@@ -12895,7 +12949,7 @@
    "folders": [
     "PvPUAPatch"
    ],
-   "version": "PvPUAPatch-5.32.0-2026-12-16T014105"
+   "version": "PvPUAPatch-5.32.1-2026-12-17T024821"
   },
   "50a4c919-aff0-4475-8614-eb2576d6b6d9": {
    "folders": [
@@ -12907,7 +12961,7 @@
    "folders": [
     "ZenMode"
    ],
-   "version": "ZenMode-0.4.1-2026-12-16T212715"
+   "version": "ZenMode-0.4.2-2026-12-16T214737"
   },
   "51bd8b59-40b0-4e2f-b31d-527bb63f0bfc": {
    "folders": [
@@ -12947,7 +13001,7 @@
    "folders": [
     "LibSalesHistory"
    ],
-   "version": "DevSandbox14-0.1.0-2026-12-16T185031"
+   "version": "DevSandbox14-0.2.2-2026-12-16T232855"
   },
   "53c19565-2bb9-4872-a40f-90825e736a2f": {
    "folders": [
@@ -13247,7 +13301,7 @@
    "folders": [
     "JumpToSearch"
    ],
-   "version": "JumpToSearch-0.3.3-2026-12-16T212530"
+   "version": "JumpToSearch-0.3.4-2026-12-17T024625"
   },
   "66108dc4-7941-473d-8b4a-f129da12e33c": {
    "folders": [
@@ -13397,7 +13451,7 @@
    "folders": [
     "LibConsoleLogger"
    ],
-   "version": "LibConsoleLogger-0.9.0-2026-12-12T225938"
+   "version": "LibConsoleLogger-0.9.1-2026-12-16T231714"
   },
   "6c2f0adf-9ca4-4dc4-bd4f-e1f6f5059665": {
    "folders": [
@@ -13519,7 +13573,7 @@
    "folders": [
     "SaveGuard"
    ],
-   "version": "SaveGuardDev-0.1.0-2026-12-16T201744"
+   "version": "SaveGuardDev-0.1.1-2026-12-16T231316"
   },
   "747e5279-71c7-4d0b-8db8-5c7552b2ed65": {
    "folders": [
@@ -13728,13 +13782,13 @@
    "folders": [
     "FurnishingCatalog"
    ],
-   "version": "FurnishingCatalog-1.9.0-2026-12-12T172109"
+   "version": "FurnishingCatalog-1.9.1-2026-12-17T024723"
   },
   "820bf213-25cc-40e3-beb4-b1502ba33b95": {
    "folders": [
     "ConfirmButtonFix"
    ],
-   "version": "ConfirmButtonFix-0.4.0-2026-12-11T195025"
+   "version": "ConfirmButtonFix-0.4.1-2026-12-17T024609"
   },
   "8289722e-8e80-4a3d-ba1a-31ae1194ffce": {
    "folders": [
@@ -14167,7 +14221,7 @@
    "folders": [
     "GuildMarket"
    ],
-   "version": "GuildMarketDev-1.0.45-2026-12-16T213214"
+   "version": "GuildMarketDev-1.0.50-2026-12-17T010506"
   },
   "989b1df5-3c15-479c-b13d-a42ed8b45214": {
    "folders": [
@@ -14739,7 +14793,7 @@
    "folders": [
     "PreviewAnywhere"
    ],
-   "version": "PreviewAnywhere-1.4.2-2026-12-16T205456"
+   "version": "PreviewAnywhere-1.4.3-2026-12-17T024747"
   },
   "b5df6547-9de1-4e95-b67c-61a4cdd504e7": {
    "folders": [],
@@ -15222,7 +15276,7 @@
    "folders": [
     "ChatLogPreserver"
    ],
-   "version": "ChatLogPreserver-0.0.4-2026-12-16T004609"
+   "version": "ChatLogPreserver-0.0.6-2026-12-16T221937"
   },
   "cec19621-d3f2-4b43-b391-5d028918cfb4": {
    "folders": [
@@ -15692,7 +15746,7 @@
    "folders": [
     "AllInventories"
    ],
-   "version": "AllInventoriesDev-0.3.13-2026-12-16T212640"
+   "version": "AllInventoriesDev-0.3.17-2026-12-17T001847"
   },
   "e4f41108-4101-452e-8607-b469bc8eb4b0": {
    "folders": [
@@ -15758,7 +15812,7 @@
    "folders": [
     "RideAlong"
    ],
-   "version": "RideAlong-0.1.0-2026-08-15T123050"
+   "version": "RideAlong-0.1.1-2026-12-17T024638"
   },
   "e70d154c-5225-4f3c-b69e-c6ae1c0d5b84": {
    "folders": [
@@ -15904,6 +15958,12 @@
     "BetterBuffs"
    ],
    "version": "v0.3.17"
+  },
+  "ed22aa69-ba04-4e31-a49f-5a08a3ba1d2c": {
+   "folders": [
+    "LibSalesHistory"
+   ],
+   "version": "LibSalesHistory-0.2.3-2026-12-17T003508"
   },
   "ee217f7c-81b5-40dc-beb5-a6a184260d9d": {
    "folders": [
@@ -16210,7 +16270,7 @@
    "folders": [
     "TravelWheel"
    ],
-   "version": "TravelWheel-0.17.2-2026-12-16T011948"
+   "version": "TravelWheel-0.17.3-2026-12-17T024540"
   },
   "fda40288-dadf-45a1-a4c5-005fa0319b93": {
    "folders": [

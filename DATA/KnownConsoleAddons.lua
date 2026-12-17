@@ -47,7 +47,7 @@ AldrensWorldEvents		0.4.4	101050	Aldrens World Events	Rhyojaan	1314f50c-ef2d-47b
 AlkoshSynergyTracker	10	1.01.9	101050	Alkosh Timer	Eldibabalo	e1b107d5-082e-4ed1-9cfc-81b9a42e0528
 AllAP		1.3.3	101046	AllAP	Ace.r	c0c82f16-9b5b-4707-bf96-be0f3c78a77a
 AllinOne		23.5	101048 101049 101050 101051	All In One	user562x	7b985ca5-bafc-42c9-be94-041c712725d9
-AllInventories	115	AllInventoriesDev-0.3.13-2026-12-16T212640	101051 101052	dev sandbox 11	clubwratt	e4eb48bf-8903-4e63-b182-92e1c3f7f74b
+AllInventories	119	AllInventories-0.3.17-2026-12-17T003539	101051 101052	All Inventories	clubwratt	2b0de121-1291-4256-8a2d-8f764aa7e71c
 AlreadyListed	101	1.1	101050	AlreadyListed	svammy	66e34000-1a7c-4b71-9c6b-18742fa714c5
 AltAttributes	2100	v1	101050	Alternative Attribute Bars (PS5)	j.hhh	e522328f-332e-4144-96c3-273d59d58ab6
 AltBossBar		v3.4	101050 101051	Alternative Boss Bar	j.hhh	ab71c694-e122-4792-9268-fe2c2595f986
@@ -146,7 +146,7 @@ ChampionXPBar		1.8	101051	ChampionXPBar	thewizadt	863227c7-d9fe-4803-b842-d9fb1a
 CharacterBoundItemHider	26120901	2026.12.09.01.04	101051 101052	Character Bound Item Hider	APH0NlC	49e5c9da-dc0d-4bf5-b60c-6e6e53784107
 ChatBeGone	10143	1.1.4.3	101050 101049 101048	Chat Be Gone	xPricee	85e2f419-414a-48a9-ad3b-4b713c098ca2
 ChatKeeper	13	1.0.2	101050 101051	Chat keeper	TheGreyWolf98	47608f50-4be4-46b1-833f-575274a7dbf2
-ChatLogPreserver		ChatLogPreserverDev-0.0.5-2026-12-16T163010	101048	dev sandbox 13	clubwratt	fdf1aa00-6b69-4397-9f27-dbb4a7900071
+ChatLogPreserver		ChatLogPreserver-0.0.6-2026-12-16T221937	101051 101052	Chat Log Preserver	clubwratt	cebfe41b-3168-432c-a3cf-795bbe56e54e
 ChatPalette	3	1.0.1	101050 101051	Chat Palette	TheGreyWolf98	3ecd8aa0-ce2c-4b41-b059-214dad8bac4f
 ChatSkipper	100	1.0.1	101048 101049	Chat Skipper	mYoda01	5e1a067b-7af6-4752-bbb0-3de588e8587e
 CircularMinimap		2.0.1	101048 101049	Circular Votan's Mini Map	votan73	f5b8ee78-0ef3-4ee5-803c-79785f34173d
@@ -166,7 +166,7 @@ CombatTopHealthbar		2025.05.29	101046	CombatTopHealthbar	Masteroshi430	7c18ff01-
 CompanionCheck	1	1.0.0	101047 101051	CompanionCheck	Hopthings	328cccc5-c71b-46b2-9d21-75d39cae6578
 CompanionPerkTracker		1	101042	CompanionPerkTracker	thewizadt	2ba17e7a-2f45-4f82-a82a-681663f5063e
 CompanionRapport	221	3.0.0	101050	Companion Rapport	ParanoidGaming	1d8faf08-ce78-4d71-8e33-81d704e62fc5
-ConfirmButtonFix	400	ConfirmButtonFix-0.4.0-2026-12-11T195025	101051 101052	Confirm Button Fix	clubwratt	820bf213-25cc-40e3-beb4-b1502ba33b95
+ConfirmButtonFix	401	ConfirmButtonFix-0.4.1-2026-12-17T024609	101051 101052	Confirm Button Fix	clubwratt	820bf213-25cc-40e3-beb4-b1502ba33b95
 ConsoleCPQoL		1.01	101051	ConsoleCPQoL	thewizadt	751c7402-5cb7-4469-afc8-469584372b40
 ConsoleHideUI	100000	1.0.0	101049	Console Hide UI	code65536	89f44de6-a710-4680-8553-b1fc04735bbd
 ConsoleMetrics		14.0.0	101050	Console Metrics	Vixen_Hunny	1e7d3c7d-1680-4f93-b82c-8c4601d3b449
@@ -266,7 +266,7 @@ FlexibleBars	100	1.0.0	101047	Flexible Bars	M0R	4be7617d-7e6d-42bf-bcbb-921e37ac
 Forpl-KDA-Bar	100	v1.1.1	101050	Forpl-KDA-Bar	Forpl	844b3c4f-aa76-42d6-8ef7-dcf6dec3b447
 FrenziedMomentumTracker		1.2.1	101051	Frenzied Momentum Tracker	codeWarrior82	35f1d905-7f5e-4e44-90e8-b304454b4bc9
 FunKillFeed		1.4.8	101049 101050	FunKillFeed	SugaComa	08954d6b-1604-4daf-9cf3-99b327dd7afd
-FurnishingCatalog	10000	FurnishingCatalog-1.9.0-2026-12-12T172109	101051 101052	Furnishing Catalog	clubwratt	8124da21-73b8-4387-a07f-9e01e44fc052
+FurnishingCatalog	10901	FurnishingCatalog-1.9.1-2026-12-17T024723	101051 101052	Furnishing Catalog	clubwratt	8124da21-73b8-4387-a07f-9e01e44fc052
 FurnishingTracker		1.0.18	101050	Furnishing Tracker	Eldibabalo	c49eb98c-6821-47de-9cb2-10b972d1a55f
 FurnitureBuilder	12	V0.5.5	101051	Furniture Placer	killerkev77	33acf830-6318-4dc0-8458-4a061eca1ad3
 FurnitureFinder	3	V0.3.1	101051 101052	Furniture Finder	killerkev77	2b591c30-b518-46da-978a-c1a788963735
@@ -304,7 +304,7 @@ GroupUltimateReadyTracker	223	19	101051	Group ulti Tracker	DaveeMafiaa	6cd30839-
 GrumpysLarcenistTracker		1.1.0	101050	Grumpy's Larcenist Tracker	ethilin	247c8a28-fdfb-4ffc-9bb8-21c4fd1a01da
 GrumpysSimplePlayTimeConsole		1.0.4	101049 101050	Grumpy's Simple Playtime	ethilin	118c6c05-d955-4eff-b2de-a1e171ee1215
 GuildActivityTracker		4.2.2	101047	Guild Activity Tracker	Eldibabalo	f0873593-4222-438e-8d90-019fa403178b
-GuildMarket	264	GuildMarketDev-1.0.45-2026-12-16T213214	101051 101052	dev sandbox 7	clubwratt	982ca695-d9e5-4825-84f3-5ff2f5de785a
+GuildMarket	269	GuildMarketDev-1.0.50-2026-12-17T010506	101051 101052	dev sandbox 7	clubwratt	982ca695-d9e5-4825-84f3-5ff2f5de785a
 GuildMarketScannerDev	300	v1.3.0	101051	Tamriel Collections – Guild Market Scanner	MajesticMinxi	f419b0e2-e53c-4875-bcf2-5bf0e372218b
 GuildNameTicker		GuildNameTicker-0.5.0-2026-10-17T152007	101050	Guild Name Ticker	clubwratt	cfca5ccd-3799-4e8b-9607-99f4f175a2df
 GuildSalesJournal		0.2.26	101049 101050	GuildSalesJournal	SugaComa	13c6152d-1296-46e6-8b14-b42b77bb68df
@@ -348,7 +348,7 @@ ItemStackSplitter		1.0.1	101050	Item Stack Splitter	Eldibabalo	fd260c09-574e-449
 IWouldLikeAutoRunOnConsole	1	1.0.0	101048 101049 101050	I Would Like Auto Run on Console	Vixen_Hunny	47d6c0f1-6f87-46d0-b1a3-3b896b0e2d56
 JHAttributeBars	10000	v1	101050 101051	JH Attributes	j.hhh	d942b048-6401-4d0f-92bd-521e8bc2f7c5
 JHUI		v3.9	101050 101051	UI	j.hhh	686d0a52-1411-4237-b145-1151fbd812e7
-JumpToSearch	301	JumpToSearch-0.3.3-2026-12-16T212530	101050	Jump to Search	clubwratt	65eefa37-d12c-4876-bdb9-aa547f7a070a
+JumpToSearch	304	JumpToSearch-0.3.4-2026-12-17T024625	101051 101052	Jump to Search	clubwratt	65eefa37-d12c-4876-bdb9-aa547f7a070a
 KDRTracker		1	101050 101051	DaveeKDR	DaveeMafiaa	84fad8c0-9712-446a-9fff-e8bf44ad6d40
 KhajiitFengShui	137	1.3.7	101050 101051	Khajiit Feng Shui	Dack.Janiels	cae51d07-5b11-4feb-ab79-11e17ca47dca
 KhajiitVoice		4.2	101049	Speak Like Khajiit	YFNatey	8edcdae2-d71b-4fb8-b99c-7d1fca55bfb2
@@ -381,7 +381,7 @@ LibCombatAlerts	010000	0.10.0	101051 101052	LibCombatAlerts	code65536	756d3118-7
 LibCombatSkills	1	1.0.13	101049 101050	LibCombatSkills	SugaComa	4500daea-ed3f-4071-822c-24329a5831e3
 LibCompression	26120901	2026.12.09.01.04	101051 101052	LibCompression	APH0NlC	c31e32f9-2e2f-4c05-81f8-c132887ffb79
 LibConsoleDialogs	10004	1.0.4.2c	101048 101049	LibConsoleDialogs	votan73	73752f6e-3ac5-4ecd-9bfe-b71c1b926c3b
-LibConsoleLogger	900	LibConsoleLogger-0.9.0-2026-12-12T225938	101051 101052	LibConsoleLogger	clubwratt	6bd5f4ac-b518-489a-b1b8-31811650b446
+LibConsoleLogger	901	LibConsoleLogger-0.9.1-2026-12-16T231714	101051 101052	LibConsoleLogger	clubwratt	6bd5f4ac-b518-489a-b1b8-31811650b446
 LibConsoleMenu	115	0.15.12	101050 101051	LibConsoleMenu	Fluazinam	dec0fe25-b1d4-4adf-b351-101e44def098
 LibCovetousCountess	103	1.03	101049 101050	LibCovetousCountess	Delte	29f1ad04-65ea-4a2b-9e23-8ccb597a8556
 LibCustomMenu	730	7.3.1	101048	LibCustomMenu	mYoda01	fff7f7e3-b518-4545-9e96-a4f6c2a28dea
@@ -421,7 +421,7 @@ LibQRCode	046	1.0.8	101046	LibQRCode	RoyalTonberry	da93c9ce-04e0-4acf-a62a-16e23
 LibQuestStatus	100020	1.0.2	101050 101051	LibQuestStatus	code65536	df55d66d-d19b-41dd-99a2-8d385916f4a1
 LibRadialMenu	9	9	101050	LibRadialMenu	M0R	f3dd1d3e-85df-448d-8d84-fdf6545dbebb
 LibRecipe	103	1.03	101045 101046	LibRecipe	Sharlikran	17071a4b-f373-41fa-8874-778672bae73c
-LibSalesHistory	1	DevSandbox14-0.1.0-2026-12-16T185031	101051 101052	dev sandbox 14	clubwratt	53a25219-d928-4503-9bb8-3443e1186940
+LibSalesHistory	5	LibSalesHistory-0.2.3-2026-12-17T003508	101051 101052	LibSalesHistory	clubwratt	ed22aa69-ba04-4e31-a49f-5a08a3ba1d2c
 LibSavedVars	60100	6.1-beta1	101050 101051	LibSavedVars	Shadowfen7	d1a95060-4ee7-4fc9-a0f1-681fe479c5b9
 LibServerResetTime	200000	2.0.0	101049 101050	LibServerResetTime	code65536	d1e62d86-1a34-4727-8221-e23b1c5b7616
 LibSideQuestPins		v4	101048	Side Quests	0mniX	1ac2188b-1200-476b-a90c-6561a7d3b52a
@@ -581,7 +581,7 @@ PinKiller	200004	2.4	101046	PinKiller	Shinni42	b141aa03-f456-45eb-b8b9-eee57c6d7
 PlayerMascotHealth2	209	v2.0.9	101048 101049 101050 101051	Mascot	Bucketmore	5d143529-b075-433f-b9b6-c5e28e44497a
 PointsofColor	262	2.62	101047 101048	PointsofColor	Sharlikran	ffe303a8-aa0e-4c0c-a21f-62dcc0da1107
 PowerLashTracker	1.0.0	PLT 2.0.0	101048	Power Lash Tracker	Vixen_Hunny	32111121-29be-4447-ba40-3c064d28680e
-PreviewAnywhere	10402	PreviewAnywhere-1.4.2-2026-12-16T205456	101050 101051	Preview Anywhere	clubwratt	b5cc1fef-6afb-46ca-a772-f1b71c39530c
+PreviewAnywhere	10403	PreviewAnywhere-1.4.3-2026-12-17T024747	101051 101052	Preview Anywhere	clubwratt	b5cc1fef-6afb-46ca-a772-f1b71c39530c
 PriorityBunny	400	0.4.0	101050	Priority Bunny	Jokergrrrrl	fa4ee6fb-c601-4163-998f-801078e1eac0
 ProcReminder	1.0.0	1.0.2	101049	Proc Reminder	Vixen_Hunny	541ab871-9386-4990-a3c7-32563ded9243
 ProvisioningWatcher		1.1	101042	Provisioning Watcher	PatientX_81	bb95b657-e191-43cd-84b3-63ed659b9248
@@ -595,7 +595,7 @@ PvPCooldownTracker	121	25.0	101046	PvPCooldownTracker	Vixen_Hunny	b3a44425-48ff-
 PvpReadyEmotes		1.1		Pvp Ready Emotes	Architectofmusic	2d86078c-b982-4ffc-a7f0-7905e41c2354
 PvPTargetInfo	122	v2.7.1	101050	PvP Target Info	Bucketmore	a5490d07-2b02-4714-bf07-a18820977a3c
 PvPUA		5.4	101048 101049 101050 101051	PvP UA!	user562x	a453b6d3-5eb9-42cb-812d-605c297e8e87
-PvPUAPatch		PvPUAPatch-5.32.0-2026-12-16T014105	101048 101049 101050 101051	PvP UA (Patch)	clubwratt	5079d9ce-7098-43fd-8b50-42b172512fd7
+PvPUAPatch		PvPUAPatch-5.32.1-2026-12-17T024821	101051 101052	PvP UA (Patch)	clubwratt	5079d9ce-7098-43fd-8b50-42b172512fd7
 QAutoConfirm	1	1.0 Stable	101046	QAutoConfirm	Synkronist	9b9ff236-58fe-4815-8f7c-4b8c41245568
 QuestMover		51.03	101051	Quest Mover	Gamer_sa22	9a439c8a-322c-472e-99f9-e05a6f76532b
 queueNextWrit	300	3	101051 101052	queueNextWrit	Dack.Janiels	2ea327f5-7b87-49e2-a306-9e7ce0021db9
@@ -614,7 +614,7 @@ ResearchTracker		1.2.1	101050	Research Tracker	Eldibabalo	54cf96b5-2fa3-481c-8c8
 ReticleRainbow		1.3	101049	Reticle Rainbow	FiNk3F13	30b30033-06cc-48b7-a0c6-7be8d27487cf
 RezAlert		1.0.13	101044	RezAlert	RipleyZepher	9d977c03-cdc6-45ef-99da-5dcd825ccfa1
 RezBot		1.9.5	101046 101047	RezBot	goron_spice	91330ebe-27c8-46b9-ad71-42991b96789d
-RideAlong		RideAlong-0.1.0-2026-08-15T123050	101050	Ride Along	clubwratt	e6c08a97-e33e-4716-83c6-a46ad3c43fbb
+RideAlong		RideAlong-0.1.1-2026-12-17T024638	101051 101052	Ride Along	clubwratt	e6c08a97-e33e-4716-83c6-a46ad3c43fbb
 riposteTracker		1.1.4	101051	Riposte Tracker	codeWarrior82	491c3ac5-72b5-4579-80fa-36d9e97a7f5b
 RoaringOpportunist	020501	2.5.1	101051	RoaringOpportunist	tmbrinks	f8e59501-116b-422a-90e9-f57cf2dc7b9d
 RockGroveAlkoshTimer		1.0.3	101048	RockGrove Alkosh Timer	Phamo1000	d8edb913-8af4-455a-939f-5bbd598eeff7
@@ -630,7 +630,7 @@ SatiatedHunger	1	1.0.0	101050	Satiated Hunger	Kyzeragon	fba77669-8221-43e5-b44d-
 SatuveRotationTrainer		1.2.6	101050	Rotation Trainer v1	satuve	dc853c4f-c4b9-4948-9774-c0093a25d836
 SatuveXboxUI		2.0.4	101050 101051	Bandit Xbox UI	satuve	63900961-28c3-49d2-8576-476e5906e80b
 SavedChatMessages		0.3.7	101047	Saved Chat Messages	ReliktKoala	b72f36c7-bbd2-4b35-9deb-4d0bd2a7f277
-SaveGuard	1	SaveGuardDev-0.1.0-2026-12-16T201744	101051 101052	dev sandbox 15	clubwratt	7454045b-23ca-4848-9230-b585e1aabe15
+SaveGuard	2	SaveGuardDev-0.1.1-2026-12-16T231316	101051 101052	dev sandbox 15	clubwratt	7454045b-23ca-4848-9230-b585e1aabe15
 ScoreboardFixXbox	427	0.4.27	101051	Scoreboard Fix Xbox BETA	RUSKlI	0e9f8669-fa46-49bb-a578-54569ddb865b
 ScoreboardRemastered	192	15.0.0	101051	Scoreboard Remastered [BETA]	Vixen_Hunny	0798cfcd-e028-41a6-a40d-fb1654087be8
 ScreenshotModeEnhanced	10104	1.1.4	101051	Screenshot Mode Enhanced	Calamath	37f459c1-e6dc-4d21-afd7-eaceb68cfd82
@@ -639,7 +639,7 @@ ScryMaster		1.0.1	101051	Skill Point Finder	TheGreyWolf98	427000e9-72c4-4fc9-b9b
 Seamstress		1.5.0b	101049 101050	Seamstress	SugaComa	8bc4c7c2-ee0d-488d-a3b5-ecab07912f95
 SetTracker		0.4.5	101050 101051	Set Perk Tracker	SugaComa	9e3a7462-c06e-4ee2-a7da-ac5279f979c8
 ShogrinUI	10106	1.1.51	101045 101046	ShogrinUI	sshogrin	8e6dc008-7b2f-4d55-8a1b-3ee825b1de0f
-ShoppingList	203	ShoppingList-1.1.0-2026-12-13T194720	101051 101052	Shopping List	clubwratt	2c2744d5-acf2-46ce-a034-9a883845a8c8
+ShoppingList	204	ShoppingList-1.1.1-2026-12-17T024704	101051 101052	Shopping List	clubwratt	2c2744d5-acf2-46ce-a034-9a883845a8c8
 ShouldIUlt		9	101050	buffybeta	YFNatey	086be98f-893e-4cea-a222-aad748e474c9
 ShowAPIVersion		3.0.0	101049	ShowApiVersion	FIG_BOT	cf379dee-3395-4310-ab3f-433677ac7201
 ShowBagSpace		1.0	101050	ShowBagSpace	TankiestTank	b288ca12-6f96-416d-8cc1-13397e5f997a
@@ -656,8 +656,8 @@ SimpleWarhornTimer		1.6.3	101051	SimpleWarhornTimer	FiNk3F13	543e2fe8-def0-4dc1-
 SkyShards	1059	10.59	101045 101046	Skyshards	Sharlikran	e0335eb7-8445-4bde-9db4-1a4ace8ee8b1
 SlayansBossTimer	3	1.0.1	101051	Slayan's Boss Timer	xSuperSlayan	e77534ef-ba1c-4ce2-becb-c7c534a86ebe
 SmartLooter	101020	1.1.2	101051	Smart Looter	code65536	09511722-e9f3-4e32-b5f9-d04c0cbee9c4
-SmartTrader	20200	SmartTrader-2.2.0-2026-12-06T224506	101051 101052	Smart Trader	clubwratt	d9742ac5-f315-4712-8383-b1a170801ba9
-SnipersFriend		SnipersFriend-0.9.0-2026-11-29T171008	101049 101050	Snipers Friend	clubwratt	18d399f0-14ef-40a3-8f08-1aaa8cd0a5de
+SmartTrader	20201	SmartTraderDev-2.2.1-2026-12-17T025352	101051 101052	dev sandbox 17	clubwratt	05371631-0f6c-4d8c-8655-dd2bf32439ba
+SnipersFriend		SnipersFriend-0.9.1-2026-12-17T024843	101051 101052	Snipers Friend	clubwratt	18d399f0-14ef-40a3-8f08-1aaa8cd0a5de
 SNR		v1.0.9	101049 101050	Smart Node Radar	rockintrumpet	923318b4-3671-40d4-93f3-49d2f9203093
 SortedDungeons	1	1	101051 101052	Sorted Dungeons	Dack.Janiels	a045f9eb-2dd4-4d17-8be7-ce5f6da4d386
 SpaulderNotifier	10302	1.3.4	101048 101049	Spaulder Notifier	Shienar	13e3ca65-dc26-4831-a1f1-e950fd465df9
@@ -721,7 +721,7 @@ TradeSkills	12	1.0	101042	Trade Skills	Necis	6062f2e4-8b5a-48e5-9327-cf8de18eb5e
 TraitCraft	243	2.4.3	101050 101051	TraitCraft	saranicole1980	6214b947-f6ff-4d1b-b443-987daf528ecb
 TraitScout	1	1.0	101050	TraitScout	dicen9	4b83f722-f447-4d05-a262-1f0427f9fca2
 TransmuteSaver		1.0.3	101046	Transmute Saver	Dolgubon	1006e4e4-396e-4dec-9923-d80c541614d5
-TravelWheel		TravelWheel-0.17.2-2026-12-16T011948	101050 101051	Travel Wheel	clubwratt	fd63c1f0-87e1-48da-b239-9ac887aae90a
+TravelWheel		TravelWheel-0.17.3-2026-12-17T024540	101051 101052	Travel Wheel	clubwratt	fd63c1f0-87e1-48da-b239-9ac887aae90a
 trialAlerts		1.5.6	101051	Trial Alerts	codeWarrior82	33dade9d-fea9-47fc-a90d-9c52b2a21a1b
 TrialArenaTracker		2.0.3	101047	Trials & Arenas Tracker	Eldibabalo	49b41fa8-a5b3-4249-ae8d-44d7381651f4
 TrialTagger	1	0.1.1	101050 101051	Discord Trial Tagger	greeneca	097d0094-d2c0-4e8c-be4e-016e8046d655
@@ -787,7 +787,7 @@ WritReady	2	2.13	101050	MWeyes	dicen9	0bb2a403-2da7-4c0d-8546-7957cbc8735b
 WWDpad	24	0.7.9	101052	WWDpad	FiNk3F13	21a2a61f-e085-4a88-b299-587a33bff1f5
 YeOldeInfos	202	2.0.2	101049	YeOlde-Infos	YeOldeDragon	1987390f-3dbd-407c-996d-aa3ef3ad9773
 Zaji	3	1.0.2	101050 101051	Zaji	TheGreyWolf98	ee217f7c-81b5-40dc-beb5-a6a184260d9d
-ZenMode		ZenMode-0.4.1-2026-12-16T212715	101051 101052	Zen Mode	clubwratt	50f4bf90-eb23-4a49-bc11-f66647088d91
+ZenMode		ZenMode-0.4.2-2026-12-16T214737	101051 101052	Zen Mode	clubwratt	50f4bf90-eb23-4a49-bc11-f66647088d91
 ZoneMountSwitcher	110	1.1.0	101046 101047	Zone Mount and Pet Switcher	MadeByQwerty	03172246-c90c-4b8b-9821-06a74a01ce96
 ZoneSweep	10	0.5.2	101050 101051	ZoneSweep	TheGreyWolf98	442cb9b3-e5a9-4cf0-a01f-df3af415e92a
 ZoomInFurther		1.4.5	101050 101051	ZoomInFurther	murphyx	e748a1af-bca6-470d-be77-d5e7ab432006

@@ -28,7 +28,7 @@ AeternalGroupTools	LibMapPins	LibMapPins-1.0
 ALCBenchmark	AutoLuaMemoryCleaner
 AlchemySurveyReroller	LibHarvensAddonSettings	TSCPriceFetcher2
 AllinOne	AutoConsume	LibRadialMenu	VerticalBuffsDebuffs
-AllInventories	JumpToSearch
+AllInventories	JumpToSearch	LibConsoleLogger	LibSalesHistory
 AltAttributes	Azurah	LibAddonMenu-2.0	LibGamepad	LibHarvensAddonSettings	LibVotans
 AlternateDeathRecap	LibHarvensAddonSettings
 APH-Broker	LibAddonMenu-2.0	LibEsoHubPrices	LibHarvensAddonSettings	LibHistoire	TSCPriceFetcher2	TamrielTradeCentre
@@ -72,7 +72,6 @@ CBStampOfManufacture	LibAddonMenu-2.0
 cChat	LibAsync
 CharacterBoundItemHider	LibAPH
 ChatBeGone	LibAddonMenu-2.0	LibChatMessage	LibHarvensAddonSettings	pChat	rChat
-ChatLogPreserver	LibConsoleLogger
 ClearSight	LibHarvensAddonSettings
 CombatAlerts	LibAddonMenu-2.0
 CombatBar	ActionBarSkillStyles	FancyActionBar+
@@ -81,7 +80,6 @@ CombatMascot	LibAddonMenu-2.0
 CombatStatMonitor	LibAddonMenu-2.0
 CompanionCheck	LibHarvensAddonSettings
 CompanionPerkTracker	LibAddonMenu-2.0
-ConfirmButtonFix	LibConsoleLogger
 ConsoleMetrics	LMB	LibAddonMenu-2.0	LibConsoleDialogs	LibFights	LibHarvensAddonSettings	PvPCooldownTracker
 ContainerHighlighter	LibAddonMenu-2.0	LibQRCode
 ContainerVisitHide	LibAddonMenu-2.0
@@ -132,7 +130,7 @@ FishMap	LibHarvensAddonSettings
 FlexibleBars	LibCombatAlerts
 Forpl-KDA-Bar	LibAddonMenu-2.0
 FrenziedMomentumTracker	LibNotify
-FurnishingCatalog	JumpToSearch	LibConsoleLogger	ShoppingList
+FurnishingCatalog	JumpToSearch	ShoppingList
 FurnitureFinder	LibCharacterKnowledge
 FurnitureFinderLite	FurnitureFinder
 GamePadHelper	LibPriceCache	TSCPriceDataAPIPSEU	TSCPriceDataAPIPSNA	TSCPriceDataAPIXBEU	TSCPriceDataAPIXBNA	TamrielTradeCentre
@@ -142,7 +140,7 @@ GamepadUITweaks	LibGamepad
 GoldStandard	LibAddonMenu-2.0	TSCPriceDataAPI	TSCPriceDataLite
 gorethiefTracker	LibNotify
 GroupFrames	LibGroupBroadcast	LibGroupCombatStats	LibGroupResources	LibHarvensAddonSettings
-GuildMarket	LibConsoleLogger	LibRadialMenu	LibSalesHistory	TSCPriceFetcher2
+GuildMarket	LibConsoleLogger	LibRadialMenu	TSCPriceFetcher2
 H8Ball	LibHarvensAddonSettings
 HarvestMapConsole	AUI	LibMapPins-1.0	MiniMap	VotansMiniMap
 Hazel	ArkadiusTradeToolsSales	LibCustomMenu	LibFeedback	LibHistoire	LibRadialMenu	LibStub	pChat
@@ -157,7 +155,6 @@ IsItTaunted	LibAddonMenu-2.0
 IWouldLikeAutoRunOnConsole	LibAddonMenu-2.0
 JHAttributeBars	LibAddonMenu-2.0	LibGamepad	LibStub
 JHUI	CrutchAlerts	FCOItemSaver	LibAddonMenu-2.0	LibGamepad	LibStub
-JumpToSearch	LibConsoleLogger
 KDRTracker	LibHarvensAddonSettings
 KhajiitFengShui	LuiExtended
 LastRites	LibHarvensAddonSettings
@@ -171,7 +168,7 @@ LibCharacterKnowledge	LibAddonMenu-2.0	LibHarvensAddonSettings
 LibCInteraction	LibDebugLogger
 LibCombat2	LibCombat	LibDebugLogger
 LibCompression	LibAPH
-LibConsoleLogger	ErrorCatcher	LibHarvensAddonSettings
+LibConsoleLogger	LibHarvensAddonSettings
 LibDateTime	Taneth
 LibDebugLogger	Taneth
 LibFights	LibAddonMenu-2.0	LibHarvensAddonSettings	LibSets
@@ -277,14 +274,12 @@ PersonalDpsTracker	LibHarvensAddonSettings
 PetHealth	LibAddonMenu-2.0	LibAddonMenuOrderListBox	LibHarvensAddonSettings	LibSlashCommander
 PinAutoResizer	LibGPS
 PlayerMascotHealth2	LibAddonMenu-2.0
-PreviewAnywhere	LibConsoleLogger
 PVPBuddy	LibAddonMenu-2.0
 PvPUA	LibGroupBroadcast
-PvPUAPatch	LibConsoleLogger	LibGroupBroadcast
+PvPUAPatch	LibGroupBroadcast
 RagsToRiches	LibHarvensAddonSettings
 RainbowAOE	LibAddonMenu-2.0
 rallyingCryTracker	LibNotify
-RideAlong	LibConsoleLogger
 riposteTracker	LibNotify
 RolePlayMod	LibGPS
 Rolodex	LibAddonMenu-2.0
@@ -300,7 +295,7 @@ ScryersLedger	LibHarvensAddonSettings
 Seamstress	LibHarvensAddonSettings
 SetTracker	LibHarvensAddonSettings
 ShogrinUI	LibAddonMenu-2.0	LibSlashCommander
-ShoppingList	LibConsoleLogger	LibHarvensAddonSettings
+ShoppingList	LibHarvensAddonSettings
 ShowEquipped	LibHarvensAddonSettings
 SiegeReminder	LibHarvensAddonSettings
 SimpleGroupDPS	BattleScrolls
@@ -308,7 +303,6 @@ SimpleOffBalanceTracker	LibHarvensAddonSettings
 SimpleResourceBars	LibHarvensAddonSettings
 SkyShards	DebugLogViewer	LibDebugLogger
 SlayansBossTimer	LibChatMessage
-SmartTrader	LibConsoleLogger
 SnipersFriend	LibHarvensAddonSettings
 SpaulderNotifier	LibHarvensAddonSettings
 STARS	LibHarvensAddonSettings
@@ -327,7 +321,6 @@ TraderFilter	LibHarvensAddonSettings	LibQRCode
 TradeSkills	LibMapPins-1.0	LibPrice	TamrielTradeCentre
 TraitCraft	LibDynamicMail	LibLazyCrafting	LibTextFormat
 TraitScout	LibAddonMenu-2.0
-TravelWheel	LibConsoleLogger
 trialAlerts	LibNotify
 TrialTagger	LibAddonMenu-2.0
 TrueCombatText	LibAddonMenu-2.0
