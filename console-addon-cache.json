@@ -1443,18 +1443,18 @@
    "version": "1.0.0"
   },
   "21a2a61f-e085-4a88-b299-587a33bff1f5/WWDpad": {
-   "addOnVersion": "24",
+   "addOnVersion": "25",
    "addonId": "21a2a61f-e085-4a88-b299-587a33bff1f5",
    "apiVersion": "101052",
    "author": "FiNk3F13",
    "dependsOn": "WizardsWardrobe LibRadialMenu",
-   "downloads": 28,
+   "downloads": 31,
    "folder": "WWDpad",
    "isLibrary": "",
    "optionalDependsOn": "",
    "title": "WWDpad",
-   "updatedAt": 1796923235,
-   "version": "0.7.9"
+   "updatedAt": 1797596015,
+   "version": "0.7.10"
   },
   "21f0cc83-5ba3-4776-ac75-a5a266fde574/CrutchAlerts": {
    "addOnVersion": "22900",
@@ -9624,13 +9624,13 @@
    "apiVersion": "101050 101051",
    "author": "PinkBanther",
    "dependsOn": "",
-   "downloads": 182,
+   "downloads": 189,
    "folder": "PBsCyrodiilAlert",
    "isLibrary": "",
    "optionalDependsOn": "LibHarvensAddonSettings>=20106",
    "title": "PinkB's CyrodiilAlert",
-   "updatedAt": 1795421847,
-   "version": "2.8.2"
+   "updatedAt": 1797605049,
+   "version": "2.8.3"
   },
   "da93c9ce-04e0-4acf-a62a-16e23c1e8d06/LibQRCode": {
    "addOnVersion": "046",
@@ -10044,13 +10044,13 @@
    "apiVersion": "101051",
    "author": "Toudidef",
    "dependsOn": "LibAddonMenu-2.0 LibGroupBroadcast LibGroupCombatStats LibGroupResources",
-   "downloads": 73,
+   "downloads": 83,
    "folder": "AeternalGroupTools",
    "isLibrary": "",
    "optionalDependsOn": "LibMapPins-1.0 LibMapPins",
    "title": "Aeternal Group Tools",
-   "updatedAt": 1797270417,
-   "version": "1.11"
+   "updatedAt": 1797607463,
+   "version": "1.13"
   },
   "e42700aa-3021-495e-9ff4-9e83377c9f99/ContainerHighlighter": {
    "addOnVersion": "651",
@@ -12095,7 +12095,7 @@
    "folders": [
     "WWDpad"
    ],
-   "version": "0.7.9"
+   "version": "0.7.10"
   },
   "21f0cc83-5ba3-4776-ac75-a5a266fde574": {
    "folders": [
@@ -15641,7 +15641,7 @@
    "folders": [
     "PBsCyrodiilAlert"
    ],
-   "version": "2.8.2"
+   "version": "2.8.3"
   },
   "da93c9ce-04e0-4acf-a62a-16e23c1e8d06": {
    "folders": [
@@ -15836,7 +15836,7 @@
    "folders": [
     "AeternalGroupTools"
    ],
-   "version": "1.11"
+   "version": "1.13"
   },
   "e42700aa-3021-495e-9ff4-9e83377c9f99": {
    "folders": [
