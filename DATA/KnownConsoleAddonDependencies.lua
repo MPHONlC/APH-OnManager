@@ -27,7 +27,7 @@ aeriesCryTracker	LibNotify
 AeternalGroupTools	LibMapPins	LibMapPins-1.0
 ALCBenchmark	AutoLuaMemoryCleaner
 AlchemySurveyReroller	LibHarvensAddonSettings	TSCPriceFetcher2
-AllinOne	AutoConsume	LibRadialMenu	VerticalBuffsDebuffs
+AllinOne	AutoConsume	VerticalBuffsDebuffs
 AllInventories	JumpToSearch	LibConsoleLogger	LibSalesHistory
 AltAttributes	Azurah	LibAddonMenu-2.0	LibGamepad	LibHarvensAddonSettings	LibVotans
 AlternateDeathRecap	LibHarvensAddonSettings
@@ -186,7 +186,7 @@ LibQuestStatus	LibAddonMenu-2.0
 LibRecipe	DebugLogViewer	LibDebugLogger
 LibSalesHistory	LibConsoleLogger
 LibTextFilter	Taneth
-LibUser562	LibGroupBroadcast
+LibUser562	LibGroupBroadcast	LibRadialMenu
 LibVotansAddonList	AddonCategory	AddonSelector
 LibZone	LibSlashCommander
 LiveAchiever	LibVotans
