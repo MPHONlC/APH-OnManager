@@ -2352,6 +2352,20 @@
    "updatedAt": 1793134363,
    "version": "V0.5.5"
   },
+  "33c6d70e-00cc-4449-95f1-f2c136750ade/Tech": {
+   "addOnVersion": "10000",
+   "addonId": "33c6d70e-00cc-4449-95f1-f2c136750ade",
+   "apiVersion": "101051",
+   "author": "runthasht",
+   "dependsOn": "LibHarvensAddonSettings",
+   "downloads": 2,
+   "folder": "Tech",
+   "isLibrary": "",
+   "optionalDependsOn": "LibGroupBroadcast",
+   "title": "Tech",
+   "updatedAt": 1797565841,
+   "version": "1.0"
+  },
   "33dade9d-fea9-47fc-a90d-9c52b2a21a1b/trialAlerts": {
    "addOnVersion": "",
    "addonId": "33dade9d-fea9-47fc-a90d-9c52b2a21a1b",
@@ -3674,13 +3688,13 @@
    "apiVersion": "101051 101052",
    "author": "clubwratt",
    "dependsOn": "LibHarvensAddonSettings",
-   "downloads": 3,
+   "downloads": 4,
    "folder": "ZenMode",
    "isLibrary": "",
    "optionalDependsOn": "LibRadialMenu",
    "title": "Zen Mode",
-   "updatedAt": 1797486471,
-   "version": "ZenMode-0.4.2-2026-12-16T214737"
+   "updatedAt": 1797570060,
+   "version": "ZenMode-0.4.3-2026-12-17T210046"
   },
   "51bd8b59-40b0-4e2f-b31d-527bb63f0bfc/PBsConsoleHudCustomizer": {
    "addOnVersion": "",
@@ -5368,13 +5382,13 @@
    "apiVersion": "101048 101049 101050 101051",
    "author": "user562x",
    "dependsOn": "LibUser562>=38",
-   "downloads": 59,
+   "downloads": 61,
    "folder": "AllinOne",
    "isLibrary": "",
    "optionalDependsOn": "LibRadialMenu AutoConsume VerticalBuffsDebuffs",
    "title": "All In One",
-   "updatedAt": 1797473320,
-   "version": "23.5"
+   "updatedAt": 1797562467,
+   "version": "23.6"
   },
   "7b985ca5-bafc-42c9-be94-041c712725d9/MyExtras": {
    "addOnVersion": "",
@@ -6413,18 +6427,18 @@
    "version": "1.0.18"
   },
   "94bc4d4b-c591-40ac-9ac2-67a222c55f83/BadBatch": {
-   "addOnVersion": "1006",
+   "addOnVersion": "1100",
    "addonId": "94bc4d4b-c591-40ac-9ac2-67a222c55f83",
    "apiVersion": "101051 101052",
    "author": "RustedHulk",
    "dependsOn": "",
-   "downloads": 237,
+   "downloads": 281,
    "folder": "BadBatch",
    "isLibrary": "",
    "optionalDependsOn": "LibHarvensAddonSettings LibVotans",
    "title": "The Bad Batch",
-   "updatedAt": 1797462185,
-   "version": "1.0.6 "
+   "updatedAt": 1797565039,
+   "version": "1.1.0 "
   },
   "9526cff9-d7f1-4c3c-a96b-aecfb0daa347/feedingFrenzyTracker": {
    "addOnVersion": "",
@@ -6553,18 +6567,18 @@
    "version": "SatchelExchange-0.16.3-2026-12-16T011915"
   },
   "982ca695-d9e5-4825-84f3-5ff2f5de785a/GuildMarket": {
-   "addOnVersion": "271",
+   "addOnVersion": "277",
    "addonId": "982ca695-d9e5-4825-84f3-5ff2f5de785a",
    "apiVersion": "101051 101052",
    "author": "clubwratt",
    "dependsOn": "SmartTrader ShoppingList LibSalesHistory>=2",
-   "downloads": 102,
+   "downloads": 105,
    "folder": "GuildMarket",
    "isLibrary": "",
    "optionalDependsOn": "LibConsoleLogger TSCPriceFetcher2 LibRadialMenu",
    "title": "dev sandbox 7",
-   "updatedAt": 1797546805,
-   "version": "GuildMarketDev-1.0.52-2026-12-17T143315"
+   "updatedAt": 1797570116,
+   "version": "GuildMarketDev-1.0.58-2026-12-17T210146"
   },
   "989b1df5-3c15-479c-b13d-a42ed8b45214/CombatRecap": {
    "addOnVersion": "9",
@@ -7391,6 +7405,20 @@
    "title": "TorigaHUD",
    "updatedAt": 1782769592,
    "version": "1.0.0"
+  },
+  "ac8a5471-5c72-448f-86f0-1d33a74c88ae/RankedApi": {
+   "addOnVersion": "",
+   "addonId": "ac8a5471-5c72-448f-86f0-1d33a74c88ae",
+   "apiVersion": "101051 101052",
+   "author": "Vixen_Hunny",
+   "dependsOn": "",
+   "downloads": 70,
+   "folder": "RankedApi",
+   "isLibrary": "",
+   "optionalDependsOn": "LibHarvensAddonSettings>=20201",
+   "title": "Vixy's Testing Grounds",
+   "updatedAt": 1797561442,
+   "version": "RAPI 1.2.3"
   },
   "ac8a5471-5c72-448f-86f0-1d33a74c88ae/VaultTracker": {
    "addOnVersion": "2",
@@ -8733,8 +8761,8 @@
    "isLibrary": "",
    "optionalDependsOn": "",
    "title": "MyOmBuffHUD",
-   "updatedAt": 1793498826,
-   "version": "1.0"
+   "updatedAt": 1797565166,
+   "version": "1.0.1"
   },
   "c8ff27a5-4393-43c9-a816-b912384fdb2d/TamrielCollectionsStylePages": {
    "addOnVersion": "1101",
@@ -8779,18 +8807,18 @@
    "version": "4.2 - Online logs hotfix"
   },
   "ca0d62e7-58ab-4ea4-9729-f139cb28a64d/LoreLibrary": {
-   "addOnVersion": "01000142",
+   "addOnVersion": "01000143",
    "addonId": "ca0d62e7-58ab-4ea4-9729-f139cb28a64d",
    "apiVersion": "101051 101050",
    "author": "Shinni42",
    "dependsOn": "LibHarvensAddonSettings",
-   "downloads": 27794,
+   "downloads": 28149,
    "folder": "LoreLibrary",
    "isLibrary": "",
    "optionalDependsOn": "MiniMap VotansMiniMap AUI LibHarvensAddonSettings",
    "title": "Lore Book Locations",
-   "updatedAt": 1797307214,
-   "version": "1.0.142"
+   "updatedAt": 1797566414,
+   "version": "1.0.143"
   },
   "cae51d07-5b11-4feb-ab79-11e17ca47dca/KhajiitFengShui": {
    "addOnVersion": "137",
@@ -12448,6 +12476,12 @@
    ],
    "version": "V0.5.5"
   },
+  "33c6d70e-00cc-4449-95f1-f2c136750ade": {
+   "folders": [
+    "Tech"
+   ],
+   "version": "1.0"
+  },
   "33dade9d-fea9-47fc-a90d-9c52b2a21a1b": {
    "folders": [
     "trialAlerts"
@@ -13009,7 +13043,7 @@
    "folders": [
     "ZenMode"
    ],
-   "version": "ZenMode-0.4.2-2026-12-16T214737"
+   "version": "ZenMode-0.4.3-2026-12-17T210046"
   },
   "51bd8b59-40b0-4e2f-b31d-527bb63f0bfc": {
    "folders": [
@@ -13758,7 +13792,7 @@
    "folders": [
     "AllinOne"
    ],
-   "version": "23.5"
+   "version": "23.6"
   },
   "7c18ff01-65ca-424a-9797-987227ea3ac6": {
    "folders": [
@@ -14214,7 +14248,7 @@
    "folders": [
     "BadBatch"
    ],
-   "version": "1.0.6 "
+   "version": "1.1.0 "
   },
   "9526cff9-d7f1-4c3c-a96b-aecfb0daa347": {
    "folders": [
@@ -14276,7 +14310,7 @@
    "folders": [
     "GuildMarket"
    ],
-   "version": "GuildMarketDev-1.0.52-2026-12-17T143315"
+   "version": "GuildMarketDev-1.0.58-2026-12-17T210146"
   },
   "989b1df5-3c15-479c-b13d-a42ed8b45214": {
    "folders": [
@@ -14632,9 +14666,9 @@
   },
   "ac8a5471-5c72-448f-86f0-1d33a74c88ae": {
    "folders": [
-    "VaultTracker"
+    "RankedApi"
    ],
-   "version": "VT 1.3.0"
+   "version": "RAPI 1.2.3"
   },
   "aca5aa45-ead0-493d-96f4-34c83ddcb236": {
    "folders": [
@@ -15211,7 +15245,7 @@
    "folders": [
     "MyOmBuffHUD"
    ],
-   "version": "1.0"
+   "version": "1.0.1"
   },
   "c8ff27a5-4393-43c9-a816-b912384fdb2d": {
    "folders": [
@@ -15235,7 +15269,7 @@
    "folders": [
     "LoreLibrary"
    ],
-   "version": "1.0.142"
+   "version": "1.0.143"
   },
   "cae51d07-5b11-4feb-ab79-11e17ca47dca": {
    "folders": [

@@ -280,6 +280,7 @@ PvPUAPatch	LibGroupBroadcast
 RagsToRiches	LibHarvensAddonSettings
 RainbowAOE	LibAddonMenu-2.0
 rallyingCryTracker	LibNotify
+RankedApi	LibHarvensAddonSettings
 riposteTracker	LibNotify
 RolePlayMod	LibGPS
 Rolodex	LibAddonMenu-2.0
@@ -315,6 +316,7 @@ TamrielMasterLedger	LibHistoire	LibMainMenu-2.0
 TargetInfo	LibHarvensAddonSettings
 TauntAssist	LibAddonMenu	LibHarvensAddonSettings
 TeaAndToast	LibHarvensAddonSettings
+Tech	LibGroupBroadcast
 TMEUI	LibAddonMenu-2.0	LibGamepad	LibHarvensAddonSettings
 TorigaHUD	LibAddonMenu-2.0
 TraderFilter	LibHarvensAddonSettings	LibQRCode
