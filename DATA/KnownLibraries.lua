@@ -196,7 +196,7 @@ LibPriceCache	10105	v.1.1.7	4494	101049	LibPriceCache	LibPriceCache
 LibPromises	40	2.0.0	2274	101051 101052	LibPromises	LibPromises
 LibQRCode	46	1.0.8	4102	101046	LibQRCode	LibQRCode
 LibQuestData	279	2.79	2625	101048 101049	LibQuestData	LibQuestData
-LibQuestStatus	100031	1.0.3.1	4573	101051 101052	LibQuestStatus	LibQuestStatus
+LibQuestStatus	100040	1.0.4	4573	101051 101052	LibQuestStatus	LibQuestStatus
 LibRadialMenu	9	9	4297	101050	LibRadialMenu	LibRadialMenu
 LibrarianDeprecation		3.18	188	101038	Librarian Book Manager	LibrarianDeprecation
 LibRecipe	112	1.12	3927	101048 101049	LibRecipe	LibRecipe
