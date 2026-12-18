@@ -45,6 +45,7 @@ ArdysBuffTracker	LibHarvensAddonSettings	LibVotans
 AsylumTimers	LibHarvensAddonSettings
 atronachTracker	LibNotify
 AutoComplete	pChat
+AutoDeconstruct	LibHarvensAddonSettings
 AutoDialogue	LibHarvensAddonSettings
 AutoGlyph	LibHarvensAddonSettings
 AutoLearn	LibHarvensAddonSettings

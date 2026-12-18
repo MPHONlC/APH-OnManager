@@ -1,6 +1,8 @@
-### Version 2026.12.09.08.13 [ December 9th 2026 ]
+### Version 2026.12.19.06.52 [ December 19th 2026 ]
 *   **Add-Ons Menu:**
     *   Removed extra checks for LibAPH's save functions.
+*   **Database:**
+    *   Database Update
 
 ### Version 2026.12.09.01.04 [ December 9th 2026 ]
 *   **Gamepad:**
