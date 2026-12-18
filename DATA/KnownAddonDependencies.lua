@@ -137,6 +137,7 @@ AoM.KnownAddonDependencies = {
 	["CompanionStuffTracker"] = { "LibSlashCommander" },
 	["ConsoleFont"] = { "LibAddonMenu-2.0" },
 	["ControllerTweaks"] = { "PersonalAssistant", "TamrielTradeCentre" },
+	["ControlTreeViewer"] = { "Zgoo", "merTorchbug" },
 	["CovetousCountessAssistant"] = { "LibAddonMenu-2.0" },
 	["CQuestTracker"] = { "LibDebugLogger" },
 	["CraftBagExtended"] = { "AwesomeGuildStore", "TweakIt" },

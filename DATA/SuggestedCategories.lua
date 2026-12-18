@@ -416,6 +416,7 @@ AoM.SuggestedCategories = {
 	["Containerz"] = "Bags, Bank, Inventory",
 	["ContentHelper"] = "Map, Coords, Compasses",
 	["ControllerTweaks"] = "Utility Mods",
+	["ControlTreeViewer"] = "Utility Mods",
 	["CoralAerieHelper"] = "Combat Mods",
 	["CorpseTracker"] = "Combat Mods",
 	["COTUGuildhall"] = "Group, Guild & Friends",
