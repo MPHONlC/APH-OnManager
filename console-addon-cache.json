@@ -2758,6 +2758,20 @@
    "updatedAt": 1796754172,
    "version": "2026.12.09.01.04"
   },
+  "3c468395-8785-4af6-8f1b-166238ad8228/ESOMaxx": {
+   "addOnVersion": "",
+   "addonId": "3c468395-8785-4af6-8f1b-166238ad8228",
+   "apiVersion": "101051",
+   "author": "MaxxData",
+   "dependsOn": "",
+   "downloads": 1,
+   "folder": "ESOMaxx",
+   "isLibrary": "",
+   "optionalDependsOn": "",
+   "title": "ESO Maxx",
+   "updatedAt": 1797618822,
+   "version": "0.1.0-poc"
+  },
   "3c805ef7-47fe-43a7-b480-52342549e9f4/CustomCompassPins": {
    "addOnVersion": "137",
    "addonId": "3c805ef7-47fe-43a7-b480-52342549e9f4",
@@ -3975,6 +3989,20 @@
    "title": "Rear Opportunities (ROA)",
    "updatedAt": 1796494102,
    "version": "v0.0.19\u2060"
+  },
+  "57dd0dc1-183c-4f78-b31d-8f3ca20e96b6/FrameSpikeHUD": {
+   "addOnVersion": "10001",
+   "addonId": "57dd0dc1-183c-4f78-b31d-8f3ca20e96b6",
+   "apiVersion": "101051 101052",
+   "author": "FiNk3F13",
+   "dependsOn": "LibHarvensAddonSettings",
+   "downloads": 1,
+   "folder": "FrameSpikeHUD",
+   "isLibrary": "",
+   "optionalDependsOn": "",
+   "title": "Frame",
+   "updatedAt": 1797615824,
+   "version": "1.0.1"
   },
   "588eb388-ead2-4649-82cc-13838f638b1f/TheSynapticRegistry": {
    "addOnVersion": "9",
@@ -6441,18 +6469,18 @@
    "version": "1.0.18"
   },
   "94bc4d4b-c591-40ac-9ac2-67a222c55f83/BadBatch": {
-   "addOnVersion": "1200",
+   "addOnVersion": "1380",
    "addonId": "94bc4d4b-c591-40ac-9ac2-67a222c55f83",
    "apiVersion": "101051 101052",
    "author": "RustedHulk",
    "dependsOn": "",
-   "downloads": 304,
+   "downloads": 346,
    "folder": "BadBatch",
    "isLibrary": "",
    "optionalDependsOn": "LibHarvensAddonSettings LibVotans",
    "title": "The Bad Batch",
-   "updatedAt": 1797577858,
-   "version": "1.2.0"
+   "updatedAt": 1797619410,
+   "version": "1.3.8"
   },
   "9526cff9-d7f1-4c3c-a96b-aecfb0daa347/feedingFrenzyTracker": {
    "addOnVersion": "",
@@ -6581,18 +6609,18 @@
    "version": "SatchelExchange-0.16.3-2026-12-16T011915"
   },
   "982ca695-d9e5-4825-84f3-5ff2f5de785a/GuildMarket": {
-   "addOnVersion": "282",
+   "addOnVersion": "285",
    "addonId": "982ca695-d9e5-4825-84f3-5ff2f5de785a",
    "apiVersion": "101051 101052",
    "author": "clubwratt",
    "dependsOn": "SmartTrader ShoppingList LibSalesHistory>=2",
-   "downloads": 109,
+   "downloads": 111,
    "folder": "GuildMarket",
    "isLibrary": "",
    "optionalDependsOn": "LibConsoleLogger TSCPriceFetcher2 LibRadialMenu",
    "title": "dev sandbox 7",
-   "updatedAt": 1797580375,
-   "version": "GuildMarketDev-1.0.63-2026-12-17T235245"
+   "updatedAt": 1797620878,
+   "version": "GuildMarketDev-1.0.66-2026-12-18T110749"
   },
   "989b1df5-3c15-479c-b13d-a42ed8b45214/CombatRecap": {
    "addOnVersion": "9",
@@ -12669,6 +12697,12 @@
    ],
    "version": "2026.12.09.01.04"
   },
+  "3c468395-8785-4af6-8f1b-166238ad8228": {
+   "folders": [
+    "ESOMaxx"
+   ],
+   "version": "0.1.0-poc"
+  },
   "3c805ef7-47fe-43a7-b480-52342549e9f4": {
    "folders": [
     "CustomCompassPins"
@@ -13183,6 +13217,12 @@
     "RearOpportunities"
    ],
    "version": "v0.0.19\u2060"
+  },
+  "57dd0dc1-183c-4f78-b31d-8f3ca20e96b6": {
+   "folders": [
+    "FrameSpikeHUD"
+   ],
+   "version": "1.0.1"
   },
   "588eb388-ead2-4649-82cc-13838f638b1f": {
    "folders": [
@@ -14268,7 +14308,7 @@
    "folders": [
     "BadBatch"
    ],
-   "version": "1.2.0"
+   "version": "1.3.8"
   },
   "9526cff9-d7f1-4c3c-a96b-aecfb0daa347": {
    "folders": [
@@ -14330,7 +14370,7 @@
    "folders": [
     "GuildMarket"
    ],
-   "version": "GuildMarketDev-1.0.63-2026-12-17T235245"
+   "version": "GuildMarketDev-1.0.66-2026-12-18T110749"
   },
   "989b1df5-3c15-479c-b13d-a42ed8b45214": {
    "folders": [
