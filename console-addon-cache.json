@@ -168,20 +168,6 @@
    "updatedAt": 1762972838,
    "version": "1.1.2"
   },
-  "05371631-0f6c-4d8c-8655-dd2bf32439ba/SmartTrader": {
-   "addOnVersion": "20201",
-   "addonId": "05371631-0f6c-4d8c-8655-dd2bf32439ba",
-   "apiVersion": "101051 101052",
-   "author": "clubwratt",
-   "dependsOn": "",
-   "downloads": 0,
-   "folder": "SmartTrader",
-   "isLibrary": "",
-   "optionalDependsOn": "",
-   "title": "dev sandbox 17",
-   "updatedAt": 1797504840,
-   "version": "SmartTraderDev-2.2.1-2026-12-17T025352"
-  },
   "05de6273-f39c-4bd4-a38a-ee75245118af/CraftMaster": {
    "addOnVersion": "",
    "addonId": "05de6273-f39c-4bd4-a38a-ee75245118af",
@@ -209,6 +195,20 @@
    "title": "Test addon",
    "updatedAt": 1786017405,
    "version": "0.1.12"
+  },
+  "06b58b33-1266-4f6e-b444-8ca5bfb031e6/RankedApi": {
+   "addOnVersion": "",
+   "addonId": "06b58b33-1266-4f6e-b444-8ca5bfb031e6",
+   "apiVersion": "101051 101052",
+   "author": "Vixen_Hunny",
+   "dependsOn": "",
+   "downloads": 0,
+   "folder": "RankedApi",
+   "isLibrary": "",
+   "optionalDependsOn": "LibHarvensAddonSettings>=20201 LibAddonMenu-2.0 LibFights LibQRCode",
+   "title": "Ranked ESO",
+   "updatedAt": 1797641907,
+   "version": "2.0.0"
   },
   "06c46d53-3301-44b3-92fe-8d19165f5d93/MyCombatText": {
    "addOnVersion": "",
@@ -951,6 +951,20 @@
    "title": "Tamriel Races",
    "updatedAt": 1797367982,
    "version": "0.9.4"
+  },
+  "16c44428-c94c-41f4-ad67-366592a90051/FurnishingCatalog": {
+   "addOnVersion": "20000",
+   "addonId": "16c44428-c94c-41f4-ad67-366592a90051",
+   "apiVersion": "101051 101052",
+   "author": "clubwratt",
+   "dependsOn": "",
+   "downloads": 0,
+   "folder": "FurnishingCatalog",
+   "isLibrary": "",
+   "optionalDependsOn": "JumpToSearch ShoppingList LibConsoleLogger",
+   "title": "dev sandbox 19",
+   "updatedAt": 1797655344,
+   "version": "FurnishingCatalog-2.0.0-test-2026-12-18T204215"
   },
   "16d4e42f-4a91-4dbc-bdc4-31abcd5d5640/HUDMoveUI": {
    "addOnVersion": "10101",
@@ -1989,18 +2003,18 @@
    "version": "1.7.0"
   },
   "2c2744d5-acf2-46ce-a034-9a883845a8c8/ShoppingList": {
-   "addOnVersion": "204",
+   "addOnVersion": "205",
    "addonId": "2c2744d5-acf2-46ce-a034-9a883845a8c8",
    "apiVersion": "101051 101052",
    "author": "clubwratt",
    "dependsOn": "",
-   "downloads": 74,
+   "downloads": 135,
    "folder": "ShoppingList",
    "isLibrary": "",
    "optionalDependsOn": "LibHarvensAddonSettings",
    "title": "Shopping List",
-   "updatedAt": 1797504437,
-   "version": "ShoppingList-1.1.1-2026-12-17T024704"
+   "updatedAt": 1797655350,
+   "version": "ShoppingList-1.2.0-2026-12-18T204218"
   },
   "2c6301b6-2c09-4282-9496-84ffcb7577ce/LibNotify": {
    "addOnVersion": "",
@@ -2352,33 +2366,19 @@
    "updatedAt": 1793134363,
    "version": "V0.5.5"
   },
-  "33c6d70e-00cc-4449-95f1-f2c136750ade/Tech": {
-   "addOnVersion": "10000",
-   "addonId": "33c6d70e-00cc-4449-95f1-f2c136750ade",
-   "apiVersion": "101051",
-   "author": "runthasht",
-   "dependsOn": "LibHarvensAddonSettings",
-   "downloads": 2,
-   "folder": "Tech",
-   "isLibrary": "",
-   "optionalDependsOn": "LibGroupBroadcast",
-   "title": "Tech",
-   "updatedAt": 1797565841,
-   "version": "1.0"
-  },
   "33dade9d-fea9-47fc-a90d-9c52b2a21a1b/trialAlerts": {
    "addOnVersion": "",
    "addonId": "33dade9d-fea9-47fc-a90d-9c52b2a21a1b",
    "apiVersion": "101051",
    "author": "codeWarrior82",
    "dependsOn": "LibAddonMenu-2.0>=42 LibChatMessage",
-   "downloads": 54,
+   "downloads": 61,
    "folder": "trialAlerts",
    "isLibrary": "",
    "optionalDependsOn": "LibNotify",
    "title": "Trial Alerts",
-   "updatedAt": 1797160587,
-   "version": "1.5.6"
+   "updatedAt": 1797645622,
+   "version": "1.5.7"
   },
   "34dd2c26-eade-48fc-a1d0-4838faaeae0e/Nemesis": {
    "addOnVersion": "100",
@@ -2758,19 +2758,33 @@
    "updatedAt": 1796754172,
    "version": "2026.12.09.01.04"
   },
+  "3b9567f2-eef8-4995-b685-a52f69e23e44/Tech": {
+   "addOnVersion": "10100",
+   "addonId": "3b9567f2-eef8-4995-b685-a52f69e23e44",
+   "apiVersion": "101051",
+   "author": "runthasht",
+   "dependsOn": "LibHarvensAddonSettings",
+   "downloads": 0,
+   "folder": "Tech",
+   "isLibrary": "",
+   "optionalDependsOn": "LibGroupBroadcast",
+   "title": "Tech",
+   "updatedAt": 1797653357,
+   "version": "1.1"
+  },
   "3c468395-8785-4af6-8f1b-166238ad8228/ESOMaxx": {
    "addOnVersion": "",
    "addonId": "3c468395-8785-4af6-8f1b-166238ad8228",
    "apiVersion": "101051",
    "author": "MaxxData",
    "dependsOn": "LibHarvensAddonSettings",
-   "downloads": 2,
+   "downloads": 9,
    "folder": "ESOMaxx",
    "isLibrary": "",
    "optionalDependsOn": "",
    "title": "ESO Maxx",
-   "updatedAt": 1797632494,
-   "version": "0.3.0-poc"
+   "updatedAt": 1797646806,
+   "version": "0.7.0-poc"
   },
   "3c805ef7-47fe-43a7-b480-52342549e9f4/CustomCompassPins": {
    "addOnVersion": "137",
@@ -3786,13 +3800,13 @@
    "apiVersion": "101051",
    "author": "codeWarrior82",
    "dependsOn": "LibAddonMenu-2.0>=42 LibChatMessage",
-   "downloads": 68,
+   "downloads": 69,
    "folder": "esoReport",
    "isLibrary": "",
    "optionalDependsOn": "",
    "title": "eso Report",
-   "updatedAt": 1796515380,
-   "version": "1.6.5"
+   "updatedAt": 1797637852,
+   "version": "1.6.7"
   },
   "53a25219-d928-4503-9bb8-3443e1186940/LibSalesHistory": {
    "addOnVersion": "4",
@@ -5629,18 +5643,18 @@
    "version": "3.2.0"
   },
   "8124da21-73b8-4387-a07f-9e01e44fc052/FurnishingCatalog": {
-   "addOnVersion": "10901",
+   "addOnVersion": "10902",
    "addonId": "8124da21-73b8-4387-a07f-9e01e44fc052",
    "apiVersion": "101051 101052",
    "author": "clubwratt",
    "dependsOn": "",
-   "downloads": 87,
+   "downloads": 125,
    "folder": "FurnishingCatalog",
    "isLibrary": "",
    "optionalDependsOn": "JumpToSearch ShoppingList",
    "title": "Furnishing Catalog",
-   "updatedAt": 1797504458,
-   "version": "FurnishingCatalog-1.9.1-2026-12-17T024723"
+   "updatedAt": 1797647516,
+   "version": "FurnishingCatalog-1.9.2-2026-12-18T183141"
   },
   "820bf213-25cc-40e3-beb4-b1502ba33b95/ConfirmButtonFix": {
    "addOnVersion": "401",
@@ -6623,18 +6637,18 @@
    "version": "SatchelExchange-0.16.3-2026-12-16T011915"
   },
   "982ca695-d9e5-4825-84f3-5ff2f5de785a/GuildMarket": {
-   "addOnVersion": "286",
+   "addOnVersion": "291",
    "addonId": "982ca695-d9e5-4825-84f3-5ff2f5de785a",
    "apiVersion": "101051 101052",
    "author": "clubwratt",
    "dependsOn": "SmartTrader ShoppingList LibSalesHistory>=2",
-   "downloads": 112,
+   "downloads": 116,
    "folder": "GuildMarket",
    "isLibrary": "",
    "optionalDependsOn": "LibConsoleLogger TSCPriceFetcher2 LibRadialMenu",
    "title": "dev sandbox 7",
-   "updatedAt": 1797622622,
-   "version": "GuildMarketDev-1.0.67-2026-12-18T113652"
+   "updatedAt": 1797654111,
+   "version": "GuildMarketDev-1.0.72-2026-12-18T202141"
   },
   "989b1df5-3c15-479c-b13d-a42ed8b45214/CombatRecap": {
    "addOnVersion": "9",
@@ -7043,18 +7057,18 @@
    "version": "3.1.1"
   },
   "a197319b-1e83-4063-8e11-b1e2351077a1/AlchemySurveyReroller": {
-   "addOnVersion": "802",
+   "addOnVersion": "900",
    "addonId": "a197319b-1e83-4063-8e11-b1e2351077a1",
    "apiVersion": "101051 101052",
    "author": "clubwratt",
    "dependsOn": "",
-   "downloads": 34,
+   "downloads": 50,
    "folder": "AlchemySurveyReroller",
    "isLibrary": "",
-   "optionalDependsOn": "LibHarvensAddonSettings TSCPriceFetcher2",
+   "optionalDependsOn": "LibHarvensAddonSettings GuildMarket TSCPriceFetcher2",
    "title": "Alchemy Survey Reroller",
-   "updatedAt": 1797412192,
-   "version": "AlchemySurveyReroller-0.8.2-2026-12-16T010942"
+   "updatedAt": 1797653987,
+   "version": "AlchemySurveyReroller-0.9.0-2026-12-18T201938"
   },
   "a213bf5d-d4a4-4bfb-bd6b-e10a127ea56e/PBsTradeGame": {
    "addOnVersion": "2502",
@@ -8588,13 +8602,13 @@
    "apiVersion": "101050 101051",
    "author": "PinkBanther",
    "dependsOn": "",
-   "downloads": 1551,
+   "downloads": 1663,
    "folder": "PBsTranslate",
    "isLibrary": "",
    "optionalDependsOn": "LibHarvensAddonSettings>=20106 LibGroupBroadcast",
    "title": "PinkB's Translator",
-   "updatedAt": 1797416950,
-   "version": "1.22.0"
+   "updatedAt": 1797640624,
+   "version": "12.6.0"
   },
   "c49eb98c-6821-47de-9cb2-10b972d1a55f/FurnishingTracker": {
    "addOnVersion": "",
@@ -8611,18 +8625,18 @@
    "version": "1.0.18"
   },
   "c4de2daa-9d9b-4dbb-acd7-08ba095db57e/WritLedger": {
-   "addOnVersion": "10200",
+   "addOnVersion": "10201",
    "addonId": "c4de2daa-9d9b-4dbb-acd7-08ba095db57e",
    "apiVersion": "101051 101052",
    "author": "Rogue0rbit",
    "dependsOn": "LibHarvensAddonSettings",
-   "downloads": 0,
+   "downloads": 5,
    "folder": "WritLedger",
    "isLibrary": "",
    "optionalDependsOn": "TSCPriceDataAPI TSCPriceFetcher2 LibPrice",
-   "title": "AW Test",
-   "updatedAt": 1797540369,
-   "version": "t"
+   "title": "Writ Ledger",
+   "updatedAt": 1797640675,
+   "version": "tr"
   },
   "c68a988b-e050-4ab0-8cfe-4f7f9e5f5f50/MyFontSwitcher": {
    "addOnVersion": "",
@@ -8863,18 +8877,18 @@
    "version": "4.2 - Online logs hotfix"
   },
   "ca0d62e7-58ab-4ea4-9729-f139cb28a64d/LoreLibrary": {
-   "addOnVersion": "01000143",
+   "addOnVersion": "01000144",
    "addonId": "ca0d62e7-58ab-4ea4-9729-f139cb28a64d",
    "apiVersion": "101051 101050",
    "author": "Shinni42",
    "dependsOn": "LibHarvensAddonSettings",
-   "downloads": 28149,
+   "downloads": 28467,
    "folder": "LoreLibrary",
    "isLibrary": "",
    "optionalDependsOn": "MiniMap VotansMiniMap AUI LibHarvensAddonSettings",
    "title": "Lore Book Locations",
-   "updatedAt": 1797566414,
-   "version": "1.0.143"
+   "updatedAt": 1797652815,
+   "version": "1.0.144"
   },
   "cae51d07-5b11-4feb-ab79-11e17ca47dca/KhajiitFengShui": {
    "addOnVersion": "137",
@@ -9717,18 +9731,18 @@
    "version": "1.7.9"
   },
   "db56a562-b091-41ec-b9e7-80b4523c8a69/FurnitureFinderLite": {
-   "addOnVersion": "10002",
+   "addOnVersion": "10003",
    "addonId": "db56a562-b091-41ec-b9e7-80b4523c8a69",
-   "apiVersion": "101050 101051",
+   "apiVersion": "101051 101052",
    "author": "clubwratt",
    "dependsOn": "",
-   "downloads": 53,
+   "downloads": 88,
    "folder": "FurnitureFinderLite",
    "isLibrary": "",
    "optionalDependsOn": "FurnitureFinder",
    "title": "Furniture Finder Lite",
-   "updatedAt": 1797412785,
-   "version": "FurnitureFinderLite-1.0.2-2026-12-16T011932"
+   "updatedAt": 1797647537,
+   "version": "FurnitureFinderLite-1.0.3-2026-12-18T183203"
   },
   "dc420d92-00cf-428d-8c89-a7cb5ceecd44/BuildForge": {
    "addOnVersion": "1617",
@@ -10135,20 +10149,6 @@
    "title": "LibAbilityLogger",
    "updatedAt": 1792384981,
    "version": "LAB 7.0.0"
-  },
-  "e4eb48bf-8903-4e63-b182-92e1c3f7f74b/AllInventories": {
-   "addOnVersion": "120",
-   "addonId": "e4eb48bf-8903-4e63-b182-92e1c3f7f74b",
-   "apiVersion": "101051 101052",
-   "author": "clubwratt",
-   "dependsOn": "",
-   "downloads": 14,
-   "folder": "AllInventories",
-   "isLibrary": "",
-   "optionalDependsOn": "JumpToSearch LibSalesHistory LibConsoleLogger",
-   "title": "dev sandbox 11",
-   "updatedAt": 1797571784,
-   "version": "AllInventoriesDev-0.3.18-2026-12-17T212936"
   },
   "e4f41108-4101-452e-8607-b469bc8eb4b0/VersesAndVisions": {
    "addOnVersion": "",
@@ -11572,12 +11572,6 @@
    "folders": [],
    "version": "1.0.8"
   },
-  "05371631-0f6c-4d8c-8655-dd2bf32439ba": {
-   "folders": [
-    "SmartTrader"
-   ],
-   "version": "SmartTraderDev-2.2.1-2026-12-17T025352"
-  },
   "05de6273-f39c-4bd4-a38a-ee75245118af": {
    "folders": [
     "CraftMaster"
@@ -11593,6 +11587,12 @@
     "EnemyNegateWarning"
    ],
    "version": "0.1.12"
+  },
+  "06b58b33-1266-4f6e-b444-8ca5bfb031e6": {
+   "folders": [
+    "RankedApi"
+   ],
+   "version": "2.0.0"
   },
   "06c46d53-3301-44b3-92fe-8d19165f5d93": {
    "folders": [
@@ -11929,6 +11929,12 @@
     "Tamriel-Races"
    ],
    "version": "0.9.4"
+  },
+  "16c44428-c94c-41f4-ad67-366592a90051": {
+   "folders": [
+    "FurnishingCatalog"
+   ],
+   "version": "FurnishingCatalog-2.0.0-test-2026-12-18T204215"
   },
   "16d4e42f-4a91-4dbc-bdc4-31abcd5d5640": {
    "folders": [
@@ -12378,7 +12384,7 @@
    "folders": [
     "ShoppingList"
    ],
-   "version": "ShoppingList-1.1.1-2026-12-17T024704"
+   "version": "ShoppingList-1.2.0-2026-12-18T204218"
   },
   "2c6301b6-2c09-4282-9496-84ffcb7577ce": {
    "folders": [
@@ -12532,17 +12538,11 @@
    ],
    "version": "V0.5.5"
   },
-  "33c6d70e-00cc-4449-95f1-f2c136750ade": {
-   "folders": [
-    "Tech"
-   ],
-   "version": "1.0"
-  },
   "33dade9d-fea9-47fc-a90d-9c52b2a21a1b": {
    "folders": [
     "trialAlerts"
    ],
-   "version": "1.5.6"
+   "version": "1.5.7"
   },
   "34dd2c26-eade-48fc-a1d0-4838faaeae0e": {
    "folders": [
@@ -12711,11 +12711,17 @@
    ],
    "version": "2026.12.09.01.04"
   },
+  "3b9567f2-eef8-4995-b685-a52f69e23e44": {
+   "folders": [
+    "Tech"
+   ],
+   "version": "1.1"
+  },
   "3c468395-8785-4af6-8f1b-166238ad8228": {
    "folders": [
     "ESOMaxx"
    ],
-   "version": "0.3.0-poc"
+   "version": "0.7.0-poc"
   },
   "3c805ef7-47fe-43a7-b480-52342549e9f4": {
    "folders": [
@@ -13145,7 +13151,7 @@
    "folders": [
     "esoReport"
    ],
-   "version": "1.6.5"
+   "version": "1.6.7"
   },
   "53a25219-d928-4503-9bb8-3443e1186940": {
    "folders": [
@@ -13944,7 +13950,7 @@
    "folders": [
     "FurnishingCatalog"
    ],
-   "version": "FurnishingCatalog-1.9.1-2026-12-17T024723"
+   "version": "FurnishingCatalog-1.9.2-2026-12-18T183141"
   },
   "820bf213-25cc-40e3-beb4-b1502ba33b95": {
    "folders": [
@@ -14390,7 +14396,7 @@
    "folders": [
     "GuildMarket"
    ],
-   "version": "GuildMarketDev-1.0.67-2026-12-18T113652"
+   "version": "GuildMarketDev-1.0.72-2026-12-18T202141"
   },
   "989b1df5-3c15-479c-b13d-a42ed8b45214": {
    "folders": [
@@ -14570,7 +14576,7 @@
    "folders": [
     "AlchemySurveyReroller"
    ],
-   "version": "AlchemySurveyReroller-0.8.2-2026-12-16T010942"
+   "version": "AlchemySurveyReroller-0.9.0-2026-12-18T201938"
   },
   "a213bf5d-d4a4-4bfb-bd6b-e10a127ea56e": {
    "folders": [
@@ -15221,7 +15227,7 @@
    "folders": [
     "PBsTranslate"
    ],
-   "version": "1.22.0"
+   "version": "12.6.0"
   },
   "c49eb98c-6821-47de-9cb2-10b972d1a55f": {
    "folders": [
@@ -15233,7 +15239,7 @@
    "folders": [
     "WritLedger"
    ],
-   "version": "t"
+   "version": "tr"
   },
   "c68a988b-e050-4ab0-8cfe-4f7f9e5f5f50": {
    "folders": [
@@ -15349,7 +15355,7 @@
    "folders": [
     "LoreLibrary"
    ],
-   "version": "1.0.143"
+   "version": "1.0.144"
   },
   "cae51d07-5b11-4feb-ab79-11e17ca47dca": {
    "folders": [
@@ -15725,7 +15731,7 @@
    "folders": [
     "FurnitureFinderLite"
    ],
-   "version": "FurnitureFinderLite-1.0.2-2026-12-16T011932"
+   "version": "FurnitureFinderLite-1.0.3-2026-12-18T183203"
   },
   "dc420d92-00cf-428d-8c89-a7cb5ceecd44": {
    "folders": [
@@ -15916,12 +15922,6 @@
     "LibAbilityLogger"
    ],
    "version": "LAB 7.0.0"
-  },
-  "e4eb48bf-8903-4e63-b182-92e1c3f7f74b": {
-   "folders": [
-    "AllInventories"
-   ],
-   "version": "AllInventoriesDev-0.3.18-2026-12-17T212936"
   },
   "e4f41108-4101-452e-8607-b469bc8eb4b0": {
    "folders": [

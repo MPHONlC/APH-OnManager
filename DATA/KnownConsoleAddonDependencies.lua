@@ -26,7 +26,7 @@ AdventurersToolkit	LibAddonMenu-2.0	LibQRCode
 aeriesCryTracker	LibNotify
 AeternalGroupTools	LibMapPins	LibMapPins-1.0
 ALCBenchmark	AutoLuaMemoryCleaner
-AlchemySurveyReroller	LibHarvensAddonSettings	TSCPriceFetcher2
+AlchemySurveyReroller	GuildMarket	LibHarvensAddonSettings	TSCPriceFetcher2
 AllinOne	AutoConsume	VerticalBuffsDebuffs
 AllInventories	JumpToSearch	LibConsoleLogger	LibSalesHistory
 AltAttributes	Azurah	LibAddonMenu-2.0	LibGamepad	LibHarvensAddonSettings	LibVotans
@@ -131,7 +131,7 @@ FishMap	LibHarvensAddonSettings
 FlexibleBars	LibCombatAlerts
 Forpl-KDA-Bar	LibAddonMenu-2.0
 FrenziedMomentumTracker	LibNotify
-FurnishingCatalog	JumpToSearch	ShoppingList
+FurnishingCatalog	JumpToSearch	LibConsoleLogger	ShoppingList
 FurnitureFinder	LibCharacterKnowledge
 FurnitureFinderLite	FurnitureFinder
 GamePadHelper	LibPriceCache	TSCPriceDataAPIPSEU	TSCPriceDataAPIPSNA	TSCPriceDataAPIXBEU	TSCPriceDataAPIXBNA	TamrielTradeCentre
@@ -281,7 +281,7 @@ PvPUAPatch	LibGroupBroadcast
 RagsToRiches	LibHarvensAddonSettings
 RainbowAOE	LibAddonMenu-2.0
 rallyingCryTracker	LibNotify
-RankedApi	LibHarvensAddonSettings
+RankedApi	LibAddonMenu-2.0	LibFights	LibHarvensAddonSettings	LibQRCode
 riposteTracker	LibNotify
 RolePlayMod	LibGPS
 Rolodex	LibAddonMenu-2.0
