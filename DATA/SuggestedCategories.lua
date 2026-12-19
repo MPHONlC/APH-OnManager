@@ -837,6 +837,7 @@ AoM.SuggestedCategories = {
 	["GuildEventsSorted"] = "Group, Guild & Friends",
 	["Guildflex"] = "Group, Guild & Friends",
 	["GuildHallButton"] = "Group, Guild & Friends",
+	["GuildHallTravel"] = "Group, Guild & Friends",
 	["GuildHistoryExactTime"] = "TradeSkill Mods",
 	["GuildInviteBlocker"] = "Group, Guild & Friends",
 	["GuildOrder"] = "Chat Mods",
