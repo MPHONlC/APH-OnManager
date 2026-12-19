@@ -700,6 +700,7 @@ AoM.SuggestedCategories = {
 	["FluffielsPanicBeams"] = "Raid Mods",
 	["FlysTimer"] = "Miscellaneous",
 	["FOB"] = "Unit Mods",
+	["FocusAbilities"] = "Action Bar Mods",
 	["FollowMe"] = "Group, Guild & Friends",
 	["Fontaccessibility"] = "Plug-Ins & Patches",
 	["FontChanger"] = "Plug-Ins & Patches",
