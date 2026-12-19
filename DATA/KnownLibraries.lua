@@ -146,7 +146,7 @@ LibHandler	3	0.0.3	3156	101033 101034	LibHandler	LibHandler
 LibHarvensAddonSettings	20202	2.2.2	584	101051 101052	LibHarvensAddonSettings	LHAS
 LibHistoire	1112	2.8.0	2817	101051 101052	LibHistoire	LibHistoire
 LibId64	28	1.0.1	3585	101045 101046	LibId64	LibId64
-LibImplex	25	25	4108	101049	LibImplex	LibImplex
+LibImplex	26	26	4108	101049	LibImplex	LibImplex
 LibInteriorDetection	44	1.3.7	4816	101051 101052	LibInteriorDetection	LibInteriorDetection
 LibItemLink	940	9.4.0	3855	100031 100032	LibItemLink	LibItemLink
 LibItemLinkDecoder	103	1.03	3265	101049 101050	LibItemLinkDecoder	LibItemLinkDecoder
