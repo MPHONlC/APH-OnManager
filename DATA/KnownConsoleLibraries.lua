@@ -37,7 +37,7 @@ LibCustomNames	20261214	2026-12-14	101049 101050	LibCustomNames	m00nyONE	5eaa0d9
 LibDateTime	32	1.2.0	101045 101046	LibDateTime	sirinsidiator	fc98f3c0-0b5a-4797-aaa4-379955c3310c
 LibDebugLogger	329	2.7.1	101051 101052	LibDebugLogger	sirinsidiator	031ddfc1-c44d-4452-ab48-42b7c429bc81
 LibDynamicMail	024	0.2.4	101050 101051	LibDynamicMail	saranicole1980	d98298fa-549a-4a02-ad04-7c3f0dc92445
-LibESQL	10000	HOTFIX 3.0.02	101049 101050 101051	LibESQL	Vixen_Hunny	358e5bc1-5cc6-461f-ac0f-fde2dfe327a3
+LibESQL	10101	HOTFIX 10.0.0	101049 101050 101051	LibESQL	Vixen_Hunny	358e5bc1-5cc6-461f-ac0f-fde2dfe327a3
 LibFights	10000	1.0.0	101047 101048	LibFights	Vixen_Hunny	8be171bd-c74f-44e8-811e-65bda3a42015
 LibFurnitureCatalogue	1002000	v1.2.0	101051 101052	LibFurnitureCatalogue	killerkev77	f3fd583d-fcc3-4b4b-a454-8f3743390934
 LibGamepad	107	1.0.8	101049	LibGamepad	YeOldeDragon	37661fa7-7702-4eeb-b3ed-7e840aa17647
@@ -49,7 +49,7 @@ LibGroupCombatStats	20261004	2026-10-04	101046 101047	LibGroupCombatStats	m00nyO
 LibGroupPotionCooldowns	20260111	2026-01-11-fix	101046 101047	LibGroupPotionCooldowns	m00nyONE	c75ace9c-ba19-4bce-b7b1-4793854c4754
 LibGroupResources	95	2.0.0	101048 101049	LibGroupResources	sirinsidiator	f55094d7-29e8-4a43-a3f5-bd748dda7c09
 LibGroupUIReload	95	2.0.0	101048 101049	LibGroupUIReload	sirinsidiator	e06117c8-dc48-479b-aa35-08555712f2ef
-LibHarvensAddonSettings	20202	2.2.2	101051 101052	LibHarvensAddonSettings	votan73	ff73a91e-28b3-476c-be2b-ac5e47d079eb
+LibHarvensAddonSettings	20203	2.2.3	101051 101052	LibHarvensAddonSettings	votan73	ff73a91e-28b3-476c-be2b-ac5e47d079eb
 LibHistoire	1112	2.8.0	101051 101052	LibHistoire	sirinsidiator	f7fc3e7c-b17d-47bd-915b-40c09291efb0
 LibId64	28	1.0.1	101045 101046	LibId64	sirinsidiator	0faeb5c6-5fc7-48bc-91c6-61d863d7bf6e
 LibItemLinkDecoder	103	1.03	101049 101050	LibItemLinkDecoder	Delte	03b27b8e-253d-4288-ba88-4340d56faeac
@@ -70,6 +70,7 @@ LibRadialMenu	9	9	101050	LibRadialMenu	M0R	f3dd1d3e-85df-448d-8d84-fdf6545dbebb
 LibRecipe	103	1.03	101045 101046	LibRecipe	Sharlikran	17071a4b-f373-41fa-8874-778672bae73c
 LibSalesHistory	5	LibSalesHistory-0.2.3-2026-12-17T003508	101051 101052	LibSalesHistory	clubwratt	ed22aa69-ba04-4e31-a49f-5a08a3ba1d2c
 LibSavedVars	60100	6.1-beta1	101050 101051	LibSavedVars	Shadowfen7	d1a95060-4ee7-4fc9-a0f1-681fe479c5b9
+LibSearch	10300	1.0.0	101051 101052	Libsearch	Vixen_Hunny	cc36328a-bde7-481d-abbd-e3cebc2502a2
 LibServerResetTime	200000	2.0.0	101049 101050	LibServerResetTime	code65536	d1e62d86-1a34-4727-8221-e23b1c5b7616
 LibSideQuestPins		v4	101048	Side Quests	0mniX	1ac2188b-1200-476b-a90c-6561a7d3b52a
 LibSlashCommander	45	1.2.0	101045 101046	LibSlashCommander	sirinsidiator	c0ae2cd5-69de-4e29-8be3-1607be88e54a

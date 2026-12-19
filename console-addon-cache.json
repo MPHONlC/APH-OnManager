@@ -207,8 +207,8 @@
    "isLibrary": "",
    "optionalDependsOn": "LibHarvensAddonSettings>=20201 LibAddonMenu-2.0 LibFights LibQRCode",
    "title": "Ranked ESO",
-   "updatedAt": 1797641907,
-   "version": "2.0.0"
+   "updatedAt": 1797688519,
+   "version": "4.0.0"
   },
   "06c46d53-3301-44b3-92fe-8d19165f5d93/MyCombatText": {
    "addOnVersion": "",
@@ -281,7 +281,7 @@
    "version": "0.0.5"
   },
   "0798cfcd-e028-41a6-a40d-fb1654087be8/ScoreboardRemastered": {
-   "addOnVersion": "1131",
+   "addOnVersion": "1143",
    "addonId": "0798cfcd-e028-41a6-a40d-fb1654087be8",
    "apiVersion": "101051",
    "author": "Vixen_Hunny",
@@ -291,8 +291,8 @@
    "isLibrary": "",
    "optionalDependsOn": "LibFights LibAddonMenu-2.0 LibHarvensAddonSettings",
    "title": "Scoreboard Remastered [BETA]",
-   "updatedAt": 1797631575,
-   "version": "16.0.0"
+   "updatedAt": 1797692721,
+   "version": "19.0.0"
   },
   "07abcedb-fa80-4064-afa8-408641a6e79e/GoldStandard": {
    "addOnVersion": "",
@@ -2409,18 +2409,18 @@
    "version": "1.0.1"
   },
   "358e5bc1-5cc6-461f-ac0f-fde2dfe327a3/LibESQL": {
-   "addOnVersion": "10000",
+   "addOnVersion": "10101",
    "addonId": "358e5bc1-5cc6-461f-ac0f-fde2dfe327a3",
    "apiVersion": "101049 101050 101051",
    "author": "Vixen_Hunny",
    "dependsOn": "",
-   "downloads": 673,
+   "downloads": 1091,
    "folder": "LibESQL",
    "isLibrary": "true",
    "optionalDependsOn": "",
    "title": "LibESQL",
-   "updatedAt": 1796548029,
-   "version": "HOTFIX 3.0.02"
+   "updatedAt": 1797692011,
+   "version": "HOTFIX 10.0.0"
   },
   "35b41333-fe07-42d9-b8f7-aa2f6b7c83cc/Leo_tracker_beta": {
    "addOnVersion": "",
@@ -8560,13 +8560,13 @@
    "apiVersion": "101050 101051",
    "author": "PinkBanther",
    "dependsOn": "",
-   "downloads": 1712,
+   "downloads": 1791,
    "folder": "PBsTranslate",
    "isLibrary": "",
    "optionalDependsOn": "LibHarvensAddonSettings>=20106 LibGroupBroadcast",
    "title": "PinkB's Translator",
-   "updatedAt": 1797672121,
-   "version": "1.28.0"
+   "updatedAt": 1797678196,
+   "version": "1.29.0"
   },
   "c49eb98c-6821-47de-9cb2-10b972d1a55f/FurnishingTracker": {
    "addOnVersion": "",
@@ -8917,6 +8917,20 @@
    "title": "Leo_status_panel_beta",
    "updatedAt": 1792308657,
    "version": "0.1.2"
+  },
+  "cc36328a-bde7-481d-abbd-e3cebc2502a2/LibSearch": {
+   "addOnVersion": "10300",
+   "addonId": "cc36328a-bde7-481d-abbd-e3cebc2502a2",
+   "apiVersion": "101051 101052",
+   "author": "Vixen_Hunny",
+   "dependsOn": "",
+   "downloads": 0,
+   "folder": "LibSearch",
+   "isLibrary": "true",
+   "optionalDependsOn": "",
+   "title": "Libsearch",
+   "updatedAt": 1797686417,
+   "version": "1.0.0"
   },
   "cc94a283-12a5-4e75-8e54-727d2ab6977c/PBsQuestTrackerFontChanger": {
    "addOnVersion": "",
@@ -9563,18 +9577,18 @@
    "version": "0.1.2"
   },
   "da37ddee-0a3a-403e-aee9-d45c9af8a488/DiabloFramesConsole": {
-   "addOnVersion": "4",
+   "addOnVersion": "5",
    "addonId": "da37ddee-0a3a-403e-aee9-d45c9af8a488",
-   "apiVersion": "101051",
+   "apiVersion": "101051 101052",
    "author": "RagePhoenix96",
    "dependsOn": "LibHarvensAddonSettings>=20008",
-   "downloads": 23,
+   "downloads": 201,
    "folder": "DiabloFramesConsole",
    "isLibrary": "",
    "optionalDependsOn": "",
    "title": "Diablo Frames Action Bar Console",
-   "updatedAt": 1791338495,
-   "version": "0.1.3"
+   "updatedAt": 1797682803,
+   "version": "0.1.4"
   },
   "da61ba59-9a71-4945-9af6-c39f6b8fa393/LazyOverlandChallenger": {
    "addOnVersion": "",
@@ -9729,6 +9743,20 @@
    "title": "Artaeum Group Tool",
    "updatedAt": 1772654024,
    "version": "6.1.3"
+  },
+  "dc821df5-234f-417f-9b89-d060fe3bb7b8/CriticalReload": {
+   "addOnVersion": "161",
+   "addonId": "dc821df5-234f-417f-9b89-d060fe3bb7b8",
+   "apiVersion": "101051 101052",
+   "author": "Vixen_Hunny",
+   "dependsOn": "",
+   "downloads": 5,
+   "folder": "CriticalReload",
+   "isLibrary": "",
+   "optionalDependsOn": "",
+   "title": "Error Protection",
+   "updatedAt": 1797691231,
+   "version": "4.0.0"
   },
   "dc853c4f-c4b9-4948-9774-c0093a25d836/SatuveRotationTrainer": {
    "addOnVersion": "",
@@ -10027,16 +10055,16 @@
   "e281d0bf-a7b6-4b0c-b4ff-78e38a6ed2f6/GroupKillFeed": {
    "addOnVersion": "",
    "addonId": "e281d0bf-a7b6-4b0c-b4ff-78e38a6ed2f6",
-   "apiVersion": "101049 101050",
+   "apiVersion": "101050 101051",
    "author": "SugaComa",
    "dependsOn": "LibHarvensAddonSettings",
-   "downloads": 3599,
+   "downloads": 4391,
    "folder": "GroupKillFeed",
    "isLibrary": "",
    "optionalDependsOn": "",
    "title": "Group Kill Feed",
-   "updatedAt": 1784497241,
-   "version": "1.6.2"
+   "updatedAt": 1797689988,
+   "version": "1.7.2"
   },
   "e2dbb014-9ae4-408e-9617-05161b5c9650/LibTextFilter": {
    "addOnVersion": "13",
@@ -11411,18 +11439,18 @@
    "version": "1.8.0"
   },
   "ff73a91e-28b3-476c-be2b-ac5e47d079eb/LibHarvensAddonSettings": {
-   "addOnVersion": "20202",
+   "addOnVersion": "20203",
    "addonId": "ff73a91e-28b3-476c-be2b-ac5e47d079eb",
    "apiVersion": "101051 101052",
    "author": "votan73",
    "dependsOn": "",
-   "downloads": 3056951,
+   "downloads": 3090363,
    "folder": "LibHarvensAddonSettings",
    "isLibrary": "true",
    "optionalDependsOn": "",
    "title": "LibHarvensAddonSettings",
-   "updatedAt": 1795957494,
-   "version": "2.2.2"
+   "updatedAt": 1797680338,
+   "version": "2.2.3"
   },
   "ffe303a8-aa0e-4c0c-a21f-62dcc0da1107/PointsofColor": {
    "addOnVersion": "262",
@@ -11550,7 +11578,7 @@
    "folders": [
     "RankedApi"
    ],
-   "version": "2.0.0"
+   "version": "4.0.0"
   },
   "06c46d53-3301-44b3-92fe-8d19165f5d93": {
    "folders": [
@@ -11590,7 +11618,7 @@
    "folders": [
     "ScoreboardRemastered"
    ],
-   "version": "16.0.0"
+   "version": "19.0.0"
   },
   "07abcedb-fa80-4064-afa8-408641a6e79e": {
    "folders": [
@@ -12518,7 +12546,7 @@
    "folders": [
     "LibESQL"
    ],
-   "version": "HOTFIX 3.0.02"
+   "version": "HOTFIX 10.0.0"
   },
   "35b41333-fe07-42d9-b8f7-aa2f6b7c83cc": {
    "folders": [
@@ -15167,7 +15195,7 @@
    "folders": [
     "PBsTranslate"
    ],
-   "version": "1.28.0"
+   "version": "1.29.0"
   },
   "c49eb98c-6821-47de-9cb2-10b972d1a55f": {
    "folders": [
@@ -15326,6 +15354,12 @@
     "Leo_status_panel"
    ],
    "version": "0.1.2"
+  },
+  "cc36328a-bde7-481d-abbd-e3cebc2502a2": {
+   "folders": [
+    "LibSearch"
+   ],
+   "version": "1.0.0"
   },
   "cc94a283-12a5-4e75-8e54-727d2ab6977c": {
    "folders": [
@@ -15617,7 +15651,7 @@
    "folders": [
     "DiabloFramesConsole"
    ],
-   "version": "0.1.3"
+   "version": "0.1.4"
   },
   "da61ba59-9a71-4945-9af6-c39f6b8fa393": {
    "folders": [
@@ -15685,6 +15719,12 @@
     "ArtaeumGroupTool"
    ],
    "version": "6.1.3"
+  },
+  "dc821df5-234f-417f-9b89-d060fe3bb7b8": {
+   "folders": [
+    "CriticalReload"
+   ],
+   "version": "4.0.0"
   },
   "dc853c4f-c4b9-4948-9774-c0093a25d836": {
    "folders": [
@@ -15830,7 +15870,7 @@
    "folders": [
     "GroupKillFeed"
    ],
-   "version": "1.6.2"
+   "version": "1.7.2"
   },
   "e2dbb014-9ae4-408e-9617-05161b5c9650": {
    "folders": [
@@ -16446,7 +16486,7 @@
    "folders": [
     "LibHarvensAddonSettings"
    ],
-   "version": "2.2.2"
+   "version": "2.2.3"
   },
   "ffe303a8-aa0e-4c0c-a21f-62dcc0da1107": {
    "folders": [

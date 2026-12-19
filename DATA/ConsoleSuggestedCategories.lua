@@ -156,6 +156,7 @@ LibRadialMenu	Libraries
 LibRecipe	Libraries
 LibSalesHistory	Libraries
 LibSavedVars	Libraries
+LibSearch	Libraries
 LibServerResetTime	Libraries
 LibSideQuestPins	Libraries
 LibSlashCommander	Libraries
