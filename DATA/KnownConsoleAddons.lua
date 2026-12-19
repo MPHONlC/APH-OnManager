@@ -38,7 +38,7 @@ AdvancedCruxTracker		v1.5	101050	Advanced Crux Tracker	j.hhh	7c2543a8-c08b-4c48-
 advancingYokedaTracker		1.3.3	101051	Advancing Yokeda Tracker	codeWarrior82	3cd8f841-6502-49d4-866c-a49b12a16460
 AdventurersToolkit	652	14.12.652	101048	Adventurer's Toolkit	Tekatsu	8ba040d8-fba0-4a01-aa63-4ee74dd2d1d6
 aeriesCryTracker		1.3.3	101051	Aerie's Cry Tracker	codeWarrior82	ad7a6e1f-ea28-463b-819f-fd0ce5f2395d
-AeternalGroupTools		1.13	101051	Aeternal Group Tools	Toudidef	e3fd2115-d944-4ad2-8694-31ddb87ddc08
+AeternalGroupTools		2.0.2	101051	Aeternal Group Tools	Toudidef	e3fd2115-d944-4ad2-8694-31ddb87ddc08
 ALCBenchmark	26120901	2026.12.09.01.04	101051 101052	ALC Benchmark	APH0NlC	e96f0d83-b3f0-47a8-a59a-2d6020816550
 AlchemyOpener	1	1.0.2	101046	Alchemy Opener	Vixen_Hunny	8f125308-c2a5-40e6-b249-d29e85f81020
 AlchemySurveyReroller	900	AlchemySurveyReroller-0.9.0-2026-12-18T201938	101051 101052	Alchemy Survey Reroller	clubwratt	a197319b-1e83-4063-8e11-b1e2351077a1
@@ -239,9 +239,9 @@ ESOCSkillPointFinder	7	0.1.6	101051	Skill Point Finder	Khazaril	da73e1a0-38b3-44
 ESOFantasy	40.0.0	v5.0.4	2.5.3.0	Battle Ground Rating (BGR)	m1lkst3ak	b6cb7ba1-4505-427c-811d-0a008aeb4e79
 EsoKR	1022	10.22	101049 101050	EsoKR	Sharlikran	b15376ba-5e02-4e7a-b5f8-249f644ad1ac
 EsoLiveToolbar		1.1.3	101050	EsoLiveToolbar	Eldibabalo	cce864e9-8d4b-4b05-b635-c68b101420de
-ESOMaxx		0.7.0-poc	101051	ESO Maxx	MaxxData	3c468395-8785-4af6-8f1b-166238ad8228
+ESOMaxx		0.8.0-poc	101051	ESO Maxx	MaxxData	3c468395-8785-4af6-8f1b-166238ad8228
 EsoPL		1.0.24	101051	EsoPL - Spolszczenie	tomkolp	10a87c9d-556d-4389-8952-629b42b5a3bc
-esoReport		1.6.7	101051	eso Report	codeWarrior82	52e26019-7e65-4ad8-9af6-bfdf51ef2bce
+esoReport		1.7.2	101051	eso Report	codeWarrior82	52e26019-7e65-4ad8-9af6-bfdf51ef2bce
 EsoTR		Rahaaden1.0.7	101049 101050 101051	Türkçe çeviri - ESOTR	XANTOSTR	56b19964-a32d-4e97-b922-6d446ff6b6fc
 EsoTR_Lite		TEST_LITE3	101049 101050 101051	ESOTR_TEST_MODUL	XANTOSTR	cbc2e748-501a-4137-8faa-cabf349da2d7
 ESQL	10000	3.0.00	101049 101050	ESQL	Vixen_Hunny	87e2599d-75fd-4fc9-94cd-630ad0c04a8b
@@ -742,7 +742,7 @@ TrueFlagCaptureMover		1.2	101051	True Flag Capture Mover	Toudidef	4c1cca0d-7e48-
 TrueImperialCity		1.0	101051	True Imperial City	Toudidef	c40020bb-db86-45ee-a1cc-09c84b39be29
 TrueOptionsPannelMover		1.1	101051	True Options Pannel Mover	Toudidef	e432e963-6c1d-4e4c-b9b9-491f51ff8d07
 TruePvPAlert		0.2	101051	True PvP Alert	Toudidef	b350c4f1-bcd0-475f-9e3e-2e12732fa9fc
-TruePvPRatio		1.15	101051	True PvP Ratio	Toudidef	309e8628-9a7c-45a6-8a1d-c87738ff8757
+TruePvPRatio		2.0.1	101051	True PvP Ratio	Toudidef	309e8628-9a7c-45a6-8a1d-c87738ff8757
 TrueRessourceBars		1.5	101051	True Ressource Bars	Toudidef	047a332e-1f48-4610-ac9c-72fc6b0fabc7
 TrueReticle		1.3	101051	TrueReticle	Toudidef	f9506e69-c90e-42e8-bef8-115490c59348
 TrueReticle2		2.2	101051	True Reticle 2.0	Toudidef	2e985373-cd04-4a3e-855f-4f8a4ada4d76
