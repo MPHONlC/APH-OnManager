@@ -6651,18 +6651,18 @@
    "version": "SatchelExchange-0.16.3-2026-12-16T011915"
   },
   "982ca695-d9e5-4825-84f3-5ff2f5de785a/GuildMarket": {
-   "addOnVersion": "300",
+   "addOnVersion": "303",
    "addonId": "982ca695-d9e5-4825-84f3-5ff2f5de785a",
    "apiVersion": "101051 101052",
    "author": "clubwratt",
    "dependsOn": "SmartTrader ShoppingList LibSalesHistory>=2",
-   "downloads": 125,
+   "downloads": 127,
    "folder": "GuildMarket",
    "isLibrary": "",
    "optionalDependsOn": "LibConsoleLogger TSCPriceFetcher2 LibRadialMenu",
    "title": "dev sandbox 7",
-   "updatedAt": 1797752032,
-   "version": "GuildMarketDev-1.0.81-2026-12-19T233342"
+   "updatedAt": 1797802549,
+   "version": "GuildMarketDev-1.0.84-2026-12-20T133539"
   },
   "989b1df5-3c15-479c-b13d-a42ed8b45214/CombatRecap": {
    "addOnVersion": "9",
@@ -7028,6 +7028,20 @@
    "updatedAt": 1797311417,
    "version": "2.3.1"
   },
+  "a0fedda4-72a9-462d-9609-40034e18d3ec/RaviBlock": {
+   "addOnVersion": "10000",
+   "addonId": "a0fedda4-72a9-462d-9609-40034e18d3ec",
+   "apiVersion": "101051",
+   "author": "iwillzoggen5822",
+   "dependsOn": "",
+   "downloads": 1,
+   "folder": "RaviBlock",
+   "isLibrary": "",
+   "optionalDependsOn": "",
+   "title": "raviblock",
+   "updatedAt": 1797803831,
+   "version": "1"
+  },
   "a10a8862-6862-4916-a685-c75f5a098637/LeadReminder": {
    "addOnVersion": "002",
    "addonId": "a10a8862-6862-4916-a685-c75f5a098637",
@@ -7125,20 +7139,6 @@
    "title": "Aldrens Movable UI",
    "updatedAt": 1790648272,
    "version": "2.4.11"
-  },
-  "a283e0ce-2e5a-43a8-b5a9-7d2ef01653e1/XBuildNavigator": {
-   "addOnVersion": "1000",
-   "addonId": "a283e0ce-2e5a-43a8-b5a9-7d2ef01653e1",
-   "apiVersion": "101051 101052",
-   "author": "iwillzoggen5822",
-   "dependsOn": "",
-   "downloads": 1,
-   "folder": "XBuildNavigator",
-   "isLibrary": "",
-   "optionalDependsOn": "LibSets LibHarvensAddonSettings LibVotans",
-   "title": "xbuild8.2",
-   "updatedAt": 1797788199,
-   "version": "0.8.2"
   },
   "a2a9a715-4e28-49e9-9b50-446b33917287/LazyConfirmPatch": {
    "addOnVersion": "100",
@@ -8343,6 +8343,20 @@
    "title": "Data Collection",
    "updatedAt": 1797539269,
    "version": "1.5.0"
+  },
+  "be628a80-a5cb-4138-b446-996f8835ce94/XBuildNavigator": {
+   "addOnVersion": "1000",
+   "addonId": "be628a80-a5cb-4138-b446-996f8835ce94",
+   "apiVersion": "101051 101052",
+   "author": "iwillzoggen5822",
+   "dependsOn": "",
+   "downloads": 0,
+   "folder": "XBuildNavigator",
+   "isLibrary": "",
+   "optionalDependsOn": "LibSets LibHarvensAddonSettings LibVotans",
+   "title": "ravibar",
+   "updatedAt": 1797805707,
+   "version": "11"
   },
   "be74c988-2267-4f01-a4e5-c54cbf6aba19/SurveyResetter": {
    "addOnVersion": "",
@@ -14444,7 +14458,7 @@
    "folders": [
     "GuildMarket"
    ],
-   "version": "GuildMarketDev-1.0.81-2026-12-19T233342"
+   "version": "GuildMarketDev-1.0.84-2026-12-20T133539"
   },
   "989b1df5-3c15-479c-b13d-a42ed8b45214": {
    "folders": [
@@ -14602,6 +14616,12 @@
    ],
    "version": "2.3.1"
   },
+  "a0fedda4-72a9-462d-9609-40034e18d3ec": {
+   "folders": [
+    "RaviBlock"
+   ],
+   "version": "1"
+  },
   "a10a8862-6862-4916-a685-c75f5a098637": {
    "folders": [
     "LeadReminder"
@@ -14644,13 +14664,6 @@
     "MovableHUD"
    ],
    "version": "2.4.11"
-  },
-  "a283e0ce-2e5a-43a8-b5a9-7d2ef01653e1": {
-   "folders": [
-    "XBuildNavigator",
-    "XBuildNavigator"
-   ],
-   "version": "0.8.2"
   },
   "a2a9a715-4e28-49e9-9b50-446b33917287": {
    "folders": [
@@ -15148,6 +15161,13 @@
     "DataCollection"
    ],
    "version": "1.5.0"
+  },
+  "be628a80-a5cb-4138-b446-996f8835ce94": {
+   "folders": [
+    "XBuildNavigator",
+    "XBuildNavigator"
+   ],
+   "version": "11"
   },
   "be74c988-2267-4f01-a4e5-c54cbf6aba19": {
    "folders": [

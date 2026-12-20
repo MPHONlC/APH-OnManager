@@ -310,7 +310,7 @@ GroupUltimateReadyTracker	223	19	101051	Group ulti Tracker	DaveeMafiaa	6cd30839-
 GrumpysLarcenistTracker		1.1.0	101050	Grumpy's Larcenist Tracker	ethilin	247c8a28-fdfb-4ffc-9bb8-21c4fd1a01da
 GrumpysSimplePlayTimeConsole		1.0.4	101049 101050	Grumpy's Simple Playtime	ethilin	118c6c05-d955-4eff-b2de-a1e171ee1215
 GuildActivityTracker		4.2.2	101047	Guild Activity Tracker	Eldibabalo	f0873593-4222-438e-8d90-019fa403178b
-GuildMarket	300	GuildMarketDev-1.0.81-2026-12-19T233342	101051 101052	dev sandbox 7	clubwratt	982ca695-d9e5-4825-84f3-5ff2f5de785a
+GuildMarket	303	GuildMarketDev-1.0.84-2026-12-20T133539	101051 101052	dev sandbox 7	clubwratt	982ca695-d9e5-4825-84f3-5ff2f5de785a
 GuildMarketScannerDev	300	v1.3.0	101051	Tamriel Collections – Guild Market Scanner	MajesticMinxi	f419b0e2-e53c-4875-bcf2-5bf0e372218b
 GuildNameTicker		GuildNameTicker-0.5.0-2026-10-17T152007	101050	Guild Name Ticker	clubwratt	cfca5ccd-3799-4e8b-9607-99f4f175a2df
 GuildSalesJournal		0.2.26	101049 101050	GuildSalesJournal	SugaComa	13c6152d-1296-46e6-8b14-b42b77bb68df
@@ -616,6 +616,7 @@ RandoMote		1.6.3	101048 101049 101050	RandoMote	Springpeace2575	17d96254-a61a-4b
 RandoMoteDev		1.8.0	101048 101049 101050	RandoMote (Dev)	Springpeace2575	b1a7539b-4888-4ad6-b04c-28000d99976d
 RankedApi		4.0.0	101051 101052	Ranked ESO	Vixen_Hunny	06b58b33-1266-4f6e-b444-8ca5bfb031e6
 RareFishTracker		1.43.0	101049 101050	Rare Fish Tracker	votan73	8dc100fb-6c43-4ea7-ba01-1a23d306e216
+RaviBlock	10000	1	101051	raviblock	iwillzoggen5822	a0fedda4-72a9-462d-9609-40034e18d3ec
 RearOpportunities	19	v0.0.19⁠	101051 101052	Rear Opportunities (ROA)	Technyc05	57c23405-d766-4c31-8bd7-c1ac8898be38
 Rebar	71	REBAR 4.0.0	101044	Rebar	Vixen_Hunny	1e6ecfd4-9947-49dc-9392-c5fab2256ab2
 RecoveryTracker	1.0.0	1.6.1	101046	RecoveryTracker	Vixen_Hunny	c8397663-7bee-4e0b-89de-16dcf5c029d7
@@ -796,7 +797,7 @@ WritLedger	10201	tr	101051 101052	Writ Ledger	Rogue0rbit	c4de2daa-9d9b-4dbb-acd7
 WritPrice	5220	52.20	101051 101052	WritPrice	Gamer_sa22	20d33141-7896-4ba2-9a65-348314a2ed9c
 WritReady	2	2.13	101050	MWeyes	dicen9	0bb2a403-2da7-4c0d-8546-7957cbc8735b
 WWDpad	25	0.7.10	101052	WWDpad	FiNk3F13	21a2a61f-e085-4a88-b299-587a33bff1f5
-XBuildNavigator	1000	0.8.2	101051 101052	xbuild8.2	iwillzoggen5822	a283e0ce-2e5a-43a8-b5a9-7d2ef01653e1
+XBuildNavigator	1000	11	101051 101052	ravibar	iwillzoggen5822	be628a80-a5cb-4138-b446-996f8835ce94
 XBuildNavigator0.4.2	4000	0.4.2	101051 101052	xBuild4.2	iwillzoggen5822	74aa65b8-b3ab-4967-b56e-71fc5749199e
 YeOldeInfos	202	2.0.2	101049	YeOlde-Infos	YeOldeDragon	1987390f-3dbd-407c-996d-aa3ef3ad9773
 Zaji	3	1.0.2	101050 101051	Zaji	TheGreyWolf98	ee217f7c-81b5-40dc-beb5-a6a184260d9d
