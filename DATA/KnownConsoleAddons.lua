@@ -159,6 +159,7 @@ CollectThemAll		1.2.2	101048 101049 101050	Collect Them All	Springpeace2575	7516
 CombatAlerts	207040	2.7.4	101051 101052	Code's Combat Alerts	code65536	fe065445-3217-4a76-8932-23a0a1c9c16c
 CombatBar	30500	v3.5.0	101050	Combat Bar	Bucketmore	e7fa5b62-6312-4a1b-80ea-b30ff284595a
 CombatFPSBooster	10505	1.5.5	101050 101051	Tetsu's Combat FPS Booster	Tetsurion	2edefdf7-97a0-476e-98a0-f76c40976159
+CombatGuildChatHide	1	V1.0.0	101050 101051	Combat Guild Chat Hide	Bucketmore	2f50dc7c-7337-4d98-879a-065b28f9fb73
 CombatIntel	206	v0.8	101051 101052	Combat Intel	m1lkst3ak	3cf277b0-912b-487a-8849-fed141b66e38
 CombatMascot	32	V6.1	101048 101049 101050 101051	Combat Mascot	Bucketmore	1496058e-eb41-4f99-bc99-591195752a8e
 CombatRecap	9	1.0.2	101050 101051	Combat Recap	TheGreyWolf98	989b1df5-3c15-479c-b13d-a42ed8b45214
@@ -293,7 +294,7 @@ GoldStandard		v1.9	101050	Gold Standard	m1lkst3ak	07abcedb-fa80-4064-afa8-408641
 gorethiefTracker		1.1.4	101051	Gorethief Tracker	codeWarrior82	6077d87d-fafc-431b-9380-f25348d7b430
 GoronDev		0.0.2	101047 101048	Goron Dev	goron_spice	4ff8232a-3b96-4a66-8401-dad48e8b5301
 GottaOpenEmAll		1.0.1	101048 101049	Gotta Open 'em all!	Eldibabalo	c8456e9d-2e93-40d9-a266-88d0ad1f9332
-GrilloGamepad	602	0.6.2	101051	Grillo UI	ElTioGrillo	4e3c5175-19fd-4274-b147-6e0fa81a803a
+GrilloGamepad	705	0.7.5	101051	Grillo UI	ElTioGrillo	4e3c5175-19fd-4274-b147-6e0fa81a803a
 GroupBearings	1	0.1.1	101051 101052	Group Bearings	absolventR3M	e67de641-75bf-4db4-a98c-86b854bc23f6
 GroupBuffPanels	203030	2.3.3	101050 101051	Group Buff Panels	code65536	da882875-d281-47d4-b525-aa19f4f40875
 GroupEncore		0.1.3	101049 101050	GroupEncore	SugaComa	6a072e95-965d-4368-9c0f-196d198ad5dd
@@ -358,7 +359,7 @@ KDRTracker		1	101050 101051	DaveeKDR	DaveeMafiaa	84fad8c0-9712-446a-9fff-e8bf44a
 KhajiitFengShui	137	1.3.7	101050 101051	Khajiit Feng Shui	Dack.Janiels	cae51d07-5b11-4feb-ab79-11e17ca47dca
 KhajiitVoice		4.2	101049	Speak Like Khajiit	YFNatey	8edcdae2-d71b-4fb8-b99c-7d1fca55bfb2
 KillCount	3100	new	101049 101050	Kill Count	Dreadazar	29b689fc-d75c-432c-adfa-691d46ddf847
-LastRites	10112	1.1.12	101050 101051	Last Rites	SugaComa	e5420ffd-20f0-4b92-b30a-d74e81cd5e28
+LastRites	10114	1.1.14	101050 101051	Last Rites	SugaComa	e5420ffd-20f0-4b92-b30a-d74e81cd5e28
 LazyAlchemyLearner	116.1	4	101051 101052	Beta Dolg Alch	Dolgubon	2711aec8-a92b-4dae-97c9-096e8d72bf16
 LazyConfirm		1.0.4	101045 101046	Lazy Confirm (and delete)	Dolgubon	8fbbe7ae-8178-4e35-9755-3cafefd42095
 LazyConfirmPatch	100	LazyConfirmPatch-0.1.0-2026-11-24T163208	101050 101051	Lazy Confirm (Patch)	clubwratt	a2a9a715-4e28-49e9-9b50-446b33917287
@@ -795,11 +796,10 @@ WritLedger	10201	tr	101051 101052	Writ Ledger	Rogue0rbit	c4de2daa-9d9b-4dbb-acd7
 WritPrice	5220	52.20	101051 101052	WritPrice	Gamer_sa22	20d33141-7896-4ba2-9a65-348314a2ed9c
 WritReady	2	2.13	101050	MWeyes	dicen9	0bb2a403-2da7-4c0d-8546-7957cbc8735b
 WWDpad	25	0.7.10	101052	WWDpad	FiNk3F13	21a2a61f-e085-4a88-b299-587a33bff1f5
-XBuildNavigator	1000	0.6	101051 101052	ravibar	iwillzoggen5822	2bda0968-f566-4e2c-adec-8562b6548e2b
+XBuildNavigator	1000	0.0.8	101051 101052	ravibar	iwillzoggen5822	13fd16a7-d2c5-431a-b6d7-8a69a9ee8aff
 YeOldeInfos	202	2.0.2	101049	YeOlde-Infos	YeOldeDragon	1987390f-3dbd-407c-996d-aa3ef3ad9773
 Zaji	3	1.0.2	101050 101051	Zaji	TheGreyWolf98	ee217f7c-81b5-40dc-beb5-a6a184260d9d
 ZenMode		ZenMode-0.4.3-2026-12-17T210046	101051 101052	Zen Mode	clubwratt	50f4bf90-eb23-4a49-bc11-f66647088d91
-ZeraXboxFull	10217	1.16.1	101051	Zera UI – Xbox Series (Unofficial Beta)	ElTioGrillo	a2872b6c-b1b7-4233-bc38-cdf398e9bcce
 ZoneMountSwitcher	110	1.1.0	101046 101047	Zone Mount and Pet Switcher	MadeByQwerty	03172246-c90c-4b8b-9821-06a74a01ce96
 ZoneSweep	10	0.5.2	101050 101051	ZoneSweep	TheGreyWolf98	442cb9b3-e5a9-4cf0-a01f-df3af415e92a
 ZoomInFurther		1.4.5	101050 101051	ZoomInFurther	murphyx	e748a1af-bca6-470d-be77-d5e7ab432006

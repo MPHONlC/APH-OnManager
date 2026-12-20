@@ -868,6 +868,20 @@
    "updatedAt": 1773067405,
    "version": "1.3.4"
   },
+  "13fd16a7-d2c5-431a-b6d7-8a69a9ee8aff/XBuildNavigator": {
+   "addOnVersion": "1000",
+   "addonId": "13fd16a7-d2c5-431a-b6d7-8a69a9ee8aff",
+   "apiVersion": "101051 101052",
+   "author": "iwillzoggen5822",
+   "dependsOn": "",
+   "downloads": 0,
+   "folder": "XBuildNavigator",
+   "isLibrary": "",
+   "optionalDependsOn": "LibSets LibHarvensAddonSettings LibVotans",
+   "title": "ravibar",
+   "updatedAt": 1797779321,
+   "version": "0.0.8"
+  },
   "1428d8ab-7f1f-4741-833a-93180287dd09/WeaveDelays": {
    "addOnVersion": "105",
    "addonId": "1428d8ab-7f1f-4741-833a-93180287dd09",
@@ -1988,20 +2002,6 @@
    "updatedAt": 1789141773,
    "version": "1"
   },
-  "2bda0968-f566-4e2c-adec-8562b6548e2b/XBuildNavigator": {
-   "addOnVersion": "1000",
-   "addonId": "2bda0968-f566-4e2c-adec-8562b6548e2b",
-   "apiVersion": "101051 101052",
-   "author": "iwillzoggen5822",
-   "dependsOn": "",
-   "downloads": 0,
-   "folder": "XBuildNavigator",
-   "isLibrary": "",
-   "optionalDependsOn": "LibSets LibHarvensAddonSettings LibVotans",
-   "title": "ravibar",
-   "updatedAt": 1797733461,
-   "version": "0.6"
-  },
   "2bf3c6a5-adf1-407e-8e3a-47b49f92d9fc/PBsTargetPlayer": {
    "addOnVersion": "",
    "addonId": "2bf3c6a5-adf1-407e-8e3a-47b49f92d9fc",
@@ -2155,6 +2155,20 @@
    "title": "EasyMark",
    "updatedAt": 1791302833,
    "version": "1.1.0"
+  },
+  "2f50dc7c-7337-4d98-879a-065b28f9fb73/CombatGuildChatHide": {
+   "addOnVersion": "1",
+   "addonId": "2f50dc7c-7337-4d98-879a-065b28f9fb73",
+   "apiVersion": "101050 101051",
+   "author": "Bucketmore",
+   "dependsOn": "LibAddonMenu-2.0",
+   "downloads": 1,
+   "folder": "CombatGuildChatHide",
+   "isLibrary": "",
+   "optionalDependsOn": "",
+   "title": "Combat Guild Chat Hide",
+   "updatedAt": 1797771160,
+   "version": "V1.0.0"
   },
   "2f8a0754-ae3b-42c9-ad8a-90fd7b23daf5/EsoBR": {
    "addOnVersion": "",
@@ -3613,18 +3627,18 @@
    "version": "1.0.3"
   },
   "4e3c5175-19fd-4274-b147-6e0fa81a803a/GrilloGamepad": {
-   "addOnVersion": "602",
+   "addOnVersion": "705",
    "addonId": "4e3c5175-19fd-4274-b147-6e0fa81a803a",
    "apiVersion": "101051",
    "author": "ElTioGrillo",
    "dependsOn": "LibHarvensAddonSettings LibAddonMenu-2.0>=43",
-   "downloads": 1,
+   "downloads": 2,
    "folder": "GrilloGamepad",
    "isLibrary": "",
    "optionalDependsOn": "",
    "title": "Grillo UI",
-   "updatedAt": 1797747339,
-   "version": "0.6.2"
+   "updatedAt": 1797777510,
+   "version": "0.7.5"
   },
   "4e562dc4-090e-42a9-9a27-6c9ef5e1daee/CBStampOfManufacture": {
    "addOnVersion": "1",
@@ -7112,20 +7126,6 @@
    "updatedAt": 1790648272,
    "version": "2.4.11"
   },
-  "a2872b6c-b1b7-4233-bc38-cdf398e9bcce/ZeraXboxFull": {
-   "addOnVersion": "10217",
-   "addonId": "a2872b6c-b1b7-4233-bc38-cdf398e9bcce",
-   "apiVersion": "101051",
-   "author": "ElTioGrillo",
-   "dependsOn": "LibHarvensAddonSettings LibAddonMenu-2.0>=43",
-   "downloads": 0,
-   "folder": "ZeraXboxFull",
-   "isLibrary": "",
-   "optionalDependsOn": "",
-   "title": "Zera UI \u2013 Xbox Series (Unofficial Beta)",
-   "updatedAt": 1797741182,
-   "version": "1.16.1"
-  },
   "a2a9a715-4e28-49e9-9b50-446b33917287/LazyConfirmPatch": {
    "addOnVersion": "100",
    "addonId": "a2a9a715-4e28-49e9-9b50-446b33917287",
@@ -10207,18 +10207,18 @@
    "version": "v1"
   },
   "e5420ffd-20f0-4b92-b30a-d74e81cd5e28/LastRites": {
-   "addOnVersion": "10112",
+   "addOnVersion": "10114",
    "addonId": "e5420ffd-20f0-4b92-b30a-d74e81cd5e28",
    "apiVersion": "101050 101051",
    "author": "SugaComa",
    "dependsOn": "",
-   "downloads": 30,
+   "downloads": 33,
    "folder": "LastRites",
    "isLibrary": "False",
    "optionalDependsOn": "LibHarvensAddonSettings",
    "title": "Last Rites",
-   "updatedAt": 1797730063,
-   "version": "1.1.12"
+   "updatedAt": 1797776209,
+   "version": "1.1.14"
   },
   "e54271d9-a6d8-4004-8e2a-6f8ddb3a4045/LibGPS": {
    "addOnVersion": "73",
@@ -11918,6 +11918,13 @@
    ],
    "version": "1.3.4"
   },
+  "13fd16a7-d2c5-431a-b6d7-8a69a9ee8aff": {
+   "folders": [
+    "XBuildNavigator",
+    "XBuildNavigator"
+   ],
+   "version": "0.0.8"
+  },
   "1428d8ab-7f1f-4741-833a-93180287dd09": {
    "folders": [
     "WeaveDelays"
@@ -12402,13 +12409,6 @@
    ],
    "version": "1"
   },
-  "2bda0968-f566-4e2c-adec-8562b6548e2b": {
-   "folders": [
-    "XBuildNavigator",
-    "XBuildNavigator"
-   ],
-   "version": "0.6"
-  },
   "2bf3c6a5-adf1-407e-8e3a-47b49f92d9fc": {
    "folders": [
     "PBsTargetPlayer"
@@ -12475,6 +12475,12 @@
     "EasyMark"
    ],
    "version": "1.1.0"
+  },
+  "2f50dc7c-7337-4d98-879a-065b28f9fb73": {
+   "folders": [
+    "CombatGuildChatHide"
+   ],
+   "version": "V1.0.0"
   },
   "2f8a0754-ae3b-42c9-ad8a-90fd7b23daf5": {
    "folders": [
@@ -13094,7 +13100,7 @@
    "folders": [
     "GrilloGamepad"
    ],
-   "version": "0.6.2"
+   "version": "0.7.5"
   },
   "4e562dc4-090e-42a9-9a27-6c9ef5e1daee": {
    "folders": [
@@ -14626,12 +14632,6 @@
    ],
    "version": "2.4.11"
   },
-  "a2872b6c-b1b7-4233-bc38-cdf398e9bcce": {
-   "folders": [
-    "ZeraXboxFull"
-   ],
-   "version": "1.16.1"
-  },
   "a2a9a715-4e28-49e9-9b50-446b33917287": {
    "folders": [
     "LazyConfirmPatch"
@@ -15980,7 +15980,7 @@
    "folders": [
     "LastRites"
    ],
-   "version": "1.1.12"
+   "version": "1.1.14"
   },
   "e54271d9-a6d8-4004-8e2a-6f8ddb3a4045": {
    "folders": [
