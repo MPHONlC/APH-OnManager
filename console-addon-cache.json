@@ -1988,6 +1988,20 @@
    "updatedAt": 1789141773,
    "version": "1"
   },
+  "2bda0968-f566-4e2c-adec-8562b6548e2b/XBuildNavigator": {
+   "addOnVersion": "1000",
+   "addonId": "2bda0968-f566-4e2c-adec-8562b6548e2b",
+   "apiVersion": "101051 101052",
+   "author": "iwillzoggen5822",
+   "dependsOn": "",
+   "downloads": 0,
+   "folder": "XBuildNavigator",
+   "isLibrary": "",
+   "optionalDependsOn": "LibSets LibHarvensAddonSettings LibVotans",
+   "title": "ravibar",
+   "updatedAt": 1797733461,
+   "version": "0.6"
+  },
   "2bf3c6a5-adf1-407e-8e3a-47b49f92d9fc/PBsTargetPlayer": {
    "addOnVersion": "",
    "addonId": "2bf3c6a5-adf1-407e-8e3a-47b49f92d9fc",
@@ -2764,13 +2778,13 @@
    "apiVersion": "101051",
    "author": "MaxxData",
    "dependsOn": "LibHarvensAddonSettings",
-   "downloads": 21,
+   "downloads": 25,
    "folder": "ESOMaxx",
    "isLibrary": "",
    "optionalDependsOn": "",
    "title": "ESO Maxx",
-   "updatedAt": 1797717233,
-   "version": "0.11.0-poc"
+   "updatedAt": 1797739742,
+   "version": "0.14.0-poc"
   },
   "3c805ef7-47fe-43a7-b480-52342549e9f4/CustomCompassPins": {
    "addOnVersion": "137",
@@ -3597,6 +3611,20 @@
    "title": "LibGetText",
    "updatedAt": 1746127229,
    "version": "1.0.3"
+  },
+  "4e3c5175-19fd-4274-b147-6e0fa81a803a/GrilloGamepad": {
+   "addOnVersion": "501",
+   "addonId": "4e3c5175-19fd-4274-b147-6e0fa81a803a",
+   "apiVersion": "101051",
+   "author": "ElTioGrillo",
+   "dependsOn": "LibHarvensAddonSettings LibAddonMenu-2.0>=43",
+   "downloads": 0,
+   "folder": "GrilloGamepad",
+   "isLibrary": "",
+   "optionalDependsOn": "",
+   "title": "Grillo UI",
+   "updatedAt": 1797741266,
+   "version": "0.5.1"
   },
   "4e562dc4-090e-42a9-9a27-6c9ef5e1daee/CBStampOfManufacture": {
    "addOnVersion": "1",
@@ -4817,18 +4845,18 @@
    "version": "1.9.10"
   },
   "6bd5f4ac-b518-489a-b1b8-31811650b446/LibConsoleLogger": {
-   "addOnVersion": "902",
+   "addOnVersion": "903",
    "addonId": "6bd5f4ac-b518-489a-b1b8-31811650b446",
    "apiVersion": "101051 101052",
    "author": "clubwratt",
    "dependsOn": "",
-   "downloads": 225,
+   "downloads": 232,
    "folder": "LibConsoleLogger",
    "isLibrary": "true",
    "optionalDependsOn": "LibHarvensAddonSettings",
    "title": "LibConsoleLogger",
-   "updatedAt": 1797664716,
-   "version": "LibConsoleLogger-0.9.2-2026-12-18T231828"
+   "updatedAt": 1797736107,
+   "version": "LibConsoleLogger-0.9.3-2026-12-19T190816"
   },
   "6c2f0adf-9ca4-4dc4-bd4f-e1f6f5059665/StaggerTracker": {
    "addOnVersion": "",
@@ -5165,6 +5193,20 @@
    "title": "Gamepad Mini Chat Tabs",
    "updatedAt": 1792253010,
    "version": "1.0.6"
+  },
+  "75673007-c2e5-4a0f-aa45-8b405f4527c8/PBsItemSearch": {
+   "addOnVersion": "1",
+   "addonId": "75673007-c2e5-4a0f-aa45-8b405f4527c8",
+   "apiVersion": "101050 101051",
+   "author": "PinkBanther",
+   "dependsOn": "",
+   "downloads": 0,
+   "folder": "PBsItemSearch",
+   "isLibrary": "",
+   "optionalDependsOn": "LibHarvensAddonSettings>=20106",
+   "title": "PinkB's ItemSearch",
+   "updatedAt": 1797721913,
+   "version": "0.1.0"
   },
   "756d3118-70ee-4ed7-a49e-5217da36e5fe/LibCombatAlerts": {
    "addOnVersion": "010000",
@@ -6441,18 +6483,18 @@
    "version": "1.0.18"
   },
   "94bc4d4b-c591-40ac-9ac2-67a222c55f83/BadBatch": {
-   "addOnVersion": "1520",
+   "addOnVersion": "1540",
    "addonId": "94bc4d4b-c591-40ac-9ac2-67a222c55f83",
    "apiVersion": "101051 101052",
    "author": "RustedHulk",
    "dependsOn": "",
-   "downloads": 418,
+   "downloads": 455,
    "folder": "BadBatch",
    "isLibrary": "",
    "optionalDependsOn": "LibHarvensAddonSettings LibVotans",
    "title": "The Bad Batch",
-   "updatedAt": 1797717682,
-   "version": " 1.5.2"
+   "updatedAt": 1797720407,
+   "version": "1.5.4"
   },
   "9526cff9-d7f1-4c3c-a96b-aecfb0daa347/feedingFrenzyTracker": {
    "addOnVersion": "",
@@ -6581,7 +6623,7 @@
    "version": "SatchelExchange-0.16.3-2026-12-16T011915"
   },
   "982ca695-d9e5-4825-84f3-5ff2f5de785a/GuildMarket": {
-   "addOnVersion": "292",
+   "addOnVersion": "293",
    "addonId": "982ca695-d9e5-4825-84f3-5ff2f5de785a",
    "apiVersion": "101051 101052",
    "author": "clubwratt",
@@ -6591,8 +6633,8 @@
    "isLibrary": "",
    "optionalDependsOn": "LibConsoleLogger TSCPriceFetcher2 LibRadialMenu",
    "title": "dev sandbox 7",
-   "updatedAt": 1797660106,
-   "version": "GuildMarketDev-1.0.73-2026-12-18T220136"
+   "updatedAt": 1797740074,
+   "version": "GuildMarketDev-1.0.74-2026-12-19T201424"
   },
   "989b1df5-3c15-479c-b13d-a42ed8b45214/CombatRecap": {
    "addOnVersion": "9",
@@ -7055,6 +7097,20 @@
    "title": "Aldrens Movable UI",
    "updatedAt": 1790648272,
    "version": "2.4.11"
+  },
+  "a2872b6c-b1b7-4233-bc38-cdf398e9bcce/ZeraXboxFull": {
+   "addOnVersion": "10217",
+   "addonId": "a2872b6c-b1b7-4233-bc38-cdf398e9bcce",
+   "apiVersion": "101051",
+   "author": "ElTioGrillo",
+   "dependsOn": "LibHarvensAddonSettings LibAddonMenu-2.0>=43",
+   "downloads": 0,
+   "folder": "ZeraXboxFull",
+   "isLibrary": "",
+   "optionalDependsOn": "",
+   "title": "Zera UI \u2013 Xbox Series (Unofficial Beta)",
+   "updatedAt": 1797741182,
+   "version": "1.16.1"
   },
   "a2a9a715-4e28-49e9-9b50-446b33917287/LazyConfirmPatch": {
    "addOnVersion": "100",
@@ -8770,13 +8826,13 @@
    "apiVersion": "101051",
    "author": "Unfounded_Puppy3",
    "dependsOn": "LibHarvensAddonSettings",
-   "downloads": 2,
+   "downloads": 5,
    "folder": "MyOmBuffHUD",
    "isLibrary": "",
    "optionalDependsOn": "",
    "title": "MyOmBuffHUD",
-   "updatedAt": 1797581258,
-   "version": "2.0.0"
+   "updatedAt": 1797728485,
+   "version": "2.0.1"
   },
   "c8ff27a5-4393-43c9-a816-b912384fdb2d/TamrielCollectionsStylePages": {
    "addOnVersion": "1101",
@@ -8821,18 +8877,18 @@
    "version": "4.2 - Online logs hotfix"
   },
   "ca0d62e7-58ab-4ea4-9729-f139cb28a64d/LoreLibrary": {
-   "addOnVersion": "01000144",
+   "addOnVersion": "01000145",
    "addonId": "ca0d62e7-58ab-4ea4-9729-f139cb28a64d",
    "apiVersion": "101051 101050",
    "author": "Shinni42",
    "dependsOn": "LibHarvensAddonSettings",
-   "downloads": 28467,
+   "downloads": 28775,
    "folder": "LoreLibrary",
    "isLibrary": "",
    "optionalDependsOn": "MiniMap VotansMiniMap AUI LibHarvensAddonSettings",
    "title": "Lore Book Locations",
-   "updatedAt": 1797652815,
-   "version": "1.0.144"
+   "updatedAt": 1797739214,
+   "version": "1.0.145"
   },
   "cae51d07-5b11-4feb-ab79-11e17ca47dca/KhajiitFengShui": {
    "addOnVersion": "137",
@@ -10072,13 +10128,13 @@
    "apiVersion": "101051",
    "author": "Toudidef",
    "dependsOn": "LibAddonMenu-2.0 LibGroupBroadcast LibGroupCombatStats LibGroupResources",
-   "downloads": 106,
+   "downloads": 115,
    "folder": "AeternalGroupTools",
    "isLibrary": "",
    "optionalDependsOn": "LibMapPins-1.0 LibMapPins",
    "title": "Aeternal Group Tools",
-   "updatedAt": 1797718031,
-   "version": "2.0.3"
+   "updatedAt": 1797726244,
+   "version": "2.0.4"
   },
   "e42700aa-3021-495e-9ff4-9e83377c9f99/ContainerHighlighter": {
    "addOnVersion": "651",
@@ -10151,18 +10207,18 @@
    "version": "v1"
   },
   "e5420ffd-20f0-4b92-b30a-d74e81cd5e28/LastRites": {
-   "addOnVersion": "10107",
+   "addOnVersion": "10112",
    "addonId": "e5420ffd-20f0-4b92-b30a-d74e81cd5e28",
    "apiVersion": "101050 101051",
    "author": "SugaComa",
    "dependsOn": "",
-   "downloads": 22,
+   "downloads": 30,
    "folder": "LastRites",
    "isLibrary": "False",
    "optionalDependsOn": "LibHarvensAddonSettings",
    "title": "Last Rites",
-   "updatedAt": 1797011094,
-   "version": "1.1.7"
+   "updatedAt": 1797730063,
+   "version": "1.1.12"
   },
   "e54271d9-a6d8-4004-8e2a-6f8ddb3a4045/LibGPS": {
    "addOnVersion": "73",
@@ -12346,6 +12402,13 @@
    ],
    "version": "1"
   },
+  "2bda0968-f566-4e2c-adec-8562b6548e2b": {
+   "folders": [
+    "XBuildNavigator",
+    "XBuildNavigator"
+   ],
+   "version": "0.6"
+  },
   "2bf3c6a5-adf1-407e-8e3a-47b49f92d9fc": {
    "folders": [
     "PBsTargetPlayer"
@@ -12687,7 +12750,7 @@
    "folders": [
     "ESOMaxx"
    ],
-   "version": "0.11.0-poc"
+   "version": "0.14.0-poc"
   },
   "3c805ef7-47fe-43a7-b480-52342549e9f4": {
    "folders": [
@@ -13026,6 +13089,12 @@
     "LibGetText"
    ],
    "version": "1.0.3"
+  },
+  "4e3c5175-19fd-4274-b147-6e0fa81a803a": {
+   "folders": [
+    "GrilloGamepad"
+   ],
+   "version": "0.5.1"
   },
   "4e562dc4-090e-42a9-9a27-6c9ef5e1daee": {
    "folders": [
@@ -13567,7 +13636,7 @@
    "folders": [
     "LibConsoleLogger"
    ],
-   "version": "LibConsoleLogger-0.9.2-2026-12-18T231828"
+   "version": "LibConsoleLogger-0.9.3-2026-12-19T190816"
   },
   "6c2f0adf-9ca4-4dc4-bd4f-e1f6f5059665": {
    "folders": [
@@ -13714,6 +13783,12 @@
     "GamepadMiniChatTabs"
    ],
    "version": "1.0.6"
+  },
+  "75673007-c2e5-4a0f-aa45-8b405f4527c8": {
+   "folders": [
+    "PBsItemSearch"
+   ],
+   "version": "0.1.0"
   },
   "756d3118-70ee-4ed7-a49e-5217da36e5fe": {
    "folders": [
@@ -14282,7 +14357,7 @@
    "folders": [
     "BadBatch"
    ],
-   "version": " 1.5.2"
+   "version": "1.5.4"
   },
   "9526cff9-d7f1-4c3c-a96b-aecfb0daa347": {
    "folders": [
@@ -14344,7 +14419,7 @@
    "folders": [
     "GuildMarket"
    ],
-   "version": "GuildMarketDev-1.0.73-2026-12-18T220136"
+   "version": "GuildMarketDev-1.0.74-2026-12-19T201424"
   },
   "989b1df5-3c15-479c-b13d-a42ed8b45214": {
    "folders": [
@@ -14544,6 +14619,12 @@
     "MovableHUD"
    ],
    "version": "2.4.11"
+  },
+  "a2872b6c-b1b7-4233-bc38-cdf398e9bcce": {
+   "folders": [
+    "ZeraXboxFull"
+   ],
+   "version": "1.16.1"
   },
   "a2a9a715-4e28-49e9-9b50-446b33917287": {
    "folders": [
@@ -15279,7 +15360,7 @@
    "folders": [
     "MyOmBuffHUD"
    ],
-   "version": "2.0.0"
+   "version": "2.0.1"
   },
   "c8ff27a5-4393-43c9-a816-b912384fdb2d": {
    "folders": [
@@ -15303,7 +15384,7 @@
    "folders": [
     "LoreLibrary"
    ],
-   "version": "1.0.144"
+   "version": "1.0.145"
   },
   "cae51d07-5b11-4feb-ab79-11e17ca47dca": {
    "folders": [
@@ -15862,7 +15943,7 @@
    "folders": [
     "AeternalGroupTools"
    ],
-   "version": "2.0.3"
+   "version": "2.0.4"
   },
   "e42700aa-3021-495e-9ff4-9e83377c9f99": {
    "folders": [
@@ -15899,7 +15980,7 @@
    "folders": [
     "LastRites"
    ],
-   "version": "1.1.7"
+   "version": "1.1.12"
   },
   "e54271d9-a6d8-4004-8e2a-6f8ddb3a4045": {
    "folders": [

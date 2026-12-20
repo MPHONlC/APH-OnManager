@@ -352,5 +352,6 @@ WizardsHelper	LibRadialMenu
 wretchedVitalityTracker	LibNotify
 WritLedger	LibPrice	TSCPriceDataAPI	TSCPriceFetcher2
 WritReady	LibAddonMenu-2.0
+XBuildNavigator	LibHarvensAddonSettings	LibSets	LibVotans
 ZenMode	LibRadialMenu
 ]==])
