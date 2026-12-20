@@ -18,7 +18,7 @@ assert(APHOnManagerCore, "APH-OnManager.lua must be loaded before this file")
 local AoM = APHOnManagerCore
 AoM.KnownAddonDependencies = {
 	["AAQ"] = { "pChat", "tom" },
-	["AbilityIconsFramework"] = { "FancyActionBar", "FancyActionBar+", "LibSkillBlocker" },
+	["AbilityIconsFramework"] = { "FancyActionBar", "FancyActionBar+" },
 	["ActionDurationReminder"] = { "ScootworksCombat" },
 	["ActivityFinderPlus"] = { "LibSets" },
 	["ADawgsFlipWorthy"] = { "AwesomeGuildStore", "TamrielTradeCentreCompanion" },

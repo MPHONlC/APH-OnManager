@@ -21,7 +21,7 @@ AoM.KnownAddonVersions = AoM.CreateKnownTable([==[
 !PerfWatch	1	1.0	5211	101050 101051
 !SlashFinder	100	1.0.0	4714	101050
 AAQ		1.28	1994	101045 101046
-AbilityIconsFramework	212	2.1.2	4061	101051 101052
+AbilityIconsFramework	20105	2.1.5	4061	101051 101052
 AcceptDeclineGroupInvites		1.1	4371	101048
 AccountCataloger	222	2.2.2	5239	101050 101051
 AccountSettings		2026.09.28	3418	101051
@@ -454,7 +454,7 @@ DailyDeeds		2.0	4504	101051
 DailyMail		v.1.1.2	4406	101050 101051
 DailyPledgeManager		1.2.9	4336	101050
 DailyProvisioning		1.5.3	1901	101038
-DailyTracker	100000	1.1.0	5240	101051 101052
+DailyTracker	101002	1.1.2	5240	101051 101052
 DamageCrit	16	0.2.1	5156	101051 101052
 DarkBrotherhoodSpree		1.5	4309	101048
 DarkConvergenceTracker	4	1.0.3	4770	101051 101052
@@ -992,7 +992,7 @@ KillZaeler	16	1.7.0	4543	101042
 KindlerBeggarLiarThief		1.2.1	4321	101051 101052
 KingOfTheKill	201	19.6	5201	101051 101052
 KnownVendorFilter	14	1.1	5049	101051
-KoSGamingHub	10011	1.0.11	5247	101051 101052
+KoSGamingHub	10200	1.2.0	5247	101051 101052
 KozyEsoBuildPort	1002	0.10.2	4938	101051 101052
 KwibusRandomThings		1.8.2	4450	101051 101052
 KwibusReset	110101	1.11.0	4281	101047
@@ -1123,7 +1123,7 @@ MasterMerchant	3834	3.8.34	2753	101050 101051
 MasterRecipeList		1.56.76	1043	101043 101044
 MasterThief		1.9	1014	101052 101051
 MasterWritInventoryMarker	400040	4.0.4	2887	101049 101050
-MasterWritsCompanion	24	0.5.4b	5114	101051 101052
+MasterWritsCompanion	25	0.5.5b	5114	101051 101052
 Medic	185	2.2.0	1073	101048
 MementoRefresh		0.1.7	2671	101042
 MemoryGarbageCollector	1001003	1.1.3	4086	101044 101045
@@ -1431,7 +1431,7 @@ RiptideTracker		1.3	3663	101039 101040
 RitterDerAnanas_Gildenhalle		1.0.3	3457	101044 101045
 RNG Hate Counter		1.6.3	3425	101041
 RoaringOpportunist	20501	2.5.1	2599	101051
-RobusMatrixschrank	4	0.0.4	5262	101051
+RobusMatrixschrank	5	0.0.5	5262	101051
 RogAllyPerformanceOptimization		1.22	3964	101051 101052
 RolePlayNeeds		0.7.1	4147	101046
 RoleplayPostSupport	10206	1.2.6	4888	101051 101052
@@ -1785,7 +1785,7 @@ VicsCharTrackr		1.5.9	4565	101049
 VicsUnfinishedBusiness		1.1.5	4568	101048 101049
 Vigilant	100	1.0.0	5019	101051 101052
 VisitHouse		2.0.0	2933	101049
-VoiceOfAurbis		0.6	5259	101051
+VoiceOfAurbis		0.6.2	5259	101051
 VoidBash		1.3	4924	101051
 VoidsExecuteBlocker		1.0	4117	101045
 Volette		0.1.5	3940	101045 101046

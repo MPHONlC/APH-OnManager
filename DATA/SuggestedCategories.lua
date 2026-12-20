@@ -1271,6 +1271,7 @@ AoM.SuggestedCategories = {
 	["LibTeamShadows"] = "Libraries",
 	["LibTextFilter"] = "Libraries",
 	["LibTextFormat"] = "Libraries",
+	["LibTimsUtilities"] = "Libraries",
 	["LibTraitResearch"] = "Libraries",
 	["LibTreasure"] = "Libraries",
 	["LibUespQuestData"] = "Libraries",
