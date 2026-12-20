@@ -2017,18 +2017,18 @@
    "version": "1.7.0"
   },
   "2c2744d5-acf2-46ce-a034-9a883845a8c8/ShoppingList": {
-   "addOnVersion": "206",
+   "addOnVersion": "207",
    "addonId": "2c2744d5-acf2-46ce-a034-9a883845a8c8",
    "apiVersion": "101051 101052",
    "author": "clubwratt",
    "dependsOn": "",
-   "downloads": 152,
+   "downloads": 211,
    "folder": "ShoppingList",
    "isLibrary": "",
    "optionalDependsOn": "LibHarvensAddonSettings",
    "title": "Shopping List",
-   "updatedAt": 1797662751,
-   "version": "ShoppingList-1.3.0-2026-12-18T224538"
+   "updatedAt": 1797743822,
+   "version": "ShoppingList-1.4.0-2026-12-19T211648"
   },
   "2c6301b6-2c09-4282-9496-84ffcb7577ce/LibNotify": {
    "addOnVersion": "",
@@ -3613,18 +3613,18 @@
    "version": "1.0.3"
   },
   "4e3c5175-19fd-4274-b147-6e0fa81a803a/GrilloGamepad": {
-   "addOnVersion": "501",
+   "addOnVersion": "602",
    "addonId": "4e3c5175-19fd-4274-b147-6e0fa81a803a",
    "apiVersion": "101051",
    "author": "ElTioGrillo",
    "dependsOn": "LibHarvensAddonSettings LibAddonMenu-2.0>=43",
-   "downloads": 0,
+   "downloads": 1,
    "folder": "GrilloGamepad",
    "isLibrary": "",
    "optionalDependsOn": "",
    "title": "Grillo UI",
-   "updatedAt": 1797741266,
-   "version": "0.5.1"
+   "updatedAt": 1797747339,
+   "version": "0.6.2"
   },
   "4e562dc4-090e-42a9-9a27-6c9ef5e1daee/CBStampOfManufacture": {
    "addOnVersion": "1",
@@ -5629,18 +5629,18 @@
    "version": "3.2.0"
   },
   "8124da21-73b8-4387-a07f-9e01e44fc052/FurnishingCatalog": {
-   "addOnVersion": "10902",
+   "addOnVersion": "20001",
    "addonId": "8124da21-73b8-4387-a07f-9e01e44fc052",
    "apiVersion": "101051 101052",
    "author": "clubwratt",
    "dependsOn": "",
-   "downloads": 125,
+   "downloads": 151,
    "folder": "FurnishingCatalog",
    "isLibrary": "",
-   "optionalDependsOn": "JumpToSearch ShoppingList",
+   "optionalDependsOn": "JumpToSearch ShoppingList LibConsoleLogger",
    "title": "Furnishing Catalog",
-   "updatedAt": 1797647516,
-   "version": "FurnishingCatalog-1.9.2-2026-12-18T183141"
+   "updatedAt": 1797750150,
+   "version": "FurnishingCatalog-2.0.1-2026-12-19T230217"
   },
   "820bf213-25cc-40e3-beb4-b1502ba33b95/ConfirmButtonFix": {
    "addOnVersion": "401",
@@ -6468,6 +6468,20 @@
    "updatedAt": 1797345252,
    "version": "2.4.20"
   },
+  "93ab810e-7b13-4feb-8bb9-ecfadf17dace/NewMapPins": {
+   "addOnVersion": "",
+   "addonId": "93ab810e-7b13-4feb-8bb9-ecfadf17dace",
+   "apiVersion": "101050",
+   "author": "Gamer_sa22",
+   "dependsOn": "LibSurfaceTools>=10 LibAsync>=30104",
+   "downloads": 2301,
+   "folder": "NewMapPins",
+   "isLibrary": "",
+   "optionalDependsOn": "CustomCompassPins LibHarvensAddonSettings",
+   "title": "GAMERSA22 TESTING ADDON",
+   "updatedAt": 1797749084,
+   "version": "NewMapPins 3"
+  },
   "949980bd-b411-4102-82d7-4e64ba17bc3a/CraftMaterialAssistant": {
    "addOnVersion": "",
    "addonId": "949980bd-b411-4102-82d7-4e64ba17bc3a",
@@ -6483,18 +6497,18 @@
    "version": "1.0.18"
   },
   "94bc4d4b-c591-40ac-9ac2-67a222c55f83/BadBatch": {
-   "addOnVersion": "1540",
+   "addOnVersion": "1620",
    "addonId": "94bc4d4b-c591-40ac-9ac2-67a222c55f83",
    "apiVersion": "101051 101052",
    "author": "RustedHulk",
    "dependsOn": "",
-   "downloads": 455,
+   "downloads": 480,
    "folder": "BadBatch",
    "isLibrary": "",
    "optionalDependsOn": "LibHarvensAddonSettings LibVotans",
    "title": "The Bad Batch",
-   "updatedAt": 1797720407,
-   "version": "1.5.4"
+   "updatedAt": 1797751410,
+   "version": "1.6.2 "
   },
   "9526cff9-d7f1-4c3c-a96b-aecfb0daa347/feedingFrenzyTracker": {
    "addOnVersion": "",
@@ -6623,18 +6637,18 @@
    "version": "SatchelExchange-0.16.3-2026-12-16T011915"
   },
   "982ca695-d9e5-4825-84f3-5ff2f5de785a/GuildMarket": {
-   "addOnVersion": "293",
+   "addOnVersion": "300",
    "addonId": "982ca695-d9e5-4825-84f3-5ff2f5de785a",
    "apiVersion": "101051 101052",
    "author": "clubwratt",
    "dependsOn": "SmartTrader ShoppingList LibSalesHistory>=2",
-   "downloads": 118,
+   "downloads": 125,
    "folder": "GuildMarket",
    "isLibrary": "",
    "optionalDependsOn": "LibConsoleLogger TSCPriceFetcher2 LibRadialMenu",
    "title": "dev sandbox 7",
-   "updatedAt": 1797740074,
-   "version": "GuildMarketDev-1.0.74-2026-12-19T201424"
+   "updatedAt": 1797752032,
+   "version": "GuildMarketDev-1.0.81-2026-12-19T233342"
   },
   "989b1df5-3c15-479c-b13d-a42ed8b45214/CombatRecap": {
    "addOnVersion": "9",
@@ -9114,20 +9128,6 @@
    "updatedAt": 1790051855,
    "version": "1.3.1"
   },
-  "cebf06be-ff4d-4f54-96e4-7eec85c1be52/FishingMap": {
-   "addOnVersion": "",
-   "addonId": "cebf06be-ff4d-4f54-96e4-7eec85c1be52",
-   "apiVersion": "101050",
-   "author": "Gamer_sa22",
-   "dependsOn": "LibSurfaceTools LibHarvensAddonSettings",
-   "downloads": 29,
-   "folder": "FishingMap",
-   "isLibrary": "",
-   "optionalDependsOn": "",
-   "title": "Fishing Map - Experimental",
-   "updatedAt": 1783127955,
-   "version": "50.07"
-  },
   "cebfe41b-3168-432c-a3cf-795bbe56e54e/ChatLogPreserver": {
    "addOnVersion": "",
    "addonId": "cebfe41b-3168-432c-a3cf-795bbe56e54e",
@@ -9745,18 +9745,18 @@
    "version": "1.7.9"
   },
   "db56a562-b091-41ec-b9e7-80b4523c8a69/FurnitureFinderLite": {
-   "addOnVersion": "10003",
+   "addOnVersion": "10100",
    "addonId": "db56a562-b091-41ec-b9e7-80b4523c8a69",
    "apiVersion": "101051 101052",
    "author": "clubwratt",
    "dependsOn": "",
-   "downloads": 88,
+   "downloads": 109,
    "folder": "FurnitureFinderLite",
    "isLibrary": "",
    "optionalDependsOn": "FurnitureFinder",
    "title": "Furniture Finder Lite",
-   "updatedAt": 1797647537,
-   "version": "FurnitureFinderLite-1.0.3-2026-12-18T183203"
+   "updatedAt": 1797750167,
+   "version": "FurnitureFinderLite-1.1.0-2026-12-19T230234"
   },
   "dc420d92-00cf-428d-8c89-a7cb5ceecd44/BuildForge": {
    "addOnVersion": "1617",
@@ -12419,7 +12419,7 @@
    "folders": [
     "ShoppingList"
    ],
-   "version": "ShoppingList-1.3.0-2026-12-18T224538"
+   "version": "ShoppingList-1.4.0-2026-12-19T211648"
   },
   "2c6301b6-2c09-4282-9496-84ffcb7577ce": {
    "folders": [
@@ -13094,7 +13094,7 @@
    "folders": [
     "GrilloGamepad"
    ],
-   "version": "0.5.1"
+   "version": "0.6.2"
   },
   "4e562dc4-090e-42a9-9a27-6c9ef5e1daee": {
    "folders": [
@@ -13973,7 +13973,7 @@
    "folders": [
     "FurnishingCatalog"
    ],
-   "version": "FurnishingCatalog-1.9.2-2026-12-18T183141"
+   "version": "FurnishingCatalog-2.0.1-2026-12-19T230217"
   },
   "820bf213-25cc-40e3-beb4-b1502ba33b95": {
    "folders": [
@@ -14347,6 +14347,12 @@
    ],
    "version": "2.4.20"
   },
+  "93ab810e-7b13-4feb-8bb9-ecfadf17dace": {
+   "folders": [
+    "NewMapPins"
+   ],
+   "version": "NewMapPins 3"
+  },
   "949980bd-b411-4102-82d7-4e64ba17bc3a": {
    "folders": [
     "CraftMaterialAssistant"
@@ -14357,7 +14363,7 @@
    "folders": [
     "BadBatch"
    ],
-   "version": "1.5.4"
+   "version": "1.6.2 "
   },
   "9526cff9-d7f1-4c3c-a96b-aecfb0daa347": {
    "folders": [
@@ -14419,7 +14425,7 @@
    "folders": [
     "GuildMarket"
    ],
-   "version": "GuildMarketDev-1.0.74-2026-12-19T201424"
+   "version": "GuildMarketDev-1.0.81-2026-12-19T233342"
   },
   "989b1df5-3c15-479c-b13d-a42ed8b45214": {
    "folders": [
@@ -15482,12 +15488,6 @@
    ],
    "version": "1.3.1"
   },
-  "cebf06be-ff4d-4f54-96e4-7eec85c1be52": {
-   "folders": [
-    "FishingMap"
-   ],
-   "version": "50.07"
-  },
   "cebfe41b-3168-432c-a3cf-795bbe56e54e": {
    "folders": [
     "ChatLogPreserver"
@@ -15766,7 +15766,7 @@
    "folders": [
     "FurnitureFinderLite"
    ],
-   "version": "FurnitureFinderLite-1.0.3-2026-12-18T183203"
+   "version": "FurnitureFinderLite-1.1.0-2026-12-19T230234"
   },
   "dc420d92-00cf-428d-8c89-a7cb5ceecd44": {
    "folders": [

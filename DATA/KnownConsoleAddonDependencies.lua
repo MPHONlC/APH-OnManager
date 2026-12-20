@@ -215,6 +215,7 @@ MSPAINTUI	AbilityIconsFramework
 MuchSmarterAutoLoot	ArkadiusTradeTools	LibCharacterKnowledge	LibCustomMenu	LibRadialMenu	LibSavedVars	MasterMerchant	PerfectPixel	TSCPriceFetcher2	TamrielTradeCentre
 MultiMark	LibAddonMenu-2.0
 Nemesis	LibHarvensAddonSettings	LibVotans
+NewMapPins	CustomCompassPins	LibHarvensAddonSettings
 NewQuestAssist	LibAddonMenu-2.0
 NGear	LibHarvensAddonSettings
 NGear-dev	LibHarvensAddonSettings
