@@ -126,7 +126,7 @@ LibFLEncode	2	1.1.9	1563	101046 101047 101048 101049	LibFLEncode	LibFLEncode
 LibFloatingIcons		0.2	3599	101045	LibFloatingIcons	LibFloatingIcons
 LibFonts	10000	1.0.0	4004	101044	LibFonts	LibFonts
 LibFoodDrinkBuff	19	19	1902	101049 101050	LibFoodDrinkBuff	LibFoodDrinkBuff
-LibFurnitureCatalogue	1004000	1.4.0	4804	101051 101052	LibFurnitureCatalogue	LibFurnitureCatalogue
+LibFurnitureCatalogue	1005000	1.5.0	4804	101051 101052	LibFurnitureCatalogue	LibFurnitureCatalogue
 LibFury	2026121909	2026.12.19.09	5161	101051 101052	LibFury	LibFury
 LibGamepad	107	1.0.8	4441	101049	LibGamepad	LibGamepad
 LibGamepadContextMenuBridge	156	1.5.6	4432	101051	[Beta] LibGamepadContextMenuBridge v1.5.1 - gamepad context actions for LibCustomMenu	LibGamepadContextMenuBridge

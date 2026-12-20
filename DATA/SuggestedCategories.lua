@@ -1699,6 +1699,7 @@ AoM.SuggestedCategories = {
 	["RitterDerAnanas_Gildenhalle"] = "Bags, Bank, Inventory",
 	["RNG Hate Counter"] = "Info, Plug-in Bars",
 	["RoaringOpportunist"] = "Casting Bars, Cooldowns",
+	["RobusMatrixschrank"] = "Raid Mods",
 	["RogAllyPerformanceOptimization"] = "Utility Mods",
 	["RolePlayNeeds"] = "RolePlay",
 	["RoleplayPostSupport"] = "Chat Mods",
