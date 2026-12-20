@@ -432,6 +432,7 @@ AoM.KnownAddonDependencies = {
 	["LibWorldMapInfoTab"] = { "LibAddonMenu-2.0", "LibHarvensAddonSettings", "LibStub" },
 	["LibZone"] = { "LibSlashCommander" },
 	["LibZoneTemp"] = { "LibInteriorDetection" },
+	["LiveCrit"] = { "LibAddonMenu-2.0" },
 	["LMP_jpFontFI"] = { "LibMediaProvider" },
 	["LMP_zhFontFI"] = { "LibDebugLogger", "LibMediaProvider-1.0" },
 	["LogBoard"] = { "LibAddonMenu-2.0" },
