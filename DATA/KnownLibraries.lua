@@ -156,7 +156,7 @@ LibKeepTooltip	1101000	1.0.1	4037	101046	LibKeepTooltip	LibKeepTooltip
 LibLanguage	49	49	2837	101052 101051	LibLanguage	LibLanguage
 LibLazyCrafting	4042	4.042	1594	101050 101051	LibLazyCrafting	LLC
 LibLeadDrop	10000	1.0.0	4413	101048 101049	LibLeadDrop	LibLeadDrop
-LibLFCrafting	2	0.2.0	5243	101051 101052	LibLFCrafting	LibLFCrafting
+LibLFCrafting	3	0.2.1	5243	101051 101052	LibLFCrafting	LibLFCrafting
 LibLootSummary	30106	3.1.6	2363	101047 101048	LibLootSummary	LibLootSummary
 LibLoreLibraryCesarska		1.0.1	4459	101049	LibLoreLibraryCesarska	LibLoreLibraryCesarska
 LibLuaCodeWindow	2	1.1	4124	101045	LibLuaCodeWindow	LibLuaCodeWindow

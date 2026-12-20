@@ -1457,6 +1457,7 @@ AoM.SuggestedCategories = {
 	["NeofoxSupportIcons"] = "Group, Guild & Friends",
 	["NewDialogOrder"] = "Miscellaneous",
 	["NewLifeFestival"] = "Miscellaneous",
+	["NewLifeFestivalPlus"] = "Miscellaneous",
 	["NextTryStatusTracker"] = "Group, Guild & Friends",
 	["NextTryUltimateTracker"] = "Action Bar Mods",
 	["NightbladeMastery"] = "Nightblade",

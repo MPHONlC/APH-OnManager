@@ -497,6 +497,7 @@ AoM.KnownAddonDependencies = {
 	["NecromancerTracker"] = { "LibAddonMenu-2.0" },
 	["NewDialogOrder"] = { "LibAddonMenu-2.0" },
 	["NewLifeFestival"] = { "IsJustaEventTicketSaver", "pchat" },
+	["NewLifeFestivalPlus"] = { "pchat" },
 	["NextTryUltimateTracker"] = { "LibZone" },
 	["NightbladeMastery"] = { "LibAddonMenu-2.0" },
 	["NMGuildHall"] = { "LibDebugLogger" },
