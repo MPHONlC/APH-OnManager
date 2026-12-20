@@ -184,6 +184,7 @@ AoM.KnownAddonDependencies = {
 	["DungeonFinderPlus"] = { "LibSets" },
 	["DungeonGear"] = { "LibMapPins-1.0", "LibSets" },
 	["DungeonHistory"] = { "LibAddonMenu-2.0" },
+	["DungeonOrder"] = { "LibAddonMenu-2.0" },
 	["DungeonQueue4Stickerbook"] = { "pchat" },
 	["DungeonScores"] = { "DungeonScoresRecords" },
 	["DungeonSetTracker"] = { "LibAddonMenu-2.0", "LibSets" },

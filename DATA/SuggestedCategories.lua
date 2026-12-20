@@ -417,6 +417,7 @@ AoM.SuggestedCategories = {
 	["ContentHelper"] = "Map, Coords, Compasses",
 	["ControllerTweaks"] = "Utility Mods",
 	["ControlTreeViewer"] = "Utility Mods",
+	["CookingFavoriteFoods"] = "TradeSkill Mods",
 	["CoralAerieHelper"] = "Combat Mods",
 	["CorpseTracker"] = "Combat Mods",
 	["COTUGuildhall"] = "Group, Guild & Friends",
