@@ -868,20 +868,6 @@
    "updatedAt": 1773067405,
    "version": "1.3.4"
   },
-  "13fd16a7-d2c5-431a-b6d7-8a69a9ee8aff/XBuildNavigator": {
-   "addOnVersion": "1000",
-   "addonId": "13fd16a7-d2c5-431a-b6d7-8a69a9ee8aff",
-   "apiVersion": "101051 101052",
-   "author": "iwillzoggen5822",
-   "dependsOn": "",
-   "downloads": 0,
-   "folder": "XBuildNavigator",
-   "isLibrary": "",
-   "optionalDependsOn": "LibSets LibHarvensAddonSettings LibVotans",
-   "title": "ravibar",
-   "updatedAt": 1797779321,
-   "version": "0.0.8"
-  },
   "1428d8ab-7f1f-4741-833a-93180287dd09/WeaveDelays": {
    "addOnVersion": "105",
    "addonId": "1428d8ab-7f1f-4741-833a-93180287dd09",
@@ -2792,13 +2778,13 @@
    "apiVersion": "101051",
    "author": "MaxxData",
    "dependsOn": "LibHarvensAddonSettings",
-   "downloads": 25,
+   "downloads": 31,
    "folder": "ESOMaxx",
    "isLibrary": "",
    "optionalDependsOn": "",
    "title": "ESO Maxx",
-   "updatedAt": 1797739742,
-   "version": "0.14.0-poc"
+   "updatedAt": 1797790531,
+   "version": "0.15.0-poc"
   },
   "3c805ef7-47fe-43a7-b480-52342549e9f4/CustomCompassPins": {
    "addOnVersion": "137",
@@ -5166,6 +5152,20 @@
    "updatedAt": 1762308051,
    "version": "1.15"
   },
+  "74aa65b8-b3ab-4967-b56e-71fc5749199e/XBuildNavigator0.4.2": {
+   "addOnVersion": "4000",
+   "addonId": "74aa65b8-b3ab-4967-b56e-71fc5749199e",
+   "apiVersion": "101051 101052",
+   "author": "iwillzoggen5822",
+   "dependsOn": "",
+   "downloads": 1,
+   "folder": "XBuildNavigator0.4.2",
+   "isLibrary": "",
+   "optionalDependsOn": "LibSets LibHarvensAddonSettings LibVotans",
+   "title": "xBuild4.2",
+   "updatedAt": 1797788497,
+   "version": "0.4.2"
+  },
   "75167780-fb8c-479c-86be-c0a208443b97/CollectThemAll": {
    "addOnVersion": "",
    "addonId": "75167780-fb8c-479c-86be-c0a208443b97",
@@ -7125,6 +7125,20 @@
    "title": "Aldrens Movable UI",
    "updatedAt": 1790648272,
    "version": "2.4.11"
+  },
+  "a283e0ce-2e5a-43a8-b5a9-7d2ef01653e1/XBuildNavigator": {
+   "addOnVersion": "1000",
+   "addonId": "a283e0ce-2e5a-43a8-b5a9-7d2ef01653e1",
+   "apiVersion": "101051 101052",
+   "author": "iwillzoggen5822",
+   "dependsOn": "",
+   "downloads": 1,
+   "folder": "XBuildNavigator",
+   "isLibrary": "",
+   "optionalDependsOn": "LibSets LibHarvensAddonSettings LibVotans",
+   "title": "xbuild8.2",
+   "updatedAt": 1797788199,
+   "version": "0.8.2"
   },
   "a2a9a715-4e28-49e9-9b50-446b33917287/LazyConfirmPatch": {
    "addOnVersion": "100",
@@ -11918,13 +11932,6 @@
    ],
    "version": "1.3.4"
   },
-  "13fd16a7-d2c5-431a-b6d7-8a69a9ee8aff": {
-   "folders": [
-    "XBuildNavigator",
-    "XBuildNavigator"
-   ],
-   "version": "0.0.8"
-  },
   "1428d8ab-7f1f-4741-833a-93180287dd09": {
    "folders": [
     "WeaveDelays"
@@ -12756,7 +12763,7 @@
    "folders": [
     "ESOMaxx"
    ],
-   "version": "0.14.0-poc"
+   "version": "0.15.0-poc"
   },
   "3c805ef7-47fe-43a7-b480-52342549e9f4": {
    "folders": [
@@ -13772,6 +13779,12 @@
    ],
    "version": "1.15"
   },
+  "74aa65b8-b3ab-4967-b56e-71fc5749199e": {
+   "folders": [
+    "XBuildNavigator0.4.2"
+   ],
+   "version": "0.4.2"
+  },
   "75167780-fb8c-479c-86be-c0a208443b97": {
    "folders": [
     "CollectThemAll"
@@ -14631,6 +14644,13 @@
     "MovableHUD"
    ],
    "version": "2.4.11"
+  },
+  "a283e0ce-2e5a-43a8-b5a9-7d2ef01653e1": {
+   "folders": [
+    "XBuildNavigator",
+    "XBuildNavigator"
+   ],
+   "version": "0.8.2"
   },
   "a2a9a715-4e28-49e9-9b50-446b33917287": {
    "folders": [
