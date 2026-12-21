@@ -606,6 +606,7 @@ AoM.KnownAddonDependencies = {
 	["SoraReticleTracker"] = { "LibSkillBlocker" },
 	["SoraUltimatePair"] = { "LibAddonMenu-2.0" },
 	["SorcererMasteryTracker"] = { "LibAddonMenu-2.0" },
+	["SortedDungeons"] = { "LibServerResetTime", "LibUndauntedPledges" },
 	["SoulBeacon"] = { "GroundHealMarkers", "LibAddonMenu-2.0" },
 	["SpellRadius"] = { "Lib3D", "LibGPS" },
 	["SprintSens"] = { "LibAddonMenu-2.0" },
