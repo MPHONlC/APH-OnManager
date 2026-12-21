@@ -2288,13 +2288,13 @@
    "apiVersion": "101051",
    "author": "FiNk3F13",
    "dependsOn": "LibHarvensAddonSettings LibGroupBroadcast",
-   "downloads": 152,
+   "downloads": 177,
    "folder": "SimpleGroupDPS",
    "isLibrary": "",
    "optionalDependsOn": "BattleScrolls",
    "title": "SimpleGroupDPS",
-   "updatedAt": 1795524317,
-   "version": "2.0.9"
+   "updatedAt": 1797870619,
+   "version": "2.0.10"
   },
   "32111121-29be-4447-ba40-3c064d28680e/PowerLashTracker": {
    "addOnVersion": "1.0.0",
@@ -2386,13 +2386,13 @@
    "apiVersion": "101051",
    "author": "codeWarrior82",
    "dependsOn": "LibAddonMenu-2.0>=42 LibChatMessage",
-   "downloads": 61,
+   "downloads": 76,
    "folder": "trialAlerts",
    "isLibrary": "",
    "optionalDependsOn": "LibNotify",
    "title": "Trial Alerts",
-   "updatedAt": 1797645622,
-   "version": "1.5.7"
+   "updatedAt": 1797863192,
+   "version": "1.6.0"
   },
   "34dd2c26-eade-48fc-a1d0-4838faaeae0e/Nemesis": {
    "addOnVersion": "100",
@@ -6973,18 +6973,18 @@
    "version": "0.4.2"
   },
   "a045f9eb-2dd4-4d17-8be7-ce5f6da4d386/SortedDungeons": {
-   "addOnVersion": "1",
+   "addOnVersion": "101",
    "addonId": "a045f9eb-2dd4-4d17-8be7-ce5f6da4d386",
    "apiVersion": "101051 101052",
    "author": "Dack.Janiels",
    "dependsOn": "",
-   "downloads": 25,
+   "downloads": 40,
    "folder": "SortedDungeons",
    "isLibrary": "",
    "optionalDependsOn": "",
    "title": "Sorted Dungeons",
-   "updatedAt": 1795124147,
-   "version": "1"
+   "updatedAt": 1797871167,
+   "version": "1.0.1"
   },
   "a095f0da-9f45-4dde-a150-2c9b09ba7317/TrueExploration": {
    "addOnVersion": "203",
@@ -10235,18 +10235,18 @@
    "version": "v1"
   },
   "e5420ffd-20f0-4b92-b30a-d74e81cd5e28/LastRites": {
-   "addOnVersion": "10114",
+   "addOnVersion": "10115",
    "addonId": "e5420ffd-20f0-4b92-b30a-d74e81cd5e28",
    "apiVersion": "101050 101051",
    "author": "SugaComa",
    "dependsOn": "",
-   "downloads": 33,
+   "downloads": 35,
    "folder": "LastRites",
    "isLibrary": "False",
    "optionalDependsOn": "LibHarvensAddonSettings",
    "title": "Last Rites",
-   "updatedAt": 1797776209,
-   "version": "1.1.14"
+   "updatedAt": 1797874201,
+   "version": "1.1.15"
   },
   "e54271d9-a6d8-4004-8e2a-6f8ddb3a4045/LibGPS": {
    "addOnVersion": "73",
@@ -10377,16 +10377,16 @@
   "e71bb4da-eb0c-4506-a479-9a4260b65fd9/PBsQuickChat": {
    "addOnVersion": "1",
    "addonId": "e71bb4da-eb0c-4506-a479-9a4260b65fd9",
-   "apiVersion": "101050 101051",
+   "apiVersion": "101051 101052",
    "author": "PinkBanther",
    "dependsOn": "",
-   "downloads": 28,
+   "downloads": 40,
    "folder": "PBsQuickChat",
    "isLibrary": "",
    "optionalDependsOn": "LibHarvensAddonSettings>=20106",
    "title": "PinkB's QuickChat",
-   "updatedAt": 1795945625,
-   "version": "0.4.1"
+   "updatedAt": 1797856404,
+   "version": "0.4.2"
   },
   "e739c3a3-b9ea-4ac4-afff-0962e63338c6/ESOCGoldDigger": {
    "addOnVersion": "19",
@@ -12561,7 +12561,7 @@
    "folders": [
     "SimpleGroupDPS"
    ],
-   "version": "2.0.9"
+   "version": "2.0.10"
   },
   "32111121-29be-4447-ba40-3c064d28680e": {
    "folders": [
@@ -12604,7 +12604,7 @@
    "folders": [
     "trialAlerts"
    ],
-   "version": "1.5.7"
+   "version": "1.6.0"
   },
   "34dd2c26-eade-48fc-a1d0-4838faaeae0e": {
    "folders": [
@@ -14596,7 +14596,7 @@
    "folders": [
     "SortedDungeons"
    ],
-   "version": "1"
+   "version": "1.0.1"
   },
   "a095f0da-9f45-4dde-a150-2c9b09ba7317": {
    "folders": [
@@ -16020,7 +16020,7 @@
    "folders": [
     "LastRites"
    ],
-   "version": "1.1.14"
+   "version": "1.1.15"
   },
   "e54271d9-a6d8-4004-8e2a-6f8ddb3a4045": {
    "folders": [
@@ -16080,7 +16080,7 @@
    "folders": [
     "PBsQuickChat"
    ],
-   "version": "0.4.1"
+   "version": "0.4.2"
   },
   "e739c3a3-b9ea-4ac4-afff-0962e63338c6": {
    "folders": [
