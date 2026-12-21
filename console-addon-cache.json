@@ -4089,18 +4089,18 @@
    "version": "0.2.4"
   },
   "5d143529-b075-433f-b9b6-c5e28e44497a/PlayerMascotHealth2": {
-   "addOnVersion": "209",
+   "addOnVersion": "211",
    "addonId": "5d143529-b075-433f-b9b6-c5e28e44497a",
    "apiVersion": "101048 101049 101050 101051",
    "author": "Bucketmore",
    "dependsOn": "",
-   "downloads": 47,
+   "downloads": 48,
    "folder": "PlayerMascotHealth2",
    "isLibrary": "",
    "optionalDependsOn": "LibAddonMenu-2.0",
    "title": "Mascot",
-   "updatedAt": 1795324133,
-   "version": "v2.0.9"
+   "updatedAt": 1797853744,
+   "version": "v2.1.1"
   },
   "5d612b95-1149-48f4-b359-2aaee406bd86/ItalianScrollsOnline": {
    "addOnVersion": "",
@@ -6651,7 +6651,7 @@
    "version": "SatchelExchange-0.16.3-2026-12-16T011915"
   },
   "982ca695-d9e5-4825-84f3-5ff2f5de785a/GuildMarket": {
-   "addOnVersion": "304",
+   "addOnVersion": "305",
    "addonId": "982ca695-d9e5-4825-84f3-5ff2f5de785a",
    "apiVersion": "101051 101052",
    "author": "clubwratt",
@@ -6661,8 +6661,8 @@
    "isLibrary": "",
    "optionalDependsOn": "LibConsoleLogger TSCPriceFetcher2 LibRadialMenu",
    "title": "dev sandbox 7",
-   "updatedAt": 1797810059,
-   "version": "GuildMarketDev-1.0.85-2026-12-20T154047"
+   "updatedAt": 1797840878,
+   "version": "GuildMarketDev-1.0.86-2026-12-21T001427"
   },
   "989b1df5-3c15-479c-b13d-a42ed8b45214/CombatRecap": {
    "addOnVersion": "9",
@@ -8644,13 +8644,13 @@
    "apiVersion": "101050 101051",
    "author": "PinkBanther",
    "dependsOn": "",
-   "downloads": 1867,
+   "downloads": 1922,
    "folder": "PBsTranslate",
    "isLibrary": "",
    "optionalDependsOn": "LibHarvensAddonSettings>=20106 LibGroupBroadcast",
    "title": "PinkB's Translator",
-   "updatedAt": 1797806504,
-   "version": "1.30.1"
+   "updatedAt": 1797845866,
+   "version": "1.32.0"
   },
   "c49eb98c-6821-47de-9cb2-10b972d1a55f/FurnishingTracker": {
    "addOnVersion": "",
@@ -13334,7 +13334,7 @@
    "folders": [
     "PlayerMascotHealth2"
    ],
-   "version": "v2.0.9"
+   "version": "v2.1.1"
   },
   "5d612b95-1149-48f4-b359-2aaee406bd86": {
    "folders": [
@@ -14458,7 +14458,7 @@
    "folders": [
     "GuildMarket"
    ],
-   "version": "GuildMarketDev-1.0.85-2026-12-20T154047"
+   "version": "GuildMarketDev-1.0.86-2026-12-21T001427"
   },
   "989b1df5-3c15-479c-b13d-a42ed8b45214": {
    "folders": [
@@ -15302,7 +15302,7 @@
    "folders": [
     "PBsTranslate"
    ],
-   "version": "1.30.1"
+   "version": "1.32.0"
   },
   "c49eb98c-6821-47de-9cb2-10b972d1a55f": {
    "folders": [
