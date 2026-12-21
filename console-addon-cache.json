@@ -1877,18 +1877,18 @@
    "version": "1.03"
   },
   "2a88cc14-8e8c-4b73-9605-2e1d7c764e23/TSCPriceFetcher2": {
-   "addOnVersion": "126",
+   "addOnVersion": "127",
    "addonId": "2a88cc14-8e8c-4b73-9605-2e1d7c764e23",
    "apiVersion": "101051 101052",
    "author": "SavageTSC",
    "dependsOn": "LibHarvensAddonSettings>=20000 LibAsync>=30002 LibNotification",
-   "downloads": 704364,
+   "downloads": 722827,
    "folder": "TSCPriceFetcher2",
    "isLibrary": "",
    "optionalDependsOn": "",
    "title": "TSC Price Fetcher 2",
-   "updatedAt": 1796610478,
-   "version": "126"
+   "updatedAt": 1797820501,
+   "version": "127"
   },
   "2aa223e9-ba88-45f7-90d3-0a47002c720c/PermMemento": {
    "addOnVersion": "26120901",
@@ -2778,13 +2778,13 @@
    "apiVersion": "101051",
    "author": "MaxxData",
    "dependsOn": "LibHarvensAddonSettings",
-   "downloads": 31,
+   "downloads": 43,
    "folder": "ESOMaxx",
    "isLibrary": "",
    "optionalDependsOn": "",
    "title": "ESO Maxx",
-   "updatedAt": 1797790531,
-   "version": "0.15.0-poc"
+   "updatedAt": 1797828359,
+   "version": "0.18.0-poc"
   },
   "3c805ef7-47fe-43a7-b480-52342549e9f4/CustomCompassPins": {
    "addOnVersion": "137",
@@ -3464,13 +3464,13 @@
    "apiVersion": "101051 101052",
    "author": "Gamer_sa22",
    "dependsOn": "LibMapPins-1.0",
-   "downloads": 253496,
+   "downloads": 257619,
    "folder": "FishingMap",
    "isLibrary": "",
    "optionalDependsOn": "",
    "title": "Fishing Map",
-   "updatedAt": 1793592201,
-   "version": "52.01"
+   "updatedAt": 1797823087,
+   "version": "52.03"
   },
   "4b83f722-f447-4d05-a262-1f0427f9fca2/TraitScout": {
    "addOnVersion": "1",
@@ -4215,18 +4215,18 @@
    "version": "0.3.0"
   },
   "5eaa0d91-47f8-4c5e-8673-db3ab518a752/LibCustomNames": {
-   "addOnVersion": "20261214",
+   "addOnVersion": "20261221",
    "addonId": "5eaa0d91-47f8-4c5e-8673-db3ab518a752",
    "apiVersion": "101049 101050",
    "author": "m00nyONE",
    "dependsOn": "",
-   "downloads": 345849,
+   "downloads": 350939,
    "folder": "LibCustomNames",
    "isLibrary": "true",
    "optionalDependsOn": "",
    "title": "LibCustomNames",
-   "updatedAt": 1797252690,
-   "version": "2026-12-14"
+   "updatedAt": 1797815726,
+   "version": "2026-12-21"
   },
   "5fcc6401-3a36-427e-acd5-9611fb589e78/Puma": {
    "addOnVersion": "1",
@@ -4696,13 +4696,13 @@
    "apiVersion": "101050 101051",
    "author": "j.hhh",
    "dependsOn": "",
-   "downloads": 36,
+   "downloads": 40,
    "folder": "JHUI",
    "isLibrary": "",
    "optionalDependsOn": "LibAddonMenu-2.0 LibStub LibGamepad CrutchAlerts FCOItemSaver",
    "title": "UI",
-   "updatedAt": 1797541214,
-   "version": "v4.5"
+   "updatedAt": 1797811679,
+   "version": "v4.9"
   },
   "68d33b7d-c5e1-4b2e-a1f2-52275806fc62/MailHistoryConsole": {
    "addOnVersion": "1",
@@ -6488,13 +6488,13 @@
    "apiVersion": "101050",
    "author": "Gamer_sa22",
    "dependsOn": "LibSurfaceTools>=10 LibAsync>=30104",
-   "downloads": 2301,
+   "downloads": 2337,
    "folder": "NewMapPins",
    "isLibrary": "",
    "optionalDependsOn": "CustomCompassPins LibHarvensAddonSettings",
    "title": "GAMERSA22 TESTING ADDON",
-   "updatedAt": 1797749084,
-   "version": "NewMapPins 3"
+   "updatedAt": 1797818893,
+   "version": "NewMapPins 6"
   },
   "949980bd-b411-4102-82d7-4e64ba17bc3a/CraftMaterialAssistant": {
    "addOnVersion": "",
@@ -6651,18 +6651,18 @@
    "version": "SatchelExchange-0.16.3-2026-12-16T011915"
   },
   "982ca695-d9e5-4825-84f3-5ff2f5de785a/GuildMarket": {
-   "addOnVersion": "303",
+   "addOnVersion": "304",
    "addonId": "982ca695-d9e5-4825-84f3-5ff2f5de785a",
    "apiVersion": "101051 101052",
    "author": "clubwratt",
    "dependsOn": "SmartTrader ShoppingList LibSalesHistory>=2",
-   "downloads": 127,
+   "downloads": 128,
    "folder": "GuildMarket",
    "isLibrary": "",
    "optionalDependsOn": "LibConsoleLogger TSCPriceFetcher2 LibRadialMenu",
    "title": "dev sandbox 7",
-   "updatedAt": 1797802549,
-   "version": "GuildMarketDev-1.0.84-2026-12-20T133539"
+   "updatedAt": 1797810059,
+   "version": "GuildMarketDev-1.0.85-2026-12-20T154047"
   },
   "989b1df5-3c15-479c-b13d-a42ed8b45214/CombatRecap": {
    "addOnVersion": "9",
@@ -8345,18 +8345,18 @@
    "version": "1.5.0"
   },
   "be628a80-a5cb-4138-b446-996f8835ce94/XBuildNavigator": {
-   "addOnVersion": "1000",
+   "addOnVersion": "8200",
    "addonId": "be628a80-a5cb-4138-b446-996f8835ce94",
    "apiVersion": "101051 101052",
    "author": "iwillzoggen5822",
    "dependsOn": "",
-   "downloads": 0,
+   "downloads": 2,
    "folder": "XBuildNavigator",
    "isLibrary": "",
    "optionalDependsOn": "LibSets LibHarvensAddonSettings LibVotans",
    "title": "ravibar",
-   "updatedAt": 1797805707,
-   "version": "11"
+   "updatedAt": 1797814675,
+   "version": "222"
   },
   "be74c988-2267-4f01-a4e5-c54cbf6aba19/SurveyResetter": {
    "addOnVersion": "",
@@ -8644,13 +8644,13 @@
    "apiVersion": "101050 101051",
    "author": "PinkBanther",
    "dependsOn": "",
-   "downloads": 1791,
+   "downloads": 1867,
    "folder": "PBsTranslate",
    "isLibrary": "",
    "optionalDependsOn": "LibHarvensAddonSettings>=20106 LibGroupBroadcast",
    "title": "PinkB's Translator",
-   "updatedAt": 1797678196,
-   "version": "1.29.0"
+   "updatedAt": 1797806504,
+   "version": "1.30.1"
   },
   "c49eb98c-6821-47de-9cb2-10b972d1a55f/FurnishingTracker": {
    "addOnVersion": "",
@@ -8919,18 +8919,18 @@
    "version": "4.2 - Online logs hotfix"
   },
   "ca0d62e7-58ab-4ea4-9729-f139cb28a64d/LoreLibrary": {
-   "addOnVersion": "01000145",
+   "addOnVersion": "01000146",
    "addonId": "ca0d62e7-58ab-4ea4-9729-f139cb28a64d",
    "apiVersion": "101051 101050",
    "author": "Shinni42",
    "dependsOn": "LibHarvensAddonSettings",
-   "downloads": 28775,
+   "downloads": 29086,
    "folder": "LoreLibrary",
    "isLibrary": "",
    "optionalDependsOn": "MiniMap VotansMiniMap AUI LibHarvensAddonSettings",
    "title": "Lore Book Locations",
-   "updatedAt": 1797739214,
-   "version": "1.0.145"
+   "updatedAt": 1797825616,
+   "version": "1.0.146"
   },
   "cae51d07-5b11-4feb-ab79-11e17ca47dca/KhajiitFengShui": {
    "addOnVersion": "137",
@@ -10156,13 +10156,13 @@
    "apiVersion": "101051",
    "author": "Toudidef",
    "dependsOn": "LibAddonMenu-2.0 LibGroupBroadcast LibGroupCombatStats LibGroupResources",
-   "downloads": 115,
+   "downloads": 129,
    "folder": "AeternalGroupTools",
    "isLibrary": "",
    "optionalDependsOn": "LibMapPins-1.0 LibMapPins",
    "title": "Aeternal Group Tools",
-   "updatedAt": 1797726244,
-   "version": "2.0.4"
+   "updatedAt": 1797814870,
+   "version": "2.0.6"
   },
   "e42700aa-3021-495e-9ff4-9e83377c9f99/ContainerHighlighter": {
    "addOnVersion": "651",
@@ -12382,7 +12382,7 @@
    "folders": [
     "TSCPriceFetcher2"
    ],
-   "version": "126"
+   "version": "127"
   },
   "2aa223e9-ba88-45f7-90d3-0a47002c720c": {
    "folders": [
@@ -12777,7 +12777,7 @@
    "folders": [
     "ESOMaxx"
    ],
-   "version": "0.15.0-poc"
+   "version": "0.18.0-poc"
   },
   "3c805ef7-47fe-43a7-b480-52342549e9f4": {
    "folders": [
@@ -13051,7 +13051,7 @@
    "folders": [
     "FishingMap"
    ],
-   "version": "52.01"
+   "version": "52.03"
   },
   "4b83f722-f447-4d05-a262-1f0427f9fca2": {
    "folders": [
@@ -13389,7 +13389,7 @@
    "folders": [
     "LibCustomNames"
    ],
-   "version": "2026-12-14"
+   "version": "2026-12-21"
   },
   "5fcc6401-3a36-427e-acd5-9611fb589e78": {
    "folders": [
@@ -13597,7 +13597,7 @@
    "folders": [
     "JHUI"
    ],
-   "version": "v4.5"
+   "version": "v4.9"
   },
   "68d33b7d-c5e1-4b2e-a1f2-52275806fc62": {
    "folders": [
@@ -14384,7 +14384,7 @@
    "folders": [
     "NewMapPins"
    ],
-   "version": "NewMapPins 3"
+   "version": "NewMapPins 6"
   },
   "949980bd-b411-4102-82d7-4e64ba17bc3a": {
    "folders": [
@@ -14458,7 +14458,7 @@
    "folders": [
     "GuildMarket"
    ],
-   "version": "GuildMarketDev-1.0.84-2026-12-20T133539"
+   "version": "GuildMarketDev-1.0.85-2026-12-20T154047"
   },
   "989b1df5-3c15-479c-b13d-a42ed8b45214": {
    "folders": [
@@ -15167,7 +15167,7 @@
     "XBuildNavigator",
     "XBuildNavigator"
    ],
-   "version": "11"
+   "version": "222"
   },
   "be74c988-2267-4f01-a4e5-c54cbf6aba19": {
    "folders": [
@@ -15302,7 +15302,7 @@
    "folders": [
     "PBsTranslate"
    ],
-   "version": "1.29.0"
+   "version": "1.30.1"
   },
   "c49eb98c-6821-47de-9cb2-10b972d1a55f": {
    "folders": [
@@ -15430,7 +15430,7 @@
    "folders": [
     "LoreLibrary"
    ],
-   "version": "1.0.145"
+   "version": "1.0.146"
   },
   "cae51d07-5b11-4feb-ab79-11e17ca47dca": {
    "folders": [
@@ -15983,7 +15983,7 @@
    "folders": [
     "AeternalGroupTools"
    ],
-   "version": "2.0.4"
+   "version": "2.0.6"
   },
   "e42700aa-3021-495e-9ff4-9e83377c9f99": {
    "folders": [
