@@ -345,6 +345,7 @@ AoM.KnownAddonDependencies = {
 	["KelaPadUIEnhanced"] = { "ArkadiusTradeTools", "CollectiblesTracker", "LibCharacterKnowledge", "LibCombat", "LibCustomMenu", "LibDebugLogger", "LibFoodDrinkBuff", "LibGroupCombatStats", "LibItemLink", "LootLog", "MasterMerchant", "PersonalAssistant", "Raidificator", "TamrielTradeCentre", "USPF" },
 	["KingOfTheKill"] = { "LibAddonMenu-2.0", "LibChatMessage", "LibMainMenu-2.0" },
 	["KnownVendorFilter"] = { "AwesomeGuildStore", "LibAddonMenu-2.0", "LibFilters-3.0" },
+	["KoS_SupportTracker"] = { "LibGroupCombatStats" },
 	["KoSGamingHub"] = { "BeamMeUp" },
 	["KwibusRandomThings"] = { "LibSkillBlocker" },
 	["KyzderpsDerps"] = { "BuffTheGroup", "CrutchAlerts", "HarvestMap", "HodorReflexes", "JoGroup", "LibFilteredChatPanel", "LibGroupCombatStats", "LibLootSummary", "LibQuestStatus", "LibRadialMenu", "LuiExtended", "OdySupportIcons" },
