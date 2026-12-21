@@ -2759,18 +2759,18 @@
    "version": "2026.12.09.01.04"
   },
   "3b9567f2-eef8-4995-b685-a52f69e23e44/Tech": {
-   "addOnVersion": "10100",
+   "addOnVersion": "10302",
    "addonId": "3b9567f2-eef8-4995-b685-a52f69e23e44",
    "apiVersion": "101051",
    "author": "runthasht",
    "dependsOn": "LibHarvensAddonSettings",
-   "downloads": 0,
+   "downloads": 8,
    "folder": "Tech",
    "isLibrary": "",
    "optionalDependsOn": "LibGroupBroadcast",
    "title": "Tech",
-   "updatedAt": 1797653357,
-   "version": "1.1"
+   "updatedAt": 1797889158,
+   "version": "1.3.2"
   },
   "3c468395-8785-4af6-8f1b-166238ad8228/ESOMaxx": {
    "addOnVersion": "",
@@ -2778,13 +2778,13 @@
    "apiVersion": "101051",
    "author": "MaxxData",
    "dependsOn": "LibHarvensAddonSettings",
-   "downloads": 43,
+   "downloads": 49,
    "folder": "ESOMaxx",
    "isLibrary": "",
    "optionalDependsOn": "",
    "title": "ESO Maxx",
-   "updatedAt": 1797828359,
-   "version": "0.18.0-poc"
+   "updatedAt": 1797890148,
+   "version": "0.19.0-poc"
   },
   "3c805ef7-47fe-43a7-b480-52342549e9f4/CustomCompassPins": {
    "addOnVersion": "137",
@@ -5452,13 +5452,13 @@
    "apiVersion": "101048 101049 101050 101051",
    "author": "user562x",
    "dependsOn": "LibUser562>=46",
-   "downloads": 61,
+   "downloads": 62,
    "folder": "AllinOne",
    "isLibrary": "",
    "optionalDependsOn": "AutoConsume VerticalBuffsDebuffs",
    "title": "All In One",
-   "updatedAt": 1797711827,
-   "version": "24.1"
+   "updatedAt": 1797890991,
+   "version": "24.2"
   },
   "7b985ca5-bafc-42c9-be94-041c712725d9/MyExtras": {
    "addOnVersion": "",
@@ -6651,18 +6651,18 @@
    "version": "SatchelExchange-0.16.3-2026-12-16T011915"
   },
   "982ca695-d9e5-4825-84f3-5ff2f5de785a/GuildMarket": {
-   "addOnVersion": "305",
+   "addOnVersion": "308",
    "addonId": "982ca695-d9e5-4825-84f3-5ff2f5de785a",
    "apiVersion": "101051 101052",
    "author": "clubwratt",
    "dependsOn": "SmartTrader ShoppingList LibSalesHistory>=2",
-   "downloads": 128,
+   "downloads": 130,
    "folder": "GuildMarket",
    "isLibrary": "",
    "optionalDependsOn": "LibConsoleLogger TSCPriceFetcher2 LibRadialMenu",
    "title": "dev sandbox 7",
-   "updatedAt": 1797840878,
-   "version": "GuildMarketDev-1.0.86-2026-12-21T001427"
+   "updatedAt": 1797887590,
+   "version": "GuildMarketDev-1.0.89-2026-12-21T131301"
   },
   "989b1df5-3c15-479c-b13d-a42ed8b45214/CombatRecap": {
    "addOnVersion": "9",
@@ -8667,18 +8667,18 @@
    "version": "1.0.18"
   },
   "c4de2daa-9d9b-4dbb-acd7-08ba095db57e/WritLedger": {
-   "addOnVersion": "10201",
+   "addOnVersion": "10300",
    "addonId": "c4de2daa-9d9b-4dbb-acd7-08ba095db57e",
    "apiVersion": "101051 101052",
    "author": "Rogue0rbit",
    "dependsOn": "LibHarvensAddonSettings",
-   "downloads": 5,
+   "downloads": 10,
    "folder": "WritLedger",
    "isLibrary": "",
    "optionalDependsOn": "TSCPriceDataAPI TSCPriceFetcher2 LibPrice",
    "title": "Writ Ledger",
-   "updatedAt": 1797640675,
-   "version": "tr"
+   "updatedAt": 1797882559,
+   "version": "Tt"
   },
   "c68a988b-e050-4ab0-8cfe-4f7f9e5f5f50/MyFontSwitcher": {
    "addOnVersion": "",
@@ -10235,18 +10235,18 @@
    "version": "v1"
   },
   "e5420ffd-20f0-4b92-b30a-d74e81cd5e28/LastRites": {
-   "addOnVersion": "10115",
+   "addOnVersion": "10117",
    "addonId": "e5420ffd-20f0-4b92-b30a-d74e81cd5e28",
    "apiVersion": "101050 101051",
    "author": "SugaComa",
    "dependsOn": "",
-   "downloads": 35,
+   "downloads": 38,
    "folder": "LastRites",
    "isLibrary": "False",
    "optionalDependsOn": "LibHarvensAddonSettings",
    "title": "Last Rites",
-   "updatedAt": 1797874201,
-   "version": "1.1.15"
+   "updatedAt": 1797882540,
+   "version": "1.1.17"
   },
   "e54271d9-a6d8-4004-8e2a-6f8ddb3a4045/LibGPS": {
    "addOnVersion": "73",
@@ -12771,13 +12771,13 @@
    "folders": [
     "Tech"
    ],
-   "version": "1.1"
+   "version": "1.3.2"
   },
   "3c468395-8785-4af6-8f1b-166238ad8228": {
    "folders": [
     "ESOMaxx"
    ],
-   "version": "0.18.0-poc"
+   "version": "0.19.0-poc"
   },
   "3c805ef7-47fe-43a7-b480-52342549e9f4": {
    "folders": [
@@ -13934,7 +13934,7 @@
    "folders": [
     "AllinOne"
    ],
-   "version": "24.1"
+   "version": "24.2"
   },
   "7c18ff01-65ca-424a-9797-987227ea3ac6": {
    "folders": [
@@ -14458,7 +14458,7 @@
    "folders": [
     "GuildMarket"
    ],
-   "version": "GuildMarketDev-1.0.86-2026-12-21T001427"
+   "version": "GuildMarketDev-1.0.89-2026-12-21T131301"
   },
   "989b1df5-3c15-479c-b13d-a42ed8b45214": {
    "folders": [
@@ -15314,7 +15314,7 @@
    "folders": [
     "WritLedger"
    ],
-   "version": "tr"
+   "version": "Tt"
   },
   "c68a988b-e050-4ab0-8cfe-4f7f9e5f5f50": {
    "folders": [
@@ -16020,7 +16020,7 @@
    "folders": [
     "LastRites"
    ],
-   "version": "1.1.15"
+   "version": "1.1.17"
   },
   "e54271d9-a6d8-4004-8e2a-6f8ddb3a4045": {
    "folders": [

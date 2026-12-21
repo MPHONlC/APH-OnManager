@@ -219,6 +219,7 @@ ShogrinUI	UI Media
 ShoppingList	Libraries
 SkyShards	Map, Coords, Compasses
 SmartLooter	Bags, Bank, Inventory
+SortedDungeons	Miscellaneous
 SPFLib	Libraries
 StaggerTracker	Plug-Ins & Patches
 STARS	Beta-version AddOns
