@@ -1739,6 +1739,7 @@ AoM.SuggestedCategories = {
 	["SchrodisBattlegroundTools"] = "PvP",
 	["SchrodisHousingTools"] = "Homestead",
 	["ScreenAntiDimmer"] = "Utility Mods",
+	["ScribePresets"] = "Action Bar Mods",
 	["SCRIBING_IDS"] = "Developer Utilities",
 	["ScribingUI"] = "Utility Mods",
 	["ScribingWalkthrough"] = "Map, Coords, Compasses",

@@ -231,7 +231,7 @@ LibTarget		1.0.0	4830	101049	LibTarget	LibTarget
 LibTeamShadows	10303	1.3.3	4669	101050 101051	LibTeamshadows	LibTeamShadows
 LibTextFilter	13	1.0.7	1311	101045 101046	LibTextFilter	LibTextFilter
 LibTextFormat	19	0.1.9	4380	101050 101051	LibTextFormat	LibTextFormat
-LibTimsUtilities	10000	1.0.0	5263	101051	LibTimsUtilities	LibTimsUtilities
+LibTimsUtilities	10100	1.1.0	5263	101051	LibTimsUtilities	LibTimsUtilities
 LibTraitResearch	105	1.05	3264	101049 101050	LibTraitResearch	LibTraitResearch
 LibTreasure	24	24	3227	101049	LibTreasure	LibTreasure
 LibUespQuestData	20260709	2026-07-09	2484	101050	LibUespQuestData	LibUespQuestData
