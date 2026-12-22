@@ -5471,8 +5471,8 @@
    "isLibrary": "",
    "optionalDependsOn": "AutoConsume VerticalBuffsDebuffs",
    "title": "All In One",
-   "updatedAt": 1797892765,
-   "version": "24.5"
+   "updatedAt": 1797928398,
+   "version": "25"
   },
   "7b985ca5-bafc-42c9-be94-041c712725d9/MyExtras": {
    "addOnVersion": "",
@@ -6679,7 +6679,7 @@
    "version": "SatchelExchange-0.16.3-2026-12-16T011915"
   },
   "982ca695-d9e5-4825-84f3-5ff2f5de785a/GuildMarket": {
-   "addOnVersion": "311",
+   "addOnVersion": "312",
    "addonId": "982ca695-d9e5-4825-84f3-5ff2f5de785a",
    "apiVersion": "101051 101052",
    "author": "clubwratt",
@@ -6689,8 +6689,8 @@
    "isLibrary": "",
    "optionalDependsOn": "LibConsoleLogger TSCPriceFetcher2 LibRadialMenu",
    "title": "dev sandbox 7",
-   "updatedAt": 1797907876,
-   "version": "GuildMarketDev-1.0.92-2026-12-21T185105"
+   "updatedAt": 1797939440,
+   "version": "GuildMarketDev-1.0.93-2026-12-22T033708"
   },
   "989b1df5-3c15-479c-b13d-a42ed8b45214/CombatRecap": {
    "addOnVersion": "9",
@@ -13968,7 +13968,7 @@
    "folders": [
     "AllinOne"
    ],
-   "version": "24.5"
+   "version": "25"
   },
   "7c18ff01-65ca-424a-9797-987227ea3ac6": {
    "folders": [
@@ -14498,7 +14498,7 @@
    "folders": [
     "GuildMarket"
    ],
-   "version": "GuildMarketDev-1.0.92-2026-12-21T185105"
+   "version": "GuildMarketDev-1.0.93-2026-12-22T033708"
   },
   "989b1df5-3c15-479c-b13d-a42ed8b45214": {
    "folders": [
