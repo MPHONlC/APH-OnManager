@@ -2792,13 +2792,13 @@
    "apiVersion": "101051",
    "author": "MaxxData",
    "dependsOn": "LibHarvensAddonSettings",
-   "downloads": 67,
+   "downloads": 74,
    "folder": "ESOMaxx",
    "isLibrary": "",
    "optionalDependsOn": "",
    "title": "ESO Maxx",
-   "updatedAt": 1797909572,
-   "version": "0.21.3-poc"
+   "updatedAt": 1797968866,
+   "version": "0.21.6-poc"
   },
   "3c805ef7-47fe-43a7-b480-52342549e9f4/CustomCompassPins": {
    "addOnVersion": "137",
@@ -5485,8 +5485,8 @@
    "isLibrary": "",
    "optionalDependsOn": "AutoConsume VerticalBuffsDebuffs",
    "title": "All In One",
-   "updatedAt": 1797928398,
-   "version": "25"
+   "updatedAt": 1797970466,
+   "version": "25.2"
   },
   "7b985ca5-bafc-42c9-be94-041c712725d9/MyExtras": {
    "addOnVersion": "",
@@ -6553,18 +6553,18 @@
    "version": "1.0.18"
   },
   "94bc4d4b-c591-40ac-9ac2-67a222c55f83/BadBatch": {
-   "addOnVersion": "1620",
+   "addOnVersion": "1640",
    "addonId": "94bc4d4b-c591-40ac-9ac2-67a222c55f83",
    "apiVersion": "101051 101052",
    "author": "RustedHulk",
    "dependsOn": "",
-   "downloads": 480,
+   "downloads": 560,
    "folder": "BadBatch",
    "isLibrary": "",
    "optionalDependsOn": "LibHarvensAddonSettings LibVotans",
    "title": "The Bad Batch",
-   "updatedAt": 1797751410,
-   "version": "1.6.2 "
+   "updatedAt": 1797965510,
+   "version": "1.6.4 "
   },
   "9526cff9-d7f1-4c3c-a96b-aecfb0daa347/feedingFrenzyTracker": {
    "addOnVersion": "",
@@ -12853,7 +12853,7 @@
    "folders": [
     "ESOMaxx"
    ],
-   "version": "0.21.3-poc"
+   "version": "0.21.6-poc"
   },
   "3c805ef7-47fe-43a7-b480-52342549e9f4": {
    "folders": [
@@ -14016,7 +14016,7 @@
    "folders": [
     "AllinOne"
    ],
-   "version": "25"
+   "version": "25.2"
   },
   "7c18ff01-65ca-424a-9797-987227ea3ac6": {
    "folders": [
@@ -14484,7 +14484,7 @@
    "folders": [
     "BadBatch"
    ],
-   "version": "1.6.2 "
+   "version": "1.6.4 "
   },
   "9526cff9-d7f1-4c3c-a96b-aecfb0daa347": {
    "folders": [
