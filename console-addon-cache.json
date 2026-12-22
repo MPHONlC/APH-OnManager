@@ -1134,6 +1134,20 @@
    "updatedAt": 1797364675,
    "version": "7.2.8.4"
   },
+  "1a0ccc5f-726d-4a27-bc42-7b3e77954a41/BuffCheck": {
+   "addOnVersion": "11",
+   "addonId": "1a0ccc5f-726d-4a27-bc42-7b3e77954a41",
+   "apiVersion": "101051 101052",
+   "author": "TruDPS",
+   "dependsOn": "LibHarvensAddonSettings",
+   "downloads": 2,
+   "folder": "BuffCheck",
+   "isLibrary": "",
+   "optionalDependsOn": "",
+   "title": "BuffCheck",
+   "updatedAt": 1797901062,
+   "version": "2.0"
+  },
   "1a29fcf8-992f-4334-bf0a-088cc4ac73a7/GamepadInventoryTweaks": {
    "addOnVersion": "041",
    "addonId": "1a29fcf8-992f-4334-bf0a-088cc4ac73a7",
@@ -2778,13 +2792,13 @@
    "apiVersion": "101051",
    "author": "MaxxData",
    "dependsOn": "LibHarvensAddonSettings",
-   "downloads": 49,
+   "downloads": 57,
    "folder": "ESOMaxx",
    "isLibrary": "",
    "optionalDependsOn": "",
    "title": "ESO Maxx",
-   "updatedAt": 1797890148,
-   "version": "0.19.0-poc"
+   "updatedAt": 1797902675,
+   "version": "0.21.1-poc"
   },
   "3c805ef7-47fe-43a7-b480-52342549e9f4/CustomCompassPins": {
    "addOnVersion": "137",
@@ -5457,8 +5471,8 @@
    "isLibrary": "",
    "optionalDependsOn": "AutoConsume VerticalBuffsDebuffs",
    "title": "All In One",
-   "updatedAt": 1797890991,
-   "version": "24.2"
+   "updatedAt": 1797892765,
+   "version": "24.5"
   },
   "7b985ca5-bafc-42c9-be94-041c712725d9/MyExtras": {
    "addOnVersion": "",
@@ -5557,6 +5571,20 @@
    "title": "NumbersOnDummyOnly",
    "updatedAt": 1748530459,
    "version": "2025.05.29"
+  },
+  "7eea60a5-1703-4d74-9747-444313b7affc/TravelWheel": {
+   "addOnVersion": "",
+   "addonId": "7eea60a5-1703-4d74-9747-444313b7affc",
+   "apiVersion": "101051 101052",
+   "author": "clubwratt",
+   "dependsOn": "LibHarvensAddonSettings LibRadialMenu",
+   "downloads": 2,
+   "folder": "TravelWheel",
+   "isLibrary": "",
+   "optionalDependsOn": "LibConsoleLogger",
+   "title": "dev sandbox 21",
+   "updatedAt": 1797897618,
+   "version": "TravelWheel-0.19.0-2026-12-21T160010"
   },
   "7f8752f5-11f4-4e26-a26b-fc0ee813d8e1/CPVeterancy": {
    "addOnVersion": "",
@@ -6651,18 +6679,18 @@
    "version": "SatchelExchange-0.16.3-2026-12-16T011915"
   },
   "982ca695-d9e5-4825-84f3-5ff2f5de785a/GuildMarket": {
-   "addOnVersion": "308",
+   "addOnVersion": "310",
    "addonId": "982ca695-d9e5-4825-84f3-5ff2f5de785a",
    "apiVersion": "101051 101052",
    "author": "clubwratt",
    "dependsOn": "SmartTrader ShoppingList LibSalesHistory>=2",
-   "downloads": 130,
+   "downloads": 132,
    "folder": "GuildMarket",
    "isLibrary": "",
    "optionalDependsOn": "LibConsoleLogger TSCPriceFetcher2 LibRadialMenu",
    "title": "dev sandbox 7",
-   "updatedAt": 1797887590,
-   "version": "GuildMarketDev-1.0.89-2026-12-21T131301"
+   "updatedAt": 1797892974,
+   "version": "GuildMarketDev-1.0.91-2026-12-21T144242"
   },
   "989b1df5-3c15-479c-b13d-a42ed8b45214/CombatRecap": {
    "addOnVersion": "9",
@@ -12068,6 +12096,12 @@
    "folders": [],
    "version": "v1.0.3"
   },
+  "1a0ccc5f-726d-4a27-bc42-7b3e77954a41": {
+   "folders": [
+    "BuffCheck"
+   ],
+   "version": "2.0"
+  },
   "1a29fcf8-992f-4334-bf0a-088cc4ac73a7": {
    "folders": [
     "GamepadInventoryTweaks"
@@ -12777,7 +12811,7 @@
    "folders": [
     "ESOMaxx"
    ],
-   "version": "0.19.0-poc"
+   "version": "0.21.1-poc"
   },
   "3c805ef7-47fe-43a7-b480-52342549e9f4": {
    "folders": [
@@ -13934,7 +13968,7 @@
    "folders": [
     "AllinOne"
    ],
-   "version": "24.2"
+   "version": "24.5"
   },
   "7c18ff01-65ca-424a-9797-987227ea3ac6": {
    "folders": [
@@ -13965,6 +13999,12 @@
     "NumbersOnDummyOnly"
    ],
    "version": "2025.05.29"
+  },
+  "7eea60a5-1703-4d74-9747-444313b7affc": {
+   "folders": [
+    "TravelWheel"
+   ],
+   "version": "TravelWheel-0.19.0-2026-12-21T160010"
   },
   "7f8752f5-11f4-4e26-a26b-fc0ee813d8e1": {
    "folders": [
@@ -14458,7 +14498,7 @@
    "folders": [
     "GuildMarket"
    ],
-   "version": "GuildMarketDev-1.0.89-2026-12-21T131301"
+   "version": "GuildMarketDev-1.0.91-2026-12-21T144242"
   },
   "989b1df5-3c15-479c-b13d-a42ed8b45214": {
    "folders": [
