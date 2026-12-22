@@ -72,7 +72,7 @@ AIResearchGrid	110505	11.5.05	4996	101051
 AlabuzyaUI	10101	1.1.1	4881	101050
 ALCBenchmark	26120901	2026.12.09.01.04	4960	101051 101052
 Alchemiewerk	102	1.0.2	4912	101051 101050
-AlchemyFavoritePotions	4	1.2.1	5046	101051
+AlchemyFavoritePotions	5	1.2.2	5046	101051
 AlchemyQuantityInput		1.0	4520	101049
 AlchemyTooltips	132	1.32	2531	101051 101052
 AlchemyTrainer	10000	1.0.0	5194	101051
@@ -392,7 +392,7 @@ Containerz	10306	1.3.7	3896	101050
 ContentHelper	2	2.2.0	3944	101041 101042
 ControllerTweaks		7	2517	101042
 ControlTreeViewer	2	2	5255	101051
-CookingFavoriteFoods	2	1.0.1	5260	101051
+CookingFavoriteFoods	3	1.0.2	5260	101051
 Cooldowns	20501	2.5.1	4603
 CoralAerieHelper		1.0.2	3554	101040
 CorpseTracker	505	0.5.5	4941	101051
@@ -557,7 +557,7 @@ ElmsMarkers		5.1	4916	101051
 Emacs		9002e72	1046	101049 101050
 EmoteThief		2.0.1	3732	101045
 EnchantedQuality		1.35.1	1635	101048 101049
-EnchantingFavoriteGlyphs	3	1.0.2	5182	101051
+EnchantingFavoriteGlyphs	4	1.0.3	5182	101051
 EnchantMaker		2.1.6	544	101048 101049
 EnchantPlus		1.2	4800	101051
 EndeavorAssistant		1.2	3936	101042
@@ -996,8 +996,8 @@ KillZaeler	16	1.7.0	4543	101042
 KindlerBeggarLiarThief		1.2.1	4321	101051 101052
 KingOfTheKill	214	20.6	5201	101051 101052
 KnownVendorFilter	14	1.1	5049	101051
-KoS_SupportTracker	30902	3.9.2	5266	101051 101052
-KoSGamingHub	10202	1.2.2	5247	101051 101052
+KoS_SupportTracker	40000	4.0.0	5266	101051 101052
+KoSGamingHub	10207	1.2.7	5247	101051 101052
 KozyEsoBuildPort	1200	0.12.0	4938	101051 101052
 KwibusRandomThings		1.8.2	4450	101051 101052
 KwibusReset	110101	1.11.0	4281	101047
@@ -1079,6 +1079,7 @@ LostTreasure	34	34	561	101049
 LovelyEmotes	68	5.2	1890	101050
 LovelyEmotes_EmoteModification	1	1.0	3934	101042
 LowChampionPointFinder	1	1.01	3638	101033
+LowIntDialog	100	1.0.0	5272	101051
 LRSA	20250401	1.2.2	3767	101040
 LSAchievTracker	2	0.1	4069	100033
 LT-VotansKeybinder		26.12.8	5118	101049 101051
@@ -1393,7 +1394,7 @@ Raidificator	408040	4.8.4	1101	101051 101052
 RaidNotifier	230	2.30	1355	101046
 RaidNotifierZHPatch		2.28.1	3912	101041
 RajinesExpLeft	1	1.0	4636	101050
-Ramaladni_buff_debuff_tracker	10064	v1.0.5-Stable	5022	101051 101052
+Ramaladni_buff_debuff_tracker	10069	v1.0.6-Stable	5022	101051 101052
 RanckorsBaggage		v3.1.2	3933	101051
 RanckorsLeaderBoardTracker		v1.0.3	4047	101051
 Randwache	200	2.0.0	4842	101051 101050

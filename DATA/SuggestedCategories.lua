@@ -1321,6 +1321,7 @@ AoM.SuggestedCategories = {
 	["LovelyEmotes"] = "RolePlay",
 	["LovelyEmotes_EmoteModification"] = "RolePlay",
 	["LowChampionPointFinder"] = "PvP",
+	["LowIntDialog"] = "RolePlay",
 	["LPC"] = "Libraries",
 	["LPC01"] = "Libraries",
 	["LPC02"] = "Libraries",
