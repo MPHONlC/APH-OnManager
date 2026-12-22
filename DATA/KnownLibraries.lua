@@ -61,6 +61,7 @@ GS14Data	100	3.8.34	2753	101049 101050	Master Merchant 3.0	GS14Data
 GS15Data	100	3.8.34	2753	101049 101050	Master Merchant 3.0	GS15Data
 GS16Data	100	3.8.34	2753	101049 101050	Master Merchant 3.0	GS16Data
 GS17Data	100	3.8.34	2753	101049 101050	Master Merchant 3.0	GS17Data
+HavocNodeFinder	11	0.3.2	5280	101051	HavocRessourcen	HavocNodeFinder
 Lib3D	312	2.2.2	2475	100029 100030	RdK Group Tool	Lib3D
 LibAchievementsArchive	102042	1.2.4.2	3321	101051 101052	LibAchievementsArchive	LibAchievementsArchive
 libAddonKeybinds	6	6	1253	101048 101049	libAddonKeybinds	libAddonKeybinds
@@ -208,7 +209,7 @@ LibScrollableMenu	20408	2.48	3546	101051 101052	LibScrollableMenu	LSM
 LibScrollList	5	5	4609	101051	LibScrollList	LibScrollList
 LibSeasonalEventManager	1	1.3	3670	101040 101038	LibSeasonalEventManager	LibSeasonalEventManager
 LibServerResetTime	200000	2.0.0	4427	101049 101050	LibServerResetTime	LibServerResetTime
-LibSetDetection	5	5.0	3338	101050	LibSetDetection	LibSetDetection
+LibSetDetection	6	6.0	3338	101051	LibSetDetection	LibSetDetection
 LibSets	9040	0.9.4	2241	101051 101052	LibSets	LibSets
 LibSFUtils	78	78	2231	101052 101051	LibSFUtils	LSFU
 LibShifterBox	700	0.7.0	2444	101045 101046	LibShifterBox	LibShifterBox
@@ -248,7 +249,7 @@ LPC01	10103	v.1.1.7	4494	101049	LibPriceCache	LPC01
 LPC02	10103	v.1.1.7	4494	101049	LibPriceCache	LPC02
 LPC03	10103	v.1.1.7	4494	101049	LibPriceCache	LPC03
 LPC04	10103	v.1.1.7	4494	101049	LibPriceCache	LPC04
-LuiData	7232	7.2.3.2	4373	101051 101052	LuiData	LuiData
+LuiData	7233	7.2.3.3	4373	101051 101052	LuiData	LuiData
 LuiMedia	7134	7.1.3.4	4374	101051 101052	LuiMedia	LuiMedia
 MM00Data	331	1.03	3334	101047 101048	Importers for Master Merchant 3.0	MM00Data
 MM01Data	331	1.03	3334	101047 101048	Importers for Master Merchant 3.0	MM01Data
