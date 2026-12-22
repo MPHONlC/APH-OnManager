@@ -72,7 +72,7 @@ LibSalesHistory	5	LibSalesHistory-0.2.3-2026-12-17T003508	101051 101052	LibSales
 LibSavedVars	60100	6.1-beta1	101050 101051	LibSavedVars	Shadowfen7	d1a95060-4ee7-4fc9-a0f1-681fe479c5b9
 LibSearch	10300	1.0.0	101051 101052	Libsearch	Vixen_Hunny	cc36328a-bde7-481d-abbd-e3cebc2502a2
 LibServerResetTime	200000	2.0.0	101049 101050	LibServerResetTime	code65536	d1e62d86-1a34-4727-8221-e23b1c5b7616
-LibSetDetection	6	6	101051	LibSetDetection	ExoY	b43b9242-9e87-4c21-b29d-883160d8bebc
+LibSetDetection	6	6.1	101051	LibSetDetection	ExoY	b43b9242-9e87-4c21-b29d-883160d8bebc
 LibSideQuestPins		v4	101048	Side Quests	0mniX	1ac2188b-1200-476b-a90c-6561a7d3b52a
 LibSlashCommander	45	1.2.0	101045 101046	LibSlashCommander	sirinsidiator	c0ae2cd5-69de-4e29-8be3-1607be88e54a
 LibTextFilter	13	1.0.7	101045 101046	LibTextFilter	sirinsidiator	e2dbb014-9ae4-408e-9617-05161b5c9650

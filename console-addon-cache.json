@@ -4117,18 +4117,18 @@
    "version": "v2.1.1"
   },
   "5d39b201-edf6-43f5-af14-4ab23998fb7e/OpenTamriel": {
-   "addOnVersion": "",
+   "addOnVersion": "10003",
    "addonId": "5d39b201-edf6-43f5-af14-4ab23998fb7e",
    "apiVersion": "101051",
    "author": "Wrynch",
-   "dependsOn": "LibAddonMenu-2.0>=43 LibHarvensAddonSettings",
-   "downloads": 3,
+   "dependsOn": "LibAddonMenu-2.0>=43",
+   "downloads": 4,
    "folder": "OpenTamriel",
    "isLibrary": "",
    "optionalDependsOn": "",
    "title": "Open Tamriel \u00b7 Seamless World Map",
-   "updatedAt": 1797951756,
-   "version": "1.0.2"
+   "updatedAt": 1797976362,
+   "version": "1.0.3"
   },
   "5d612b95-1149-48f4-b359-2aaee406bd86/ItalianScrollsOnline": {
    "addOnVersion": "",
@@ -6693,18 +6693,18 @@
    "version": "SatchelExchange-0.16.3-2026-12-16T011915"
   },
   "982ca695-d9e5-4825-84f3-5ff2f5de785a/GuildMarket": {
-   "addOnVersion": "313",
+   "addOnVersion": "316",
    "addonId": "982ca695-d9e5-4825-84f3-5ff2f5de785a",
    "apiVersion": "101051 101052",
    "author": "clubwratt",
    "dependsOn": "SmartTrader ShoppingList LibSalesHistory>=2",
-   "downloads": 133,
+   "downloads": 136,
    "folder": "GuildMarket",
    "isLibrary": "",
    "optionalDependsOn": "LibConsoleLogger TSCPriceFetcher2 LibRadialMenu",
    "title": "dev sandbox 7",
-   "updatedAt": 1797948138,
-   "version": "GuildMarketDev-1.0.94-2026-12-22T060206"
+   "updatedAt": 1797981394,
+   "version": "GuildMarketDev-1.0.97-2026-12-22T151623"
   },
   "989b1df5-3c15-479c-b13d-a42ed8b45214/CombatRecap": {
    "addOnVersion": "9",
@@ -8033,8 +8033,8 @@
    "isLibrary": "true",
    "optionalDependsOn": "",
    "title": "LibSetDetection",
-   "updatedAt": 1797958627,
-   "version": "6"
+   "updatedAt": 1797976411,
+   "version": "6.1"
   },
   "b57202fe-9b3a-4021-ad86-f2db8dfe0c5e/PairsWellWithCheese": {
    "addOnVersion": "029",
@@ -12769,7 +12769,7 @@
   },
   "384135b6-4bca-4589-8b05-ebf91afd43ee": {
    "folders": [],
-   "version": "0.0.613"
+   "version": "0.0.614"
   },
   "3880ed7f-304b-4af0-a403-83a982df9091": {
    "folders": [
@@ -13416,7 +13416,7 @@
    "folders": [
     "OpenTamriel"
    ],
-   "version": "1.0.2"
+   "version": "1.0.3"
   },
   "5d612b95-1149-48f4-b359-2aaee406bd86": {
    "folders": [
@@ -14546,7 +14546,7 @@
    "folders": [
     "GuildMarket"
    ],
-   "version": "GuildMarketDev-1.0.94-2026-12-22T060206"
+   "version": "GuildMarketDev-1.0.97-2026-12-22T151623"
   },
   "989b1df5-3c15-479c-b13d-a42ed8b45214": {
    "folders": [
@@ -15112,7 +15112,7 @@
    "folders": [
     "LibSetDetection"
    ],
-   "version": "6"
+   "version": "6.1"
   },
   "b57202fe-9b3a-4021-ad86-f2db8dfe0c5e": {
    "folders": [
