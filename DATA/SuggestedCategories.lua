@@ -876,6 +876,7 @@ AoM.SuggestedCategories = {
 	["HarvestMapEP"] = "Map, Coords, Compasses",
 	["HarvestMapNF"] = "Map, Coords, Compasses",
 	["has2lam"] = "Miscellaneous",
+	["HavocInventar"] = "Bags, Bank, Inventory",
 	["HazeCharswap"] = "Bags, Bank, Inventory",
 	["HCMPNightMarket"] = "Map, Coords, Compasses",
 	["HealerHelper"] = "Healers",
