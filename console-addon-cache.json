@@ -2792,13 +2792,13 @@
    "apiVersion": "101051",
    "author": "MaxxData",
    "dependsOn": "LibHarvensAddonSettings",
-   "downloads": 57,
+   "downloads": 67,
    "folder": "ESOMaxx",
    "isLibrary": "",
    "optionalDependsOn": "",
    "title": "ESO Maxx",
-   "updatedAt": 1797902675,
-   "version": "0.21.1-poc"
+   "updatedAt": 1797909572,
+   "version": "0.21.3-poc"
   },
   "3c805ef7-47fe-43a7-b480-52342549e9f4/CustomCompassPins": {
    "addOnVersion": "137",
@@ -6679,18 +6679,18 @@
    "version": "SatchelExchange-0.16.3-2026-12-16T011915"
   },
   "982ca695-d9e5-4825-84f3-5ff2f5de785a/GuildMarket": {
-   "addOnVersion": "310",
+   "addOnVersion": "311",
    "addonId": "982ca695-d9e5-4825-84f3-5ff2f5de785a",
    "apiVersion": "101051 101052",
    "author": "clubwratt",
    "dependsOn": "SmartTrader ShoppingList LibSalesHistory>=2",
-   "downloads": 132,
+   "downloads": 133,
    "folder": "GuildMarket",
    "isLibrary": "",
    "optionalDependsOn": "LibConsoleLogger TSCPriceFetcher2 LibRadialMenu",
    "title": "dev sandbox 7",
-   "updatedAt": 1797892974,
-   "version": "GuildMarketDev-1.0.91-2026-12-21T144242"
+   "updatedAt": 1797907876,
+   "version": "GuildMarketDev-1.0.92-2026-12-21T185105"
   },
   "989b1df5-3c15-479c-b13d-a42ed8b45214/CombatRecap": {
    "addOnVersion": "9",
@@ -12811,7 +12811,7 @@
    "folders": [
     "ESOMaxx"
    ],
-   "version": "0.21.1-poc"
+   "version": "0.21.3-poc"
   },
   "3c805ef7-47fe-43a7-b480-52342549e9f4": {
    "folders": [
@@ -14498,7 +14498,7 @@
    "folders": [
     "GuildMarket"
    ],
-   "version": "GuildMarketDev-1.0.91-2026-12-21T144242"
+   "version": "GuildMarketDev-1.0.92-2026-12-21T185105"
   },
   "989b1df5-3c15-479c-b13d-a42ed8b45214": {
    "folders": [
