@@ -27,6 +27,7 @@ AmIBlockingPlus	Plug-Ins & Patches
 Andy	Utility Mods
 AntiAllCaps	Chat Mods
 AntiDismount	Utility Mods
+AOD	Miscellaneous
 APH-Broker	Auction House & Vendors
 APH-ccessibility	Utility Mods
 APH-FPSGraph	Utility Mods
@@ -158,6 +159,7 @@ LibSalesHistory	Libraries
 LibSavedVars	Libraries
 LibSearch	Libraries
 LibServerResetTime	Libraries
+LibSetDetection	Libraries
 LibSideQuestPins	Libraries
 LibSlashCommander	Libraries
 LibTextFilter	Libraries
@@ -197,6 +199,7 @@ OffBalanceTracker	Combat Mods
 Olorime	Buff, Debuff, Spell
 OneAPHaTime	Bags, Bank, Inventory
 OneMorRockgrove	Combat Mods
+OpenTamriel	Map, Coords, Compasses
 PairsWellWithCheese	RolePlay
 PermMemento	Miscellaneous
 PetHealth	Unit Mods

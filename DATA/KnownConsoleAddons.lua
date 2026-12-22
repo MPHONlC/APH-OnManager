@@ -63,6 +63,7 @@ AntiDK	1.0.0	1.0.1	101048	AntiDK	Vixen_Hunny	1f552d57-81fb-407f-b9f2-f45228e2a17
 AntiDK2	20	2.0.0	101049 101050	AntiDK	Vixen_Hunny	1f552d57-81fb-407f-b9f2-f45228e2a171
 AntiquarianCodex	15107	1.51.07	101051	Antiquarian's Codex	xbutch	09fedb91-c1d9-4f3b-8882-b8c9e36bda36
 AntiquityTracker		2.3.6	101047	Antiquities Tracker	Eldibabalo	c26064b6-d685-492c-b750-3bc59f315109
+AOD		1.5.3	101051	Automatic Overland Difficulty (AOD)	Wrynch	bd5812eb-e78e-4c4a-b6d9-30092c4597ab
 APH-Broker	26120901	2026.12.09.01.04	101051 101052	APH Broker (Guild Trader Auto List)	APH0NlC	1360f84c-1b05-4dc3-bd53-06c5ba4927be
 APH-ccessibility	26120901	2026.12.09.01.04	101051 101052	APH-ccessibility (Accessibility)	APH0NlC	66f84e16-95a1-4d5f-8b61-88ff60393f35
 APH-FPSGraph	26120901	2026.12.09.01.04	101051 101052	APH FPS GRAPH	APH0NlC	ad02eccd-a3f5-4375-8c13-e631101449c5
@@ -311,7 +312,7 @@ GroupUltimateReadyTracker	223	19	101051	Group ulti Tracker	DaveeMafiaa	6cd30839-
 GrumpysLarcenistTracker		1.1.0	101050	Grumpy's Larcenist Tracker	ethilin	247c8a28-fdfb-4ffc-9bb8-21c4fd1a01da
 GrumpysSimplePlayTimeConsole		1.0.4	101049 101050	Grumpy's Simple Playtime	ethilin	118c6c05-d955-4eff-b2de-a1e171ee1215
 GuildActivityTracker		4.2.2	101047	Guild Activity Tracker	Eldibabalo	f0873593-4222-438e-8d90-019fa403178b
-GuildMarket	312	GuildMarketDev-1.0.93-2026-12-22T033708	101051 101052	dev sandbox 7	clubwratt	982ca695-d9e5-4825-84f3-5ff2f5de785a
+GuildMarket	313	GuildMarketDev-1.0.94-2026-12-22T060206	101051 101052	dev sandbox 7	clubwratt	982ca695-d9e5-4825-84f3-5ff2f5de785a
 GuildMarketScannerDev	300	v1.3.0	101051	Tamriel Collections – Guild Market Scanner	MajesticMinxi	f419b0e2-e53c-4875-bcf2-5bf0e372218b
 GuildNameTicker		GuildNameTicker-0.5.0-2026-10-17T152007	101050	Guild Name Ticker	clubwratt	cfca5ccd-3799-4e8b-9607-99f4f175a2df
 GuildSalesJournal		0.2.26	101049 101050	GuildSalesJournal	SugaComa	13c6152d-1296-46e6-8b14-b42b77bb68df
@@ -432,6 +433,7 @@ LibSalesHistory	5	LibSalesHistory-0.2.3-2026-12-17T003508	101051 101052	LibSales
 LibSavedVars	60100	6.1-beta1	101050 101051	LibSavedVars	Shadowfen7	d1a95060-4ee7-4fc9-a0f1-681fe479c5b9
 LibSearch	10300	1.0.0	101051 101052	Libsearch	Vixen_Hunny	cc36328a-bde7-481d-abbd-e3cebc2502a2
 LibServerResetTime	200000	2.0.0	101049 101050	LibServerResetTime	code65536	d1e62d86-1a34-4727-8221-e23b1c5b7616
+LibSetDetection	6	6	101051	LibSetDetection	ExoY	b43b9242-9e87-4c21-b29d-883160d8bebc
 LibSideQuestPins		v4	101048	Side Quests	0mniX	1ac2188b-1200-476b-a90c-6561a7d3b52a
 LibSlashCommander	45	1.2.0	101045 101046	LibSlashCommander	sirinsidiator	c0ae2cd5-69de-4e29-8be3-1607be88e54a
 LibTextFilter	13	1.0.7	101045 101046	LibTextFilter	sirinsidiator	e2dbb014-9ae4-408e-9617-05161b5c9650
@@ -526,6 +528,7 @@ OneAPHaTime	26120901	2026.12.09.01.04	101051 101052	One APH a Time	APH0NlC	53c80
 OneMorRockgrove	140	1.4.0	101048	One More Rockgrove Helper	M0R	38f0df90-e793-4c9c-af2b-44a958ed38cf
 OnePack	9	v1.4	101051 101052 2.5.3.0	OnePack	m1lkst3ak	b23b1b15-1b8f-4f2a-882b-95bbe7eaf985
 OpenAll	1312	1.3.2	101046	Auto Opener	Copper0	79b6b597-9e33-4cd7-b076-44e9a153a44c
+OpenTamriel		1.0.2	101051	Open Tamriel · Seamless World Map	Wrynch	5d39b201-edf6-43f5-af14-4ab23998fb7e
 OsseinAssist		0.0.11	101048 101049	Ossein Assist	goron_spice	fea36b82-af6d-4ba4-803b-94703baf934a
 PacketByteExporter	109	0.1.9	101050 101051	PacketByte Exporter	packetloss404	96620ecb-ccf7-4298-9215-636f4075695b
 PairsWellWithCheese	029	0.2.9	101050 101051	PairsWellWithCheese	saranicole1980	b57202fe-9b3a-4021-ad86-f2db8dfe0c5e
@@ -705,7 +708,7 @@ TargetInfo		1.2.5	101049 101050 101051	TargetInfo	SugaComa	a8908085-8223-4986-ac
 TauntAssist	6	0.1	101047	Taunt Assist	Cozy_Radish	443e6038-7baa-4e81-84fb-afe6cd3f92d6
 Tauntless	6	0.0.6	101050	Tauntless	hoellik	153e64a6-b621-4c91-b84a-c2ae48778142
 TeaAndToast		2.2.3	101049 101050	Tea and Toast	SugaComa	8394c641-1cb2-45f3-8b73-b6f424d6c630
-Tech	10302	1.3.2	101051	Tech	runthasht	3b9567f2-eef8-4995-b685-a52f69e23e44
+Tech	10305	1.0	101051	Tech	runthasht	3b9567f2-eef8-4995-b685-a52f69e23e44
 Test		1.0.5		test	sirinsidiator	081b2e52-b426-454f-9be3-3a9a4aa5678f
 TetsuArcanistCrux	10015	1.0.15	101050 101051	Tetsu's Arcanist Crux Tracker	Tetsurion	1f8d805e-a54a-4b23-b91b-e92bd4ac3488
 TetsuCombatHealerHelper	10903	1.9.3	101050 101051	Tetsu's Raid Lead Assistant development	Tetsurion	a9073aea-3308-48be-91d6-ecdc650b851e
