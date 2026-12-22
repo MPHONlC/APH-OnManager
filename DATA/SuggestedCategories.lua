@@ -724,6 +724,7 @@ AoM.SuggestedCategories = {
 	["FurysArmory"] = "Character Advancement",
 	["FurysCharacterTracker"] = "Character Advancement",
 	["FurysCommandCenter"] = "Info, Plug-in Bars",
+	["FurysDPSToolset"] = "DPS",
 	["FurysGuildToolset"] = "Group, Guild & Friends",
 	["FurysHealerToolset"] = "Healers",
 	["FurysInventoryLedger"] = "Bags, Bank, Inventory",
