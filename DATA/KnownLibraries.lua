@@ -178,14 +178,14 @@ LibMultiAccountAchievements	101042	1.1.4.2	3925	101051 101052	LibMultiAccountAch
 LibMultiAccountCollectibles	102060	1.2.6	3320	101051 101052	LibMultiAccountCollectibles	LibMultiAccountCollectibles
 LibMultiAccountSets	400032	4.0.3.2	2843	101051 101052	LibMultiAccountSets	LibMultiAccountSets
 LibMultiIcon	104	1.04	3267	101049	LibMultiIcon	LibMultiIcon
-LibMultilingualName	10248	1.2.48	2666	101049 101050	LibMultilingualName	LibMultilingualName
-LibMultilingualName_de	10248	1.2.48	2666	101049 101050	LibMultilingualName	LibMultilingualName_de
-LibMultilingualName_en	10248	1.2.48	2666	101049 101050	LibMultilingualName	LibMultilingualName_en
-LibMultilingualName_es	10248	1.2.48	2666	101049 101050	LibMultilingualName	LibMultilingualName_es
-LibMultilingualName_fr	10248	1.2.48	2666	101049 101050	LibMultilingualName	LibMultilingualName_fr
-LibMultilingualName_jp	10248	1.2.48	2666	101049 101050	LibMultilingualName	LibMultilingualName_jp
-LibMultilingualName_ru	10248	1.2.48	2666	101049 101050	LibMultilingualName	LibMultilingualName_ru
-LibMultilingualName_zh	10248	1.2.48	2666	101049 101050	LibMultilingualName	LibMultilingualName_zh
+LibMultilingualName	10249	1.2.49	2666	101051 101052	LibMultilingualName	LibMultilingualName
+LibMultilingualName_de	10249	1.2.49	2666	101051 101052	LibMultilingualName	LibMultilingualName_de
+LibMultilingualName_en	10249	1.2.49	2666	101051 101052	LibMultilingualName	LibMultilingualName_en
+LibMultilingualName_es	10249	1.2.49	2666	101051 101052	LibMultilingualName	LibMultilingualName_es
+LibMultilingualName_fr	10249	1.2.49	2666	101051 101052	LibMultilingualName	LibMultilingualName_fr
+LibMultilingualName_jp	10249	1.2.49	2666	101051 101052	LibMultilingualName	LibMultilingualName_jp
+LibMultilingualName_ru	10249	1.2.49	2666	101051 101052	LibMultilingualName	LibMultilingualName_ru
+LibMultilingualName_zh	10249	1.2.49	2666	101051 101052	LibMultilingualName	LibMultilingualName_zh
 LibNeuralNetworks		1.0.0	3881	101041 101042	LibNeuralNetworks - Machine Learning	LibNeuralNetworks
 LibNotification	15	1.1.0	1224	101045 101046	LibNotification	LNotify
 LibObserve		1.0	3922	101042	LibObserve	LibObserve

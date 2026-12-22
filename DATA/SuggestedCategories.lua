@@ -2057,6 +2057,7 @@ AoM.SuggestedCategories = {
 	["UniqueIconMech"] = "Raid Mods",
 	["united"] = "Libraries",
 	["UniversalAssistant"] = "Bags, Bank, Inventory",
+	["Unkillable_hub"] = "Unit Mods",
 	["UnknownInsight"] = "Data Mods",
 	["UnknownPOI"] = "Map, Coords, Compasses",
 	["UnknownTracker"] = "Bags, Bank, Inventory",
