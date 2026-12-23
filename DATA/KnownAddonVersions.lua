@@ -823,15 +823,36 @@ HarvestMapDLC	31501	3.16.13	57	101049 101050
 HarvestMapEP	31501	3.16.13	57	101049 101050
 HarvestMapNF	31501	3.16.13	57	101049 101050
 has2lam		2.3.0	937	101048 101049
+HavocAllianzkrieg	100	1.0.0	5273	101051
+HavocArsenal	100	1.0.0	5273	101051
+HavocBenachrichtigungen	100	1.0.0	5273	101051
+HavocCharakter	100	1.0.0	5273	101051
 HavocCombat	206	0.2.6	5282	101051
-HavocHUD	200	0.2.0	5274	101051
-HavocInventar	910	0.9.10	5273	101051
+HavocFertigkeiten	100	1.0.0	5273	101051
+HavocFreunde	100	1.0.0	5273	101051
+HavocGefaehrten	100	1.0.0	5273	101051
+HavocGilden	100	1.0.0	5273	101051
+HavocGildenhandel	100	1.0.0	5273	101051
+HavocGruppen	100	1.0.0	5273	101051
+HavocHandwerk	100	1.0.0	5273	101051
+HavocHehler	100	1.0.0	5273	101051
+HavocHilfe	100	1.0.0	5273	101051
+HavocHUD	201	0.2.1	5274	101051
+HavocInventar	10000	1.0.0	5273	101051
 HavocKillZaeler	12	0.1.2	5279	101051
-HavocMinimap	118	0.1.18	5276	101051
+HavocMinimap	119	0.1.19	5276	101051
+HavocMonturtisch	100	1.0.0	5273	101051
+HavocNachrichten	100	1.0.0	5273	101051
 HavocQuest	18	0.1.8	5277	101051
 HavocRessourcen	32	0.3.2	5280	101051
-HavocTimer	102	1.0.2	5275	101051
+HavocSammlungen	100	1.0.0	5273	101051
+HavocSpielerhandel	100	1.0.0	5273	101051
+HavocStallmeister	100	1.0.0	5273	101051
+HavocTagebuch	100	1.0.0	5273	101051
+HavocTimer	103	1.0.3	5275	101051
+HavocTransmutation	100	1.0.0	5273	101051
 HavocWaehrungen	19	0.1.9	5278	101051
+HavocWohnen	100	1.0.0	5273	101051
 HazeCharswap	130	2.0	4588	101050 101051
 HCMPNightMarket	20260511	2026.05.11	4577	101049 101050
 HealerHelper		1.3.2	3774	101041
@@ -1440,7 +1461,7 @@ RewardsTracker	84	0.8.4	2864	101048
 RhalyfsKeybindings		1.1	1147	101049 101050
 Rhythmos		1.0	4586	101046
 RideAlong	201	2.0.1	5092	101051 101052
-RidinDirty		2026.12.22	3560	101051
+RidinDirty		2026.12.23	3560	101051
 RidingSchool	26	1.4.22	2491	101052 101051
 RipFilter	75	0.75	1844	101040
 RiptideTracker		1.3	3663	101039 101040
@@ -1448,7 +1469,7 @@ RitterDerAnanas_Gildenhalle		1.0.3	3457	101044 101045
 RNG Hate Counter		1.6.3	3425	101041
 RoaringOpportunist	20501	2.5.1	2599	101051
 RobusMatrixschrank	5	0.0.5	5262	101051
-RogAllyPerformanceOptimization		1.22	3964	101051 101052
+RogAllyPerformanceOptimization		2.0.0	3964	101051 101052
 RolePlayNeeds		0.7.1	4147	101046
 RoleplayPostSupport	10206	1.2.6	4888	101051 101052
 RoleplayTownPortals		2.9	3471	101040
