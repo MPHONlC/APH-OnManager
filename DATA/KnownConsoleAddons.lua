@@ -236,14 +236,14 @@ ESOCGoldDigger	19	0.9.3	101051	Gold Digger	Khazaril	e739c3a3-b9ea-4ac4-afff-0962
 ESOCGuildDues	2	0.2.0	101051	Guild Dues	Khazaril	d04959ed-589a-4467-bfb0-94548f5ccb79
 ESOCGuildManager	2	0.1.1	101051	Guild Manager	Khazaril	60a6d469-d3fc-4f91-ab05-72fb092ca30c
 ESOCHighAchiever	2	0.2.0	101051	High Achiever	Khazaril	acff27a7-c726-484e-a8a2-5f2d1c9dfbf0
-ESOCKeepMyCrafts	37	2.15.2	101051	Quartermaster	Khazaril	1a7bde87-8418-49dc-accc-d7b6cc6313bd
+ESOCKeepMyCrafts	38	2.15.3	101051	Quartermaster	Khazaril	1a7bde87-8418-49dc-accc-d7b6cc6313bd
 ESOCompanionQRTest	18	0.9.1	101051	ESO Companion	Khazaril	cbd43537-05b7-405f-b75d-511a3ceb083b
 ESOCSetHunter	39	2.17.2	101051	Set Hunter	Khazaril	eb2c190d-fe48-498a-baac-3db1a6ba979e
 ESOCSkillPointFinder	7	0.1.6	101051	Skill Point Finder	Khazaril	da73e1a0-38b3-44ff-b0d1-f450aea66fa4
 ESOFantasy	40.0.0	v5.0.4	2.5.3.0	Battle Ground Rating (BGR)	m1lkst3ak	b6cb7ba1-4505-427c-811d-0a008aeb4e79
 EsoKR	1022	10.22	101049 101050	EsoKR	Sharlikran	b15376ba-5e02-4e7a-b5f8-249f644ad1ac
 EsoLiveToolbar		1.1.3	101050	EsoLiveToolbar	Eldibabalo	cce864e9-8d4b-4b05-b635-c68b101420de
-ESOMaxx		0.22.0-poc	101051	ESO Maxx	MaxxData	3c468395-8785-4af6-8f1b-166238ad8228
+ESOMaxx		0.23.0-poc	101051	ESO Maxx	MaxxData	3c468395-8785-4af6-8f1b-166238ad8228
 EsoPL		1.0.24	101051	EsoPL - Spolszczenie	tomkolp	10a87c9d-556d-4389-8952-629b42b5a3bc
 esoReport		1.7.2	101051	eso Report	codeWarrior82	52e26019-7e65-4ad8-9af6-bfdf51ef2bce
 EsoTR		Rahaaden1.0.7	101049 101050 101051	Türkçe çeviri - ESOTR	XANTOSTR	56b19964-a32d-4e97-b922-6d446ff6b6fc
@@ -313,7 +313,7 @@ GroupUltimateReadyTracker	223	19	101051	Group ulti Tracker	DaveeMafiaa	6cd30839-
 GrumpysLarcenistTracker		1.1.0	101050	Grumpy's Larcenist Tracker	ethilin	247c8a28-fdfb-4ffc-9bb8-21c4fd1a01da
 GrumpysSimplePlayTimeConsole		1.0.4	101049 101050	Grumpy's Simple Playtime	ethilin	118c6c05-d955-4eff-b2de-a1e171ee1215
 GuildActivityTracker		4.2.2	101047	Guild Activity Tracker	Eldibabalo	f0873593-4222-438e-8d90-019fa403178b
-GuildMarket	321	GuildMarketDev-1.0.102-2026-12-23T090734	101051 101052	dev sandbox 7	clubwratt	982ca695-d9e5-4825-84f3-5ff2f5de785a
+GuildMarket	322	GuildMarketDev-1.0.103-2026-12-23T142453	101051 101052	dev sandbox 7	clubwratt	982ca695-d9e5-4825-84f3-5ff2f5de785a
 GuildMarketScannerDev	300	v1.3.0	101051	Tamriel Collections – Guild Market Scanner	MajesticMinxi	f419b0e2-e53c-4875-bcf2-5bf0e372218b
 GuildNameTicker		GuildNameTicker-0.5.0-2026-10-17T152007	101050	Guild Name Ticker	clubwratt	cfca5ccd-3799-4e8b-9607-99f4f175a2df
 GuildSalesJournal		0.2.26	101049 101050	GuildSalesJournal	SugaComa	13c6152d-1296-46e6-8b14-b42b77bb68df
@@ -740,7 +740,7 @@ TraitCraft	243	2.4.3	101050 101051	TraitCraft	saranicole1980	6214b947-f6ff-4d1b-
 TraitScout	1	1.0	101050	TraitScout	dicen9	4b83f722-f447-4d05-a262-1f0427f9fca2
 TransmuteSaver		1.0.3	101046	Transmute Saver	Dolgubon	1006e4e4-396e-4dec-9923-d80c541614d5
 TravelWheel		TravelWheel-0.20.0-2026-12-23T024919	101051 101052	Travel Wheel	clubwratt	fd63c1f0-87e1-48da-b239-9ac887aae90a
-trialAlerts		1.6.1	101051	Trial Alerts	codeWarrior82	33dade9d-fea9-47fc-a90d-9c52b2a21a1b
+trialAlerts		1.6.2	101051	Trial Alerts	codeWarrior82	33dade9d-fea9-47fc-a90d-9c52b2a21a1b
 TrialArenaTracker		2.0.3	101047	Trials & Arenas Tracker	Eldibabalo	49b41fa8-a5b3-4249-ae8d-44d7381651f4
 TrialTagger	1	0.1.1	101050 101051	Discord Trial Tagger	greeneca	097d0094-d2c0-4e8c-be4e-016e8046d655
 TrueCombatText		1.3	101051	True Combat Text	Toudidef	9c4d5a13-410a-4a89-9024-319578ddd3a4

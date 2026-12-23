@@ -1177,18 +1177,18 @@
    "version": "Beta"
   },
   "1a7bde87-8418-49dc-accc-d7b6cc6313bd/ESOCKeepMyCrafts": {
-   "addOnVersion": "37",
+   "addOnVersion": "38",
    "addonId": "1a7bde87-8418-49dc-accc-d7b6cc6313bd",
    "apiVersion": "101051",
    "author": "Khazaril",
    "dependsOn": "",
-   "downloads": 153,
+   "downloads": 195,
    "folder": "ESOCKeepMyCrafts",
    "isLibrary": "",
    "optionalDependsOn": "LibHarvensAddonSettings",
    "title": "Quartermaster",
-   "updatedAt": 1797212246,
-   "version": "2.15.2"
+   "updatedAt": 1798058459,
+   "version": "2.15.3"
   },
   "1ac2188b-1200-476b-a90c-6561a7d3b52a/LibSideQuestPins": {
    "addOnVersion": "",
@@ -2428,13 +2428,13 @@
    "apiVersion": "101051",
    "author": "codeWarrior82",
    "dependsOn": "LibAddonMenu-2.0>=42 LibChatMessage",
-   "downloads": 83,
+   "downloads": 87,
    "folder": "trialAlerts",
    "isLibrary": "",
    "optionalDependsOn": "LibNotify",
    "title": "Trial Alerts",
-   "updatedAt": 1797993186,
-   "version": "1.6.1"
+   "updatedAt": 1798064191,
+   "version": "1.6.2"
   },
   "34dd2c26-eade-48fc-a1d0-4838faaeae0e/Nemesis": {
    "addOnVersion": "100",
@@ -2820,13 +2820,13 @@
    "apiVersion": "101051",
    "author": "MaxxData",
    "dependsOn": "LibHarvensAddonSettings",
-   "downloads": 93,
+   "downloads": 97,
    "folder": "ESOMaxx",
    "isLibrary": "",
    "optionalDependsOn": "",
    "title": "ESO Maxx",
-   "updatedAt": 1798051505,
-   "version": "0.22.0-poc"
+   "updatedAt": 1798068345,
+   "version": "0.23.0-poc"
   },
   "3c805ef7-47fe-43a7-b480-52342549e9f4/CustomCompassPins": {
    "addOnVersion": "137",
@@ -6735,18 +6735,18 @@
    "version": "SatchelExchange-0.16.3-2026-12-16T011915"
   },
   "982ca695-d9e5-4825-84f3-5ff2f5de785a/GuildMarket": {
-   "addOnVersion": "321",
+   "addOnVersion": "322",
    "addonId": "982ca695-d9e5-4825-84f3-5ff2f5de785a",
    "apiVersion": "101051 101052",
    "author": "clubwratt",
    "dependsOn": "SmartTrader ShoppingList LibSalesHistory>=2",
-   "downloads": 136,
+   "downloads": 138,
    "folder": "GuildMarket",
    "isLibrary": "",
    "optionalDependsOn": "LibConsoleLogger TSCPriceFetcher2 LibRadialMenu",
    "title": "dev sandbox 7",
-   "updatedAt": 1798045673,
-   "version": "GuildMarketDev-1.0.102-2026-12-23T090734"
+   "updatedAt": 1798064716,
+   "version": "GuildMarketDev-1.0.103-2026-12-23T142453"
   },
   "989b1df5-3c15-479c-b13d-a42ed8b45214/CombatRecap": {
    "addOnVersion": "9",
@@ -12202,7 +12202,7 @@
    "folders": [
     "ESOCKeepMyCrafts"
    ],
-   "version": "2.15.2"
+   "version": "2.15.3"
   },
   "1ac2188b-1200-476b-a90c-6561a7d3b52a": {
    "folders": [
@@ -12734,7 +12734,7 @@
    "folders": [
     "trialAlerts"
    ],
-   "version": "1.6.1"
+   "version": "1.6.2"
   },
   "34dd2c26-eade-48fc-a1d0-4838faaeae0e": {
    "folders": [
@@ -12907,7 +12907,7 @@
    "folders": [
     "ESOMaxx"
    ],
-   "version": "0.22.0-poc"
+   "version": "0.23.0-poc"
   },
   "3c805ef7-47fe-43a7-b480-52342549e9f4": {
    "folders": [
@@ -14606,7 +14606,7 @@
    "folders": [
     "GuildMarket"
    ],
-   "version": "GuildMarketDev-1.0.102-2026-12-23T090734"
+   "version": "GuildMarketDev-1.0.103-2026-12-23T142453"
   },
   "989b1df5-3c15-479c-b13d-a42ed8b45214": {
    "folders": [
