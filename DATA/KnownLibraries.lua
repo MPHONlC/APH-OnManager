@@ -155,7 +155,7 @@ LibItemSets	100010	1.0.1	4753	101050 101051	LibItemSets	LibItemSets
 LibJson		1.0	3794	101040	LibJson	LibJson
 LibKeepTooltip	1101000	1.0.1	4037	101046	LibKeepTooltip	LibKeepTooltip
 LibLanguage	49	49	2837	101052 101051	LibLanguage	LibLanguage
-LibLazyCrafting	4042	4.042	1594	101050 101051	LibLazyCrafting	LLC
+LibLazyCrafting	4043	4.043	1594	101050 101051	LibLazyCrafting	LLC
 LibLeadDrop	10000	1.0.0	4413	101048 101049	LibLeadDrop	LibLeadDrop
 LibLFCrafting	3	0.2.1	5243	101051 101052	LibLFCrafting	LibLFCrafting
 LibLootSummary	30106	3.1.6	2363	101047 101048	LibLootSummary	LibLootSummary
