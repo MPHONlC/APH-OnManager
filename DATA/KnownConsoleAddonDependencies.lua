@@ -267,6 +267,7 @@ PBsScreenshotModeShortcut	LibHarvensAddonSettings
 PBsTargetPlayer	LibHarvensAddonSettings
 PBsTetris	LibGroupBroadcast
 PBsTranslate	LibGroupBroadcast	LibHarvensAddonSettings
+PBsTranslateX	LibGroupBroadcast	LibHarvensAddonSettings
 PBsWarTable	LibGroupBroadcast
 PBsWayPoint	LibGroupBroadcast	LibHarvensAddonSettings
 PBsWeaveBlockTrainer	LibHarvensAddonSettings
@@ -324,7 +325,6 @@ TraderFilter	LibHarvensAddonSettings	LibQRCode
 TradeSkills	LibMapPins-1.0	LibPrice	TamrielTradeCentre
 TraitCraft	LibDynamicMail	LibLazyCrafting	LibTextFormat
 TraitScout	LibAddonMenu-2.0
-TravelWheel	LibConsoleLogger
 trialAlerts	LibNotify
 TrialTagger	LibAddonMenu-2.0
 TrueCombatText	LibAddonMenu-2.0

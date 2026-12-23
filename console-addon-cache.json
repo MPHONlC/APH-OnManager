@@ -1039,16 +1039,16 @@
   "18130d34-73cc-4a58-be8c-a9f9ba92d4ed/PBsEquipmentChanger": {
    "addOnVersion": "8",
    "addonId": "18130d34-73cc-4a58-be8c-a9f9ba92d4ed",
-   "apiVersion": "101050 101051",
+   "apiVersion": "101051 101052",
    "author": "PinkBanther",
    "dependsOn": "",
-   "downloads": 22,
+   "downloads": 34,
    "folder": "PBsEquipmentChanger",
    "isLibrary": "",
    "optionalDependsOn": "LibHarvensAddonSettings>=20106",
    "title": "PinkB's EquipmentChanger with Yonechi",
-   "updatedAt": 1794346592,
-   "version": "0.8.0"
+   "updatedAt": 1798010999,
+   "version": "0.8.1"
   },
   "183094f4-334c-48ea-abb9-14add7fbbbd7/RotationHelper": {
    "addOnVersion": "",
@@ -1244,6 +1244,20 @@
    "optionalDependsOn": "LibHarvensAddonSettings>=20106",
    "title": "PinkB's SandBox",
    "updatedAt": 1796723370,
+   "version": "0.1.0"
+  },
+  "1b9307be-4a3e-47e9-a89e-fa3ce5ec6300/TamrielChronicleSync": {
+   "addOnVersion": "100",
+   "addonId": "1b9307be-4a3e-47e9-a89e-fa3ce5ec6300",
+   "apiVersion": "101051",
+   "author": "G-3F4HR",
+   "dependsOn": "",
+   "downloads": 0,
+   "folder": "TamrielChronicleSync",
+   "isLibrary": "",
+   "optionalDependsOn": "",
+   "title": "Tamriel Chronicle Sync Beta",
+   "updatedAt": 1798026419,
    "version": "0.1.0"
   },
   "1d8faf08-ce78-4d71-8e33-81d704e62fc5/CompanionRapport": {
@@ -2309,6 +2323,20 @@
    "title": "SimpleGroupDPS",
    "updatedAt": 1797870619,
    "version": "2.0.10"
+  },
+  "320669ea-b573-4c26-bffc-a3f02405ca76/PBsTranslateX": {
+   "addOnVersion": "",
+   "addonId": "320669ea-b573-4c26-bffc-a3f02405ca76",
+   "apiVersion": "101050 101051",
+   "author": "PinkBanther",
+   "dependsOn": "",
+   "downloads": 4,
+   "folder": "PBsTranslateX",
+   "isLibrary": "",
+   "optionalDependsOn": "LibHarvensAddonSettings>=20106 LibGroupBroadcast",
+   "title": "PinkB's Translator X",
+   "updatedAt": 1798018751,
+   "version": "1.3.1"
   },
   "32111121-29be-4447-ba40-3c064d28680e/PowerLashTracker": {
    "addOnVersion": "1.0.0",
@@ -5595,10 +5623,10 @@
    "downloads": 2,
    "folder": "TravelWheel",
    "isLibrary": "",
-   "optionalDependsOn": "LibConsoleLogger",
+   "optionalDependsOn": "",
    "title": "dev sandbox 21",
-   "updatedAt": 1797897618,
-   "version": "TravelWheel-0.19.0-2026-12-21T160010"
+   "updatedAt": 1798022956,
+   "version": "TravelWheel-0.20.0-2026-12-23T024901"
   },
   "7f8752f5-11f4-4e26-a26b-fc0ee813d8e1/CPVeterancy": {
    "addOnVersion": "",
@@ -6149,16 +6177,16 @@
   "8e5c1905-4770-4b07-ae00-e22e3a97d4e3/PBsCostumeChanger": {
    "addOnVersion": "4",
    "addonId": "8e5c1905-4770-4b07-ae00-e22e3a97d4e3",
-   "apiVersion": "101050 101051",
+   "apiVersion": "101051 101052",
    "author": "PinkBanther",
    "dependsOn": "",
-   "downloads": 15,
+   "downloads": 23,
    "folder": "PBsCostumeChanger",
    "isLibrary": "",
    "optionalDependsOn": "LibHarvensAddonSettings>=20106",
    "title": "PinkB's CostumeChanger",
-   "updatedAt": 1796069468,
-   "version": "0.4.0"
+   "updatedAt": 1798011067,
+   "version": "0.4.1"
   },
   "8e6dc008-7b2f-4d55-8a1b-3ee825b1de0f/ShogrinUI": {
    "addOnVersion": "10106",
@@ -10450,13 +10478,13 @@
    "apiVersion": "101051 101052",
    "author": "PinkBanther",
    "dependsOn": "",
-   "downloads": 40,
+   "downloads": 50,
    "folder": "PBsQuickChat",
    "isLibrary": "",
    "optionalDependsOn": "LibHarvensAddonSettings>=20106",
    "title": "PinkB's QuickChat",
-   "updatedAt": 1797856404,
-   "version": "0.4.2"
+   "updatedAt": 1798010922,
+   "version": "0.4.3"
   },
   "e739c3a3-b9ea-4ac4-afff-0962e63338c6/ESOCGoldDigger": {
    "addOnVersion": "19",
@@ -10501,7 +10529,7 @@
    "version": "1.0.1"
   },
   "e7fa5b62-6312-4a1b-80ea-b30ff284595a/CombatBar": {
-   "addOnVersion": "30500",
+   "addOnVersion": "30600",
    "addonId": "e7fa5b62-6312-4a1b-80ea-b30ff284595a",
    "apiVersion": "101050",
    "author": "Bucketmore",
@@ -10511,8 +10539,8 @@
    "isLibrary": "",
    "optionalDependsOn": "FancyActionBar+ ActionBarSkillStyles",
    "title": "Combat Bar",
-   "updatedAt": 1797508754,
-   "version": "v3.5.0"
+   "updatedAt": 1798026636,
+   "version": "v3.6.0"
   },
   "e7fb3635-63a3-4bf5-a669-428406309868/NProgress": {
    "addOnVersion": "6",
@@ -11458,13 +11486,13 @@
    "apiVersion": "101051 101052",
    "author": "clubwratt",
    "dependsOn": "LibHarvensAddonSettings LibRadialMenu",
-   "downloads": 6,
+   "downloads": 9,
    "folder": "TravelWheel",
    "isLibrary": "",
    "optionalDependsOn": "",
    "title": "Travel Wheel",
-   "updatedAt": 1797504356,
-   "version": "TravelWheel-0.17.3-2026-12-17T024540"
+   "updatedAt": 1798022977,
+   "version": "TravelWheel-0.20.0-2026-12-23T024919"
   },
   "fda40288-dadf-45a1-a4c5-005fa0319b93/BattleStats": {
    "addOnVersion": "",
@@ -11570,13 +11598,13 @@
    "apiVersion": "101050 101051",
    "author": "PinkBanther",
    "dependsOn": "",
-   "downloads": 31,
+   "downloads": 37,
    "folder": "PBsKillLog",
    "isLibrary": "",
    "optionalDependsOn": "LibHarvensAddonSettings>=20106",
    "title": "PinkB's KillLog",
-   "updatedAt": 1797673608,
-   "version": "1.8.0"
+   "updatedAt": 1798016935,
+   "version": "1.9.0"
   },
   "ff73a91e-28b3-476c-be2b-ac5e47d079eb/LibHarvensAddonSettings": {
    "addOnVersion": "20203",
@@ -12096,7 +12124,7 @@
    "folders": [
     "PBsEquipmentChanger"
    ],
-   "version": "0.8.0"
+   "version": "0.8.1"
   },
   "183094f4-334c-48ea-abb9-14add7fbbbd7": {
    "folders": [
@@ -12177,6 +12205,12 @@
   "1b2fb21a-46e4-4647-82d4-864730775bb9": {
    "folders": [
     "PBsItemSearch"
+   ],
+   "version": "0.1.0"
+  },
+  "1b9307be-4a3e-47e9-a89e-fa3ce5ec6300": {
+   "folders": [
+    "TamrielChronicleSync"
    ],
    "version": "0.1.0"
   },
@@ -12638,6 +12672,12 @@
     "SimpleGroupDPS"
    ],
    "version": "2.0.10"
+  },
+  "320669ea-b573-4c26-bffc-a3f02405ca76": {
+   "folders": [
+    "PBsTranslateX"
+   ],
+   "version": "1.3.1"
   },
   "32111121-29be-4447-ba40-3c064d28680e": {
    "folders": [
@@ -14052,7 +14092,7 @@
    "folders": [
     "TravelWheel"
    ],
-   "version": "TravelWheel-0.19.0-2026-12-21T160010"
+   "version": "TravelWheel-0.20.0-2026-12-23T024901"
   },
   "7f8752f5-11f4-4e26-a26b-fc0ee813d8e1": {
    "folders": [
@@ -14309,7 +14349,7 @@
    "folders": [
     "PBsCostumeChanger"
    ],
-   "version": "0.4.0"
+   "version": "0.4.1"
   },
   "8e6dc008-7b2f-4d55-8a1b-3ee825b1de0f": {
    "folders": [
@@ -16180,7 +16220,7 @@
    "folders": [
     "PBsQuickChat"
    ],
-   "version": "0.4.2"
+   "version": "0.4.3"
   },
   "e739c3a3-b9ea-4ac4-afff-0962e63338c6": {
    "folders": [
@@ -16204,7 +16244,7 @@
    "folders": [
     "CombatBar"
    ],
-   "version": "v3.5.0"
+   "version": "v3.6.0"
   },
   "e7fb3635-63a3-4bf5-a669-428406309868": {
    "folders": [
@@ -16632,7 +16672,7 @@
    "folders": [
     "TravelWheel"
    ],
-   "version": "TravelWheel-0.17.3-2026-12-17T024540"
+   "version": "TravelWheel-0.20.0-2026-12-23T024919"
   },
   "fda40288-dadf-45a1-a4c5-005fa0319b93": {
    "folders": [
@@ -16681,7 +16721,7 @@
    "folders": [
     "PBsKillLog"
    ],
-   "version": "1.8.0"
+   "version": "1.9.0"
   },
   "ff73a91e-28b3-476c-be2b-ac5e47d079eb": {
    "folders": [
