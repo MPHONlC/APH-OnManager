@@ -2820,13 +2820,13 @@
    "apiVersion": "101051",
    "author": "MaxxData",
    "dependsOn": "LibHarvensAddonSettings",
-   "downloads": 86,
+   "downloads": 93,
    "folder": "ESOMaxx",
    "isLibrary": "",
    "optionalDependsOn": "",
    "title": "ESO Maxx",
-   "updatedAt": 1798043921,
-   "version": "ESO Maxx 0.21.10-poc"
+   "updatedAt": 1798051505,
+   "version": "0.22.0-poc"
   },
   "3c805ef7-47fe-43a7-b480-52342549e9f4/CustomCompassPins": {
    "addOnVersion": "137",
@@ -5335,18 +5335,18 @@
    "version": "2.0.1"
   },
   "76b60fca-3420-4db5-ab1d-f9eea3bc83ed/AddOnAddOff": {
-   "addOnVersion": "37",
+   "addOnVersion": "38",
    "addonId": "76b60fca-3420-4db5-ab1d-f9eea3bc83ed",
    "apiVersion": "101050",
    "author": "-Chin",
    "dependsOn": "LibHarvensAddonSettings",
-   "downloads": 34,
+   "downloads": 47,
    "folder": "AddOnAddOff",
    "isLibrary": "",
    "optionalDependsOn": "LibNotification",
    "title": "Add-on, Add-off",
-   "updatedAt": 1796092425,
-   "version": "0.1.37"
+   "updatedAt": 1798055575,
+   "version": "0.1.38"
   },
   "76d8e5e1-619c-48d4-b331-b3895b578dc6/MARA": {
    "addOnVersion": "6",
@@ -6735,7 +6735,7 @@
    "version": "SatchelExchange-0.16.3-2026-12-16T011915"
   },
   "982ca695-d9e5-4825-84f3-5ff2f5de785a/GuildMarket": {
-   "addOnVersion": "320",
+   "addOnVersion": "321",
    "addonId": "982ca695-d9e5-4825-84f3-5ff2f5de785a",
    "apiVersion": "101051 101052",
    "author": "clubwratt",
@@ -6745,8 +6745,8 @@
    "isLibrary": "",
    "optionalDependsOn": "LibConsoleLogger TSCPriceFetcher2 LibRadialMenu",
    "title": "dev sandbox 7",
-   "updatedAt": 1798041246,
-   "version": "GuildMarketDev-1.0.101-2026-12-23T075344"
+   "updatedAt": 1798045673,
+   "version": "GuildMarketDev-1.0.102-2026-12-23T090734"
   },
   "989b1df5-3c15-479c-b13d-a42ed8b45214/CombatRecap": {
    "addOnVersion": "9",
@@ -10268,13 +10268,13 @@
    "apiVersion": "101051",
    "author": "Toudidef",
    "dependsOn": "LibAddonMenu-2.0 LibGroupBroadcast LibGroupCombatStats LibGroupResources",
-   "downloads": 129,
+   "downloads": 152,
    "folder": "AeternalGroupTools",
    "isLibrary": "",
    "optionalDependsOn": "LibMapPins-1.0 LibMapPins",
    "title": "Aeternal Group Tools",
-   "updatedAt": 1797814870,
-   "version": "2.0.6"
+   "updatedAt": 1798052591,
+   "version": "2.1.2"
   },
   "e42700aa-3021-495e-9ff4-9e83377c9f99/ContainerHighlighter": {
    "addOnVersion": "651",
@@ -12907,7 +12907,7 @@
    "folders": [
     "ESOMaxx"
    ],
-   "version": "ESO Maxx 0.21.10-poc"
+   "version": "0.22.0-poc"
   },
   "3c805ef7-47fe-43a7-b480-52342549e9f4": {
    "folders": [
@@ -13992,7 +13992,7 @@
    "folders": [
     "AddOnAddOff"
    ],
-   "version": "0.1.37"
+   "version": "0.1.38"
   },
   "76d8e5e1-619c-48d4-b331-b3895b578dc6": {
    "folders": [
@@ -14606,7 +14606,7 @@
    "folders": [
     "GuildMarket"
    ],
-   "version": "GuildMarketDev-1.0.101-2026-12-23T075344"
+   "version": "GuildMarketDev-1.0.102-2026-12-23T090734"
   },
   "989b1df5-3c15-479c-b13d-a42ed8b45214": {
    "folders": [
@@ -16143,7 +16143,7 @@
    "folders": [
     "AeternalGroupTools"
    ],
-   "version": "2.0.6"
+   "version": "2.1.2"
   },
   "e42700aa-3021-495e-9ff4-9e83377c9f99": {
    "folders": [
