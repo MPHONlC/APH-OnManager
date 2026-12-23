@@ -78,6 +78,7 @@ CombatAlerts	LibAddonMenu-2.0
 CombatBar	ActionBarSkillStyles	FancyActionBar+
 CombatIntel	LibAddonMenu-2.0	LibGroupCombatStats	LibRadialMenu	LibSetDetection
 CombatMascot	LibAddonMenu-2.0
+CombatMetrics2	LibRadialMenu
 CombatStatMonitor	LibAddonMenu-2.0
 CompanionCheck	LibHarvensAddonSettings
 CompanionPerkTracker	LibAddonMenu-2.0

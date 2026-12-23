@@ -1247,18 +1247,18 @@
    "version": "0.1.0"
   },
   "1b9307be-4a3e-47e9-a89e-fa3ce5ec6300/TamrielChronicleSync": {
-   "addOnVersion": "100",
+   "addOnVersion": "300",
    "addonId": "1b9307be-4a3e-47e9-a89e-fa3ce5ec6300",
    "apiVersion": "101051",
    "author": "G-3F4HR",
    "dependsOn": "",
-   "downloads": 0,
+   "downloads": 4,
    "folder": "TamrielChronicleSync",
    "isLibrary": "",
    "optionalDependsOn": "",
    "title": "Tamriel Chronicle Sync Beta",
-   "updatedAt": 1798026419,
-   "version": "0.1.0"
+   "updatedAt": 1798034809,
+   "version": "0.3.0"
   },
   "1d8faf08-ce78-4d71-8e33-81d704e62fc5/CompanionRapport": {
    "addOnVersion": "221",
@@ -2820,13 +2820,13 @@
    "apiVersion": "101051",
    "author": "MaxxData",
    "dependsOn": "LibHarvensAddonSettings",
-   "downloads": 82,
+   "downloads": 86,
    "folder": "ESOMaxx",
    "isLibrary": "",
    "optionalDependsOn": "",
    "title": "ESO Maxx",
-   "updatedAt": 1797991815,
-   "version": "0.21.7-poc"
+   "updatedAt": 1798043921,
+   "version": "ESO Maxx 0.21.10-poc"
   },
   "3c805ef7-47fe-43a7-b480-52342549e9f4/CustomCompassPins": {
    "addOnVersion": "137",
@@ -4157,6 +4157,20 @@
    "title": "Open Tamriel \u00b7 Seamless World Map",
    "updatedAt": 1797976362,
    "version": "1.0.3"
+  },
+  "5d54d232-188f-4ee1-a2fa-61c641f2538b/CombatMetrics2": {
+   "addOnVersion": "1071800",
+   "addonId": "5d54d232-188f-4ee1-a2fa-61c641f2538b",
+   "apiVersion": "101051 101052",
+   "author": "FiNk3F13",
+   "dependsOn": "",
+   "downloads": 21,
+   "folder": "CombatMetrics2",
+   "isLibrary": "",
+   "optionalDependsOn": "LibRadialMenu",
+   "title": "Test",
+   "updatedAt": 1798034979,
+   "version": "1.7.18"
   },
   "5d612b95-1149-48f4-b359-2aaee406bd86/ItalianScrollsOnline": {
    "addOnVersion": "",
@@ -6721,7 +6735,7 @@
    "version": "SatchelExchange-0.16.3-2026-12-16T011915"
   },
   "982ca695-d9e5-4825-84f3-5ff2f5de785a/GuildMarket": {
-   "addOnVersion": "316",
+   "addOnVersion": "320",
    "addonId": "982ca695-d9e5-4825-84f3-5ff2f5de785a",
    "apiVersion": "101051 101052",
    "author": "clubwratt",
@@ -6731,8 +6745,8 @@
    "isLibrary": "",
    "optionalDependsOn": "LibConsoleLogger TSCPriceFetcher2 LibRadialMenu",
    "title": "dev sandbox 7",
-   "updatedAt": 1797981394,
-   "version": "GuildMarketDev-1.0.97-2026-12-22T151623"
+   "updatedAt": 1798041246,
+   "version": "GuildMarketDev-1.0.101-2026-12-23T075344"
   },
   "989b1df5-3c15-479c-b13d-a42ed8b45214/CombatRecap": {
    "addOnVersion": "9",
@@ -9745,18 +9759,18 @@
    "version": "0.1.2"
   },
   "da37ddee-0a3a-403e-aee9-d45c9af8a488/DiabloFramesConsole": {
-   "addOnVersion": "6",
+   "addOnVersion": "7",
    "addonId": "da37ddee-0a3a-403e-aee9-d45c9af8a488",
    "apiVersion": "101051 101052",
    "author": "RagePhoenix96",
    "dependsOn": "LibHarvensAddonSettings>=20008",
-   "downloads": 217,
+   "downloads": 272,
    "folder": "DiabloFramesConsole",
    "isLibrary": "",
    "optionalDependsOn": "",
    "title": "Diablo Frames Action Bar Console",
-   "updatedAt": 1797708586,
-   "version": "0.1.5"
+   "updatedAt": 1798037257,
+   "version": "0.1.6"
   },
   "da61ba59-9a71-4945-9af6-c39f6b8fa393/LazyOverlandChallenger": {
    "addOnVersion": "",
@@ -10529,18 +10543,18 @@
    "version": "1.0.1"
   },
   "e7fa5b62-6312-4a1b-80ea-b30ff284595a/CombatBar": {
-   "addOnVersion": "30600",
+   "addOnVersion": "30601",
    "addonId": "e7fa5b62-6312-4a1b-80ea-b30ff284595a",
    "apiVersion": "101050",
    "author": "Bucketmore",
    "dependsOn": "",
-   "downloads": 21,
+   "downloads": 23,
    "folder": "CombatBar",
    "isLibrary": "",
    "optionalDependsOn": "FancyActionBar+ ActionBarSkillStyles",
    "title": "Combat Bar",
-   "updatedAt": 1798026636,
-   "version": "v3.6.0"
+   "updatedAt": 1798028158,
+   "version": "v3.6.1"
   },
   "e7fb3635-63a3-4bf5-a669-428406309868/NProgress": {
    "addOnVersion": "6",
@@ -12212,7 +12226,7 @@
    "folders": [
     "TamrielChronicleSync"
    ],
-   "version": "0.1.0"
+   "version": "0.3.0"
   },
   "1d8faf08-ce78-4d71-8e33-81d704e62fc5": {
    "folders": [
@@ -12893,7 +12907,7 @@
    "folders": [
     "ESOMaxx"
    ],
-   "version": "0.21.7-poc"
+   "version": "ESO Maxx 0.21.10-poc"
   },
   "3c805ef7-47fe-43a7-b480-52342549e9f4": {
    "folders": [
@@ -13457,6 +13471,12 @@
     "OpenTamriel"
    ],
    "version": "1.0.3"
+  },
+  "5d54d232-188f-4ee1-a2fa-61c641f2538b": {
+   "folders": [
+    "CombatMetrics2"
+   ],
+   "version": "1.7.18"
   },
   "5d612b95-1149-48f4-b359-2aaee406bd86": {
    "folders": [
@@ -14586,7 +14606,7 @@
    "folders": [
     "GuildMarket"
    ],
-   "version": "GuildMarketDev-1.0.97-2026-12-22T151623"
+   "version": "GuildMarketDev-1.0.101-2026-12-23T075344"
   },
   "989b1df5-3c15-479c-b13d-a42ed8b45214": {
    "folders": [
@@ -15892,7 +15912,7 @@
    "folders": [
     "DiabloFramesConsole"
    ],
-   "version": "0.1.5"
+   "version": "0.1.6"
   },
   "da61ba59-9a71-4945-9af6-c39f6b8fa393": {
    "folders": [
@@ -16244,7 +16264,7 @@
    "folders": [
     "CombatBar"
    ],
-   "version": "v3.6.0"
+   "version": "v3.6.1"
   },
   "e7fb3635-63a3-4bf5-a669-428406309868": {
    "folders": [
