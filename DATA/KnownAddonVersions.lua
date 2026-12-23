@@ -55,7 +55,7 @@ AdvancedMemberTooltip	238	2.38	2972	101044 101045
 AdvancedNameplates	234	2.34	2558	101045 101046
 AetherChat	10303	1.3.3	4798	101050 101051
 AethlunaAntiquariansEyeHelper		1.1.1	4646	101050
-AethlunaAntiquitiesAssistant	10102	1.1.2	5208	101051
+AethlunaAntiquitiesAssistant	10200	1.2.0	5208	101051
 AF_FCOBoundItemsFilter	125	1.25	1385	101041 101042
 AF_FCOCraftedSetFilters	5	0.0.5	2240	101041 101042
 AF_FCOMonsterSetFilters	9	0.0.9	2242	101041 101042
@@ -824,36 +824,35 @@ HarvestMapDLC	31501	3.16.13	57	101049 101050
 HarvestMapEP	31501	3.16.13	57	101049 101050
 HarvestMapNF	31501	3.16.13	57	101049 101050
 has2lam		2.3.0	937	101048 101049
-HavocAllianzkrieg	100	1.0.0	5273	101051
-HavocArsenal	100	1.0.0	5273	101051
-HavocBenachrichtigungen	100	1.0.0	5273	101051
-HavocCharakter	100	1.0.0	5273	101051
+HavocAllianzkrieg	100	1.0.1	5273	101051
+HavocArsenal	100	1.0.1	5273	101051
+HavocBenachrichtigungen	100	1.0.1	5273	101051
+HavocCharakter	100	1.0.1	5273	101051
 HavocCombat	206	0.2.6	5282	101051
-HavocFertigkeiten	100	1.0.0	5273	101051
-HavocFreunde	100	1.0.0	5273	101051
-HavocGefaehrten	100	1.0.0	5273	101051
-HavocGilden	100	1.0.0	5273	101051
-HavocGildenhandel	100	1.0.0	5273	101051
-HavocGruppen	100	1.0.0	5273	101051
-HavocHandwerk	100	1.0.0	5273	101051
-HavocHehler	100	1.0.0	5273	101051
-HavocHilfe	100	1.0.0	5273	101051
+HavocFertigkeiten	100	1.0.1	5273	101051
+HavocFreunde	100	1.0.1	5273	101051
+HavocGefaehrten	100	1.0.1	5273	101051
+HavocGilden	100	1.0.1	5273	101051
+HavocGildenhandel	100	1.0.1	5273	101051
+HavocGruppen	100	1.0.1	5273	101051
+HavocHandwerk	100	1.0.1	5273	101051
+HavocHehler	100	1.0.1	5273	101051
+HavocHilfe	100	1.0.1	5273	101051
 HavocHUD	201	0.2.1	5274	101051
-HavocInventar	10000	1.0.0	5273	101051
+HavocInventar	10001	1.0.1	5273	101051
 HavocKillZaeler	12	0.1.2	5279	101051
 HavocMinimap	119	0.1.19	5276	101051
-HavocMonturtisch	100	1.0.0	5273	101051
-HavocNachrichten	100	1.0.0	5273	101051
+HavocMonturtisch	101	1.0.1	5273	101051
+HavocNachrichten	100	1.0.1	5273	101051
 HavocQuest	18	0.1.8	5277	101051
-HavocRessourcen	32	0.3.2	5280	101051
-HavocSammlungen	100	1.0.0	5273	101051
-HavocSpielerhandel	100	1.0.0	5273	101051
-HavocStallmeister	100	1.0.0	5273	101051
-HavocTagebuch	100	1.0.0	5273	101051
+HavocSammlungen	101	1.0.1	5273	101051
+HavocSpielerhandel	100	1.0.1	5273	101051
+HavocStallmeister	100	1.0.1	5273	101051
+HavocTagebuch	100	1.0.1	5273	101051
 HavocTimer	103	1.0.3	5275	101051
-HavocTransmutation	100	1.0.0	5273	101051
+HavocTransmutation	100	1.0.1	5273	101051
 HavocWaehrungen	19	0.1.9	5278	101051
-HavocWohnen	100	1.0.0	5273	101051
+HavocWohnen	100	1.0.1	5273	101051
 HazeCharswap	130	2.0	4588	101050 101051
 HCMPNightMarket	20260511	2026.05.11	4577	101049 101050
 HealerHelper		1.3.2	3774	101041
@@ -1026,7 +1025,7 @@ KillFeedFilter		1.4.5	4268	101041
 Killz	118	1.10.7	3572	101050
 KillZaeler	16	1.7.0	4543	101042
 KindlerBeggarLiarThief		1.2.1	4321	101051 101052
-KingOfTheKill	217	20.9	5201	101051 101052
+KingOfTheKill	218	21.0	5201	101051 101052
 KnownVendorFilter	14	1.1	5049	101051
 KoS_SupportTracker	40004	4.0.5	5266	101051 101052
 KoSGamingHub	10208	1.2.8	5247	101051 101052
@@ -1161,7 +1160,7 @@ MasterMerchant	3834	3.8.34	2753	101050 101051
 MasterRecipeList		1.56.76	1043	101043 101044
 MasterThief		1.9	1014	101052 101051
 MasterWritInventoryMarker	400040	4.0.4	2887	101049 101050
-MasterWritsCompanion	25	0.5.5b	5114	101051 101052
+MasterWritsCompanion	26	0.5.6b	5114	101051 101052
 Medic	185	2.2.0	1073	101048
 MementoRefresh		0.1.7	2671	101042
 MemoryGarbageCollector	1001003	1.1.3	4086	101044 101045
@@ -1316,7 +1315,7 @@ PDT	101	1.0.1	4214	101046
 PenTest	27	27	1933	101043
 PerfectExtendedJournal		2.0.0	3942	101042 101043
 PerfectJournalQuestLog		1.0.0	3662	101038
-PerfectPixel	1345	0.13.46	2103	101051 101052
+PerfectPixel	1347	0.13.47	2103	101051 101052
 PerfectRockgrove		1.0.7	3238	101034
 PerfectWeave	9	0.9	4468	101049
 PerfStatz	10013	1.0.13	3458	101050

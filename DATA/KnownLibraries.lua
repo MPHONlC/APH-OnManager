@@ -61,7 +61,6 @@ GS14Data	100	3.8.34	2753	101049 101050	Master Merchant 3.0	GS14Data
 GS15Data	100	3.8.34	2753	101049 101050	Master Merchant 3.0	GS15Data
 GS16Data	100	3.8.34	2753	101049 101050	Master Merchant 3.0	GS16Data
 GS17Data	100	3.8.34	2753	101049 101050	Master Merchant 3.0	GS17Data
-HavocNodeFinder	11	0.3.2	5280	101051	HavocRessourcen	HavocNodeFinder
 Lib3D	312	2.2.2	2475	100029 100030	RdK Group Tool	Lib3D
 LibAchievementsArchive	102042	1.2.4.2	3321	101051 101052	LibAchievementsArchive	LibAchievementsArchive
 libAddonKeybinds	6	6	1253	101048 101049	libAddonKeybinds	libAddonKeybinds
