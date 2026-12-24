@@ -243,7 +243,7 @@ ESOCSkillPointFinder	7	0.1.6	101051	Skill Point Finder	Khazaril	da73e1a0-38b3-44
 ESOFantasy	40.0.0	v5.0.4	2.5.3.0	Battle Ground Rating (BGR)	m1lkst3ak	b6cb7ba1-4505-427c-811d-0a008aeb4e79
 EsoKR	1022	10.22	101049 101050	EsoKR	Sharlikran	b15376ba-5e02-4e7a-b5f8-249f644ad1ac
 EsoLiveToolbar		1.1.3	101050	EsoLiveToolbar	Eldibabalo	cce864e9-8d4b-4b05-b635-c68b101420de
-ESOMaxx		0.24.0-poc	101051	ESO Maxx	MaxxData	3c468395-8785-4af6-8f1b-166238ad8228
+ESOMaxx		0.25.3-poc	101051	ESO Maxx	MaxxData	3c468395-8785-4af6-8f1b-166238ad8228
 EsoPL		1.0.24	101051	EsoPL - Spolszczenie	tomkolp	10a87c9d-556d-4389-8952-629b42b5a3bc
 esoReport		1.7.2	101051	eso Report	codeWarrior82	52e26019-7e65-4ad8-9af6-bfdf51ef2bce
 EsoTR		Rahaaden1.0.7	101049 101050 101051	Türkçe çeviri - ESOTR	XANTOSTR	56b19964-a32d-4e97-b922-6d446ff6b6fc
@@ -357,7 +357,7 @@ ItemHound	10	0.8.2	101050 101051	ItemHound	TheGreyWolf98	70b691c1-ae82-42c5-ad2d
 ItemStackSplitter		1.0.1	101050	Item Stack Splitter	Eldibabalo	fd260c09-574e-4494-9d13-dad835b05662
 IWouldLikeAutoRunOnConsole	1	1.0.0	101048 101049 101050	I Would Like Auto Run on Console	Vixen_Hunny	47d6c0f1-6f87-46d0-b1a3-3b896b0e2d56
 JHAttributeBars	10000	v1	101050 101051	JH Attributes	j.hhh	d942b048-6401-4d0f-92bd-521e8bc2f7c5
-JHUI		v4.9	101050 101051	UI	j.hhh	686d0a52-1411-4237-b145-1151fbd812e7
+JHUI		v5.0	101050 101051	UI	j.hhh	686d0a52-1411-4237-b145-1151fbd812e7
 JumpToSearch	304	JumpToSearch-0.3.4-2026-12-17T024625	101051 101052	Jump to Search	clubwratt	65eefa37-d12c-4876-bdb9-aa547f7a070a
 KDRTracker		1	101050 101051	DaveeKDR	DaveeMafiaa	84fad8c0-9712-446a-9fff-e8bf44ad6d40
 KhajiitFengShui	137	1.3.7	101050 101051	Khajiit Feng Shui	Dack.Janiels	cae51d07-5b11-4feb-ab79-11e17ca47dca
@@ -736,7 +736,7 @@ TrackersByJH	1112	v2.7	101050 101051	My Trackers	j.hhh	4b0c0d15-66db-4be0-b76a-b
 TradeQR	7	0.6.0	101051	TradeQR	RereRongonui	46afefc4-e422-4c9f-a163-3b7ed6c11a84
 TraderFilter		1.0.6	101043	TraderFilter	wh0c4r35ab0utth15	44df98e8-01a5-48d2-903d-41d3516f3289
 TraderInquest	5	0.0.5	101050 101051	Trader Inquest	Scribe_Rob	076230ad-120d-4d3c-9186-28addeaad32c
-TradeScout	500	5	101051 101052	TradePlanner	1anB	74b812d3-9aca-4a25-822d-3825946c8c88
+TradeScout	701	6	101051 101052	TradePlanner	1anB	74b812d3-9aca-4a25-822d-3825946c8c88
 TradeSkills	12	1.0	101042	Trade Skills	Necis	6062f2e4-8b5a-48e5-9327-cf8de18eb5e5
 TraitCraft	243	2.4.3	101050 101051	TraitCraft	saranicole1980	6214b947-f6ff-4d1b-b443-987daf528ecb
 TraitScout	1	1.0	101050	TraitScout	dicen9	4b83f722-f447-4d05-a262-1f0427f9fca2
