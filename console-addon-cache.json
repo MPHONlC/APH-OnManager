@@ -2344,13 +2344,13 @@
    "apiVersion": "101050 101051",
    "author": "PinkBanther",
    "dependsOn": "",
-   "downloads": 4,
+   "downloads": 12,
    "folder": "PBsTranslateX",
    "isLibrary": "",
    "optionalDependsOn": "LibHarvensAddonSettings>=20106 LibGroupBroadcast",
    "title": "PinkB's Translator X",
-   "updatedAt": 1798018751,
-   "version": "1.3.1"
+   "updatedAt": 1798095708,
+   "version": "1.4.0"
   },
   "32111121-29be-4447-ba40-3c064d28680e/PowerLashTracker": {
    "addOnVersion": "1.0.0",
@@ -5251,18 +5251,18 @@
    "version": "0.4.2"
   },
   "74b812d3-9aca-4a25-822d-3825946c8c88/TradeScout": {
-   "addOnVersion": "400",
+   "addOnVersion": "500",
    "addonId": "74b812d3-9aca-4a25-822d-3825946c8c88",
    "apiVersion": "101051 101052",
    "author": "1anB",
    "dependsOn": "",
-   "downloads": 4,
+   "downloads": 5,
    "folder": "TradeScout",
    "isLibrary": "",
    "optionalDependsOn": "",
    "title": "TradePlanner",
-   "updatedAt": 1798074035,
-   "version": "3"
+   "updatedAt": 1798111063,
+   "version": "5"
   },
   "75167780-fb8c-479c-86be-c0a208443b97/CollectThemAll": {
    "addOnVersion": "",
@@ -5555,8 +5555,8 @@
    "isLibrary": "",
    "optionalDependsOn": "AutoConsume VerticalBuffsDebuffs",
    "title": "All In One",
-   "updatedAt": 1798088484,
-   "version": "25.5"
+   "updatedAt": 1798095057,
+   "version": "25.7"
   },
   "7b985ca5-bafc-42c9-be94-041c712725d9/MyExtras": {
    "addOnVersion": "",
@@ -10571,18 +10571,18 @@
    "version": "1.0.1"
   },
   "e7fa5b62-6312-4a1b-80ea-b30ff284595a/CombatBar": {
-   "addOnVersion": "30601",
+   "addOnVersion": "30701",
    "addonId": "e7fa5b62-6312-4a1b-80ea-b30ff284595a",
    "apiVersion": "101050",
    "author": "Bucketmore",
    "dependsOn": "",
-   "downloads": 23,
+   "downloads": 24,
    "folder": "CombatBar",
    "isLibrary": "",
    "optionalDependsOn": "FancyActionBar+ ActionBarSkillStyles",
    "title": "Combat Bar",
-   "updatedAt": 1798028158,
-   "version": "v3.6.1"
+   "updatedAt": 1798112979,
+   "version": "v3.7.1"
   },
   "e7fb3635-63a3-4bf5-a669-428406309868/NProgress": {
    "addOnVersion": "6",
@@ -11640,13 +11640,13 @@
    "apiVersion": "101050 101051",
    "author": "PinkBanther",
    "dependsOn": "",
-   "downloads": 37,
+   "downloads": 42,
    "folder": "PBsKillLog",
    "isLibrary": "",
    "optionalDependsOn": "LibHarvensAddonSettings>=20106",
    "title": "PinkB's KillLog",
-   "updatedAt": 1798016935,
-   "version": "1.9.0"
+   "updatedAt": 1798106436,
+   "version": "1.10.0"
   },
   "ff73a91e-28b3-476c-be2b-ac5e47d079eb/LibHarvensAddonSettings": {
    "addOnVersion": "20203",
@@ -12725,7 +12725,7 @@
    "folders": [
     "PBsTranslateX"
    ],
-   "version": "1.3.1"
+   "version": "1.4.0"
   },
   "32111121-29be-4447-ba40-3c064d28680e": {
    "folders": [
@@ -13979,7 +13979,7 @@
    "folders": [
     "TradeScout"
    ],
-   "version": "3"
+   "version": "5"
   },
   "75167780-fb8c-479c-86be-c0a208443b97": {
    "folders": [
@@ -14116,7 +14116,7 @@
    "folders": [
     "AllinOne"
    ],
-   "version": "25.5"
+   "version": "25.7"
   },
   "7c18ff01-65ca-424a-9797-987227ea3ac6": {
    "folders": [
@@ -16304,7 +16304,7 @@
    "folders": [
     "CombatBar"
    ],
-   "version": "v3.6.1"
+   "version": "v3.7.1"
   },
   "e7fb3635-63a3-4bf5-a669-428406309868": {
    "folders": [
@@ -16781,7 +16781,7 @@
    "folders": [
     "PBsKillLog"
    ],
-   "version": "1.9.0"
+   "version": "1.10.0"
   },
   "ff73a91e-28b3-476c-be2b-ac5e47d079eb": {
    "folders": [
