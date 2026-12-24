@@ -68,6 +68,7 @@ AF_TreasureMapFilters		1.0.7	3627	101042
 AffectionMaxxing	10004	1.0.4	4834	101050 101051
 AGS_UnknownGearFilter		1.4	3846	101049
 AGS_UnknownOnAltsFilter		42.0	3593	100037
+AIBuildAdvisor	1	0.1.0	5288	101047 101048
 AIResearchGrid	110505	11.5.05	4996	101051
 AlabuzyaUI	10101	1.1.1	4881	101050
 ALCBenchmark	26120901	2026.12.09.01.04	4960	101051 101052
@@ -498,7 +499,7 @@ DLCYesNo		2.4	4451	101049
 DofOnDialogue		1.1.46c	4094	101046
 DoItAll	175	1.75	690	101044 101045
 DolgubonsLazySetCrafter	3080	3.0.8.0	1697	101050 101051
-DolgubonsLazyWritCreator	4058	4.0.5.8	1346	101051
+DolgubonsLazyWritCreator	4058	4.0.5.8.1	1346	101051
 DolgubonsLazyWritCreator_jpPatch		3.1.7.5.4jp	2033	101046
 DolgubonsLazyWritCreatorRUPatch		4.0.4.3.ru.48	4157	101048
 DolgubonsLazyWritCreatorZHPatch	16	1.1.5	3763	101044
@@ -1470,7 +1471,7 @@ RiptideTracker		1.3	3663	101039 101040
 RitterDerAnanas_Gildenhalle		1.0.3	3457	101044 101045
 RNG Hate Counter		1.6.3	3425	101041
 RoaringOpportunist	20501	2.5.1	2599	101051
-RobusMatrixschrank	5	0.0.5	5262	101051
+RobusMatrixschrank	6	0.0.6	5262	101051
 RogAllyPerformanceOptimization		2.0.2	3964	101051 101052
 RolePlayNeeds		0.7.1	4147	101046
 RoleplayPostSupport	10206	1.2.6	4888	101051 101052
@@ -1879,7 +1880,7 @@ WerewolfTrackersAndQOL		1.1.1	4698	101050
 WerrasGuildAddons		1.0	3982	101044
 WeylandHuntsmansWarmaskTracker	10102	1.1.2	5040	101051
 WeylandVampireStageTracker	12005	1.2.5	5035	101051
-WhatDropsHere	7	0.5.1	5030	101051 101052
+WhatDropsHere	8	0.6.0	5030	101051 101052
 WhereIsMyOlorime		1.0.1	3680	101040
 WheresMyGuildHall	49	2.13.8	1757	101052 101051
 WhiskersButterflyCounter		1.2	4393	101042

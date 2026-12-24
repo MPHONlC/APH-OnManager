@@ -67,6 +67,7 @@ AoM.SuggestedCategories = {
 	["AffectionMaxxing"] = "Character Advancement",
 	["AGS_UnknownGearFilter"] = "Plug-Ins & Patches",
 	["AGS_UnknownOnAltsFilter"] = "Auction House & Vendors",
+	["AIBuildAdvisor"] = "ESO Tools & Utilities",
 	["AIResearchGrid"] = "Plug-Ins & Patches",
 	["AlabuzyaUI"] = "Graphic UI Mods",
 	["ALCBenchmark"] = "Plug-Ins & Patches",
