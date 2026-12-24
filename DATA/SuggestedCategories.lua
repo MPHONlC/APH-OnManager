@@ -1099,6 +1099,7 @@ AoM.SuggestedCategories = {
 	["LandslideTracker"] = "Combat Mods",
 	["LanguageManager"] = "ESO Tools & Utilities",
 	["LarvalTear"] = "Action Bar Mods",
+	["LaundroMats"] = "Bags, Bank, Inventory",
 	["LawfulLycanthropyReborn"] = "Action Bar Mods",
 	["LawfulNecromancyReborn"] = "Action Bar Mods",
 	["LazyAlchemyLearner"] = "TradeSkill Mods",

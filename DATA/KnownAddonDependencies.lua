@@ -676,6 +676,7 @@ AoM.KnownAddonDependencies = {
 	["TrialFinderScanner"] = { "LibAddonMenu-2.0" },
 	["TrialPositions"] = { "LibAddonMenu-2.0" },
 	["TripleTriadESO"] = { "LibAddonMenu-2.0" },
+	["TTCLootAlert"] = { "LibAddonMenu-2.0", "LibHarvensAddonSettings" },
 	["UIInspect"] = { "LibAddonMenu-2.0" },
 	["UltraAssistant"] = { "LibCharacterKnowledge", "LibChatMessage", "TamrielTradeCentre" },
 	["UltraAssistantBanking"] = { "UltraAssistantIntegration" },
