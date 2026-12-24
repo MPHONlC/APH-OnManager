@@ -265,6 +265,7 @@ AoM.KnownAddonDependencies = {
 	["GeurtsESOBeastMinimap"] = { "GeurtsWoodlandHUD", "LibAddonMenu-2.0", "LibDebugLogger", "LibGPS", "LibQuestData" },
 	["GeurtsESOBeastPerformance"] = { "LibDebugLogger" },
 	["GeurtsWoodlandHUD"] = { "CQuestTracker", "LibAddonMenu-2.0", "LibDebugLogger", "LibFoodDrinkBuff" },
+	["GoA_AwesomeGuildStoreUAPatch"] = { "ESO_UA_GoA", "LibAddonMenu-2.0", "LibDebugLogger" },
 	["GoA_DolgubonsLazyWritCreatorUAPatch"] = { "ESO_UA_GoA" },
 	["GoldHouseFinder"] = { "LibAddonMenu-2.0" },
 	["GoliathTimer"] = { "LibGroupCombatStats" },
