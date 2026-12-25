@@ -322,6 +322,20 @@
    "updatedAt": 1761772956,
    "version": "1.0.5"
   },
+  "08351567-4f9c-4c31-b737-46cea7c712bf/SheatheTimer": {
+   "addOnVersion": "10001",
+   "addonId": "08351567-4f9c-4c31-b737-46cea7c712bf",
+   "apiVersion": "101051",
+   "author": "Stabyoulous",
+   "dependsOn": "",
+   "downloads": 0,
+   "folder": "SheatheTimer",
+   "isLibrary": "",
+   "optionalDependsOn": "",
+   "title": "sheathe timer",
+   "updatedAt": 1798175981,
+   "version": "1.1"
+  },
   "086be98f-893e-4cea-a222-aad748e474c9/ShouldIUlt": {
    "addOnVersion": "",
    "addonId": "086be98f-893e-4cea-a222-aad748e474c9",
@@ -3626,6 +3640,20 @@
    "updatedAt": 1793654302,
    "version": "1.4.5"
   },
+  "4d369b9f-1d72-4d76-b277-1111ab2e5621/CorpseLootEmote": {
+   "addOnVersion": "10201",
+   "addonId": "4d369b9f-1d72-4d76-b277-1111ab2e5621",
+   "apiVersion": "101051",
+   "author": "Stabyoulous",
+   "dependsOn": "",
+   "downloads": 0,
+   "folder": "CorpseLootEmote",
+   "isLibrary": "",
+   "optionalDependsOn": "",
+   "title": "corpse loot emote",
+   "updatedAt": 1798177431,
+   "version": "1.2"
+  },
   "4d5ab3e7-7762-40f6-bbb8-a64c1696dbde/PBsAutoLoot": {
    "addOnVersion": "5",
    "addonId": "4d5ab3e7-7762-40f6-bbb8-a64c1696dbde",
@@ -4780,13 +4808,13 @@
    "apiVersion": "101050 101051",
    "author": "j.hhh",
    "dependsOn": "",
-   "downloads": 40,
+   "downloads": 42,
    "folder": "JHUI",
    "isLibrary": "",
    "optionalDependsOn": "LibAddonMenu-2.0 LibStub LibGamepad CrutchAlerts FCOItemSaver",
    "title": "UI",
-   "updatedAt": 1798130107,
-   "version": "v5.0"
+   "updatedAt": 1798161864,
+   "version": "v5.1"
   },
   "68d33b7d-c5e1-4b2e-a1f2-52275806fc62/MailHistoryConsole": {
    "addOnVersion": "1",
@@ -10571,18 +10599,18 @@
    "version": "1.0.1"
   },
   "e7fa5b62-6312-4a1b-80ea-b30ff284595a/CombatBar": {
-   "addOnVersion": "30701",
+   "addOnVersion": "30702",
    "addonId": "e7fa5b62-6312-4a1b-80ea-b30ff284595a",
    "apiVersion": "101050",
    "author": "Bucketmore",
    "dependsOn": "",
-   "downloads": 24,
+   "downloads": 26,
    "folder": "CombatBar",
    "isLibrary": "",
    "optionalDependsOn": "FancyActionBar+ ActionBarSkillStyles",
    "title": "Combat Bar",
-   "updatedAt": 1798112979,
-   "version": "v3.7.1"
+   "updatedAt": 1798172931,
+   "version": "v3.7.2"
   },
   "e7fb3635-63a3-4bf5-a669-428406309868/NProgress": {
    "addOnVersion": "6",
@@ -11845,6 +11873,12 @@
     "Test"
    ],
    "version": "1.0.5"
+  },
+  "08351567-4f9c-4c31-b737-46cea7c712bf": {
+   "folders": [
+    "SheatheTimer"
+   ],
+   "version": "1.1"
   },
   "086be98f-893e-4cea-a222-aad748e474c9": {
    "folders": [
@@ -13259,6 +13293,12 @@
    ],
    "version": "1.4.5"
   },
+  "4d369b9f-1d72-4d76-b277-1111ab2e5621": {
+   "folders": [
+    "CorpseLootEmote"
+   ],
+   "version": "1.2"
+  },
   "4d5ab3e7-7762-40f6-bbb8-a64c1696dbde": {
    "folders": [
     "PBsAutoLoot"
@@ -13773,7 +13813,7 @@
    "folders": [
     "JHUI"
    ],
-   "version": "v5.0"
+   "version": "v5.1"
   },
   "68d33b7d-c5e1-4b2e-a1f2-52275806fc62": {
    "folders": [
@@ -16304,7 +16344,7 @@
    "folders": [
     "CombatBar"
    ],
-   "version": "v3.7.1"
+   "version": "v3.7.2"
   },
   "e7fb3635-63a3-4bf5-a669-428406309868": {
    "folders": [
