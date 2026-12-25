@@ -190,6 +190,7 @@ AoM.SuggestedCategories = {
 	["AutoClaimGoldenPursuits"] = "Bags, Bank, Inventory",
 	["AutoClaimTomePoints"] = "Bags, Bank, Inventory",
 	["AutoComplete"] = "Chat Mods",
+	["AutoDecorator"] = "Homestead",
 	["AutoDestroy"] = "Bags, Bank, Inventory",
 	["AutoGuildWelcome"] = "Group, Guild & Friends",
 	["AutoInteract"] = "Miscellaneous",
