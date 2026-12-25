@@ -3725,18 +3725,18 @@
    "version": "1.0.3"
   },
   "4e3c5175-19fd-4274-b147-6e0fa81a803a/GrilloGamepad": {
-   "addOnVersion": "705",
+   "addOnVersion": "800",
    "addonId": "4e3c5175-19fd-4274-b147-6e0fa81a803a",
    "apiVersion": "101051",
    "author": "ElTioGrillo",
    "dependsOn": "LibHarvensAddonSettings LibAddonMenu-2.0>=43",
-   "downloads": 2,
+   "downloads": 10,
    "folder": "GrilloGamepad",
    "isLibrary": "",
    "optionalDependsOn": "",
    "title": "Grillo UI",
-   "updatedAt": 1797777510,
-   "version": "0.7.5"
+   "updatedAt": 1798240091,
+   "version": "0.8.0"
   },
   "4e562dc4-090e-42a9-9a27-6c9ef5e1daee/CBStampOfManufacture": {
    "addOnVersion": "1",
@@ -5853,7 +5853,7 @@
    "version": "0.3.6"
   },
   "82e86afe-2e1f-4703-954f-5717c4dd9ac5/ESO_UA_GoA_Console": {
-   "addOnVersion": "1000000",
+   "addOnVersion": "1010000",
    "addonId": "82e86afe-2e1f-4703-954f-5717c4dd9ac5",
    "apiVersion": "101051 101052",
    "author": "RSmichyk",
@@ -5863,8 +5863,8 @@
    "isLibrary": "",
    "optionalDependsOn": "",
    "title": "ESO_UA_GoA",
-   "updatedAt": 1798221829,
-   "version": "1.0.0"
+   "updatedAt": 1798230854,
+   "version": "1.1.0"
   },
   "838c4ba0-f7d2-4d29-ab28-7bd838a4973b/DoesThisThingGoAnyFaster": {
    "addOnVersion": "13",
@@ -13379,7 +13379,7 @@
    "folders": [
     "GrilloGamepad"
    ],
-   "version": "0.7.5"
+   "version": "0.8.0"
   },
   "4e562dc4-090e-42a9-9a27-6c9ef5e1daee": {
    "folders": [
@@ -14306,7 +14306,7 @@
    "folders": [
     "ESO_UA_GoA_Console"
    ],
-   "version": "1.0.0"
+   "version": "1.1.0"
   },
   "838c4ba0-f7d2-4d29-ab28-7bd838a4973b": {
    "folders": [

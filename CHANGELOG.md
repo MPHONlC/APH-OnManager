@@ -1,3 +1,7 @@
+### Version 2026.12.26.07.28 [ December 26th 2026 ]
+*   **Database:**
+    *   Database Update
+
 ### Version 2026.12.19.06.52 [ December 19th 2026 ]
 *   **Add-Ons Menu:**
     *   Removed extra checks for LibAPH's save functions.
