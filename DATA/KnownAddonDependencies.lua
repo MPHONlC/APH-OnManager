@@ -162,6 +162,7 @@ AoM.KnownAddonDependencies = {
 	["DarkUI"] = { "BanditsUserInterface", "LuiExtended", "Pre101046UI" },
 	["DBGN"] = { "EXO_EGN", "PerfectPixel", "ShissuFramework", "ShissuGuildTools", "ShissuRoster" },
 	["DeadMansTally"] = { "LibFilteredChatPanel" },
+	["DeathNote"] = { "LibCustomMenu" },
 	["DebuffTracker"] = { "LibAddonMenu-2.0", "LibSetDetection", "LibSets" },
 	["DebuggerConsole"] = { "LibAddonMenu" },
 	["DeclutteredScryingLeads"] = { "tim99sColoredLists" },

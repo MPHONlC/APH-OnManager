@@ -499,6 +499,7 @@ AoM.SuggestedCategories = {
 	["DDSpejl"] = "DPS",
 	["DeadMansTally"] = "Combat Mods",
 	["DeathCounter"] = "Group, Guild & Friends",
+	["DeathNote"] = "PvP",
 	["DeBluedIcons"] = "UI Media",
 	["DebuffTracker"] = "Casting Bars, Cooldowns",
 	["DebuggerConsole"] = "Data Mods",
