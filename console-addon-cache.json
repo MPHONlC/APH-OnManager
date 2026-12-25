@@ -2842,6 +2842,20 @@
    "updatedAt": 1797951041,
    "version": "1.0"
   },
+  "3be6d19f-ade3-4be2-8c1a-aec1b5eeb23d/RempExpressionsTest": {
+   "addOnVersion": "3",
+   "addonId": "3be6d19f-ade3-4be2-8c1a-aec1b5eeb23d",
+   "apiVersion": "101050 101051",
+   "author": "remp_trommel",
+   "dependsOn": "LibRadialMenu",
+   "downloads": 2,
+   "folder": "RempExpressionsTest",
+   "isLibrary": "",
+   "optionalDependsOn": "",
+   "title": "Remp Expressions Test",
+   "updatedAt": 1798198886,
+   "version": "0.3.0"
+  },
   "3c468395-8785-4af6-8f1b-166238ad8228/ESOMaxx": {
    "addOnVersion": "",
    "addonId": "3c468395-8785-4af6-8f1b-166238ad8228",
@@ -3641,18 +3655,18 @@
    "version": "1.4.5"
   },
   "4d369b9f-1d72-4d76-b277-1111ab2e5621/CorpseLootEmote": {
-   "addOnVersion": "10201",
+   "addOnVersion": "10805",
    "addonId": "4d369b9f-1d72-4d76-b277-1111ab2e5621",
    "apiVersion": "101051",
    "author": "Stabyoulous",
    "dependsOn": "",
-   "downloads": 0,
+   "downloads": 22,
    "folder": "CorpseLootEmote",
    "isLibrary": "",
    "optionalDependsOn": "",
    "title": "corpse loot emote",
-   "updatedAt": 1798177431,
-   "version": "1.2"
+   "updatedAt": 1798187301,
+   "version": "2.9"
   },
   "4d5ab3e7-7762-40f6-bbb8-a64c1696dbde/PBsAutoLoot": {
    "addOnVersion": "5",
@@ -10599,18 +10613,18 @@
    "version": "1.0.1"
   },
   "e7fa5b62-6312-4a1b-80ea-b30ff284595a/CombatBar": {
-   "addOnVersion": "30702",
+   "addOnVersion": "30703",
    "addonId": "e7fa5b62-6312-4a1b-80ea-b30ff284595a",
    "apiVersion": "101050",
    "author": "Bucketmore",
    "dependsOn": "",
-   "downloads": 26,
+   "downloads": 28,
    "folder": "CombatBar",
    "isLibrary": "",
    "optionalDependsOn": "FancyActionBar+ ActionBarSkillStyles",
    "title": "Combat Bar",
-   "updatedAt": 1798172931,
-   "version": "v3.7.2"
+   "updatedAt": 1798193422,
+   "version": "v3.7.3"
   },
   "e7fb3635-63a3-4bf5-a669-428406309868/NProgress": {
    "addOnVersion": "6",
@@ -12971,6 +12985,12 @@
    ],
    "version": "1.0"
   },
+  "3be6d19f-ade3-4be2-8c1a-aec1b5eeb23d": {
+   "folders": [
+    "RempExpressionsTest"
+   ],
+   "version": "0.3.0"
+  },
   "3c468395-8785-4af6-8f1b-166238ad8228": {
    "folders": [
     "ESOMaxx"
@@ -13297,7 +13317,7 @@
    "folders": [
     "CorpseLootEmote"
    ],
-   "version": "1.2"
+   "version": "2.9"
   },
   "4d5ab3e7-7762-40f6-bbb8-a64c1696dbde": {
    "folders": [
@@ -16344,7 +16364,7 @@
    "folders": [
     "CombatBar"
    ],
-   "version": "v3.7.2"
+   "version": "v3.7.3"
   },
   "e7fb3635-63a3-4bf5-a669-428406309868": {
    "folders": [
