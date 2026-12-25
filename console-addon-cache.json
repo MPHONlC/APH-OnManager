@@ -1261,18 +1261,18 @@
    "version": "0.1.0"
   },
   "1b9307be-4a3e-47e9-a89e-fa3ce5ec6300/TamrielChronicleSync": {
-   "addOnVersion": "300",
+   "addOnVersion": "400",
    "addonId": "1b9307be-4a3e-47e9-a89e-fa3ce5ec6300",
    "apiVersion": "101051",
    "author": "G-3F4HR",
    "dependsOn": "",
-   "downloads": 4,
+   "downloads": 5,
    "folder": "TamrielChronicleSync",
    "isLibrary": "",
    "optionalDependsOn": "",
    "title": "Tamriel Chronicle Sync Beta",
-   "updatedAt": 1798034809,
-   "version": "0.3.0"
+   "updatedAt": 1798213486,
+   "version": "0.4.0"
   },
   "1d595d3b-0932-41b2-ae4d-fa040a08a56b/HeartbeatCompass": {
    "addOnVersion": "200",
@@ -2730,6 +2730,20 @@
    "updatedAt": 1771695827,
    "version": "2.0.0"
   },
+  "39b9c860-bc9f-4465-adbd-5a06c42b83d7/AggroArrows": {
+   "addOnVersion": "13",
+   "addonId": "39b9c860-bc9f-4465-adbd-5a06c42b83d7",
+   "apiVersion": "101051 101052",
+   "author": "FiNk3F13",
+   "dependsOn": "",
+   "downloads": 2,
+   "folder": "AggroArrows",
+   "isLibrary": "",
+   "optionalDependsOn": "LibHarvensAddonSettings",
+   "title": "aggro",
+   "updatedAt": 1798217339,
+   "version": "0.1.6"
+  },
   "39fc7c26-2635-417b-b2e4-1a071c50d41d/LoreTooltips": {
    "addOnVersion": "",
    "addonId": "39fc7c26-2635-417b-b2e4-1a071c50d41d",
@@ -2843,18 +2857,18 @@
    "version": "1.0"
   },
   "3be6d19f-ade3-4be2-8c1a-aec1b5eeb23d/RempExpressionsTest": {
-   "addOnVersion": "3",
+   "addOnVersion": "13",
    "addonId": "3be6d19f-ade3-4be2-8c1a-aec1b5eeb23d",
    "apiVersion": "101050 101051",
    "author": "remp_trommel",
    "dependsOn": "LibRadialMenu",
-   "downloads": 2,
+   "downloads": 10,
    "folder": "RempExpressionsTest",
    "isLibrary": "",
    "optionalDependsOn": "",
    "title": "Remp Expressions Test",
-   "updatedAt": 1798198886,
-   "version": "0.3.0"
+   "updatedAt": 1798217286,
+   "version": "0.4.7"
   },
   "3c468395-8785-4af6-8f1b-166238ad8228/ESOMaxx": {
    "addOnVersion": "",
@@ -3655,18 +3669,18 @@
    "version": "1.4.5"
   },
   "4d369b9f-1d72-4d76-b277-1111ab2e5621/CorpseLootEmote": {
-   "addOnVersion": "10805",
+   "addOnVersion": "10906",
    "addonId": "4d369b9f-1d72-4d76-b277-1111ab2e5621",
    "apiVersion": "101051",
    "author": "Stabyoulous",
    "dependsOn": "",
-   "downloads": 22,
+   "downloads": 31,
    "folder": "CorpseLootEmote",
    "isLibrary": "",
    "optionalDependsOn": "",
    "title": "corpse loot emote",
-   "updatedAt": 1798187301,
-   "version": "2.9"
+   "updatedAt": 1798217143,
+   "version": "3.8"
   },
   "4d5ab3e7-7762-40f6-bbb8-a64c1696dbde/PBsAutoLoot": {
    "addOnVersion": "5",
@@ -5293,18 +5307,18 @@
    "version": "0.4.2"
   },
   "74b812d3-9aca-4a25-822d-3825946c8c88/TradeScout": {
-   "addOnVersion": "701",
+   "addOnVersion": "901",
    "addonId": "74b812d3-9aca-4a25-822d-3825946c8c88",
    "apiVersion": "101051 101052",
    "author": "1anB",
    "dependsOn": "",
-   "downloads": 5,
+   "downloads": 6,
    "folder": "TradeScout",
    "isLibrary": "",
    "optionalDependsOn": "",
-   "title": "TradePlanner",
-   "updatedAt": 1798118604,
-   "version": "6"
+   "title": "TradePlanner (V9)",
+   "updatedAt": 1798216632,
+   "version": "9"
   },
   "75167780-fb8c-479c-86be-c0a208443b97/CollectThemAll": {
    "addOnVersion": "",
@@ -10613,18 +10627,18 @@
    "version": "1.0.1"
   },
   "e7fa5b62-6312-4a1b-80ea-b30ff284595a/CombatBar": {
-   "addOnVersion": "30703",
+   "addOnVersion": "30704",
    "addonId": "e7fa5b62-6312-4a1b-80ea-b30ff284595a",
    "apiVersion": "101050",
    "author": "Bucketmore",
    "dependsOn": "",
-   "downloads": 28,
+   "downloads": 30,
    "folder": "CombatBar",
    "isLibrary": "",
    "optionalDependsOn": "FancyActionBar+ ActionBarSkillStyles",
    "title": "Combat Bar",
-   "updatedAt": 1798193422,
-   "version": "v3.7.3"
+   "updatedAt": 1798203952,
+   "version": "v3.7.4"
   },
   "e7fb3635-63a3-4bf5-a669-428406309868/NProgress": {
    "addOnVersion": "6",
@@ -10739,18 +10753,18 @@
    "version": "2.0.0"
   },
   "eb2c190d-fe48-498a-baac-3db1a6ba979e/ESOCSetHunter": {
-   "addOnVersion": "39",
+   "addOnVersion": "41",
    "addonId": "eb2c190d-fe48-498a-baac-3db1a6ba979e",
    "apiVersion": "101051",
    "author": "Khazaril",
    "dependsOn": "",
-   "downloads": 74,
+   "downloads": 100,
    "folder": "ESOCSetHunter",
    "isLibrary": "",
    "optionalDependsOn": "LibHarvensAddonSettings LibLazyCrafting",
    "title": "Set Hunter",
-   "updatedAt": 1795525492,
-   "version": "2.17.2"
+   "updatedAt": 1798204957,
+   "version": "2.18.1"
   },
   "ebdcb1e1-d96b-4d8c-a931-d6035865e34d/ProximityAlert": {
    "addOnVersion": "",
@@ -12302,7 +12316,7 @@
    "folders": [
     "TamrielChronicleSync"
    ],
-   "version": "0.3.0"
+   "version": "0.4.0"
   },
   "1d595d3b-0932-41b2-ae4d-fa040a08a56b": {
    "folders": [
@@ -12937,6 +12951,12 @@
    ],
    "version": "2.0.0"
   },
+  "39b9c860-bc9f-4465-adbd-5a06c42b83d7": {
+   "folders": [
+    "AggroArrows"
+   ],
+   "version": "0.1.6"
+  },
   "39fc7c26-2635-417b-b2e4-1a071c50d41d": {
    "folders": [
     "LoreTooltips"
@@ -12989,7 +13009,7 @@
    "folders": [
     "RempExpressionsTest"
    ],
-   "version": "0.3.0"
+   "version": "0.4.7"
   },
   "3c468395-8785-4af6-8f1b-166238ad8228": {
    "folders": [
@@ -13317,7 +13337,7 @@
    "folders": [
     "CorpseLootEmote"
    ],
-   "version": "2.9"
+   "version": "3.8"
   },
   "4d5ab3e7-7762-40f6-bbb8-a64c1696dbde": {
    "folders": [
@@ -14039,7 +14059,7 @@
    "folders": [
     "TradeScout"
    ],
-   "version": "6"
+   "version": "9"
   },
   "75167780-fb8c-479c-86be-c0a208443b97": {
    "folders": [
@@ -16364,7 +16384,7 @@
    "folders": [
     "CombatBar"
    ],
-   "version": "v3.7.3"
+   "version": "v3.7.4"
   },
   "e7fb3635-63a3-4bf5-a669-428406309868": {
    "folders": [
@@ -16423,7 +16443,7 @@
    "folders": [
     "ESOCSetHunter"
    ],
-   "version": "2.17.2"
+   "version": "2.18.1"
   },
   "eb5d6e39-de4d-4163-9c41-521a3eb2a1aa": {
    "folders": [],

@@ -25,6 +25,7 @@ advancingYokedaTracker	LibNotify
 AdventurersToolkit	LibAddonMenu-2.0	LibQRCode
 aeriesCryTracker	LibNotify
 AeternalGroupTools	LibMapPins	LibMapPins-1.0
+AggroArrows	LibHarvensAddonSettings
 ALCBenchmark	AutoLuaMemoryCleaner
 AlchemySurveyReroller	GuildMarket	LibHarvensAddonSettings	TSCPriceFetcher2
 AllinOne	AutoConsume	VerticalBuffsDebuffs
