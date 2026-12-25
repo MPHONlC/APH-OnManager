@@ -323,18 +323,18 @@
    "version": "1.0.5"
   },
   "08351567-4f9c-4c31-b737-46cea7c712bf/SheatheTimer": {
-   "addOnVersion": "10001",
+   "addOnVersion": "10003",
    "addonId": "08351567-4f9c-4c31-b737-46cea7c712bf",
    "apiVersion": "101051",
    "author": "Stabyoulous",
    "dependsOn": "",
-   "downloads": 0,
+   "downloads": 4,
    "folder": "SheatheTimer",
    "isLibrary": "",
    "optionalDependsOn": "",
    "title": "sheathe timer",
-   "updatedAt": 1798175981,
-   "version": "1.1"
+   "updatedAt": 1798220986,
+   "version": "1.2"
   },
   "086be98f-893e-4cea-a222-aad748e474c9/ShouldIUlt": {
    "addOnVersion": "",
@@ -1261,18 +1261,18 @@
    "version": "0.1.0"
   },
   "1b9307be-4a3e-47e9-a89e-fa3ce5ec6300/TamrielChronicleSync": {
-   "addOnVersion": "400",
+   "addOnVersion": "500",
    "addonId": "1b9307be-4a3e-47e9-a89e-fa3ce5ec6300",
    "apiVersion": "101051",
    "author": "G-3F4HR",
    "dependsOn": "",
-   "downloads": 5,
+   "downloads": 7,
    "folder": "TamrielChronicleSync",
    "isLibrary": "",
    "optionalDependsOn": "",
    "title": "Tamriel Chronicle Sync Beta",
-   "updatedAt": 1798213486,
-   "version": "0.4.0"
+   "updatedAt": 1798219357,
+   "version": "0.5.0"
   },
   "1d595d3b-0932-41b2-ae4d-fa040a08a56b/HeartbeatCompass": {
    "addOnVersion": "200",
@@ -2731,18 +2731,18 @@
    "version": "2.0.0"
   },
   "39b9c860-bc9f-4465-adbd-5a06c42b83d7/AggroArrows": {
-   "addOnVersion": "13",
+   "addOnVersion": "16",
    "addonId": "39b9c860-bc9f-4465-adbd-5a06c42b83d7",
    "apiVersion": "101051 101052",
    "author": "FiNk3F13",
    "dependsOn": "",
-   "downloads": 2,
+   "downloads": 9,
    "folder": "AggroArrows",
    "isLibrary": "",
    "optionalDependsOn": "LibHarvensAddonSettings",
    "title": "aggro",
-   "updatedAt": 1798217339,
-   "version": "0.1.6"
+   "updatedAt": 1798220160,
+   "version": "0.1.9"
   },
   "39fc7c26-2635-417b-b2e4-1a071c50d41d/LoreTooltips": {
    "addOnVersion": "",
@@ -2857,18 +2857,18 @@
    "version": "1.0"
   },
   "3be6d19f-ade3-4be2-8c1a-aec1b5eeb23d/RempExpressionsTest": {
-   "addOnVersion": "13",
+   "addOnVersion": "15",
    "addonId": "3be6d19f-ade3-4be2-8c1a-aec1b5eeb23d",
    "apiVersion": "101050 101051",
    "author": "remp_trommel",
    "dependsOn": "LibRadialMenu",
-   "downloads": 10,
+   "downloads": 14,
    "folder": "RempExpressionsTest",
    "isLibrary": "",
    "optionalDependsOn": "",
    "title": "Remp Expressions Test",
-   "updatedAt": 1798217286,
-   "version": "0.4.7"
+   "updatedAt": 1798221694,
+   "version": "0.4.9"
   },
   "3c468395-8785-4af6-8f1b-166238ad8228/ESOMaxx": {
    "addOnVersion": "",
@@ -3669,18 +3669,18 @@
    "version": "1.4.5"
   },
   "4d369b9f-1d72-4d76-b277-1111ab2e5621/CorpseLootEmote": {
-   "addOnVersion": "10906",
+   "addOnVersion": "10908",
    "addonId": "4d369b9f-1d72-4d76-b277-1111ab2e5621",
    "apiVersion": "101051",
    "author": "Stabyoulous",
    "dependsOn": "",
-   "downloads": 31,
+   "downloads": 34,
    "folder": "CorpseLootEmote",
    "isLibrary": "",
    "optionalDependsOn": "",
    "title": "corpse loot emote",
-   "updatedAt": 1798217143,
-   "version": "3.8"
+   "updatedAt": 1798222940,
+   "version": "4.1"
   },
   "4d5ab3e7-7762-40f6-bbb8-a64c1696dbde/PBsAutoLoot": {
    "addOnVersion": "5",
@@ -5852,6 +5852,20 @@
    "updatedAt": 1754990088,
    "version": "0.3.6"
   },
+  "82e86afe-2e1f-4703-954f-5717c4dd9ac5/ESO_UA_GoA_Console": {
+   "addOnVersion": "1000000",
+   "addonId": "82e86afe-2e1f-4703-954f-5717c4dd9ac5",
+   "apiVersion": "101051 101052",
+   "author": "RSmichyk",
+   "dependsOn": "",
+   "downloads": 1,
+   "folder": "ESO_UA_GoA_Console",
+   "isLibrary": "",
+   "optionalDependsOn": "",
+   "title": "ESO_UA_GoA",
+   "updatedAt": 1798221829,
+   "version": "1.0.0"
+  },
   "838c4ba0-f7d2-4d29-ab28-7bd838a4973b/DoesThisThingGoAnyFaster": {
    "addOnVersion": "13",
    "addonId": "838c4ba0-f7d2-4d29-ab28-7bd838a4973b",
@@ -6497,18 +6511,18 @@
    "version": "1.9.5"
   },
   "918caf2a-e100-4088-ae58-92d9240520a5/MapOfManyRiches": {
-   "addOnVersion": "25102",
+   "addOnVersion": "25103",
    "addonId": "918caf2a-e100-4088-ae58-92d9240520a5",
    "apiVersion": "101051",
    "author": "xbutch",
-   "dependsOn": "LibAddonMenu-2.0",
-   "downloads": 511973,
+   "dependsOn": "",
+   "downloads": 523175,
    "folder": "MapOfManyRiches",
    "isLibrary": "false",
    "optionalDependsOn": "",
    "title": "Map of Many Riches",
-   "updatedAt": 1792871708,
-   "version": "2.51.02"
+   "updatedAt": 1798224403,
+   "version": "2.51.03"
   },
   "91a5e014-74ee-4d3b-a612-b2b05dd223d8/FashionMount": {
    "addOnVersion": "",
@@ -11906,7 +11920,7 @@
    "folders": [
     "SheatheTimer"
    ],
-   "version": "1.1"
+   "version": "1.2"
   },
   "086be98f-893e-4cea-a222-aad748e474c9": {
    "folders": [
@@ -12316,7 +12330,7 @@
    "folders": [
     "TamrielChronicleSync"
    ],
-   "version": "0.4.0"
+   "version": "0.5.0"
   },
   "1d595d3b-0932-41b2-ae4d-fa040a08a56b": {
    "folders": [
@@ -12955,7 +12969,7 @@
    "folders": [
     "AggroArrows"
    ],
-   "version": "0.1.6"
+   "version": "0.1.9"
   },
   "39fc7c26-2635-417b-b2e4-1a071c50d41d": {
    "folders": [
@@ -13009,7 +13023,7 @@
    "folders": [
     "RempExpressionsTest"
    ],
-   "version": "0.4.7"
+   "version": "0.4.9"
   },
   "3c468395-8785-4af6-8f1b-166238ad8228": {
    "folders": [
@@ -13337,7 +13351,7 @@
    "folders": [
     "CorpseLootEmote"
    ],
-   "version": "3.8"
+   "version": "4.1"
   },
   "4d5ab3e7-7762-40f6-bbb8-a64c1696dbde": {
    "folders": [
@@ -14288,6 +14302,12 @@
    ],
    "version": "0.3.6"
   },
+  "82e86afe-2e1f-4703-954f-5717c4dd9ac5": {
+   "folders": [
+    "ESO_UA_GoA_Console"
+   ],
+   "version": "1.0.0"
+  },
   "838c4ba0-f7d2-4d29-ab28-7bd838a4973b": {
    "folders": [
     "DoesThisThingGoAnyFaster"
@@ -14585,7 +14605,7 @@
    "folders": [
     "MapOfManyRiches"
    ],
-   "version": "2.51.02"
+   "version": "2.51.03"
   },
   "91a5e014-74ee-4d3b-a612-b2b05dd223d8": {
    "folders": [

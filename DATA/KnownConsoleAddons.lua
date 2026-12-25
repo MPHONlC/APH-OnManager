@@ -39,7 +39,7 @@ advancingYokedaTracker		1.3.3	101051	Advancing Yokeda Tracker	codeWarrior82	3cd8
 AdventurersToolkit	652	14.12.652	101048	Adventurer's Toolkit	Tekatsu	8ba040d8-fba0-4a01-aa63-4ee74dd2d1d6
 aeriesCryTracker		1.3.3	101051	Aerie's Cry Tracker	codeWarrior82	ad7a6e1f-ea28-463b-819f-fd0ce5f2395d
 AeternalGroupTools		2.1.2	101051	Aeternal Group Tools	Toudidef	e3fd2115-d944-4ad2-8694-31ddb87ddc08
-AggroArrows	13	0.1.6	101051 101052	aggro	FiNk3F13	39b9c860-bc9f-4465-adbd-5a06c42b83d7
+AggroArrows	16	0.1.9	101051 101052	aggro	FiNk3F13	39b9c860-bc9f-4465-adbd-5a06c42b83d7
 ALCBenchmark	26120901	2026.12.09.01.04	101051 101052	ALC Benchmark	APH0NlC	e96f0d83-b3f0-47a8-a59a-2d6020816550
 AlchemyOpener	1	1.0.2	101046	Alchemy Opener	Vixen_Hunny	8f125308-c2a5-40e6-b249-d29e85f81020
 AlchemySurveyReroller	900	AlchemySurveyReroller-0.9.0-2026-12-18T201938	101051 101052	Alchemy Survey Reroller	clubwratt	a197319b-1e83-4063-8e11-b1e2351077a1
@@ -180,7 +180,7 @@ ConsoleMetrics		14.0.0	101050	Console Metrics	Vixen_Hunny	1e7d3c7d-1680-4f93-b82
 ContainerHighlighter	651	14.12.651	101048	Adventures toolkit (Dev)	Tekatsu	e42700aa-3021-495e-9ff4-9e83377c9f99
 ContainerVisitHide	10000	1.0	101051 101050	Usable Containers	dicen9	9237369e-344f-4e5c-8966-b0f04b0be2c9
 CooldownTracker		CooldownTracker-1.1.2-2026-12-11T190122	101049	dev sandbox 5	clubwratt	a981c79d-3b39-400d-94d1-e164bdd88393
-CorpseLootEmote	10906	3.8	101051	corpse loot emote	Stabyoulous	4d369b9f-1d72-4d76-b277-1111ab2e5621
+CorpseLootEmote	10908	4.1	101051	corpse loot emote	Stabyoulous	4d369b9f-1d72-4d76-b277-1111ab2e5621
 CPSlotsConsole		1.3	101051	CPSlotsConsole	thewizadt	2fe8e45f-ebf9-4507-b981-91023b441f3e
 CPVeterancy		CPVeterancy-0.0.2-2026-07-30T204833	101050	CP Veterancy	clubwratt	7f8752f5-11f4-4e26-a26b-fc0ee813d8e1
 CraftMaster		1.0.13	101051	Craft Master	TheGreyWolf98	05de6273-f39c-4bd4-a38a-ee75245118af
@@ -227,6 +227,7 @@ EasyMark	110	1.1.0	101051	EasyMark	Th3rtythr33	2efc3a91-8534-4f0c-964e-56389bb3a
 EasyWrits		1.1.9	101051	Easy Writs	SugaComa	e70d154c-5225-4f3c-b69e-c6ae1c0d5b84
 EnemyNegateWarning		0.1.12	101050	Test addon	Copper0	0633023c-b987-4b33-ba10-4437f11b6efd
 ESO_BuildForge	400	v4.0.1	101050 101051	ESO_BuildForge	SremmurdDex	3ea08b32-8d76-48a9-8c15-7f6867883984
+ESO_UA_GoA_Console	1000000	1.0.0	101051 101052	ESO_UA_GoA	RSmichyk	82e86afe-2e1f-4703-954f-5717c4dd9ac5
 EsoAR	162	1.2	101050 101049	arabic 2	Lofand	b2c26533-74fd-43e9-9eed-70c5380ec0b3
 Esoar		3212	101044	EsoAR	Lofand	6aa72f53-f802-446b-9be4-55671bec2726
 ESOAssistant	10008	1.0.8	101048 101049	ESO Assistant by ESO-hub.com	ESO-Hub	3b053cc9-5963-4eb9-96b7-de3d29a5fa8b
@@ -471,7 +472,7 @@ M0RMarkers	222	2.2.2	101050	More Markers	M0R	c41f5a50-974f-45e6-a218-e99590da384
 MailHistoryConsole	1	1.0	101050	MailHistoryConsole	svammy	68d33b7d-c5e1-4b2e-a1f2-52275806fc62
 MaliBuuLanternKeeper	100	1.0	101046	MaliBuu Lantern Keeper	MaliBuuGaming	555cab61-7b0a-41ba-8fe9-4c8df0f82ed3
 MapFilterTestCase		50.12	101050	Map Filter Test Case	Gamer_sa22	e0a62e77-93d4-43e7-9639-fb2737b3e00a
-MapOfManyRiches	25102	2.51.02	101051	Map of Many Riches	xbutch	918caf2a-e100-4088-ae58-92d9240520a5
+MapOfManyRiches	25103	2.51.03	101051	Map of Many Riches	xbutch	918caf2a-e100-4088-ae58-92d9240520a5
 MapPins		50.25	101050	Map Pins	art1ink	d9a6dba3-bff5-4696-ac94-a914acd957c2
 MapPinsTextureFix		3	101050	Map Pins Texture Fix	Gamer_sa22	d081d271-bda5-4b78-a18c-251878246156
 MARA	6	6	101050	Mara: M0R's Assorted Radial Actions	M0R	76d8e5e1-619c-48d4-b331-b3895b578dc6
@@ -629,7 +630,7 @@ RaviBlock	10000	1	101051	raviblock	iwillzoggen5822	a0fedda4-72a9-462d-9609-40034
 RearOpportunities	19	v0.0.19⁠	101051 101052	Rear Opportunities (ROA)	Technyc05	57c23405-d766-4c31-8bd7-c1ac8898be38
 Rebar	71	REBAR 4.0.0	101044	Rebar	Vixen_Hunny	1e6ecfd4-9947-49dc-9392-c5fab2256ab2
 RecoveryTracker	1.0.0	1.6.1	101046	RecoveryTracker	Vixen_Hunny	c8397663-7bee-4e0b-89de-16dcf5c029d7
-RempExpressionsTest	13	0.4.7	101050 101051	Remp Expressions Test	remp_trommel	3be6d19f-ade3-4be2-8c1a-aec1b5eeb23d
+RempExpressionsTest	15	0.4.9	101050 101051	Remp Expressions Test	remp_trommel	3be6d19f-ade3-4be2-8c1a-aec1b5eeb23d
 ResearchTracker		1.2.1	101050	Research Tracker	Eldibabalo	54cf96b5-2fa3-481c-8c8f-80854b944e56
 ReticleRainbow		1.3	101049	Reticle Rainbow	FiNk3F13	30b30033-06cc-48b7-a0c6-7be8d27487cf
 RezAlert		1.0.13	101044	RezAlert	RipleyZepher	9d977c03-cdc6-45ef-99da-5dcd825ccfa1
@@ -658,7 +659,7 @@ ScryersLedger		1.0.3	101050 101051 101052	Scryer’s Ledger	SugaComa	47f8828e-c6
 ScryMaster		1.0.1	101051	Skill Point Finder	TheGreyWolf98	427000e9-72c4-4fc9-b9b6-3cca4f863607
 Seamstress		1.5.0b	101049 101050	Seamstress	SugaComa	8bc4c7c2-ee0d-488d-a3b5-ecab07912f95
 SetTracker		0.4.5	101050 101051	Set Perk Tracker	SugaComa	9e3a7462-c06e-4ee2-a7da-ac5279f979c8
-SheatheTimer	10001	1.1	101051	sheathe timer	Stabyoulous	08351567-4f9c-4c31-b737-46cea7c712bf
+SheatheTimer	10003	1.2	101051	sheathe timer	Stabyoulous	08351567-4f9c-4c31-b737-46cea7c712bf
 ShogrinUI	10106	1.1.51	101045 101046	ShogrinUI	sshogrin	8e6dc008-7b2f-4d55-8a1b-3ee825b1de0f
 ShoppingList	207	ShoppingList-1.4.0-2026-12-19T211648	101051 101052	Shopping List	clubwratt	2c2744d5-acf2-46ce-a034-9a883845a8c8
 ShouldIUlt		9	101050	buffybeta	YFNatey	086be98f-893e-4cea-a222-aad748e474c9
@@ -703,7 +704,7 @@ SynergyCooldown	20101	2.1.1	101050	Synergy Cooldown	Kyzeragon	a6c22156-8b52-467d
 SynergyImprover	120	v1.1	101050 101051	SynergyImprover	j.hhh	64ff6b45-1306-4375-8422-3ff52ef58d90
 SynergyPriority	2.0	Recovery Convergence update	101048	Synergy Priority	Vixen_Hunny	3f511a24-33c0-4c94-979a-97e0982dbb6b
 Tamriel-Races		0.9.4	101051 101052	Tamriel Races	SugaComa	167ff6ab-0d5c-4582-83cc-0ec8ced35cc1
-TamrielChronicleSync	400	0.4.0	101051	Tamriel Chronicle Sync Beta	G-3F4HR	1b9307be-4a3e-47e9-a89e-fa3ce5ec6300
+TamrielChronicleSync	500	0.5.0	101051	Tamriel Chronicle Sync Beta	G-3F4HR	1b9307be-4a3e-47e9-a89e-fa3ce5ec6300
 TamrielCollectionsAntiquities	10002	v1.0.2	101051	Tamriel Collections - Archive Antiquities	MajesticMinxi	ce080e90-e198-4d6b-8b7e-19c933c02e6e
 TamrielCollectionsFurnishingPlans	10000	V1.0.0	101051	Tamriel Collections - Archive Furnishing Plans	MajesticMinxi	8e8983cd-c304-4a89-b625-ec8c4560820d
 TamrielCollectionsLorebooks	1100	v1.1.0	101051	Tamriel Collections - Archive Lore Books	MajesticMinxi	47c3cdf6-2b6c-4ace-99f9-f4c57bf852a3
