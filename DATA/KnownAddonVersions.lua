@@ -48,7 +48,7 @@ AdditionalIgnoreList		0.4.5	4193	101042
 AddonBugReport	1	1.0	5175	101051
 AddonCategory	10602	1.6.2	3970	101043 101044
 AddonLoadouts	1	1.5		101049 101050
-AddonProfilesCN	10200	1.2.0	5297	101051
+AddonProfilesCN	10300	1.3.0	5297	101051
 AddonSelector	302030	3.23	1161	101051 101052
 AdvancedFilters	1656	1.6.5.6	2215	101050 101051
 AdvancedGameSettings		1.1.0	3173	101042 101043
@@ -831,35 +831,35 @@ HarvestMapDLC	31501	3.16.13	57	101049 101050
 HarvestMapEP	31501	3.16.13	57	101049 101050
 HarvestMapNF	31501	3.16.13	57	101049 101050
 has2lam		2.3.0	937	101048 101049
-HavocAllianzkrieg	100	1.0.1	5273	101051
-HavocArsenal	100	1.0.1	5273	101051
-HavocBenachrichtigungen	100	1.0.1	5273	101051
-HavocCharakter	100	1.0.1	5273	101051
+HavocAllianzkrieg	100	1.0.2	5273	101051
+HavocArsenal	100	1.0.2	5273	101051
+HavocBenachrichtigungen	100	1.0.2	5273	101051
+HavocCharakter	100	1.0.2	5273	101051
 HavocCombat	206	0.2.6	5282	101051
-HavocFertigkeiten	100	1.0.1	5273	101051
-HavocFreunde	100	1.0.1	5273	101051
-HavocGefaehrten	100	1.0.1	5273	101051
-HavocGilden	100	1.0.1	5273	101051
-HavocGildenhandel	100	1.0.1	5273	101051
-HavocGruppen	100	1.0.1	5273	101051
-HavocHandwerk	100	1.0.1	5273	101051
-HavocHehler	100	1.0.1	5273	101051
-HavocHilfe	100	1.0.1	5273	101051
+HavocFertigkeiten	102	1.0.2	5273	101051
+HavocFreunde	100	1.0.2	5273	101051
+HavocGefaehrten	100	1.0.2	5273	101051
+HavocGilden	100	1.0.2	5273	101051
+HavocGildenhandel	101	1.0.2	5273	101051
+HavocGruppen	100	1.0.2	5273	101051
+HavocHandwerk	100	1.0.2	5273	101051
+HavocHehler	100	1.0.2	5273	101051
+HavocHilfe	100	1.0.2	5273	101051
 HavocHUD	201	0.2.1	5274	101051
-HavocInventar	10001	1.0.1	5273	101051
+HavocInventar	10002	1.0.2	5273	101051
 HavocKillZaeler	12	0.1.2	5279	101051
 HavocMinimap	119	0.1.19	5276	101051
-HavocMonturtisch	101	1.0.1	5273	101051
-HavocNachrichten	100	1.0.1	5273	101051
+HavocMonturtisch	101	1.0.2	5273	101051
+HavocNachrichten	100	1.0.2	5273	101051
 HavocQuest	18	0.1.8	5277	101051
-HavocSammlungen	101	1.0.1	5273	101051
-HavocSpielerhandel	100	1.0.1	5273	101051
-HavocStallmeister	100	1.0.1	5273	101051
-HavocTagebuch	100	1.0.1	5273	101051
+HavocSammlungen	102	1.0.2	5273	101051
+HavocSpielerhandel	100	1.0.2	5273	101051
+HavocStallmeister	100	1.0.2	5273	101051
+HavocTagebuch	100	1.0.2	5273	101051
 HavocTimer	103	1.0.3	5275	101051
-HavocTransmutation	100	1.0.1	5273	101051
+HavocTransmutation	100	1.0.2	5273	101051
 HavocWaehrungen	19	0.1.9	5278	101051
-HavocWohnen	100	1.0.1	5273	101051
+HavocWohnen	100	1.0.2	5273	101051
 HazeCharswap	130	2.0	4588	101050 101051
 HCMPNightMarket	20260511	2026.05.11	4577	101049 101050
 HealerHelper		1.3.2	3774	101041
@@ -1777,7 +1777,7 @@ TransmuteSetCrafter	10000	1.0.9	4581	101049
 TreasureBox		1.08	3178	101040
 TrialCompletionCount	150	1.5	3186	101047
 TrialFinderScanner		0.51.49	5241	101051
-TrialPositions	23020	2.3.3	5252	101051
+TrialPositions	23031	2.4.0	5252	101051
 TrialTeleport	206	2.6	4994	101051
 TripleTriadESO		1.0	4407	101048
 TSCPriceFetcher		0.0.1	4097	101045
@@ -1932,7 +1932,7 @@ YsgramorCompanions		v1.0.12	3943	101044
 YudosCombatMeter		1.0.1	5166	101051
 YudosInventoryProcessor		1.13.1	4324	101051
 YudosKillFeed		1.3.6	4390	101051
-YudosPowerStats		1.6.5	4323	101051
+YudosPowerStats		1.6.6	4323	101051
 ZaiDFTools	7122025	07.12.2025	4151	101048 101047
 ZBNS		2.0.6	2889	101044
 ZeraUI	10216	1.2.16	5116	101051
