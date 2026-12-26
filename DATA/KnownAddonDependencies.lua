@@ -25,6 +25,7 @@ AoM.KnownAddonDependencies = {
 	["AdBlockPlus"] = { "pChat", "rChat" },
 	["AddedInfoTargetedUnitFrame"] = { "MPPCharDataCollector" },
 	["AdditionalIgnoreList"] = { "pChat" },
+	["AddonProfilesCN"] = { "LibAddonMenu-2.0" },
 	["AddonSelector"] = { "AddonCategory", "LibAddonMenu-2.0" },
 	["AdvancedFilters"] = { "FCOCompanion", "FCOCraftFilter", "LibMotifCategories" },
 	["AdvancedMemberTooltip"] = { "DebugLogViewer", "LibDebugLogger" },
