@@ -276,6 +276,7 @@ AoM.SuggestedCategories = {
 	["Bloodsight"] = "Healers",
 	["blox"] = "Libraries",
 	["BombCounter"] = "PvP",
+	["BookTLDR"] = "Miscellaneous",
 	["BossBeacon"] = "Combat Mods",
 	["BossBoxTimer"] = "Bags, Bank, Inventory",
 	["BoundArmamentsCounter"] = "Sorcerer",
