@@ -757,18 +757,18 @@
    "version": "1.0.1"
   },
   "1156c297-4c51-44e7-8267-9f934307f36e/MuchSmarterAutoLoot": {
-   "addOnVersion": "80313",
+   "addOnVersion": "80400",
    "addonId": "1156c297-4c51-44e7-8267-9f934307f36e",
    "apiVersion": "101051 101052",
    "author": "Lykeion+",
    "dependsOn": "",
-   "downloads": 194277,
+   "downloads": 196419,
    "folder": "MuchSmarterAutoLoot",
    "isLibrary": "",
    "optionalDependsOn": "LibCharacterKnowledge>=201030 TamrielTradeCentre MasterMerchant ArkadiusTradeTools LibSavedVars LibRadialMenu PerfectPixel TSCPriceFetcher2 LibCustomMenu",
    "title": "Lykeion's AutoLoot+",
-   "updatedAt": 1796007440,
-   "version": "8.3.13"
+   "updatedAt": 1798290526,
+   "version": "8.4.0"
   },
   "11615176-cc74-452d-a5b3-cd3fe5272a2a/AreYouSlow": {
    "addOnVersion": "2",
@@ -5321,18 +5321,18 @@
    "version": "0.4.2"
   },
   "74b812d3-9aca-4a25-822d-3825946c8c88/TradeScout": {
-   "addOnVersion": "901",
+   "addOnVersion": "1202",
    "addonId": "74b812d3-9aca-4a25-822d-3825946c8c88",
    "apiVersion": "101051 101052",
    "author": "1anB",
    "dependsOn": "",
-   "downloads": 6,
+   "downloads": 10,
    "folder": "TradeScout",
    "isLibrary": "",
    "optionalDependsOn": "",
-   "title": "TradePlanner (V9)",
-   "updatedAt": 1798216632,
-   "version": "9"
+   "title": "TradePlanner (V12.2)",
+   "updatedAt": 1798295908,
+   "version": "12.2"
   },
   "75167780-fb8c-479c-86be-c0a208443b97/CollectThemAll": {
    "addOnVersion": "",
@@ -5867,18 +5867,18 @@
    "version": "0.3.6"
   },
   "82e86afe-2e1f-4703-954f-5717c4dd9ac5/ESO_UA_GoA_Console": {
-   "addOnVersion": "1010000",
+   "addOnVersion": "1020000",
    "addonId": "82e86afe-2e1f-4703-954f-5717c4dd9ac5",
    "apiVersion": "101051 101052",
    "author": "RSmichyk",
    "dependsOn": "",
-   "downloads": 1,
+   "downloads": 3,
    "folder": "ESO_UA_GoA_Console",
    "isLibrary": "",
    "optionalDependsOn": "",
-   "title": "ESO_UA_GoA",
-   "updatedAt": 1798230854,
-   "version": "1.1.0"
+   "title": "GoA ESO UA",
+   "updatedAt": 1798296392,
+   "version": "1.2.0"
   },
   "838c4ba0-f7d2-4d29-ab28-7bd838a4973b/DoesThisThingGoAnyFaster": {
    "addOnVersion": "13",
@@ -8678,6 +8678,20 @@
    "optionalDependsOn": "",
    "title": "Leo_abilityInspector_beta",
    "updatedAt": 1792315238,
+   "version": "0.1.1"
+  },
+  "c066437d-42eb-4850-a564-c71975802347/RempCleanCompass": {
+   "addOnVersion": "101",
+   "addonId": "c066437d-42eb-4850-a564-c71975802347",
+   "apiVersion": "101051",
+   "author": "remp_trommel",
+   "dependsOn": "",
+   "downloads": 2,
+   "folder": "RempCleanCompass",
+   "isLibrary": "",
+   "optionalDependsOn": "",
+   "title": "Remp Clean Compass",
+   "updatedAt": 1798299134,
    "version": "0.1.1"
   },
   "c0ae2cd5-69de-4e29-8be3-1607be88e54a/LibSlashCommander": {
@@ -12125,7 +12139,7 @@
    "folders": [
     "MuchSmarterAutoLoot"
    ],
-   "version": "8.3.13"
+   "version": "8.4.0"
   },
   "11615176-cc74-452d-a5b3-cd3fe5272a2a": {
    "folders": [
@@ -14093,7 +14107,7 @@
    "folders": [
     "TradeScout"
    ],
-   "version": "9"
+   "version": "12.2"
   },
   "75167780-fb8c-479c-86be-c0a208443b97": {
    "folders": [
@@ -14326,7 +14340,7 @@
    "folders": [
     "ESO_UA_GoA_Console"
    ],
-   "version": "1.1.0"
+   "version": "1.2.0"
   },
   "838c4ba0-f7d2-4d29-ab28-7bd838a4973b": {
    "folders": [
@@ -15528,6 +15542,12 @@
   "c0145498-9c60-472f-9776-bed94e9fba11": {
    "folders": [
     "Leo_AbilityInspector"
+   ],
+   "version": "0.1.1"
+  },
+  "c066437d-42eb-4850-a564-c71975802347": {
+   "folders": [
+    "RempCleanCompass"
    ],
    "version": "0.1.1"
   },
