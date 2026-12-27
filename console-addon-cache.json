@@ -1261,7 +1261,7 @@
    "version": "0.1.0"
   },
   "1b9307be-4a3e-47e9-a89e-fa3ce5ec6300/TamrielChronicleSync": {
-   "addOnVersion": "600",
+   "addOnVersion": "601",
    "addonId": "1b9307be-4a3e-47e9-a89e-fa3ce5ec6300",
    "apiVersion": "101051",
    "author": "G-3F4HR",
@@ -1271,8 +1271,8 @@
    "isLibrary": "",
    "optionalDependsOn": "",
    "title": "Tamriel Chronicle Sync Beta",
-   "updatedAt": 1798312639,
-   "version": "0.6.0"
+   "updatedAt": 1798360824,
+   "version": "TAMRIEL CHRONICLE SYNC BETA UPDATE 0.6.1"
   },
   "1d595d3b-0932-41b2-ae4d-fa040a08a56b/HeartbeatCompass": {
    "addOnVersion": "200",
@@ -6012,13 +6012,13 @@
    "apiVersion": "",
    "author": "xAkita-",
    "dependsOn": "",
-   "downloads": 8,
+   "downloads": 11,
    "folder": "DarkMode",
    "isLibrary": "",
    "optionalDependsOn": "",
    "title": "DarkMode",
-   "updatedAt": 1798332360,
-   "version": "1.4.0"
+   "updatedAt": 1798355631,
+   "version": "1.5.2"
   },
   "85e2f419-414a-48a9-ad3b-4b713c098ca2/ChatBeGone": {
    "addOnVersion": "10143",
@@ -7286,13 +7286,13 @@
    "apiVersion": "",
    "author": "SvlphvryVoid",
    "dependsOn": "LibAddonMenu-2.0",
-   "downloads": 21,
+   "downloads": 27,
    "folder": "GoldNation",
    "isLibrary": "",
    "optionalDependsOn": "",
    "title": "Gold Nation",
-   "updatedAt": 1798346332,
-   "version": "1.2.2"
+   "updatedAt": 1798355394,
+   "version": "1.2.4.4"
   },
   "a17836b4-17ec-478f-91a6-f0c59e123e2a/RanckorsBaggage": {
    "addOnVersion": "3.1.2",
@@ -8709,7 +8709,7 @@
    "version": "0.1.1"
   },
   "c066437d-42eb-4850-a564-c71975802347/RempCleanCompass": {
-   "addOnVersion": "101",
+   "addOnVersion": "10000",
    "addonId": "c066437d-42eb-4850-a564-c71975802347",
    "apiVersion": "101051",
    "author": "remp_trommel",
@@ -8719,8 +8719,8 @@
    "isLibrary": "",
    "optionalDependsOn": "",
    "title": "Remp Clean Compass",
-   "updatedAt": 1798299134,
-   "version": "0.1.1"
+   "updatedAt": 1798369932,
+   "version": "1.0.0"
   },
   "c0ae2cd5-69de-4e29-8be3-1607be88e54a/LibSlashCommander": {
    "addOnVersion": "45",
@@ -12400,7 +12400,7 @@
    "folders": [
     "TamrielChronicleSync"
    ],
-   "version": "0.6.0"
+   "version": "TAMRIEL CHRONICLE SYNC BETA UPDATE 0.6.1"
   },
   "1d595d3b-0932-41b2-ae4d-fa040a08a56b": {
    "folders": [
@@ -14443,7 +14443,7 @@
    "folders": [
     "DarkMode"
    ],
-   "version": "1.4.0"
+   "version": "1.5.2"
   },
   "85e2f419-414a-48a9-ad3b-4b713c098ca2": {
    "folders": [
@@ -15008,7 +15008,7 @@
    "folders": [
     "GoldNation"
    ],
-   "version": "1.2.2"
+   "version": "1.2.4.4"
   },
   "a17836b4-17ec-478f-91a6-f0c59e123e2a": {
    "folders": [
@@ -15603,7 +15603,7 @@
    "folders": [
     "RempCleanCompass"
    ],
-   "version": "0.1.1"
+   "version": "1.0.0"
   },
   "c0ae2cd5-69de-4e29-8be3-1607be88e54a": {
    "folders": [

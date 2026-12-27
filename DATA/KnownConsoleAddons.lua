@@ -200,7 +200,7 @@ DailiesTracker	3	1.2.0	101047 101051	DailiesTracker	Hopthings	b01467fe-4030-4ba1
 DailyQuestTracker		3.3.7	101050	Daily Quest Tracker	Eldibabalo	a84f8a0c-210f-481a-b8a7-6dc95bff7664
 DarkConvergenceTimer	1.0.4	1.0.4	101049 101050	Dark Convergence Timer	SaintAres97	2709a81d-caea-4f77-a89d-0d83661bf7ee
 darkConvergenceTracker		1.0.9	101051	Dark Convergence Tracker	codeWarrior82	8dff29ed-8886-46e4-ad37-c73add153c3f
-DarkMode	6	1.4.0		DarkMode	xAkita-	8555b46c-2141-4b97-a741-0dd4502d9f37
+DarkMode	6	1.5.2		DarkMode	xAkita-	8555b46c-2141-4b97-a741-0dd4502d9f37
 DataCollection		1.5.0	101051	Data Collection	codeWarrior82	bd26405b-4978-4991-a94a-fb698a45b25c
 DeadMarker2	10203	1.2.3	101048 101047	DeadMarker2	Fredgu3	6f38e877-6d9e-464c-a1c8-83de0f7f3d88
 DeadMarker_Holodeck	59	0.0.59	101048 101047	DeadMarker Holodeck	Fredgu3	87237de2-d657-4844-8498-ed9136ff45cc
@@ -297,7 +297,7 @@ GCDMonitor	20001	2.01	101049 101050	Global Cooldown Monitor Revised	CaffeinatedM
 GearTracker	204	1.10	101051	GearTracker	thewizadt	fa5da270-ccfe-454b-ba19-4599992e272a
 GildedUI		0.2.46	101050 101051	Gilded UI	Fluazinam	5dce8bc1-61a1-4273-a23e-f74372f36b40
 GoldLedger	8	1.5.1	101050	Gold Ledger	Eldibabalo	53c19565-2bb9-4872-a40f-90825e736a2f
-GoldNation		1.2.2		Gold Nation	SvlphvryVoid	a168ff84-818b-4e00-9168-0c0c80a6d5af
+GoldNation		1.2.4.4		Gold Nation	SvlphvryVoid	a168ff84-818b-4e00-9168-0c0c80a6d5af
 GoldStandard		v1.9	101050	Gold Standard	m1lkst3ak	07abcedb-fa80-4064-afa8-408641a6e79e
 gorethiefTracker		1.1.4	101051	Gorethief Tracker	codeWarrior82	6077d87d-fafc-431b-9380-f25348d7b430
 GoronDev		0.0.2	101047 101048	Goron Dev	goron_spice	4ff8232a-3b96-4a66-8401-dad48e8b5301
@@ -634,7 +634,7 @@ RaviBlock	10000	1	101051	raviblock	iwillzoggen5822	a0fedda4-72a9-462d-9609-40034
 RearOpportunities	19	v0.0.19⁠	101051 101052	Rear Opportunities (ROA)	Technyc05	57c23405-d766-4c31-8bd7-c1ac8898be38
 Rebar	71	REBAR 4.0.0	101044	Rebar	Vixen_Hunny	1e6ecfd4-9947-49dc-9392-c5fab2256ab2
 RecoveryTracker	1.0.0	1.6.1	101046	RecoveryTracker	Vixen_Hunny	c8397663-7bee-4e0b-89de-16dcf5c029d7
-RempCleanCompass	101	0.1.1	101051	Remp Clean Compass	remp_trommel	c066437d-42eb-4850-a564-c71975802347
+RempCleanCompass	10000	1.0.0	101051	Remp Clean Compass	remp_trommel	c066437d-42eb-4850-a564-c71975802347
 RempExpressionsTest	15	0.4.9	101050 101051	Remp Expressions Test	remp_trommel	3be6d19f-ade3-4be2-8c1a-aec1b5eeb23d
 ResearchTracker		1.2.1	101050	Research Tracker	Eldibabalo	54cf96b5-2fa3-481c-8c8f-80854b944e56
 ReticleRainbow		1.3	101049	Reticle Rainbow	FiNk3F13	30b30033-06cc-48b7-a0c6-7be8d27487cf
@@ -709,7 +709,7 @@ SynergyCooldown	20101	2.1.1	101050	Synergy Cooldown	Kyzeragon	a6c22156-8b52-467d
 SynergyImprover	120	v1.1	101050 101051	SynergyImprover	j.hhh	64ff6b45-1306-4375-8422-3ff52ef58d90
 SynergyPriority	2.0	Recovery Convergence update	101048	Synergy Priority	Vixen_Hunny	3f511a24-33c0-4c94-979a-97e0982dbb6b
 Tamriel-Races		0.9.4	101051 101052	Tamriel Races	SugaComa	167ff6ab-0d5c-4582-83cc-0ec8ced35cc1
-TamrielChronicleSync	600	0.6.0	101051	Tamriel Chronicle Sync Beta	G-3F4HR	1b9307be-4a3e-47e9-a89e-fa3ce5ec6300
+TamrielChronicleSync	601	TAMRIEL CHRONICLE SYNC BETA UPDATE 0.6.1	101051	Tamriel Chronicle Sync Beta	G-3F4HR	1b9307be-4a3e-47e9-a89e-fa3ce5ec6300
 TamrielCollectionsAntiquities	10002	v1.0.2	101051	Tamriel Collections - Archive Antiquities	MajesticMinxi	ce080e90-e198-4d6b-8b7e-19c933c02e6e
 TamrielCollectionsFurnishingPlans	10000	V1.0.0	101051	Tamriel Collections - Archive Furnishing Plans	MajesticMinxi	8e8983cd-c304-4a89-b625-ec8c4560820d
 TamrielCollectionsLorebooks	1100	v1.1.0	101051	Tamriel Collections - Archive Lore Books	MajesticMinxi	47c3cdf6-2b6c-4ace-99f9-f4c57bf852a3
