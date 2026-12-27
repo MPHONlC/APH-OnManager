@@ -155,6 +155,7 @@ AoM.KnownAddonDependencies = {
 	["CShortcutPieMenu"] = { "LibDebugLogger" },
 	["CSimpleJukebox"] = { "LibDebugLogger" },
 	["CustomAbilityIcons"] = { "FancyActionBar+", "LibAddonMenu-2.0" },
+	["CZEncounterGuide"] = { "LibCharacterKnowledge", "TamrielTradeCentre" },
 	["CZNPCSubtitles"] = { "LibAddonMenu-2.0" },
 	["DailyAlchemy"] = { "ArkadiusTradeTools", "DolgubonsLazyWritCreator", "EsoPL", "FCOItemSaver", "MasterMerchant", "RuESO", "TamrielTradeCentre" },
 	["DailyAutoShare"] = { "pchat", "rChat" },

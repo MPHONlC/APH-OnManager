@@ -479,6 +479,7 @@ AoM.SuggestedCategories = {
 	["CyroQuestManager"] = "PvP",
 	["CyroQueueStatus"] = "PvP",
 	["CZCollectionAssistant"] = "Bags, Bank, Inventory",
+	["CZEncounterGuide"] = "Raid Mods",
 	["CZNPCSubtitles"] = "Graphic UI Mods",
 	["DacksUndefinedGlobalsCatcher"] = "Developer Utilities",
 	["DaedricTrickeryTracker"] = "Buff, Debuff, Spell",
