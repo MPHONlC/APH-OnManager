@@ -368,6 +368,7 @@ ColorfulMapAreas		1.2.0	3393	101037
 CombatAlerts	207040	2.7.4	1855	101051 101052
 CombatAlertsExtended		1.0.5	3439	101038 101039
 CombatAlertsZHPatch	200081	2.0.8.1	3911	101042
+CombatCue	313	3.1.3	5304	101051
 CombatInsights	10202	1.2.2	3730	101046
 CombatMetrics	10708	1.7.8	1360	101048 101049
 CombatMetronome	10708	1.7.8 - beta	3987	101051
@@ -450,6 +451,8 @@ CyrodiilMapLabels	10904	1.9.4	4361	101051 101052
 CyrodiilScoreViewer		0.5.0	3166	101040
 CyroQuestManager		2.1	4208	101046
 CyroQueueStatus		1.4.6	5104	101051
+CZCollectionAssistant	10100	1.1.0	5305	101050 101051
+CZNPCSubtitles	10200	1.2.0	5306	101050 101051
 DacksUndefinedGlobalsCatcher		1	4073	101045 101046
 DaedricTrickeryTracker		1.01	4080	101045
 DailyAlchemy		1.5.2	1899	101050
@@ -734,6 +737,7 @@ GearOverview		0.11.0	3340	101047
 GearSetsSort		2.0.0.5	1608	101045
 GearStatusColor		1.0.6	3055	101039
 GeldisBarsRestyle		1.04	3968	101042 101043
+GetAPIVersion		1.0	5308	101051
 GetScene		2	4483	101049
 GeurtsBuildSnapshot	143	1.3.13	5173	101051
 GeurtsESOBeastMinimap	216	1.5.66	5172	101051 101052
@@ -1207,6 +1211,7 @@ MuchSmarterAutoLoot	80400	8.4.0	3367	101051 101052
 Mudballed		1.0.2	3218	101045
 MudcrabCounter		1.1	4383	101048
 MudcrabTracker		0.1.4	4312	101049
+Mudwatch		0.1	5307	101052
 MuffinsMarketManager		1.1	4980	101050 101051
 MuffinsSetRecipeTracker		1.6.1	4090	101049 101050
 MuffinsUtilityTree		1.2	4797	101050 101051
@@ -1333,14 +1338,14 @@ PerfectWeave	9	0.9	4468	101049
 PerfStatz	10013	1.0.13	3458	101050
 PermAlmalexia		1.2.1	3578	101041
 PermMemento	26120901	2026.12.09.01.04	4116	101051 101052
-PersonalAssistant	20261225	2026.12.25	3512	101052
-PersonalAssistantBanking	20261225	2026.12.25	3512	101052
-PersonalAssistantConsume	20261225	2026.12.25	3512	101052
-PersonalAssistantIntegration	20261225	2026.12.25	3512	101052
-PersonalAssistantJunk	20261225	2026.12.25	3512	101052
-PersonalAssistantLoot	20261225	2026.12.25	3512	101052
-PersonalAssistantRepair	20261225	2026.12.25	3512	101052
-PersonalAssistantWorker	20261225	2026.12.25	3512	101052
+PersonalAssistant	20261227	2026.12.27	3512	101052
+PersonalAssistantBanking	20261227	2026.12.27	3512	101052
+PersonalAssistantConsume	20261227	2026.12.27	3512	101052
+PersonalAssistantIntegration	20261227	2026.12.27	3512	101052
+PersonalAssistantJunk	20261227	2026.12.27	3512	101052
+PersonalAssistantLoot	20261227	2026.12.27	3512	101052
+PersonalAssistantRepair	20261227	2026.12.27	3512	101052
+PersonalAssistantWorker	20261227	2026.12.27	3512	101052
 PersonalityDesigner	301000	3.1.0	5014	101051
 PetHealth		1.14	1884	101048
 PetrifyTimer			4741	101048
