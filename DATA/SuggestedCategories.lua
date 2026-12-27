@@ -504,6 +504,7 @@ AoM.SuggestedCategories = {
 	["DeathCounter"] = "Group, Guild & Friends",
 	["DeathNote"] = "PvP",
 	["DeBluedIcons"] = "UI Media",
+	["dEboshRaidTools"] = "PvP",
 	["DebuffTracker"] = "Casting Bars, Cooldowns",
 	["DebuggerConsole"] = "Data Mods",
 	["DeclutteredScryingLeads"] = "Utility Mods",

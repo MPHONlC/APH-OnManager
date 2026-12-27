@@ -164,6 +164,7 @@ AoM.KnownAddonDependencies = {
 	["DBGN"] = { "EXO_EGN", "PerfectPixel", "ShissuFramework", "ShissuGuildTools", "ShissuRoster" },
 	["DeadMansTally"] = { "LibFilteredChatPanel" },
 	["DeathNote"] = { "LibCustomMenu" },
+	["dEboshRaidTools"] = { "RdKGroupTool" },
 	["DebuffTracker"] = { "LibAddonMenu-2.0", "LibSetDetection", "LibSets" },
 	["DebuggerConsole"] = { "LibAddonMenu" },
 	["DeclutteredScryingLeads"] = { "tim99sColoredLists" },
