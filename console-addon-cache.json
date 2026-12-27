@@ -826,6 +826,20 @@
    "updatedAt": 1785038847,
    "version": "0.4.4"
   },
+  "13454433-f26a-41eb-beb3-043975c3d184/LibUser562": {
+   "addOnVersion": "49",
+   "addonId": "13454433-f26a-41eb-beb3-043975c3d184",
+   "apiVersion": "101048 101049 101050 101051",
+   "author": "user562x",
+   "dependsOn": "",
+   "downloads": 0,
+   "folder": "LibUser562",
+   "isLibrary": "true",
+   "optionalDependsOn": "LibGroupBroadcast LibRadialMenu",
+   "title": "b",
+   "updatedAt": 1798412023,
+   "version": "tt"
+  },
   "1360f84c-1b05-4dc3-bd53-06c5ba4927be/APH-Broker": {
    "addOnVersion": "26120901",
    "addonId": "1360f84c-1b05-4dc3-bd53-06c5ba4927be",
@@ -3277,18 +3291,18 @@
    "version": "1.9"
   },
   "46afefc4-e422-4c9f-a163-3b7ed6c11a84/TradeQR": {
-   "addOnVersion": "10",
+   "addOnVersion": "11",
    "addonId": "46afefc4-e422-4c9f-a163-3b7ed6c11a84",
    "apiVersion": "101051",
    "author": "RereRongonui",
    "dependsOn": "",
-   "downloads": 45,
+   "downloads": 48,
    "folder": "TradeQR",
    "isLibrary": "",
    "optionalDependsOn": "",
    "title": "TradeQR",
-   "updatedAt": 1798308412,
-   "version": "0.9.0"
+   "updatedAt": 1798412195,
+   "version": "0.10.0"
   },
   "4700c5de-fb02-411e-b563-1f326352b4ed/CooldownTracker": {
    "addOnVersion": "",
@@ -3443,6 +3457,20 @@
    "title": "Auto-Claim or Hide Golden Pursuits",
    "updatedAt": 1781929126,
    "version": "2.0.1"
+  },
+  "490ac9ef-5cec-4028-bbae-c3a1f2388712/WalkToggle": {
+   "addOnVersion": "107",
+   "addonId": "490ac9ef-5cec-4028-bbae-c3a1f2388712",
+   "apiVersion": "101051",
+   "author": "Stabyoulous",
+   "dependsOn": "",
+   "downloads": 9,
+   "folder": "WalkToggle",
+   "isLibrary": "",
+   "optionalDependsOn": "",
+   "title": "WTtest",
+   "updatedAt": 1798411630,
+   "version": "1.8"
   },
   "491c3ac5-72b5-4579-80fa-36d9e97a7f5b/riposteTracker": {
    "addOnVersion": "",
@@ -3683,18 +3711,18 @@
    "version": "1.4.5"
   },
   "4d369b9f-1d72-4d76-b277-1111ab2e5621/CorpseLootEmote": {
-   "addOnVersion": "10912",
+   "addOnVersion": "10914",
    "addonId": "4d369b9f-1d72-4d76-b277-1111ab2e5621",
    "apiVersion": "101051",
    "author": "Stabyoulous",
    "dependsOn": "",
-   "downloads": 39,
+   "downloads": 42,
    "folder": "CorpseLootEmote",
    "isLibrary": "",
    "optionalDependsOn": "",
    "title": "corpse loot emote",
-   "updatedAt": 1798337613,
-   "version": "4.4"
+   "updatedAt": 1798409475,
+   "version": "4.6"
   },
   "4d5ab3e7-7762-40f6-bbb8-a64c1696dbde/PBsAutoLoot": {
    "addOnVersion": "5",
@@ -4850,13 +4878,13 @@
    "apiVersion": "101050 101051",
    "author": "j.hhh",
    "dependsOn": "",
-   "downloads": 47,
+   "downloads": 50,
    "folder": "JHUI",
    "isLibrary": "",
    "optionalDependsOn": "LibAddonMenu-2.0 LibStub LibGamepad CrutchAlerts FCOItemSaver",
    "title": "UI",
-   "updatedAt": 1798397512,
-   "version": "v5.6"
+   "updatedAt": 1798408795,
+   "version": "v5.8"
   },
   "68d33b7d-c5e1-4b2e-a1f2-52275806fc62/MailHistoryConsole": {
    "addOnVersion": "1",
@@ -5620,13 +5648,13 @@
    "apiVersion": "101048 101049 101050 101051",
    "author": "user562x",
    "dependsOn": "LibUser562>=46",
-   "downloads": 63,
+   "downloads": 65,
    "folder": "AllinOne",
    "isLibrary": "",
    "optionalDependsOn": "AutoConsume VerticalBuffsDebuffs",
    "title": "All In One",
-   "updatedAt": 1798095057,
-   "version": "25.7"
+   "updatedAt": 1798411990,
+   "version": "26"
   },
   "7b985ca5-bafc-42c9-be94-041c712725d9/MyExtras": {
    "addOnVersion": "",
@@ -7286,13 +7314,13 @@
    "apiVersion": "",
    "author": "SvlphvryVoid",
    "dependsOn": "LibAddonMenu-2.0",
-   "downloads": 27,
+   "downloads": 36,
    "folder": "GoldNation",
    "isLibrary": "",
    "optionalDependsOn": "",
    "title": "Gold Nation",
-   "updatedAt": 1798355394,
-   "version": "1.2.4.4"
+   "updatedAt": 1798408553,
+   "version": "1.2.4.7"
   },
   "a17836b4-17ec-478f-91a6-f0c59e123e2a/RanckorsBaggage": {
    "addOnVersion": "3.1.2",
@@ -7377,6 +7405,20 @@
    "title": "Lazy Confirm (Patch)",
    "updatedAt": 1795566737,
    "version": "LazyConfirmPatch-0.1.0-2026-11-24T163208"
+  },
+  "a2d2e635-c499-4bf8-8b25-9123363516a9/!Maxxessibility": {
+   "addOnVersion": "",
+   "addonId": "a2d2e635-c499-4bf8-8b25-9123363516a9",
+   "apiVersion": "101051",
+   "author": "MaxxData",
+   "dependsOn": "LibHarvensAddonSettings",
+   "downloads": 0,
+   "folder": "!Maxxessibility",
+   "isLibrary": "",
+   "optionalDependsOn": "",
+   "title": "!Maxxessibility",
+   "updatedAt": 1798410942,
+   "version": "!Maxxessibility 0.1.0 - first test build"
   },
   "a31e5f3e-6209-4f6c-9a2f-bac71a9a3af3/ThisOneTeaches": {
    "addOnVersion": "",
@@ -12208,6 +12250,12 @@
    ],
    "version": "0.4.4"
   },
+  "13454433-f26a-41eb-beb3-043975c3d184": {
+   "folders": [
+    "LibUser562"
+   ],
+   "version": "tt"
+  },
   "1360f84c-1b05-4dc3-bd53-06c5ba4927be": {
    "folders": [
     "APH-Broker"
@@ -13254,7 +13302,7 @@
    "folders": [
     "TradeQR"
    ],
-   "version": "0.9.0"
+   "version": "0.10.0"
   },
   "4700c5de-fb02-411e-b563-1f326352b4ed": {
    "folders": [
@@ -13325,6 +13373,12 @@
     "AutoClaimGoldenPursuits"
    ],
    "version": "2.0.1"
+  },
+  "490ac9ef-5cec-4028-bbae-c3a1f2388712": {
+   "folders": [
+    "WalkToggle"
+   ],
+   "version": "1.8"
   },
   "491c3ac5-72b5-4579-80fa-36d9e97a7f5b": {
    "folders": [
@@ -13427,7 +13481,7 @@
    "folders": [
     "CorpseLootEmote"
    ],
-   "version": "4.4"
+   "version": "4.6"
   },
   "4d5ab3e7-7762-40f6-bbb8-a64c1696dbde": {
    "folders": [
@@ -13943,7 +13997,7 @@
    "folders": [
     "JHUI"
    ],
-   "version": "v5.6"
+   "version": "v5.8"
   },
   "68d33b7d-c5e1-4b2e-a1f2-52275806fc62": {
    "folders": [
@@ -14286,7 +14340,7 @@
    "folders": [
     "AllinOne"
    ],
-   "version": "25.7"
+   "version": "26"
   },
   "7c18ff01-65ca-424a-9797-987227ea3ac6": {
    "folders": [
@@ -15008,7 +15062,7 @@
    "folders": [
     "GoldNation"
    ],
-   "version": "1.2.4.4"
+   "version": "1.2.4.7"
   },
   "a17836b4-17ec-478f-91a6-f0c59e123e2a": {
    "folders": [
@@ -15046,6 +15100,12 @@
     "LazyConfirmPatch"
    ],
    "version": "LazyConfirmPatch-0.1.0-2026-11-24T163208"
+  },
+  "a2d2e635-c499-4bf8-8b25-9123363516a9": {
+   "folders": [
+    "!Maxxessibility"
+   ],
+   "version": "!Maxxessibility 0.1.0 - first test build"
   },
   "a31e5f3e-6209-4f6c-9a2f-bac71a9a3af3": {
    "folders": [
