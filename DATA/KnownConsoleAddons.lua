@@ -160,7 +160,7 @@ ClearSight		1.2.6	101050	ClearSight	SugaComa	c720ddc7-a982-4027-ac83-204540d2b01
 CollectablesTesting		1.0.8	101047	CollectablesTesting	brossin13	9cb042d4-e427-4f0c-9c9c-48e1a355c970
 CollectThemAll		1.2.2	101048 101049 101050	Collect Them All	Springpeace2575	75167780-fb8c-479c-86be-c0a208443b97
 CombatAlerts	207040	2.7.4	101051 101052	Code's Combat Alerts	code65536	fe065445-3217-4a76-8932-23a0a1c9c16c
-CombatBar	30705	v3.7.5	101050	Combat Bar	Bucketmore	e7fa5b62-6312-4a1b-80ea-b30ff284595a
+CombatBar	30706	v3.7.6	101050	Combat Bar	Bucketmore	e7fa5b62-6312-4a1b-80ea-b30ff284595a
 CombatFPSBooster	10505	1.5.5	101050 101051	Tetsu's Combat FPS Booster	Tetsurion	2edefdf7-97a0-476e-98a0-f76c40976159
 CombatGuildChatHide	1	V1.0.0	101050 101051	Combat Guild Chat Hide	Bucketmore	2f50dc7c-7337-4d98-879a-065b28f9fb73
 CombatIntel	206	v0.8	101051 101052	Combat Intel	m1lkst3ak	3cf277b0-912b-487a-8849-fed141b66e38
@@ -229,7 +229,7 @@ EasyWrits		1.1.9	101051	Easy Writs	SugaComa	e70d154c-5225-4f3c-b69e-c6ae1c0d5b84
 EnemyAttackChat	100	1.0.0	101051	EnemyAttackChat	Melancholy	30d07693-5e4b-4f11-86d5-fb2ec432135b
 EnemyNegateWarning		0.1.12	101050	Test addon	Copper0	0633023c-b987-4b33-ba10-4437f11b6efd
 ESO_BuildForge	400	v4.0.1	101050 101051	ESO_BuildForge	SremmurdDex	3ea08b32-8d76-48a9-8c15-7f6867883984
-ESO_UA_GoA_Console	2000000	2.0.0	101051 101052	GoA ESO UA	RSmichyk	82e86afe-2e1f-4703-954f-5717c4dd9ac5
+ESO_UA_GoA_Console	2000100	2.0.1	101051 101052	GoA ESO UA	RSmichyk	82e86afe-2e1f-4703-954f-5717c4dd9ac5
 EsoAR	162	1.2	101050 101049	arabic 2	Lofand	b2c26533-74fd-43e9-9eed-70c5380ec0b3
 Esoar		3212	101044	EsoAR	Lofand	6aa72f53-f802-446b-9be4-55671bec2726
 ESOAssistant	10008	1.0.8	101048 101049	ESO Assistant by ESO-hub.com	ESO-Hub	3b053cc9-5963-4eb9-96b7-de3d29a5fa8b
@@ -362,7 +362,7 @@ ItemHound	10	0.8.2	101050 101051	ItemHound	TheGreyWolf98	70b691c1-ae82-42c5-ad2d
 ItemStackSplitter		1.0.1	101050	Item Stack Splitter	Eldibabalo	fd260c09-574e-4494-9d13-dad835b05662
 IWouldLikeAutoRunOnConsole	1	1.0.0	101048 101049 101050	I Would Like Auto Run on Console	Vixen_Hunny	47d6c0f1-6f87-46d0-b1a3-3b896b0e2d56
 JHAttributeBars	10000	v1	101050 101051	JH Attributes	j.hhh	d942b048-6401-4d0f-92bd-521e8bc2f7c5
-JHUI		v5.1	101050 101051	UI	j.hhh	686d0a52-1411-4237-b145-1151fbd812e7
+JHUI		v5.3	101050 101051	UI	j.hhh	686d0a52-1411-4237-b145-1151fbd812e7
 JumpToSearch	304	JumpToSearch-0.3.4-2026-12-17T024625	101051 101052	Jump to Search	clubwratt	65eefa37-d12c-4876-bdb9-aa547f7a070a
 KDRTracker		1	101050 101051	DaveeKDR	DaveeMafiaa	84fad8c0-9712-446a-9fff-e8bf44ad6d40
 KhajiitFengShui	137	1.3.7	101050 101051	Khajiit Feng Shui	Dack.Janiels	cae51d07-5b11-4feb-ab79-11e17ca47dca
@@ -586,7 +586,7 @@ PBsTargetPlayer		1.7.0	101050 101051	PinkB's TargetPlayer for AD Stalkers	PinkBa
 PBsTetris	11600	1.16.0	101050 101051	PinkB's Tamriel de Tetris	PinkBanther	e8b21bff-aae1-4a24-b91b-8c49cd6acfd6
 PBsTradeGame	2502	0.25.2	101050 101051	PinkB's Tamriel de Trade(Beta)	PinkBanther	a213bf5d-d4a4-4bfb-bd6b-e10a127ea56e
 PBsTranslate		1.32.0	101050 101051	PinkB's Translator	PinkBanther	c49e3df6-7e8e-4a29-8866-1afb08cca3a8
-PBsTranslateX		1.4.0	101050 101051	PinkB's Translator X	PinkBanther	320669ea-b573-4c26-bffc-a3f02405ca76
+PBsTranslateX		1.5.0	101050 101051	PinkB's Translator X	PinkBanther	320669ea-b573-4c26-bffc-a3f02405ca76
 PBsUltraDetailedStats	302	0.3.2	101050	PinkB's UltraDetailedStats	PinkBanther	f00e5b13-5452-4284-98f7-2bdbe3caff63
 PBsWarTable	1700	0.17.0	101050 101051	PinkB's WarTable	PinkBanther	9741439f-fb9a-4429-bcbe-2202f24c279e
 PBsWayPoint	17	0.6.5	101050 101051	PinkB's WayPoint	PinkBanther	4f27162e-d1c9-4d60-ba2b-1d33d0645a33
@@ -634,8 +634,8 @@ RaviBlock	10000	1	101051	raviblock	iwillzoggen5822	a0fedda4-72a9-462d-9609-40034
 RearOpportunities	19	v0.0.19⁠	101051 101052	Rear Opportunities (ROA)	Technyc05	57c23405-d766-4c31-8bd7-c1ac8898be38
 Rebar	71	REBAR 4.0.0	101044	Rebar	Vixen_Hunny	1e6ecfd4-9947-49dc-9392-c5fab2256ab2
 RecoveryTracker	1.0.0	1.6.1	101046	RecoveryTracker	Vixen_Hunny	c8397663-7bee-4e0b-89de-16dcf5c029d7
-RempCleanCompass	10000	1.0.0	101051	Remp Clean Compass	remp_trommel	c066437d-42eb-4850-a564-c71975802347
-RempExpressionsTest	15	0.4.9	101050 101051	Remp Expressions Test	remp_trommel	3be6d19f-ade3-4be2-8c1a-aec1b5eeb23d
+RempCleanCompass	10001	1.0.1	101051	Remp Clean Compass	RempTrommel	c066437d-42eb-4850-a564-c71975802347
+RempExpressionsTest	19	0.5.3	101050 101051	Remp Emote Wheel	RempTrommel	3be6d19f-ade3-4be2-8c1a-aec1b5eeb23d
 ResearchTracker		1.2.1	101050	Research Tracker	Eldibabalo	54cf96b5-2fa3-481c-8c8f-80854b944e56
 ReticleRainbow		1.3	101049	Reticle Rainbow	FiNk3F13	30b30033-06cc-48b7-a0c6-7be8d27487cf
 RezAlert		1.0.13	101044	RezAlert	RipleyZepher	9d977c03-cdc6-45ef-99da-5dcd825ccfa1
@@ -675,7 +675,7 @@ ShowEquipped	10601	1.6.3	101048 101049	Show Equips	Shienar	7d3a20ff-160a-4988-b8
 SideQuestTracker		v30	101048	Side Quest Tracker	0mniX	10077c6b-b1fb-4c9d-9cfe-26b16bd23b8d
 SiegeReminder	217	2.1.7	101050 101051	Siege Reminder	SugaComa	d6deaeae-2a87-4b88-a5a6-d290aee5e616
 SimpleFPSPing		1.0.4b	101051 101050	Simple FPS & Ping	Claise	ce31d856-17b4-4951-9802-820df96527e2
-SimpleGroupDPS		2.0.10	101051	SimpleGroupDPS	FiNk3F13	31353ae2-3899-477e-935e-69f9756c9d60
+SimpleGroupDPS		2.0.12	101051	SimpleGroupDPS	FiNk3F13	31353ae2-3899-477e-935e-69f9756c9d60
 SimpleOffBalanceTracker	10501	1.5.3	101048 101049	Simple Off Balance Tracker	Shienar	a2157cd5-8974-464f-b688-df9b184b6350
 SimpleResourceBars	110	v4	101051 101052	RSS Map	vendetta1672	13b7c120-6cfa-462b-b22a-d8eb5fb5389c
 SimpleUltShare	1	1	101049	SimpleUltShare	M0R	6a159f04-1342-485c-be46-ea92c4b7c730

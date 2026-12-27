@@ -2358,13 +2358,13 @@
    "apiVersion": "101051",
    "author": "FiNk3F13",
    "dependsOn": "LibHarvensAddonSettings LibGroupBroadcast",
-   "downloads": 177,
+   "downloads": 198,
    "folder": "SimpleGroupDPS",
    "isLibrary": "",
    "optionalDependsOn": "BattleScrolls",
    "title": "SimpleGroupDPS",
-   "updatedAt": 1797870619,
-   "version": "2.0.10"
+   "updatedAt": 1798372535,
+   "version": "2.0.12"
   },
   "320669ea-b573-4c26-bffc-a3f02405ca76/PBsTranslateX": {
    "addOnVersion": "",
@@ -2372,13 +2372,13 @@
    "apiVersion": "101050 101051",
    "author": "PinkBanther",
    "dependsOn": "",
-   "downloads": 12,
+   "downloads": 18,
    "folder": "PBsTranslateX",
    "isLibrary": "",
    "optionalDependsOn": "LibHarvensAddonSettings>=20106 LibGroupBroadcast",
    "title": "PinkB's Translator X",
-   "updatedAt": 1798095708,
-   "version": "1.4.0"
+   "updatedAt": 1798373367,
+   "version": "1.5.0"
   },
   "32111121-29be-4447-ba40-3c064d28680e/PowerLashTracker": {
    "addOnVersion": "1.0.0",
@@ -2871,18 +2871,18 @@
    "version": "1.0"
   },
   "3be6d19f-ade3-4be2-8c1a-aec1b5eeb23d/RempExpressionsTest": {
-   "addOnVersion": "15",
+   "addOnVersion": "19",
    "addonId": "3be6d19f-ade3-4be2-8c1a-aec1b5eeb23d",
    "apiVersion": "101050 101051",
-   "author": "remp_trommel",
+   "author": "RempTrommel",
    "dependsOn": "LibRadialMenu",
-   "downloads": 14,
+   "downloads": 18,
    "folder": "RempExpressionsTest",
    "isLibrary": "",
    "optionalDependsOn": "",
-   "title": "Remp Expressions Test",
-   "updatedAt": 1798221694,
-   "version": "0.4.9"
+   "title": "Remp Emote Wheel",
+   "updatedAt": 1798386420,
+   "version": "0.5.3"
   },
   "3c468395-8785-4af6-8f1b-166238ad8228/ESOMaxx": {
    "addOnVersion": "",
@@ -4850,13 +4850,13 @@
    "apiVersion": "101050 101051",
    "author": "j.hhh",
    "dependsOn": "",
-   "downloads": 42,
+   "downloads": 45,
    "folder": "JHUI",
    "isLibrary": "",
    "optionalDependsOn": "LibAddonMenu-2.0 LibStub LibGamepad CrutchAlerts FCOItemSaver",
    "title": "UI",
-   "updatedAt": 1798161864,
-   "version": "v5.1"
+   "updatedAt": 1798388049,
+   "version": "v5.3"
   },
   "68d33b7d-c5e1-4b2e-a1f2-52275806fc62/MailHistoryConsole": {
    "addOnVersion": "1",
@@ -5867,7 +5867,7 @@
    "version": "0.3.6"
   },
   "82e86afe-2e1f-4703-954f-5717c4dd9ac5/ESO_UA_GoA_Console": {
-   "addOnVersion": "2000000",
+   "addOnVersion": "2000100",
    "addonId": "82e86afe-2e1f-4703-954f-5717c4dd9ac5",
    "apiVersion": "101051 101052",
    "author": "RSmichyk",
@@ -5877,8 +5877,8 @@
    "isLibrary": "",
    "optionalDependsOn": "",
    "title": "GoA ESO UA",
-   "updatedAt": 1798321259,
-   "version": "2.0.0"
+   "updatedAt": 1798389212,
+   "version": "2.0.1"
   },
   "838c4ba0-f7d2-4d29-ab28-7bd838a4973b/DoesThisThingGoAnyFaster": {
    "addOnVersion": "13",
@@ -8709,18 +8709,18 @@
    "version": "0.1.1"
   },
   "c066437d-42eb-4850-a564-c71975802347/RempCleanCompass": {
-   "addOnVersion": "10000",
+   "addOnVersion": "10001",
    "addonId": "c066437d-42eb-4850-a564-c71975802347",
    "apiVersion": "101051",
-   "author": "remp_trommel",
+   "author": "RempTrommel",
    "dependsOn": "",
-   "downloads": 2,
+   "downloads": 4,
    "folder": "RempCleanCompass",
    "isLibrary": "",
    "optionalDependsOn": "",
    "title": "Remp Clean Compass",
-   "updatedAt": 1798369932,
-   "version": "1.0.0"
+   "updatedAt": 1798375772,
+   "version": "1.0.1"
   },
   "c0ae2cd5-69de-4e29-8be3-1607be88e54a/LibSlashCommander": {
    "addOnVersion": "45",
@@ -10711,18 +10711,18 @@
    "version": "1.0.1"
   },
   "e7fa5b62-6312-4a1b-80ea-b30ff284595a/CombatBar": {
-   "addOnVersion": "30705",
+   "addOnVersion": "30706",
    "addonId": "e7fa5b62-6312-4a1b-80ea-b30ff284595a",
    "apiVersion": "101050",
    "author": "Bucketmore",
    "dependsOn": "",
-   "downloads": 32,
+   "downloads": 33,
    "folder": "CombatBar",
    "isLibrary": "",
    "optionalDependsOn": "FancyActionBar+ ActionBarSkillStyles",
    "title": "Combat Bar",
-   "updatedAt": 1798333921,
-   "version": "v3.7.5"
+   "updatedAt": 1798374101,
+   "version": "v3.7.6"
   },
   "e7fb3635-63a3-4bf5-a669-428406309868/NProgress": {
    "addOnVersion": "6",
@@ -12871,13 +12871,13 @@
    "folders": [
     "SimpleGroupDPS"
    ],
-   "version": "2.0.10"
+   "version": "2.0.12"
   },
   "320669ea-b573-4c26-bffc-a3f02405ca76": {
    "folders": [
     "PBsTranslateX"
    ],
-   "version": "1.4.0"
+   "version": "1.5.0"
   },
   "32111121-29be-4447-ba40-3c064d28680e": {
    "folders": [
@@ -13099,7 +13099,7 @@
    "folders": [
     "RempExpressionsTest"
    ],
-   "version": "0.4.9"
+   "version": "0.5.3"
   },
   "3c468395-8785-4af6-8f1b-166238ad8228": {
    "folders": [
@@ -13943,7 +13943,7 @@
    "folders": [
     "JHUI"
    ],
-   "version": "v5.1"
+   "version": "v5.3"
   },
   "68d33b7d-c5e1-4b2e-a1f2-52275806fc62": {
    "folders": [
@@ -14382,7 +14382,7 @@
    "folders": [
     "ESO_UA_GoA_Console"
    ],
-   "version": "2.0.0"
+   "version": "2.0.1"
   },
   "838c4ba0-f7d2-4d29-ab28-7bd838a4973b": {
    "folders": [
@@ -15603,7 +15603,7 @@
    "folders": [
     "RempCleanCompass"
    ],
-   "version": "1.0.0"
+   "version": "1.0.1"
   },
   "c0ae2cd5-69de-4e29-8be3-1607be88e54a": {
    "folders": [
@@ -16504,7 +16504,7 @@
    "folders": [
     "CombatBar"
    ],
-   "version": "v3.7.5"
+   "version": "v3.7.6"
   },
   "e7fb3635-63a3-4bf5-a669-428406309868": {
    "folders": [
