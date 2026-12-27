@@ -2871,18 +2871,18 @@
    "version": "1.0"
   },
   "3be6d19f-ade3-4be2-8c1a-aec1b5eeb23d/RempExpressionsTest": {
-   "addOnVersion": "19",
+   "addOnVersion": "21",
    "addonId": "3be6d19f-ade3-4be2-8c1a-aec1b5eeb23d",
    "apiVersion": "101050 101051",
    "author": "RempTrommel",
    "dependsOn": "LibRadialMenu",
-   "downloads": 18,
+   "downloads": 20,
    "folder": "RempExpressionsTest",
    "isLibrary": "",
    "optionalDependsOn": "",
    "title": "Remp Emote Wheel",
-   "updatedAt": 1798386420,
-   "version": "0.5.3"
+   "updatedAt": 1798394153,
+   "version": "1.0.1"
   },
   "3c468395-8785-4af6-8f1b-166238ad8228/ESOMaxx": {
    "addOnVersion": "",
@@ -4850,13 +4850,13 @@
    "apiVersion": "101050 101051",
    "author": "j.hhh",
    "dependsOn": "",
-   "downloads": 45,
+   "downloads": 47,
    "folder": "JHUI",
    "isLibrary": "",
    "optionalDependsOn": "LibAddonMenu-2.0 LibStub LibGamepad CrutchAlerts FCOItemSaver",
    "title": "UI",
-   "updatedAt": 1798388049,
-   "version": "v5.3"
+   "updatedAt": 1798397512,
+   "version": "v5.6"
   },
   "68d33b7d-c5e1-4b2e-a1f2-52275806fc62/MailHistoryConsole": {
    "addOnVersion": "1",
@@ -13099,7 +13099,7 @@
    "folders": [
     "RempExpressionsTest"
    ],
-   "version": "0.5.3"
+   "version": "1.0.1"
   },
   "3c468395-8785-4af6-8f1b-166238ad8228": {
    "folders": [
@@ -13943,7 +13943,7 @@
    "folders": [
     "JHUI"
    ],
-   "version": "v5.3"
+   "version": "v5.6"
   },
   "68d33b7d-c5e1-4b2e-a1f2-52275806fc62": {
    "folders": [
