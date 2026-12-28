@@ -279,6 +279,7 @@ PersonalDpsTracker	LibHarvensAddonSettings
 PetHealth	LibAddonMenu-2.0	LibAddonMenuOrderListBox	LibHarvensAddonSettings	LibSlashCommander
 PinAutoResizer	LibGPS
 PlayerMascotHealth2	LibAddonMenu-2.0
+PullWarning	LibHarvensAddonSettings	LibVotans
 PVPBuddy	LibAddonMenu-2.0
 PvPUA	LibGroupBroadcast
 PvPUAPatch	LibGroupBroadcast
@@ -286,6 +287,7 @@ RagsToRiches	LibHarvensAddonSettings
 RainbowAOE	LibAddonMenu-2.0
 rallyingCryTracker	LibNotify
 RankedApi	LibAddonMenu-2.0	LibFights	LibHarvensAddonSettings	LibQRCode
+ReconstructedGearFix	LibConsoleLogger
 riposteTracker	LibNotify
 RolePlayMod	LibGPS
 Rolodex	LibAddonMenu-2.0
