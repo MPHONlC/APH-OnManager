@@ -602,6 +602,20 @@
    "updatedAt": 1788477709,
    "version": "A"
   },
+  "0e69ab82-2aa3-470a-8ea7-c0dcb4ec93b1/PixelGroupUlt": {
+   "addOnVersion": "240",
+   "addonId": "0e69ab82-2aa3-470a-8ea7-c0dcb4ec93b1",
+   "apiVersion": "101051 101052",
+   "author": "j3ss.",
+   "dependsOn": "",
+   "downloads": 7,
+   "folder": "PixelGroupUlt",
+   "isLibrary": "",
+   "optionalDependsOn": "LibGroupBroadcast LibGroupCombatStats LibGroupResources LibHarvensAddonSettings",
+   "title": "PixelGroup",
+   "updatedAt": 1798462355,
+   "version": "6"
+  },
   "0e9f8669-fa46-49bb-a578-54569ddb865b/ScoreboardFixXbox": {
    "addOnVersion": "427",
    "addonId": "0e9f8669-fa46-49bb-a578-54569ddb865b",
@@ -645,18 +659,18 @@
    "version": "1.1.3"
   },
   "0f4cab92-6e08-41b7-a64c-1196ec0512a7/RempFurnitureStock": {
-   "addOnVersion": "100",
+   "addOnVersion": "401",
    "addonId": "0f4cab92-6e08-41b7-a64c-1196ec0512a7",
    "apiVersion": "101051",
    "author": "RempTrommel",
    "dependsOn": "",
-   "downloads": 1,
+   "downloads": 5,
    "folder": "RempFurnitureStock",
    "isLibrary": "",
    "optionalDependsOn": "",
    "title": "Remp Furniture Stock",
-   "updatedAt": 1798432546,
-   "version": "0.1.0"
+   "updatedAt": 1798465012,
+   "version": "0.4.1"
   },
   "0fa32336-8528-4747-9b01-ccba9408f654/LibMediaProvider": {
    "addOnVersion": "39",
@@ -1008,6 +1022,20 @@
    "updatedAt": 1752685579,
    "version": "3.1 Stable"
   },
+  "16279d31-4e3f-4df3-8261-44f2a9f49b09/PixelConvergence": {
+   "addOnVersion": "110",
+   "addonId": "16279d31-4e3f-4df3-8261-44f2a9f49b09",
+   "apiVersion": "101051 101052",
+   "author": "j3ss.",
+   "dependsOn": "",
+   "downloads": 1,
+   "folder": "PixelConvergence",
+   "isLibrary": "",
+   "optionalDependsOn": "LibHarvensAddonSettings",
+   "title": "DarkCon Tracker",
+   "updatedAt": 1798439370,
+   "version": "v1"
+  },
   "167ff6ab-0d5c-4582-83cc-0ec8ced35cc1/Tamriel-Races": {
    "addOnVersion": "",
    "addonId": "167ff6ab-0d5c-4582-83cc-0ec8ced35cc1",
@@ -1316,6 +1344,20 @@
    "updatedAt": 1796723370,
    "version": "0.1.0"
   },
+  "1b2fb21a-46e4-4647-82d4-864730775bb9/PBsSoundSong": {
+   "addOnVersion": "300",
+   "addonId": "1b2fb21a-46e4-4647-82d4-864730775bb9",
+   "apiVersion": "101050 101051",
+   "author": "PinkBanther",
+   "dependsOn": "",
+   "downloads": 19,
+   "folder": "PBsSoundSong",
+   "isLibrary": "",
+   "optionalDependsOn": "",
+   "title": "PinkB's SandBox",
+   "updatedAt": 1798440283,
+   "version": "0.3.0"
+  },
   "1b9307be-4a3e-47e9-a89e-fa3ce5ec6300/TamrielChronicleSync": {
    "addOnVersion": "601",
    "addonId": "1b9307be-4a3e-47e9-a89e-fa3ce5ec6300",
@@ -1583,18 +1625,18 @@
    "version": "0.7.10"
   },
   "21f0cc83-5ba3-4776-ac75-a5a266fde574/CrutchAlerts": {
-   "addOnVersion": "22900",
+   "addOnVersion": "23100",
    "addonId": "21f0cc83-5ba3-4776-ac75-a5a266fde574",
    "apiVersion": "101051 101052",
    "author": "Kyzeragon",
    "dependsOn": "",
-   "downloads": 802660,
+   "downloads": 817672,
    "folder": "CrutchAlerts",
    "isLibrary": "",
    "optionalDependsOn": "OdySupportIcons LibFilteredChatPanel LibGroupBroadcast>=91 LibCustomIcons",
    "title": "CrutchAlerts",
-   "updatedAt": 1795750313,
-   "version": "2.29.0"
+   "updatedAt": 1798448335,
+   "version": "2.31.0"
   },
   "21f64968-c492-4b43-82ff-b7b1f25c7500/AltGroupFrames": {
    "addOnVersion": "30",
@@ -2058,6 +2100,20 @@
    "updatedAt": 1797573229,
    "version": "AllInventories-0.3.18-2026-12-17T215332"
   },
+  "2b255e4b-2bed-465d-bcd1-91da3df638d7/PixelPullTimer": {
+   "addOnVersion": "10000",
+   "addonId": "2b255e4b-2bed-465d-bcd1-91da3df638d7",
+   "apiVersion": "101051 101052",
+   "author": "j3ss.",
+   "dependsOn": "",
+   "downloads": 2,
+   "folder": "PixelPullTimer",
+   "isLibrary": "",
+   "optionalDependsOn": "LibVotans LibHarvensAddonSettings",
+   "title": "PixelPullTimer",
+   "updatedAt": 1798442914,
+   "version": "v1."
+  },
   "2b591c30-b518-46da-978a-c1a788963735/FurnitureFinder": {
    "addOnVersion": "3",
    "addonId": "2b591c30-b518-46da-978a-c1a788963735",
@@ -2268,6 +2324,20 @@
    "updatedAt": 1797771160,
    "version": "V1.0.0"
   },
+  "2f647ef0-f8d6-4c68-9039-e66f5a74e416/CinematicCameraImmersionAndTweaks": {
+   "addOnVersion": "102",
+   "addonId": "2f647ef0-f8d6-4c68-9039-e66f5a74e416",
+   "apiVersion": "101050 101051",
+   "author": "Vilgax",
+   "dependsOn": "LibAddonMenu-2.0 LibRadialMenu",
+   "downloads": 9,
+   "folder": "CinematicCameraImmersionAndTweaks",
+   "isLibrary": "",
+   "optionalDependsOn": "",
+   "title": "Cinematic Camera Immersion And Tweaks",
+   "updatedAt": 1798449039,
+   "version": "1.0.2"
+  },
   "2f8a0754-ae3b-42c9-ad8a-90fd7b23daf5/EsoBR": {
    "addOnVersion": "",
    "addonId": "2f8a0754-ae3b-42c9-ad8a-90fd7b23daf5",
@@ -2337,6 +2407,20 @@
    "title": "Additional Reminders",
    "updatedAt": 1781243246,
    "version": "1.0"
+  },
+  "301fd788-21a4-4ffe-af02-6e895bbe1537/PixelAttributes": {
+   "addOnVersion": "140",
+   "addonId": "301fd788-21a4-4ffe-af02-6e895bbe1537",
+   "apiVersion": "101051 101052",
+   "author": "j3ss.",
+   "dependsOn": "LibHarvensAddonSettings",
+   "downloads": 2,
+   "folder": "PixelAttributes",
+   "isLibrary": "",
+   "optionalDependsOn": "",
+   "title": "PixelStats",
+   "updatedAt": 1798455824,
+   "version": "v1.2"
   },
   "30667c51-455c-4759-a4eb-84cb77525452/Archaeology": {
    "addOnVersion": "",
@@ -2414,13 +2498,13 @@
    "apiVersion": "101051",
    "author": "FiNk3F13",
    "dependsOn": "LibHarvensAddonSettings LibGroupBroadcast",
-   "downloads": 198,
+   "downloads": 214,
    "folder": "SimpleGroupDPS",
    "isLibrary": "",
    "optionalDependsOn": "BattleScrolls",
    "title": "SimpleGroupDPS",
-   "updatedAt": 1798372535,
-   "version": "2.0.12"
+   "updatedAt": 1798463067,
+   "version": "2.0.9"
   },
   "320669ea-b573-4c26-bffc-a3f02405ca76/PBsTranslateX": {
    "addOnVersion": "",
@@ -4934,13 +5018,13 @@
    "apiVersion": "101050 101051",
    "author": "j.hhh",
    "dependsOn": "",
-   "downloads": 55,
+   "downloads": 57,
    "folder": "JHUI",
    "isLibrary": "",
    "optionalDependsOn": "LibAddonMenu-2.0 LibStub LibGamepad CrutchAlerts FCOItemSaver",
    "title": "UI",
-   "updatedAt": 1798421972,
-   "version": "v6.3"
+   "updatedAt": 1798460578,
+   "version": "v6.4.1"
   },
   "68d33b7d-c5e1-4b2e-a1f2-52275806fc62/MailHistoryConsole": {
    "addOnVersion": "1",
@@ -6091,18 +6175,18 @@
    "version": "1.1.1"
   },
   "8555b46c-2141-4b97-a741-0dd4502d9f37/DarkMode": {
-   "addOnVersion": "6",
+   "addOnVersion": "8",
    "addonId": "8555b46c-2141-4b97-a741-0dd4502d9f37",
    "apiVersion": "",
    "author": "xAkita-",
-   "dependsOn": "",
-   "downloads": 11,
+   "dependsOn": "LibHarvensAddonSettings",
+   "downloads": 18,
    "folder": "DarkMode",
    "isLibrary": "",
    "optionalDependsOn": "",
    "title": "DarkMode",
-   "updatedAt": 1798355631,
-   "version": "1.5.2"
+   "updatedAt": 1798463697,
+   "version": "1.5.4"
   },
   "85e2f419-414a-48a9-ad3b-4b713c098ca2/ChatBeGone": {
    "addOnVersion": "10143",
@@ -6243,6 +6327,20 @@
    "title": "Console Hide UI",
    "updatedAt": 1773646587,
    "version": "1.0.0"
+  },
+  "8a7b7ef0-1478-459d-ae13-2f2790e995e1/ESOAddonTesting": {
+   "addOnVersion": "11",
+   "addonId": "8a7b7ef0-1478-459d-ae13-2f2790e995e1",
+   "apiVersion": "",
+   "author": "xAkita-",
+   "dependsOn": "LibHarvensAddonSettings",
+   "downloads": 6,
+   "folder": "ESOAddonTesting",
+   "isLibrary": "",
+   "optionalDependsOn": "",
+   "title": "CustomUI",
+   "updatedAt": 1798463008,
+   "version": "0.1.10"
   },
   "8ac74138-bfc3-481a-9baf-7e2cdbca36a0/AutoMasterWrits": {
    "addOnVersion": "15103",
@@ -6916,6 +7014,20 @@
    "updatedAt": 1766581504,
    "version": "1.9.10"
   },
+  "971a4033-0b4c-4976-ae00-90d61de66529/TinyQuests": {
+   "addOnVersion": "2",
+   "addonId": "971a4033-0b4c-4976-ae00-90d61de66529",
+   "apiVersion": "101051 101052",
+   "author": "j3ss.",
+   "dependsOn": "",
+   "downloads": 1,
+   "folder": "TinyQuests",
+   "isLibrary": "",
+   "optionalDependsOn": "LibHarvensAddonSettings",
+   "title": "QuestHider",
+   "updatedAt": 1798462933,
+   "version": "1"
+  },
   "9741439f-fb9a-4429-bcbe-2202f24c279e/PBsWarTable": {
    "addOnVersion": "1700",
    "addonId": "9741439f-fb9a-4429-bcbe-2202f24c279e",
@@ -7309,18 +7421,18 @@
    "version": "2.3"
   },
   "a0ab5fa7-1bf9-45fa-9722-72d1292ebcbf/CombatStatMonitor": {
-   "addOnVersion": "128",
+   "addOnVersion": "130",
    "addonId": "a0ab5fa7-1bf9-45fa-9722-72d1292ebcbf",
    "apiVersion": "101050",
    "author": "Bucketmore",
    "dependsOn": "",
-   "downloads": 12,
+   "downloads": 19,
    "folder": "CombatStatMonitor",
    "isLibrary": "",
    "optionalDependsOn": "LibAddonMenu-2.0",
    "title": "Combat Stat Monitor",
-   "updatedAt": 1797242480,
-   "version": "v1.2.8"
+   "updatedAt": 1798455504,
+   "version": "v1.3.0"
   },
   "a0ed3bcd-ddad-4c68-9497-70ebb7de2c66/FleshspawnFocus": {
    "addOnVersion": "20301",
@@ -10528,6 +10640,20 @@
    "updatedAt": 1746126992,
    "version": "1.0.7"
   },
+  "e3b9e3c5-5966-4d5f-877f-84c638204516/PixelGroupBuffs": {
+   "addOnVersion": "140",
+   "addonId": "e3b9e3c5-5966-4d5f-877f-84c638204516",
+   "apiVersion": "101051 101052",
+   "author": "j3ss.",
+   "dependsOn": "",
+   "downloads": 3,
+   "folder": "PixelGroupBuffs",
+   "isLibrary": "",
+   "optionalDependsOn": "LibHarvensAddonSettings",
+   "title": "PixelBuffs",
+   "updatedAt": 1798462744,
+   "version": "v2"
+  },
   "e3fd2115-d944-4ad2-8694-31ddb87ddc08/AeternalGroupTools": {
    "addOnVersion": "",
    "addonId": "e3fd2115-d944-4ad2-8694-31ddb87ddc08",
@@ -12233,6 +12359,12 @@
    ],
    "version": "A"
   },
+  "0e69ab82-2aa3-470a-8ea7-c0dcb4ec93b1": {
+   "folders": [
+    "PixelGroupUlt"
+   ],
+   "version": "6"
+  },
   "0e9f8669-fa46-49bb-a578-54569ddb865b": {
    "folders": [
     "ScoreboardFixXbox"
@@ -12255,7 +12387,7 @@
    "folders": [
     "RempFurnitureStock"
    ],
-   "version": "0.1.0"
+   "version": "0.4.1"
   },
   "0f87c2f6-55c7-4450-b93b-d6395ac2004d": {
    "folders": [],
@@ -12416,6 +12548,12 @@
    ],
    "version": "3.1 Stable"
   },
+  "16279d31-4e3f-4df3-8261-44f2a9f49b09": {
+   "folders": [
+    "PixelConvergence"
+   ],
+   "version": "v1"
+  },
   "167ff6ab-0d5c-4582-83cc-0ec8ced35cc1": {
    "folders": [
     "Tamriel-Races"
@@ -12542,9 +12680,10 @@
   },
   "1b2fb21a-46e4-4647-82d4-864730775bb9": {
    "folders": [
-    "PBsItemSearch"
+    "PBsSoundSong",
+    "PBsSoundSong"
    ],
-   "version": "0.1.0"
+   "version": "0.3.0"
   },
   "1b9307be-4a3e-47e9-a89e-fa3ce5ec6300": {
    "folders": [
@@ -12659,7 +12798,7 @@
    "folders": [
     "CrutchAlerts"
    ],
-   "version": "2.29.0"
+   "version": "2.31.0"
   },
   "21f64968-c492-4b43-82ff-b7b1f25c7500": {
    "folders": [
@@ -12862,6 +13001,12 @@
    ],
    "version": "AllInventories-0.3.18-2026-12-17T215332"
   },
+  "2b255e4b-2bed-465d-bcd1-91da3df638d7": {
+   "folders": [
+    "PixelPullTimer"
+   ],
+   "version": "v1."
+  },
   "2b323144-77d2-41bc-9e3e-d016c4dd0f30": {
    "folders": [],
    "version": "1.7.8"
@@ -12957,6 +13102,12 @@
    ],
    "version": "V1.0.0"
   },
+  "2f647ef0-f8d6-4c68-9039-e66f5a74e416": {
+   "folders": [
+    "CinematicCameraImmersionAndTweaks"
+   ],
+   "version": "1.0.2"
+  },
   "2f8a0754-ae3b-42c9-ad8a-90fd7b23daf5": {
    "folders": [
     "EsoBR"
@@ -12986,6 +13137,12 @@
     "AdditionalReminders"
    ],
    "version": "1.0"
+  },
+  "301fd788-21a4-4ffe-af02-6e895bbe1537": {
+   "folders": [
+    "PixelAttributes"
+   ],
+   "version": "v1.2"
   },
   "30667c51-455c-4759-a4eb-84cb77525452": {
    "folders": [
@@ -13021,7 +13178,7 @@
    "folders": [
     "SimpleGroupDPS"
    ],
-   "version": "2.0.12"
+   "version": "2.0.9"
   },
   "320669ea-b573-4c26-bffc-a3f02405ca76": {
    "folders": [
@@ -14105,7 +14262,7 @@
    "folders": [
     "JHUI"
    ],
-   "version": "v6.3"
+   "version": "v6.4.1"
   },
   "68d33b7d-c5e1-4b2e-a1f2-52275806fc62": {
    "folders": [
@@ -14605,7 +14762,7 @@
    "folders": [
     "DarkMode"
    ],
-   "version": "1.5.2"
+   "version": "1.5.4"
   },
   "85e2f419-414a-48a9-ad3b-4b713c098ca2": {
    "folders": [
@@ -14671,6 +14828,12 @@
     "ConsoleHideUI"
    ],
    "version": "1.0.0"
+  },
+  "8a7b7ef0-1478-459d-ae13-2f2790e995e1": {
+   "folders": [
+    "ESOAddonTesting"
+   ],
+   "version": "0.1.10"
   },
   "8ac74138-bfc3-481a-9baf-7e2cdbca36a0": {
    "folders": [
@@ -14972,6 +15135,12 @@
    ],
    "version": "1.9.10"
   },
+  "971a4033-0b4c-4976-ae00-90d61de66529": {
+   "folders": [
+    "TinyQuests"
+   ],
+   "version": "1"
+  },
   "9741439f-fb9a-4429-bcbe-2202f24c279e": {
    "folders": [
     "PBsWarTable",
@@ -15146,7 +15315,7 @@
    "folders": [
     "CombatStatMonitor"
    ],
-   "version": "v1.2.8"
+   "version": "v1.3.0"
   },
   "a0ed3bcd-ddad-4c68-9497-70ebb7de2c66": {
    "folders": [
@@ -16546,6 +16715,12 @@
     "LibTextFilter"
    ],
    "version": "1.0.7"
+  },
+  "e3b9e3c5-5966-4d5f-877f-84c638204516": {
+   "folders": [
+    "PixelGroupBuffs"
+   ],
+   "version": "v2"
   },
   "e3fd2115-d944-4ad2-8694-31ddb87ddc08": {
    "folders": [

@@ -278,6 +278,10 @@ PermMemento	BeamMeUp	LibAddonMenu-2.0	LibGroupBroadcast	LibHarvensAddonSettings
 PersonalDpsTracker	LibHarvensAddonSettings
 PetHealth	LibAddonMenu-2.0	LibAddonMenuOrderListBox	LibHarvensAddonSettings	LibSlashCommander
 PinAutoResizer	LibGPS
+PixelConvergence	LibHarvensAddonSettings
+PixelGroupBuffs	LibHarvensAddonSettings
+PixelGroupUlt	LibGroupBroadcast	LibGroupCombatStats	LibGroupResources	LibHarvensAddonSettings
+PixelPullTimer	LibHarvensAddonSettings	LibVotans
 PlayerMascotHealth2	LibAddonMenu-2.0
 PullWarning	LibHarvensAddonSettings	LibVotans
 PVPBuddy	LibAddonMenu-2.0
@@ -323,6 +327,7 @@ TargetInfo	LibHarvensAddonSettings
 TauntAssist	LibAddonMenu	LibHarvensAddonSettings
 TeaAndToast	LibHarvensAddonSettings
 Tech	LibGroupBroadcast
+TinyQuests	LibHarvensAddonSettings
 TMEUI	LibAddonMenu-2.0	LibGamepad	LibHarvensAddonSettings
 TorigaHUD	LibAddonMenu-2.0
 TraderFilter	LibHarvensAddonSettings	LibQRCode
