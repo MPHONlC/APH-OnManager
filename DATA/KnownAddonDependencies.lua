@@ -591,6 +591,7 @@ AoM.KnownAddonDependencies = {
 	["RewardPopupsReworked"] = { "LibAddonMenu-2.0" },
 	["RidinDirty"] = { "LibCharacterKnowledge", "TamrielTradeCentre" },
 	["RidingTrainer"] = { "CraftStoreFixedAndImproved" },
+	["RoadRoute"] = { "LibAddonMenu-2.0" },
 	["Rotation Helper"] = { "LibAddonMenu-2.0" },
 	["Rotations"] = { "LibAddonMenu-2.0" },
 	["RuESO"] = { "AwesomeGuildStore", "ItemBrowser", "LibCombat", "LibExtendedJournal", "TamrielTradeCentre", "WishList" },
