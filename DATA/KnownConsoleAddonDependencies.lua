@@ -143,6 +143,7 @@ GamepadUITweaks	LibGamepad
 GoldStandard	LibAddonMenu-2.0	TSCPriceDataAPI	TSCPriceDataLite
 gorethiefTracker	LibNotify
 GroupFrames	LibGroupBroadcast	LibGroupCombatStats	LibGroupResources	LibHarvensAddonSettings
+GroupKillCounter	LibAddonMenu-2.0
 GuildMarket	LibConsoleLogger	LibRadialMenu	TSCPriceFetcher2
 H8Ball	LibHarvensAddonSettings
 HarvestMapConsole	AUI	LibMapPins-1.0	MiniMap	VotansMiniMap
@@ -157,7 +158,6 @@ InsatiableHungerBlocker	LibAddonMenu-2.0
 IsItTaunted	LibAddonMenu-2.0
 IWouldLikeAutoRunOnConsole	LibAddonMenu-2.0
 JHAttributeBars	LibAddonMenu-2.0	LibGamepad	LibStub
-JHUI	CrutchAlerts	FCOItemSaver	LibAddonMenu-2.0	LibGamepad	LibStub
 KDRTracker	LibHarvensAddonSettings
 KhajiitFengShui	LuiExtended
 LastRites	LibHarvensAddonSettings
@@ -278,10 +278,14 @@ PermMemento	BeamMeUp	LibAddonMenu-2.0	LibGroupBroadcast	LibHarvensAddonSettings
 PersonalDpsTracker	LibHarvensAddonSettings
 PetHealth	LibAddonMenu-2.0	LibAddonMenuOrderListBox	LibHarvensAddonSettings	LibSlashCommander
 PinAutoResizer	LibGPS
+PixelBeacons	LibHarvensAddonSettings
 PixelConvergence	LibHarvensAddonSettings
 PixelGroupBuffs	LibHarvensAddonSettings
 PixelGroupUlt	LibGroupBroadcast	LibGroupCombatStats	LibGroupResources	LibHarvensAddonSettings
 PixelPullTimer	LibHarvensAddonSettings	LibVotans
+PixelSkills	LibAddonMenu-2.0	LibHarvensAddonSettings
+PixelSquad	LibGroupBroadcast	LibGroupCombatStats	LibGroupResources	LibHarvensAddonSettings
+PixelVitals	LibHarvensAddonSettings
 PlayerMascotHealth2	LibAddonMenu-2.0
 PullWarning	LibHarvensAddonSettings	LibVotans
 PVPBuddy	LibAddonMenu-2.0

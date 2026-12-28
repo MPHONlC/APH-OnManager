@@ -5012,20 +5012,6 @@
    "updatedAt": 1746819390,
    "version": "1.1.0"
   },
-  "686d0a52-1411-4237-b145-1151fbd812e7/JHUI": {
-   "addOnVersion": "",
-   "addonId": "686d0a52-1411-4237-b145-1151fbd812e7",
-   "apiVersion": "101050 101051",
-   "author": "j.hhh",
-   "dependsOn": "",
-   "downloads": 70,
-   "folder": "JHUI",
-   "isLibrary": "",
-   "optionalDependsOn": "LibAddonMenu-2.0 LibStub LibGamepad CrutchAlerts FCOItemSaver",
-   "title": "UI",
-   "updatedAt": 1798486352,
-   "version": "v7.4"
-  },
   "68d33b7d-c5e1-4b2e-a1f2-52275806fc62/MailHistoryConsole": {
    "addOnVersion": "1",
    "addonId": "68d33b7d-c5e1-4b2e-a1f2-52275806fc62",
@@ -5039,6 +5025,20 @@
    "title": "MailHistoryConsole",
    "updatedAt": 1786385639,
    "version": "1.0"
+  },
+  "69464318-77c1-482c-80d1-c0eddd358ceb/PixelBeacons": {
+   "addOnVersion": "110",
+   "addonId": "69464318-77c1-482c-80d1-c0eddd358ceb",
+   "apiVersion": "101051 101052",
+   "author": "j3ss.",
+   "dependsOn": "",
+   "downloads": 1,
+   "folder": "PixelBeacons",
+   "isLibrary": "",
+   "optionalDependsOn": "LibHarvensAddonSettings",
+   "title": "BeamLightMarkers",
+   "updatedAt": 1798495915,
+   "version": "v1"
   },
   "6987c48d-827e-4583-a5a7-6cb748174190/NQOL": {
    "addOnVersion": "375",
@@ -5740,6 +5740,20 @@
    "updatedAt": 1795892384,
    "version": "6.0.0"
   },
+  "7a5bf3fe-08e2-40a0-9e52-f9951708d44d/PixelKills": {
+   "addOnVersion": "101",
+   "addonId": "7a5bf3fe-08e2-40a0-9e52-f9951708d44d",
+   "apiVersion": "101051 101052",
+   "author": "j3ss.",
+   "dependsOn": "LibHarvensAddonSettings",
+   "downloads": 1,
+   "folder": "PixelKills",
+   "isLibrary": "",
+   "optionalDependsOn": "",
+   "title": "PixelKD",
+   "updatedAt": 1798496576,
+   "version": "kd"
+  },
   "7b383e7f-a85f-491d-b950-dffc87bcec10/ArchdruidTracker": {
    "addOnVersion": "010101",
    "addonId": "7b383e7f-a85f-491d-b950-dffc87bcec10",
@@ -5879,6 +5893,20 @@
    "title": "Show Equips",
    "updatedAt": 1773067242,
    "version": "1.6.3"
+  },
+  "7db131f2-54fc-4e33-b409-cacb63c02213/PixelSquad": {
+   "addOnVersion": "150",
+   "addonId": "7db131f2-54fc-4e33-b409-cacb63c02213",
+   "apiVersion": "101050 101051",
+   "author": "j3ss.",
+   "dependsOn": "LibAddonMenu-2.0",
+   "downloads": 2,
+   "folder": "PixelSquad",
+   "isLibrary": "",
+   "optionalDependsOn": "LibGroupBroadcast LibGroupResources LibGroupCombatStats LibHarvensAddonSettings",
+   "title": "CuteGroupTools",
+   "updatedAt": 1798499717,
+   "version": "v2"
   },
   "7dd87315-5f9a-4644-887f-a38632d7f70e/NumbersOnDummyOnly": {
    "addOnVersion": "",
@@ -7071,18 +7099,18 @@
    "version": "SatchelExchange-0.17.0-2026-12-26T165203"
   },
   "982ca695-d9e5-4825-84f3-5ff2f5de785a/GuildMarket": {
-   "addOnVersion": "328",
+   "addOnVersion": "329",
    "addonId": "982ca695-d9e5-4825-84f3-5ff2f5de785a",
    "apiVersion": "101051 101052",
    "author": "clubwratt",
    "dependsOn": "SmartTrader ShoppingList LibSalesHistory>=2",
-   "downloads": 142,
+   "downloads": 143,
    "folder": "GuildMarket",
    "isLibrary": "",
    "optionalDependsOn": "LibConsoleLogger TSCPriceFetcher2 LibRadialMenu",
    "title": "dev sandbox 7",
-   "updatedAt": 1798415277,
-   "version": "GuildMarketDev-1.0.109-2026-12-27T154742"
+   "updatedAt": 1798494159,
+   "version": "GuildMarketDev-1.0.110-2026-12-28T134218"
   },
   "989b1df5-3c15-479c-b13d-a42ed8b45214/CombatRecap": {
    "addOnVersion": "9",
@@ -7580,13 +7608,13 @@
    "apiVersion": "101051",
    "author": "MaxxData",
    "dependsOn": "LibHarvensAddonSettings",
-   "downloads": 6,
+   "downloads": 10,
    "folder": "!Maxxessibility",
    "isLibrary": "",
    "optionalDependsOn": "",
    "title": "!Maxxessibility",
-   "updatedAt": 1798485125,
-   "version": "0.2.0"
+   "updatedAt": 1798501357,
+   "version": "0.3.2"
   },
   "a31e5f3e-6209-4f6c-9a2f-bac71a9a3af3/ThisOneTeaches": {
    "addOnVersion": "",
@@ -8596,6 +8624,20 @@
    "updatedAt": 1797547693,
    "version": "1.6.1"
   },
+  "b95bab80-47d6-4716-9399-02b9f206e7d9/PixelVitals": {
+   "addOnVersion": "160",
+   "addonId": "b95bab80-47d6-4716-9399-02b9f206e7d9",
+   "apiVersion": "101051 101052",
+   "author": "j3ss.",
+   "dependsOn": "",
+   "downloads": 1,
+   "folder": "PixelVitals",
+   "isLibrary": "",
+   "optionalDependsOn": "LibHarvensAddonSettings",
+   "title": "PixelVitalBars",
+   "updatedAt": 1798496668,
+   "version": "v1z"
+  },
   "b95c419b-3f27-4214-aaae-c39bc4cbbeab/AsylumTimers": {
    "addOnVersion": "10303",
    "addonId": "b95c419b-3f27-4214-aaae-c39bc4cbbeab",
@@ -8819,6 +8861,20 @@
    "title": "Automatic Overland Difficulty (AOD)",
    "updatedAt": 1797944864,
    "version": "1.5.3"
+  },
+  "bd7f229c-f922-457b-a9c6-16e3f0427654/JHQuestSkip": {
+   "addOnVersion": "10000",
+   "addonId": "bd7f229c-f922-457b-a9c6-16e3f0427654",
+   "apiVersion": "101050 101051",
+   "author": "j.hhh",
+   "dependsOn": "",
+   "downloads": 18,
+   "folder": "JHQuestSkip",
+   "isLibrary": "",
+   "optionalDependsOn": "",
+   "title": "beta jh",
+   "updatedAt": 1798499964,
+   "version": "v1"
   },
   "be628a80-a5cb-4138-b446-996f8835ce94/XBuildNavigator": {
    "addOnVersion": "8200",
@@ -9506,6 +9562,20 @@
    "updatedAt": 1797686417,
    "version": "1.0.0"
   },
+  "cc5a309d-7910-41bb-aeeb-cf69ef681e9b/GroupKillCounter": {
+   "addOnVersion": "120",
+   "addonId": "cc5a309d-7910-41bb-aeeb-cf69ef681e9b",
+   "apiVersion": "101051 101052",
+   "author": "j3ss.",
+   "dependsOn": "",
+   "downloads": 1,
+   "folder": "GroupKillCounter",
+   "isLibrary": "",
+   "optionalDependsOn": "LibAddonMenu-2.0>=41",
+   "title": "GroupKD",
+   "updatedAt": 1798496004,
+   "version": "v1"
+  },
   "cc94a283-12a5-4e75-8e54-727d2ab6977c/PBsQuestTrackerFontChanger": {
    "addOnVersion": "",
    "addonId": "cc94a283-12a5-4e75-8e54-727d2ab6977c",
@@ -9912,6 +9982,20 @@
    "updatedAt": 1791895861,
    "version": "0.4.5"
   },
+  "d3f1275d-0be6-41ef-829b-1a663a97e036/PixelSkills": {
+   "addOnVersion": "4",
+   "addonId": "d3f1275d-0be6-41ef-829b-1a663a97e036",
+   "apiVersion": "101051 101052",
+   "author": "j3ss.",
+   "dependsOn": "",
+   "downloads": 2,
+   "folder": "PixelSkills",
+   "isLibrary": "",
+   "optionalDependsOn": "LibAddonMenu-2.0 LibHarvensAddonSettings",
+   "title": "PixelSkillBar",
+   "updatedAt": 1798499480,
+   "version": "v2"
+  },
   "d527acdc-07b2-453a-9519-d34261e02e5c/LootLog": {
    "addOnVersion": "",
    "addonId": "d527acdc-07b2-453a-9519-d34261e02e5c",
@@ -10137,18 +10221,18 @@
    "version": "0.1.2"
   },
   "da37ddee-0a3a-403e-aee9-d45c9af8a488/DiabloFramesConsole": {
-   "addOnVersion": "7",
+   "addOnVersion": "8",
    "addonId": "da37ddee-0a3a-403e-aee9-d45c9af8a488",
    "apiVersion": "101051 101052",
    "author": "RagePhoenix96",
    "dependsOn": "LibHarvensAddonSettings>=20008",
-   "downloads": 272,
+   "downloads": 330,
    "folder": "DiabloFramesConsole",
    "isLibrary": "",
    "optionalDependsOn": "",
    "title": "Diablo Frames Action Bar Console",
-   "updatedAt": 1798037257,
-   "version": "0.1.6"
+   "updatedAt": 1798500556,
+   "version": "0.1.7"
   },
   "da61ba59-9a71-4945-9af6-c39f6b8fa393/LazyOverlandChallenger": {
    "addOnVersion": "",
@@ -13316,7 +13400,7 @@
   },
   "384135b6-4bca-4589-8b05-ebf91afd43ee": {
    "folders": [],
-   "version": "0.0.618"
+   "version": "0.0.622"
   },
   "3880ed7f-304b-4af0-a403-83a982df9091": {
    "folders": [
@@ -14258,17 +14342,17 @@
    ],
    "version": "1.1.0"
   },
-  "686d0a52-1411-4237-b145-1151fbd812e7": {
-   "folders": [
-    "JHUI"
-   ],
-   "version": "v7.4"
-  },
   "68d33b7d-c5e1-4b2e-a1f2-52275806fc62": {
    "folders": [
     "MailHistoryConsole"
    ],
    "version": "1.0"
+  },
+  "69464318-77c1-482c-80d1-c0eddd358ceb": {
+   "folders": [
+    "PixelBeacons"
+   ],
+   "version": "v1"
   },
   "6987c48d-827e-4583-a5a7-6cb748174190": {
    "folders": [
@@ -14582,6 +14666,12 @@
    ],
    "version": "6.0.0"
   },
+  "7a5bf3fe-08e2-40a0-9e52-f9951708d44d": {
+   "folders": [
+    "PixelKills"
+   ],
+   "version": "kd"
+  },
   "7b383e7f-a85f-491d-b950-dffc87bcec10": {
    "folders": [
     "ArchdruidTracker"
@@ -14630,6 +14720,12 @@
     "ShowEquipped"
    ],
    "version": "1.6.3"
+  },
+  "7db131f2-54fc-4e33-b409-cacb63c02213": {
+   "folders": [
+    "PixelSquad"
+   ],
+   "version": "v2"
   },
   "7dd87315-5f9a-4644-887f-a38632d7f70e": {
    "folders": [
@@ -15165,7 +15261,7 @@
    "folders": [
     "GuildMarket"
    ],
-   "version": "GuildMarketDev-1.0.109-2026-12-27T154742"
+   "version": "GuildMarketDev-1.0.110-2026-12-28T134218"
   },
   "989b1df5-3c15-479c-b13d-a42ed8b45214": {
    "folders": [
@@ -15382,7 +15478,7 @@
    "folders": [
     "!Maxxessibility"
    ],
-   "version": "0.2.0"
+   "version": "0.3.2"
   },
   "a31e5f3e-6209-4f6c-9a2f-bac71a9a3af3": {
    "folders": [
@@ -15815,6 +15911,12 @@
    ],
    "version": "1.6.1"
   },
+  "b95bab80-47d6-4716-9399-02b9f206e7d9": {
+   "folders": [
+    "PixelVitals"
+   ],
+   "version": "v1z"
+  },
   "b95c419b-3f27-4214-aaae-c39bc4cbbeab": {
    "folders": [
     "AsylumTimers"
@@ -15892,6 +15994,12 @@
     "AOD"
    ],
    "version": "1.5.3"
+  },
+  "bd7f229c-f922-457b-a9c6-16e3f0427654": {
+   "folders": [
+    "JHQuestSkip"
+   ],
+   "version": "v1"
   },
   "be628a80-a5cb-4138-b446-996f8835ce94": {
    "folders": [
@@ -16205,6 +16313,12 @@
    ],
    "version": "1.0.0"
   },
+  "cc5a309d-7910-41bb-aeeb-cf69ef681e9b": {
+   "folders": [
+    "GroupKillCounter"
+   ],
+   "version": "v1"
+  },
   "cc94a283-12a5-4e75-8e54-727d2ab6977c": {
    "folders": [
     "PBsQuestTrackerFontChanger"
@@ -16389,6 +16503,12 @@
    ],
    "version": "0.4.5"
   },
+  "d3f1275d-0be6-41ef-829b-1a663a97e036": {
+   "folders": [
+    "PixelSkills"
+   ],
+   "version": "v2"
+  },
   "d527acdc-07b2-453a-9519-d34261e02e5c": {
    "folders": [
     "LootLog"
@@ -16489,7 +16609,7 @@
    "folders": [
     "DiabloFramesConsole"
    ],
-   "version": "0.1.6"
+   "version": "0.1.7"
   },
   "da61ba59-9a71-4945-9af6-c39f6b8fa393": {
    "folders": [
