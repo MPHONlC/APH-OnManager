@@ -292,6 +292,7 @@ RainbowAOE	LibAddonMenu-2.0
 rallyingCryTracker	LibNotify
 RankedApi	LibAddonMenu-2.0	LibFights	LibHarvensAddonSettings	LibQRCode
 ReconstructedGearFix	LibConsoleLogger
+RempFurnitureStock	LibHarvensAddonSettings
 riposteTracker	LibNotify
 RolePlayMod	LibGPS
 Rolodex	LibAddonMenu-2.0
