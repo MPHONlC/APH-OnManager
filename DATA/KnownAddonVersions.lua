@@ -451,7 +451,7 @@ CyrodiilMapLabels	10904	1.9.4	4361	101051 101052
 CyrodiilScoreViewer		0.5.0	3166	101040
 CyroQuestManager		2.1	4208	101046
 CyroQueueStatus		1.4.6	5104	101051
-CZCollectionAssistant	10100	1.1.0	5305	101050 101051
+CZCollectionAssistant	10400	1.2.2	5305	101050 101051
 CZEncounterGuide	1100	1.1.0	5309	101051 101052
 CZNPCSubtitles	10200	1.2.0	5306	101050 101051
 DacksUndefinedGlobalsCatcher		1	4073	101045 101046
@@ -839,35 +839,35 @@ HarvestMapDLC	31501	3.16.13	57	101049 101050
 HarvestMapEP	31501	3.16.13	57	101049 101050
 HarvestMapNF	31501	3.16.13	57	101049 101050
 has2lam		2.3.0	937	101048 101049
-HavocAllianzkrieg	100	1.0.2	5273	101051
-HavocArsenal	100	1.0.2	5273	101051
-HavocBenachrichtigungen	100	1.0.2	5273	101051
-HavocCharakter	100	1.0.2	5273	101051
+HavocAllianzkrieg	100	1.0.5	5273	101051
+HavocArsenal	100	1.0.5	5273	101051
+HavocBenachrichtigungen	100	1.0.5	5273	101051
+HavocCharakter	100	1.0.5	5273	101051
 HavocCombat	206	0.2.6	5282	101051
-HavocFertigkeiten	102	1.0.2	5273	101051
-HavocFreunde	100	1.0.2	5273	101051
-HavocGefaehrten	100	1.0.2	5273	101051
-HavocGilden	100	1.0.2	5273	101051
-HavocGildenhandel	101	1.0.2	5273	101051
-HavocGruppen	100	1.0.2	5273	101051
-HavocHandwerk	100	1.0.2	5273	101051
-HavocHehler	100	1.0.2	5273	101051
-HavocHilfe	100	1.0.2	5273	101051
-HavocHUD	201	0.2.1	5274	101051
-HavocInventar	10002	1.0.2	5273	101051
+HavocFertigkeiten	102	1.0.5	5273	101051
+HavocFreunde	100	1.0.5	5273	101051
+HavocGefaehrten	100	1.0.5	5273	101051
+HavocGilden	100	1.0.5	5273	101051
+HavocGildenhandel	101	1.0.5	5273	101051
+HavocGruppen	100	1.0.5	5273	101051
+HavocHandwerk	100	1.0.5	5273	101051
+HavocHehler	100	1.0.5	5273	101051
+HavocHilfe	100	1.0.5	5273	101051
+HavocHUD	212	0.2.12	5274	101051
+HavocInventar	10005	1.0.5	5273	101051
 HavocKillZaeler	12	0.1.2	5279	101051
-HavocMinimap	119	0.1.19	5276	101051
-HavocMonturtisch	101	1.0.2	5273	101051
-HavocNachrichten	100	1.0.2	5273	101051
+HavocMinimap	127	0.1.27	5276	101051
+HavocMonturtisch	107	1.0.5	5273	101051
+HavocNachrichten	102	1.0.5	5273	101051
 HavocQuest	18	0.1.8	5277	101051
-HavocSammlungen	102	1.0.2	5273	101051
-HavocSpielerhandel	100	1.0.2	5273	101051
-HavocStallmeister	100	1.0.2	5273	101051
-HavocTagebuch	100	1.0.2	5273	101051
-HavocTimer	103	1.0.3	5275	101051
-HavocTransmutation	100	1.0.2	5273	101051
+HavocSammlungen	102	1.0.5	5273	101051
+HavocSpielerhandel	100	1.0.5	5273	101051
+HavocStallmeister	100	1.0.5	5273	101051
+HavocTagebuch	100	1.0.5	5273	101051
+HavocTimer	104	1.0.4	5275	101051
+HavocTransmutation	100	1.0.5	5273	101051
 HavocWaehrungen	19	0.1.9	5278	101051
-HavocWohnen	100	1.0.2	5273	101051
+HavocWohnen	100	1.0.5	5273	101051
 HazeCharswap	130	2.0	4588	101050 101051
 HCMPNightMarket	20260511	2026.05.11	4577	101049 101050
 HealerHelper		1.3.2	3774	101041
@@ -1480,7 +1480,7 @@ RewardsTracker	84	0.8.4	2864	101048
 RhalyfsKeybindings		1.1	1147	101049 101050
 Rhythmos		1.0	4586	101046
 RideAlong	201	2.0.1	5092	101051 101052
-RidinDirty		2026.12.26	3560	101051
+RidinDirty		2026.12.27	3560	101051
 RidingSchool	26	1.4.22	2491	101052 101051
 RidingTrainer	10000	1.0.0	5285	101051
 RipFilter	75	0.75	1844	101040
@@ -1851,6 +1851,7 @@ VicsCharTrackr		1.5.9	4565	101049
 VicsUnfinishedBusiness		1.1.5	4568	101048 101049
 Vigilant	100	1.0.0	5019	101051 101052
 VisitHouse		2.0.0	2933	101049
+VisualKeybinds	101	1.0.1	5302	101051 101052
 VoiceOfAurbis		0.6.2.1	5259	101051
 VoidBash		1.3	4924	101051
 VoidsExecuteBlocker		1.0	4117	101045

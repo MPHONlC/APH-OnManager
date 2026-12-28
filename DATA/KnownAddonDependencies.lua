@@ -706,6 +706,7 @@ AoM.KnownAddonDependencies = {
 	["VEQ"] = { "WritWorthy" },
 	["VestigeMirror"] = { "LibChatMessage" },
 	["VFXFade"] = { "LibAddonMenu-2.0" },
+	["VisualKeybinds"] = { "PerfectPixel" },
 	["VotansAdaptiveSettings"] = { "InfoPanel" },
 	["VotansCollectibleMRU"] = { "LibStub" },
 	["VotanSearchBox"] = { "AdvancedFilters", "AwesomeGuildStore", "CraftBagExtended", "FilterIt", "LibDebugLogger", "LibHistoire" },

@@ -2137,6 +2137,7 @@ AoM.SuggestedCategories = {
 	["VicsUnfinishedBusiness"] = "Character Advancement",
 	["Vigilant"] = "Buff, Debuff, Spell",
 	["VisitHouse"] = "Utility Mods",
+	["VisualKeybinds"] = "Utility Mods",
 	["VoiceOfAurbis"] = "Chat Mods",
 	["VoidBash"] = "Buff, Debuff, Spell",
 	["VoidsExecuteBlocker"] = "DPS",
