@@ -457,6 +457,7 @@ CZCollectionAssistant	10204	1.2.4	5305	101050 101051
 CZDangerAlert	10006	1.0.6	5320	101051
 CZDeathScreen	10101	1.1.1	5324	101051
 CZEncounterGuide	1201	1.2.1	5309	101051 101052
+CZHealthBars	10005	1.0.6	5327	101051
 CZMapStyles	10206	1.2.6	5325	101051
 CZMiniGames	10303	1.2.4	5310	101050 101051
 CZNPCSubtitles	10202	1.2.2	5306	101050 101051
@@ -510,7 +511,7 @@ displayleads		42.1	2651	101040
 displayleadsZHPatch		10.0.2	3898	101040
 DivergentTales	20000	2.0.0	4415	101044 101045 101046
 Dizzy		1.23	4021	101045
-DKCorrosiveAlert		1.10	4444	101041
+DKCorrosiveAlert		1.11	4444	101041
 DKMasteryTracker	5	1.0.5	4857	101050 101051
 DLCYesNo		2.4	4451	101049
 DofOnDialogue		1.1.46c	4094	101046
@@ -1328,7 +1329,7 @@ OsseinCageHelper		0.6.0	4127	101046 101047
 OsseinCageHelper_jpPatch		1.0.2	4144	101045
 OutfitCollectionProfiles	405	0.4.5	4736	101050
 OutfitStylesFavorites	3	1.1.3	4521	101049
-OutfitStylesFavoritesPlus	1	1.0.0	5312	101051 101052
+OutfitStylesFavoritesPlus	2	1.0.1	5312	101051 101052
 OutfitSwitcher	8	1.2.6	4712	101050 101051
 OverlandChallenger		1.1.0	4247	101048
 OverloadIndicator		1.8.2	4949	101050
@@ -1504,14 +1505,14 @@ RitterDerAnanas_Gildenhalle		1.0.3	3457	101044 101045
 RNG Hate Counter		1.6.3	3425	101041
 RoadRoute	31	0.3.1	5319	101050 101051
 RoaringOpportunist	20501	2.5.1	2599	101051
-RobusMatrixschrank	6	0.0.6	5262	101051
+RobusMatrixschrank	7	0.0.7	5262	101051
 RogAllyPerformanceOptimization		2.0.2	3964	101051 101052
 RolePlayNeeds		0.7.1	4147	101046
 RoleplayPostSupport	10206	1.2.6	4888	101051 101052
 RoleplayTownPortals		2.9	3471	101040
 Roomba		2026.08.15	402	101050 101051
 RoseGuilds		09.19.26	3345	101050 101051
-Rotations	273	v2.7.3	5294	101051 101050
+Rotations	281	v2.8.1	5294	101051 101050
 RPCompanion		1.0.0	4602	101049
 RPProfileViewer	1	1.7	2959	101046
 RPQuest	304	2.2.0	5080	101051 101052
@@ -1727,7 +1728,7 @@ TamrielBooks		0.1 BETA	4167	101046
 TamrielCalendar	20402	2.4.2	4357	101051 101052
 TamrielicTongues	20001	2.0.1	4814	101051 101052
 TamrielMapFilters	100002	1.0.2	5160	101051 101052
-TamrielNavigator	606	0.6.6-alpha-revised	5318	101051
+TamrielNavigator	607	0.6.7	5318	101051
 TamrielProgressMap	20900	2.9.0	4799	101050 101051
 TamrielSkyDial	1	1.1	4860	101050 101051
 TamrielSplits	50008	v2.30.8	5235	101051 101052
@@ -1804,7 +1805,7 @@ TransmuteSetCrafter	10000	1.0.9	4581	101049
 TreasureBox		1.08	3178	101040
 TrialCompletionCount	150	1.5	3186	101047
 TrialFinderScanner		0.51.227	5241	101051
-TrialPositions	23031	2.4.0	5252	101051
+TrialPositions	23046	2.4.1	5252	101051
 TrialTeleport	206	2.6	4994	101051
 TripleTriadESO		1.0	4407	101048
 TSCPriceFetcher		0.0.1	4097	101045
@@ -1958,7 +1959,6 @@ YeOldeInfos		2.0.1	3122	101049
 YetAnotherCompass	15	1.5.21	1763	101042
 YsgramorCompanions		v1.0.12	3943	101044
 YudosCombatMeter		1.0.1	5166	101051
-YudosInventoryProcessor		1.13.1	4324	101051
 YudosKillFeed		1.3.6	4390	101051
 YudosPowerStats		1.6.6	4323	101051
 ZaiDFTools	7122025	07.12.2025	4151	101048 101047

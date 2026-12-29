@@ -484,6 +484,7 @@ AoM.SuggestedCategories = {
 	["CZDangerAlert"] = "Combat Mods",
 	["CZDeathScreen"] = "Graphic UI Mods",
 	["CZEncounterGuide"] = "Raid Mods",
+	["CZHealthBars"] = "Unit Mods",
 	["CZMapStyles"] = "Map, Coords, Compasses",
 	["CZMiniGames"] = "Group, Guild & Friends",
 	["CZNPCSubtitles"] = "Graphic UI Mods",
