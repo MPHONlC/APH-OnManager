@@ -91,7 +91,7 @@ AutoClaimGoldenPursuits	200010	2.0.1	101050	Auto-Claim or Hide Golden Pursuits	c
 AutoClaimTomePoints	200010	2.0.1	101050 101051	Auto-Claim or Hide Tome Challenges	code65536	910446ca-4e83-47c8-8c9b-a5d99bcec73e
 AutoComplete		1.0.2	101045 101046	Auto Complete	Dolgubon	e1ed5f61-10b6-43bf-baaf-3da81a8c26a3
 AutoConsume		3.6	101048 101049 101050 101051	AutoConsume	user562x	126f9ed8-95dd-46e4-b365-18e7f56bb804
-AutoDeconstruct	1	1.0.0	101047 101051	AutoDeconstruct	Hopthings	7060bc04-97b8-4d52-879f-1806c658dfc8
+AutoDeconstruct	2	1.1.0	101047 101051	AutoDeconstruct	Hopthings	7060bc04-97b8-4d52-879f-1806c658dfc8
 AutoDialogue	1	1.0.0	101047 101051	AutoDialogue	Hopthings	00ecd42f-613d-49f4-87f5-4aade889441d
 AutoGlyph	2	1.0.1	101047 101051	AutoGlyph	Hopthings	ecce3508-3447-438e-a0ba-5cdbd60eb4cd
 AutoGuildWelcome	10002	1.21	101049 101050	Auto Guild Welcome Revised	CaffeinatedMayhem	2b95c809-f14b-4c3c-9c0c-945a3e8547c4
@@ -202,7 +202,7 @@ CurvedHUD		1.1.3	101050 101051 101052	Curved Resource HUD	Kaos_Arbiter	bc307fb6-
 CustomCompassPins	137	1.37	101045 101046	CustomCompassPins	Sharlikran	3c805ef7-47fe-43a7-b480-52342549e9f4
 CustomQueueSoundsConsole	1	1.0.0	101048 101049 101050	Queue Sounds	Vixen_Hunny	311a560b-a6b2-4545-ba13-2c6142e34001
 CyroAlerts		3.4.0	101051	Cyrodiil Alerts	codeWarrior82	37bd7159-8611-4d29-8767-08434d4fe209
-DailiesTracker	3	1.2.0	101047 101051	DailiesTracker	Hopthings	b01467fe-4030-4ba1-9a9b-9d8fc8e0404f
+DailiesTracker	4	1.3.0	101047 101051	DailiesTracker	Hopthings	b01467fe-4030-4ba1-9a9b-9d8fc8e0404f
 DailyQuestTracker		3.3.7	101050	Daily Quest Tracker	Eldibabalo	a84f8a0c-210f-481a-b8a7-6dc95bff7664
 DarkConvergenceTimer	1.0.4	1.0.4	101049 101050	Dark Convergence Timer	SaintAres97	2709a81d-caea-4f77-a89d-0d83661bf7ee
 darkConvergenceTracker		1.0.9	101051	Dark Convergence Tracker	codeWarrior82	8dff29ed-8886-46e4-ad37-c73add153c3f
@@ -499,7 +499,7 @@ Meterskull		0.0.1	101048	METERSKULL Port	mYoda01	36532469-e4dc-4cc3-b312-16b8a4b
 MeterskullConsole		1.1	101050	Meterskull Console	j.hhh	90fcc3e4-279e-4654-834d-5ed6e5dc9a32
 MiatsTickTracker	11303	v1.2	101051	Recovery Tick Tracker	j.hhh	eff02a68-b788-4269-be3d-78283a26f306
 MicToggle	1	1.5	101050	Talk Toggle	dicen9	cda29292-5e10-4045-9219-10ff1a9444fe
-MissingBuffs	2	1.1.0	101047 101051	MissingBuffs	Hopthings	70c1fc76-3d3a-4d68-a275-f59dc8a11a05
+MissingBuffs	3	1.2.0	101047 101051	MissingBuffs	Hopthings	70c1fc76-3d3a-4d68-a275-f59dc8a11a05
 MissingFoodDrinkCSA	1	1.1	101049 101050	Missing Food/Drink Buff CSA	Dack.Janiels	a8df6914-51e2-4059-8c77-a773a30bee81
 MissingIngredients	5	1.3.0	101047 101051	MissingIngredients	Hopthings	da832e2d-19c2-49d4-9a20-522a3c3cf7e1
 MoreTargetInformation		3.52.0	101051 101052	More Target Information	lordrichter	b2507553-0888-4fae-9f69-5b1f89f1b266
@@ -661,7 +661,7 @@ RearOpportunities	19	v0.0.19⁠	101051 101052	Rear Opportunities (ROA)	Technyc05
 Rebar	71	REBAR 4.0.0	101044	Rebar	Vixen_Hunny	1e6ecfd4-9947-49dc-9392-c5fab2256ab2
 ReconstructedGearFix	100	DevSandbox22-0.1.0-2026-12-27T185012	101051 101052	dev sandbox 22	clubwratt	a6e6821a-5566-4623-b0ce-e9619806dedb
 RecoveryTracker	1.0.0	1.6.1	101046	RecoveryTracker	Vixen_Hunny	c8397663-7bee-4e0b-89de-16dcf5c029d7
-RempBuildSheet	103	0.1.3	101051	Remp Build Sheet	RempTrommel	56ce655e-0675-4ba0-b305-6914dfe512c6
+RempBuildSheet	108	0.1.8	101051	Remp Build Sheet	RempTrommel	56ce655e-0675-4ba0-b305-6914dfe512c6
 RempCleanCompass	10001	1.0.1	101051	Remp Clean Compass	RempTrommel	c066437d-42eb-4850-a564-c71975802347
 RempExpressionsTest	21	1.0.1	101050 101051	Remp Emote Wheel	RempTrommel	3be6d19f-ade3-4be2-8c1a-aec1b5eeb23d
 RempFurnitureStock	509	0.5.9	101051	Remp Furniture Stock	RempTrommel	0f4cab92-6e08-41b7-a64c-1196ec0512a7
