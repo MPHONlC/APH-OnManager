@@ -297,6 +297,7 @@ AoM.KnownAddonDependencies = {
 	["HarvensQuestJournal"] = { "LibMainMenu2", "LibMousePointer" },
 	["HarvensTraitAndStyle"] = { "FCOItemSaver" },
 	["HarvestMap"] = { "AUI", "LibDebugLogger", "LibMapPins-1.0", "MiniMap", "NodeDetection", "VotansMiniMap" },
+	["HavocBigPack"] = { "LibAddonMenu-2.0", "LibQuestData" },
 	["HavocCombat"] = { "LibAddonMenu-2.0" },
 	["HavocHUD"] = { "HavocInventar", "LibAddonMenu-2.0" },
 	["HavocInventar"] = { "ItemSaverLite", "LibCustomMenu", "LibFilters-3.0" },

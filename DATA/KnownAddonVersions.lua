@@ -453,11 +453,12 @@ CyrodiilMapLabels	10904	1.9.4	4361	101051 101052
 CyrodiilScoreViewer		0.5.0	3166	101040
 CyroQuestManager		2.1	4208	101046
 CyroQueueStatus		1.4.6	5104	101051
-CZCollectionAssistant	10203	1.2.3	5305	101050 101051
-CZDangerAlert	10005	1.0.5	5320	101051
+CZCollectionAssistant	10204	1.2.4	5305	101050 101051
+CZDangerAlert	10006	1.0.6	5320	101051
+CZDeathScreen	10101	1.1.1	5324	101051
 CZEncounterGuide	1201	1.2.1	5309	101051 101052
 CZMiniGames	10303	1.2.4	5310	101050 101051
-CZNPCSubtitles	10201	1.2.1	5306	101050 101051
+CZNPCSubtitles	10202	1.2.2	5306	101050 101051
 DacksUndefinedGlobalsCatcher		1	4073	101045 101046
 DaedricTrickeryTracker		1.01	4080	101045
 DailyAlchemy		1.5.2	1899	101050
@@ -849,6 +850,7 @@ has2lam		2.3.0	937	101048 101049
 HavocAllianzkrieg	100	1.0.5	5273	101051
 HavocArsenal	100	1.0.5	5273	101051
 HavocBenachrichtigungen	100	1.0.5	5273	101051
+HavocBigPack	155	0.1.55	5321	101051
 HavocCharakter	100	1.0.5	5273	101051
 HavocCombat	206	0.2.6	5282	101051
 HavocFertigkeiten	102	1.0.5	5273	101051
@@ -922,6 +924,7 @@ HouseClick		1.2	2962	101044
 HouseHotkey	183	1.8.3	4185	101051 101052
 HousePreviewHotkey	10	1.0	4391	101048
 HousersEphemera	131	1.3.1	5170	101051
+HousersQuartermaster	103	1.0.0	5323	101051
 HousingHub		1776	1959	101050
 HoustonSkillPath		1.7	4051	101046
 HoverPreview		1.2	5112	101051 101052
@@ -1022,6 +1025,7 @@ JacobsBuffTracker		0.6.1	4463	101049
 JacobsChannelCastBar	1	1.0.1	4464	101049
 JensenRankedDuels		1.2.8	4635	101049 101050
 JesusDePlatre_PrivateMarker		V.1.1	5017	101051
+JHCustomCompass		1.0.0	5322	101051
 JoGroup	200011	2.0.1.1	3643	101040
 Joker	807100	8.7.1	2329	101048
 Journal		0.7.1	4556	101047
@@ -1681,7 +1685,7 @@ StashAndDash		1.0.3	4133	101045 101046 101047
 StatColours		1.0.3		101046
 StaticsAlreadyTaunted	2	2.0.1	3913	101044
 StaticsFurnishingImprovements	111	1.1.2	4447	101051
-StaticsLetterOpener	1	1.2.0	4368	101051
+StaticsLetterOpener	1	1.3.0	4368	101051
 StaticsRecruiter	3	3.0.3	3836	101049
 StaticsSocialFeatures	2	2.0.2	4239	101051
 STG_EventBoxTimer		2023.11.23-1.1a	3755	101040
