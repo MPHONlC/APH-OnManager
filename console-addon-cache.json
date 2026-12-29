@@ -5807,8 +5807,8 @@
    "isLibrary": "",
    "optionalDependsOn": "AutoConsume VerticalBuffsDebuffs",
    "title": "All In One",
-   "updatedAt": 1798507326,
-   "version": "26.3"
+   "updatedAt": 1798521788,
+   "version": "26.5"
   },
   "7b985ca5-bafc-42c9-be94-041c712725d9/MyExtras": {
    "addOnVersion": "",
@@ -5928,13 +5928,13 @@
    "apiVersion": "101051 101052",
    "author": "clubwratt",
    "dependsOn": "LibHarvensAddonSettings LibRadialMenu",
-   "downloads": 4,
+   "downloads": 6,
    "folder": "TravelWheel",
    "isLibrary": "",
    "optionalDependsOn": "",
    "title": "dev sandbox 21",
-   "updatedAt": 1798487230,
-   "version": "TravelWheel-0.21.1-2026-12-28T114700"
+   "updatedAt": 1798518969,
+   "version": "TravelWheel-0.21.2-2026-12-28T203556"
   },
   "7f8752f5-11f4-4e26-a26b-fc0ee813d8e1/CPVeterancy": {
    "addOnVersion": "",
@@ -6357,18 +6357,18 @@
    "version": "1.0.0"
   },
   "8a7b7ef0-1478-459d-ae13-2f2790e995e1/ESOAddonTesting": {
-   "addOnVersion": "11",
+   "addOnVersion": "12",
    "addonId": "8a7b7ef0-1478-459d-ae13-2f2790e995e1",
    "apiVersion": "",
    "author": "xAkita-",
    "dependsOn": "LibHarvensAddonSettings",
-   "downloads": 6,
+   "downloads": 11,
    "folder": "ESOAddonTesting",
    "isLibrary": "",
    "optionalDependsOn": "",
-   "title": "CustomUI",
-   "updatedAt": 1798463008,
-   "version": "0.1.10"
+   "title": "TestingStuff",
+   "updatedAt": 1798516840,
+   "version": "0.1.11"
   },
   "8ac74138-bfc3-481a-9baf-7e2cdbca36a0/AutoMasterWrits": {
    "addOnVersion": "15103",
@@ -7113,18 +7113,18 @@
    "version": "SatchelExchange-0.17.0-2026-12-26T165203"
   },
   "982ca695-d9e5-4825-84f3-5ff2f5de785a/GuildMarket": {
-   "addOnVersion": "329",
+   "addOnVersion": "330",
    "addonId": "982ca695-d9e5-4825-84f3-5ff2f5de785a",
    "apiVersion": "101051 101052",
    "author": "clubwratt",
    "dependsOn": "SmartTrader ShoppingList LibSalesHistory>=2",
-   "downloads": 143,
+   "downloads": 144,
    "folder": "GuildMarket",
    "isLibrary": "",
    "optionalDependsOn": "LibConsoleLogger TSCPriceFetcher2 LibRadialMenu",
    "title": "dev sandbox 7",
-   "updatedAt": 1798494159,
-   "version": "GuildMarketDev-1.0.110-2026-12-28T134218"
+   "updatedAt": 1798520225,
+   "version": "GuildMarketDev-1.0.111-2026-12-28T205653"
   },
   "989b1df5-3c15-479c-b13d-a42ed8b45214/CombatRecap": {
    "addOnVersion": "9",
@@ -7463,18 +7463,18 @@
    "version": "2.3"
   },
   "a0ab5fa7-1bf9-45fa-9722-72d1292ebcbf/CombatStatMonitor": {
-   "addOnVersion": "130",
+   "addOnVersion": "132",
    "addonId": "a0ab5fa7-1bf9-45fa-9722-72d1292ebcbf",
    "apiVersion": "101050",
    "author": "Bucketmore",
    "dependsOn": "",
-   "downloads": 19,
+   "downloads": 25,
    "folder": "CombatStatMonitor",
    "isLibrary": "",
    "optionalDependsOn": "LibAddonMenu-2.0",
    "title": "Combat Stat Monitor",
-   "updatedAt": 1798455504,
-   "version": "v1.3.0"
+   "updatedAt": 1798519823,
+   "version": "v1.3.2"
   },
   "a0ed3bcd-ddad-4c68-9497-70ebb7de2c66/FleshspawnFocus": {
    "addOnVersion": "20301",
@@ -9479,18 +9479,18 @@
    "version": "4.2 - Online logs hotfix"
   },
   "ca0d62e7-58ab-4ea4-9729-f139cb28a64d/LoreLibrary": {
-   "addOnVersion": "01000150",
+   "addOnVersion": "01000151",
    "addonId": "ca0d62e7-58ab-4ea4-9729-f139cb28a64d",
    "apiVersion": "101051 101050",
    "author": "Shinni42",
    "dependsOn": "LibHarvensAddonSettings",
-   "downloads": 30461,
+   "downloads": 30832,
    "folder": "LoreLibrary",
    "isLibrary": "",
    "optionalDependsOn": "MiniMap VotansMiniMap AUI LibHarvensAddonSettings",
    "title": "Lore Book Locations",
-   "updatedAt": 1798344016,
-   "version": "1.0.150"
+   "updatedAt": 1798516815,
+   "version": "1.0.151"
   },
   "cae51d07-5b11-4feb-ab79-11e17ca47dca/KhajiitFengShui": {
    "addOnVersion": "137",
@@ -9577,18 +9577,18 @@
    "version": "1.0.0"
   },
   "cc5a309d-7910-41bb-aeeb-cf69ef681e9b/GroupKillCounter": {
-   "addOnVersion": "120",
+   "addOnVersion": "130",
    "addonId": "cc5a309d-7910-41bb-aeeb-cf69ef681e9b",
    "apiVersion": "101051 101052",
    "author": "j3ss.",
    "dependsOn": "",
-   "downloads": 1,
+   "downloads": 3,
    "folder": "GroupKillCounter",
    "isLibrary": "",
    "optionalDependsOn": "LibAddonMenu-2.0>=41",
    "title": "GroupKD",
-   "updatedAt": 1798496004,
-   "version": "v1"
+   "updatedAt": 1798513549,
+   "version": "v2"
   },
   "cc94a283-12a5-4e75-8e54-727d2ab6977c/PBsQuestTrackerFontChanger": {
    "addOnVersion": "",
@@ -14723,7 +14723,7 @@
    "folders": [
     "AllinOne"
    ],
-   "version": "26.3"
+   "version": "26.5"
   },
   "7c18ff01-65ca-424a-9797-987227ea3ac6": {
    "folders": [
@@ -14765,7 +14765,7 @@
    "folders": [
     "TravelWheel"
    ],
-   "version": "TravelWheel-0.21.1-2026-12-28T114700"
+   "version": "TravelWheel-0.21.2-2026-12-28T203556"
   },
   "7f8752f5-11f4-4e26-a26b-fc0ee813d8e1": {
    "folders": [
@@ -14957,7 +14957,7 @@
    "folders": [
     "ESOAddonTesting"
    ],
-   "version": "0.1.10"
+   "version": "0.1.11"
   },
   "8ac74138-bfc3-481a-9baf-7e2cdbca36a0": {
    "folders": [
@@ -15295,7 +15295,7 @@
    "folders": [
     "GuildMarket"
    ],
-   "version": "GuildMarketDev-1.0.110-2026-12-28T134218"
+   "version": "GuildMarketDev-1.0.111-2026-12-28T205653"
   },
   "989b1df5-3c15-479c-b13d-a42ed8b45214": {
    "folders": [
@@ -15445,7 +15445,7 @@
    "folders": [
     "CombatStatMonitor"
    ],
-   "version": "v1.3.0"
+   "version": "v1.3.2"
   },
   "a0ed3bcd-ddad-4c68-9497-70ebb7de2c66": {
    "folders": [
@@ -15537,6 +15537,10 @@
     "TamrielHello"
    ],
    "version": "0.1.0"
+  },
+  "a4490c0b-51bc-45bf-821f-acbbb21832a4": {
+   "folders": [],
+   "version": "0.0.3"
   },
   "a453b6d3-5eb9-42cb-812d-605c297e8e87": {
    "folders": [
@@ -16309,7 +16313,7 @@
    "folders": [
     "LoreLibrary"
    ],
-   "version": "1.0.150"
+   "version": "1.0.151"
   },
   "cae51d07-5b11-4feb-ab79-11e17ca47dca": {
    "folders": [
@@ -16351,7 +16355,7 @@
    "folders": [
     "GroupKillCounter"
    ],
-   "version": "v1"
+   "version": "v2"
   },
   "cc94a283-12a5-4e75-8e54-727d2ab6977c": {
    "folders": [
