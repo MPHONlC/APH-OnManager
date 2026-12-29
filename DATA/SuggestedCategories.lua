@@ -743,6 +743,7 @@ AoM.SuggestedCategories = {
 	["FurnitureShoppingList"] = "Plug-Ins & Patches",
 	["FurysAccountSync"] = "Miscellaneous",
 	["FurysAddonMenu"] = "Libraries",
+	["FurysAddonTestBench"] = "Developer Utilities",
 	["FurysArmory"] = "Character Advancement",
 	["FurysCharacterTracker"] = "Character Advancement",
 	["FurysCommandCenter"] = "Info, Plug-in Bars",

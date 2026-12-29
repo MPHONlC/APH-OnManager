@@ -257,6 +257,7 @@ AoM.KnownAddonDependencies = {
 	["FurnitureCatalogue"] = { "LibCharacterKnowledge", "LibDebugLogger", "LibDebugViewer" },
 	["FurnitureCatalogue_DevUtility"] = { "DebugLogViewer", "LibDebugLogger", "Taneth" },
 	["FurysAccountSync"] = { "FurysCommandCenter" },
+	["FurysAddonTestBench"] = { "FurysCommandCenter", "FurysQualityOfLifeChecker" },
 	["FurysArmory"] = { "FurysCommandCenter", "FurysQualityOfLife", "LibCustomMenu", "LibLazyCrafting" },
 	["FurysCharacterTracker"] = { "FurysArmory", "FurysCommandCenter" },
 	["FurysCommandCenter"] = { "FurysAddonMenu" },
