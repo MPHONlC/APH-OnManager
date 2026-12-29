@@ -39,7 +39,6 @@ AdvancedCruxTracker		v1.5	101050	Advanced Crux Tracker	j.hhh	7c2543a8-c08b-4c48-
 advancingYokedaTracker		1.3.3	101051	Advancing Yokeda Tracker	codeWarrior82	3cd8f841-6502-49d4-866c-a49b12a16460
 AdventurersToolkit	652	14.12.652	101048	Adventurer's Toolkit	Tekatsu	8ba040d8-fba0-4a01-aa63-4ee74dd2d1d6
 aeriesCryTracker		1.3.3	101051	Aerie's Cry Tracker	codeWarrior82	ad7a6e1f-ea28-463b-819f-fd0ce5f2395d
-AeternalGroupTools		2.1.2	101051	Aeternal Group Tools	Toudidef	e3fd2115-d944-4ad2-8694-31ddb87ddc08
 AggroArrows	16	0.1.9	101051 101052	aggro	FiNk3F13	39b9c860-bc9f-4465-adbd-5a06c42b83d7
 ALCBenchmark	26120901	2026.12.09.01.04	101051 101052	ALC Benchmark	APH0NlC	e96f0d83-b3f0-47a8-a59a-2d6020816550
 AlchemyOpener	1	1.0.2	101046	Alchemy Opener	Vixen_Hunny	8f125308-c2a5-40e6-b249-d29e85f81020
@@ -186,6 +185,7 @@ ContainerHighlighter	651	14.12.651	101048	Adventures toolkit (Dev)	Tekatsu	e4270
 ContainerVisitHide	10000	1.0	101051 101050	Usable Containers	dicen9	9237369e-344f-4e5c-8966-b0f04b0be2c9
 CooldownTracker		CooldownTracker-1.1.2-2026-12-11T190122	101049	dev sandbox 5	clubwratt	a981c79d-3b39-400d-94d1-e164bdd88393
 CorpseLootEmote	10914	4.6	101051	corpse loot emote	Stabyoulous	4d369b9f-1d72-4d76-b277-1111ab2e5621
+CostumeDial	1	1.0.0	101048	CostumeDial	Ellen-dar	77c01eec-9e9f-4239-bfab-2877be26aa32
 CPSlotsConsole		1.3	101051	CPSlotsConsole	thewizadt	2fe8e45f-ebf9-4507-b981-91023b441f3e
 CPVeterancy		CPVeterancy-0.0.2-2026-07-30T204833	101050	CP Veterancy	clubwratt	7f8752f5-11f4-4e26-a26b-fc0ee813d8e1
 CraftMaster		1.0.13	101051	Craft Master	TheGreyWolf98	05de6273-f39c-4bd4-a38a-ee75245118af
@@ -236,7 +236,7 @@ EnemyAttackChat	100	1.0.0	101051	EnemyAttackChat	Melancholy	30d07693-5e4b-4f11-8
 EnemyNegateWarning		0.1.12	101050	Test addon	Copper0	0633023c-b987-4b33-ba10-4437f11b6efd
 ESO_BuildForge	400	v4.0.1	101050 101051	ESO_BuildForge	SremmurdDex	3ea08b32-8d76-48a9-8c15-7f6867883984
 ESO_UA_GoA_Console	2000100	2.0.1	101051 101052	GoA ESO UA	RSmichyk	82e86afe-2e1f-4703-954f-5717c4dd9ac5
-ESOAddonTesting	12	0.1.11		TestingStuff	xAkita-	8a7b7ef0-1478-459d-ae13-2f2790e995e1
+ESOAddonTesting	24	0.1.24		TestingStuff	xAkita-	8a7b7ef0-1478-459d-ae13-2f2790e995e1
 EsoAR	162	1.2	101050 101049	arabic 2	Lofand	b2c26533-74fd-43e9-9eed-70c5380ec0b3
 Esoar		3212	101044	EsoAR	Lofand	6aa72f53-f802-446b-9be4-55671bec2726
 ESOAssistant	10008	1.0.8	101048 101049	ESO Assistant by ESO-hub.com	ESO-Hub	3b053cc9-5963-4eb9-96b7-de3d29a5fa8b
@@ -371,12 +371,13 @@ ItemStackSplitter		1.0.1	101050	Item Stack Splitter	Eldibabalo	fd260c09-574e-449
 IWouldLikeAutoRunOnConsole	1	1.0.0	101048 101049 101050	I Would Like Auto Run on Console	Vixen_Hunny	47d6c0f1-6f87-46d0-b1a3-3b896b0e2d56
 JHAttributeBars	10000	v1	101050 101051	JH Attributes	j.hhh	d942b048-6401-4d0f-92bd-521e8bc2f7c5
 JHQuestSkip	10000	v1	101050 101051	beta jh	j.hhh	bd7f229c-f922-457b-a9c6-16e3f0427654
-JHUI		v1.0.2	101050 101051	jhhhh	j.hhh	8b65f75f-0c1f-436f-93de-ae5e208869b7
+JHUI		v1	101050 101051	jhhhh	j.hhh	8b65f75f-0c1f-436f-93de-ae5e208869b7
 JumpToSearch	304	JumpToSearch-0.3.4-2026-12-17T024625	101051 101052	Jump to Search	clubwratt	65eefa37-d12c-4876-bdb9-aa547f7a070a
 KDRTracker		1	101050 101051	DaveeKDR	DaveeMafiaa	84fad8c0-9712-446a-9fff-e8bf44ad6d40
 KhajiitFengShui	137	1.3.7	101050 101051	Khajiit Feng Shui	Dack.Janiels	cae51d07-5b11-4feb-ab79-11e17ca47dca
 KhajiitVoice		4.2	101049	Speak Like Khajiit	YFNatey	8edcdae2-d71b-4fb8-b99c-7d1fca55bfb2
 KillCount	3100	new	101049 101050	Kill Count	Dreadazar	29b689fc-d75c-432c-adfa-691d46ddf847
+KillFeedSeparator	160	1x	101050 101051	PixelKillFeed	j3ss.	93d373d0-4c20-41d3-b820-fc9f99d6f969
 LastRites	10117	1.1.17	101050 101051	Last Rites	SugaComa	e5420ffd-20f0-4b92-b30a-d74e81cd5e28
 LazyAlchemyLearner	116.1	4	101051 101052	Beta Dolg Alch	Dolgubon	2711aec8-a92b-4dae-97c9-096e8d72bf16
 LazyConfirm		1.0.4	101045 101046	Lazy Confirm (and delete)	Dolgubon	8fbbe7ae-8178-4e35-9755-3cafefd42095
@@ -612,7 +613,9 @@ PinAutoResizer		2025.05.29	101046	PinAutoResizer	Masteroshi430	f386385b-2805-472
 PinKiller	200004	2.4	101046	PinKiller	Shinni42	b141aa03-f456-45eb-b8b9-eee57c6d78d9
 PixelAttributes	140	v1.2	101051 101052	PixelStats	j3ss.	301fd788-21a4-4ffe-af02-6e895bbe1537
 PixelBeacons	201	v2	101051 101052	BeamLightMarkers	j3ss.	69464318-77c1-482c-80d1-c0eddd358ceb
+PixelChatLog	140	x1	101050 101051	PixelChatLog	j3ss.	b2b59a7e-2213-4b59-9ccf-91b727c69da6
 PixelConvergence	110	v1	101051 101052	DarkCon Tracker	j3ss.	16279d31-4e3f-4df3-8261-44f2a9f49b09
+PixelCyroLog	261	v1	101051 101052	PixelCyroLog	j3ss.	a7f16cc3-6e7b-4b4b-97b0-7b6f4a554765
 PixelGroupBuffs	210	v3	101051 101052	PixelBuffs	j3ss.	e3b9e3c5-5966-4d5f-877f-84c638204516
 PixelGroupUlt	240	6	101051 101052	PixelGroup	j3ss.	0e69ab82-2aa3-470a-8ea7-c0dcb4ec93b1
 PixelKills	101	kd	101051 101052	PixelKD	j3ss.	7a5bf3fe-08e2-40a0-9e52-f9951708d44d
@@ -733,7 +736,7 @@ SynergyCooldown	20101	2.1.1	101050	Synergy Cooldown	Kyzeragon	a6c22156-8b52-467d
 SynergyImprover	120	v1.1	101050 101051	SynergyImprover	j.hhh	64ff6b45-1306-4375-8422-3ff52ef58d90
 SynergyPriority	2.0	Recovery Convergence update	101048	Synergy Priority	Vixen_Hunny	3f511a24-33c0-4c94-979a-97e0982dbb6b
 Tamriel-Races		0.9.4	101051 101052	Tamriel Races	SugaComa	167ff6ab-0d5c-4582-83cc-0ec8ced35cc1
-TamrielChronicleSync	601	TAMRIEL CHRONICLE SYNC BETA UPDATE 0.6.1	101051	Tamriel Chronicle Sync Beta	G-3F4HR	1b9307be-4a3e-47e9-a89e-fa3ce5ec6300
+TamrielChronicleSync	700	0.7.0	101051	Tamriel Chronicle Sync Beta	G-3F4HR	1b9307be-4a3e-47e9-a89e-fa3ce5ec6300
 TamrielCollectionsAntiquities	10002	v1.0.2	101051	Tamriel Collections - Archive Antiquities	MajesticMinxi	ce080e90-e198-4d6b-8b7e-19c933c02e6e
 TamrielCollectionsFurnishingPlans	10000	V1.0.0	101051	Tamriel Collections - Archive Furnishing Plans	MajesticMinxi	8e8983cd-c304-4a89-b625-ec8c4560820d
 TamrielCollectionsLorebooks	1100	v1.1.0	101051	Tamriel Collections - Archive Lore Books	MajesticMinxi	47c3cdf6-2b6c-4ace-99f9-f4c57bf852a3
@@ -780,21 +783,7 @@ TravelWheel		TravelWheel-0.21.2-2026-12-28T203556	101051 101052	dev sandbox 21	c
 trialAlerts		1.6.3	101051	Trial Alerts	codeWarrior82	33dade9d-fea9-47fc-a90d-9c52b2a21a1b
 TrialArenaTracker		2.0.3	101047	Trials & Arenas Tracker	Eldibabalo	49b41fa8-a5b3-4249-ae8d-44d7381651f4
 TrialTagger	1	0.1.1	101050 101051	Discord Trial Tagger	greeneca	097d0094-d2c0-4e8c-be4e-016e8046d655
-TrueCombatText		1.3	101051	True Combat Text	Toudidef	9c4d5a13-410a-4a89-9024-319578ddd3a4
-TrueDarkConvergencetimer		1.5	101048	True DarkConvergence timer	Toudidef	b73a092a-bcf8-4b42-9833-97402a32ed87
-TrueDeathStalker		1.3	101051	True Death Stalker	Toudidef	f37f4ff0-234f-4447-9240-7e21298e6a89
-TrueDebuffsBars		2.14	101051	True (De)Buffs Bars	Toudidef	c3d7fa6e-9024-4480-a02b-a9672c9da86e
 TrueExploration	203	2.3	101046	True Exploration	Shinni42	a095f0da-9f45-4dde-a150-2c9b09ba7317
-TrueFlagCaptureMover		1.2	101051	True Flag Capture Mover	Toudidef	4c1cca0d-7e48-40ed-bd8f-1c87ac158341
-TrueImperialCity		1.0	101051	True Imperial City	Toudidef	c40020bb-db86-45ee-a1cc-09c84b39be29
-TrueOptionsPannelMover		1.1	101051	True Options Pannel Mover	Toudidef	e432e963-6c1d-4e4c-b9b9-491f51ff8d07
-TruePvPAlert		0.2	101051	True PvP Alert	Toudidef	b350c4f1-bcd0-475f-9e3e-2e12732fa9fc
-TruePvPRatio		2.0.1	101051	True PvP Ratio	Toudidef	309e8628-9a7c-45a6-8a1d-c87738ff8757
-TrueRessourceBars		1.5	101051	True Ressource Bars	Toudidef	047a332e-1f48-4610-ac9c-72fc6b0fabc7
-TrueReticle		1.3	101051	TrueReticle	Toudidef	f9506e69-c90e-42e8-bef8-115490c59348
-TrueReticle2		2.2	101051	True Reticle 2.0	Toudidef	2e985373-cd04-4a3e-855f-4f8a4ada4d76
-TrueStatsDisplayer		1.0	101051	True Stats Displayer	Toudidef	b1f4dc27-8949-4d57-8468-8e9d16d9a394
-TrueSynergiesMover		1.4	101051	True Synergies Mover	Toudidef	d16fe7aa-9938-433f-bac9-3a808f810ae7
 TrustButVerify		0.0.7	101047	Trust, but Verify	ReliktKoala	8421afb6-ec3a-4d66-a247-e161c5656103
 TSCDataHub	127	127	101050	TSC Data Hub	SavageTSC	df7e78bb-63a0-4221-a1f6-36c7ac0c29e8
 TSCPriceFetcher2	127	127	101051 101052	TSC Price Fetcher 2	SavageTSC	2a88cc14-8e8c-4b73-9605-2e1d7c764e23

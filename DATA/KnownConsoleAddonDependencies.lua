@@ -24,7 +24,6 @@ AddOnAddOff	LibNotification
 advancingYokedaTracker	LibNotify
 AdventurersToolkit	LibAddonMenu-2.0	LibQRCode
 aeriesCryTracker	LibNotify
-AeternalGroupTools	LibMapPins	LibMapPins-1.0
 AggroArrows	LibHarvensAddonSettings
 ALCBenchmark	AutoLuaMemoryCleaner
 AlchemySurveyReroller	GuildMarket	LibHarvensAddonSettings	TSCPriceFetcher2
@@ -162,6 +161,7 @@ JHAttributeBars	LibAddonMenu-2.0	LibGamepad	LibStub
 JHUI	CrutchAlerts	FCOItemSaver	LibAddonMenu-2.0	LibGamepad	LibStub
 KDRTracker	LibHarvensAddonSettings
 KhajiitFengShui	LuiExtended
+KillFeedSeparator	LibAddonMenu-2.0	LibHarvensAddonSettings
 LastRites	LibHarvensAddonSettings
 LazyAlchemyLearner	LibPrice
 LazyCrown	LibGroupCombatStats	LibHarvensAddonSettings
@@ -281,7 +281,9 @@ PersonalDpsTracker	LibHarvensAddonSettings
 PetHealth	LibAddonMenu-2.0	LibAddonMenuOrderListBox	LibHarvensAddonSettings	LibSlashCommander
 PinAutoResizer	LibGPS
 PixelBeacons	LibHarvensAddonSettings
+PixelChatLog	KillFeedSeparator	LibAddonMenu-2.0	LibHarvensAddonSettings
 PixelConvergence	LibHarvensAddonSettings
+PixelCyroLog	LibHarvensAddonSettings	LibVotans
 PixelGroupBuffs	LibHarvensAddonSettings
 PixelGroupUlt	LibGroupBroadcast	LibGroupCombatStats	LibGroupResources	LibHarvensAddonSettings
 PixelPullTimer	LibHarvensAddonSettings	LibVotans
@@ -344,12 +346,7 @@ TraitCraft	LibDynamicMail	LibLazyCrafting	LibTextFormat
 TraitScout	LibAddonMenu-2.0
 trialAlerts	LibNotify
 TrialTagger	LibAddonMenu-2.0
-TrueCombatText	LibAddonMenu-2.0
-TrueDeathStalker	LibAddonMenu-2.0
 TrueExploration	AUI	LibDebugLogger
-TrueImperialCity	LibAddonMenu-2.0
-TruePvPAlert	LibAddonMenu-2.0
-TrueStatsDisplayer	LibAddonMenu-2.0
 turningTideTracker	LibNotify
 UnchainedHelper	LibAddonMenu-2.0	LibGroupBroadcast
 UniversalEffectTracker	LibHarvensAddonSettings	LibRadialMenu
