@@ -4186,6 +4186,20 @@
    "updatedAt": 1794738466,
    "version": "Rahaaden1.0.7"
   },
+  "56ce655e-0675-4ba0-b305-6914dfe512c6/RempBuildSheet": {
+   "addOnVersion": "103",
+   "addonId": "56ce655e-0675-4ba0-b305-6914dfe512c6",
+   "apiVersion": "101051",
+   "author": "RempTrommel",
+   "dependsOn": "",
+   "downloads": 1,
+   "folder": "RempBuildSheet",
+   "isLibrary": "",
+   "optionalDependsOn": "",
+   "title": "Remp Build Sheet",
+   "updatedAt": 1798564316,
+   "version": "0.1.3"
+  },
   "56cfaf14-f344-4808-bed0-fa69138769fd/AtlasMiniMap": {
    "addOnVersion": "9",
    "addonId": "56cfaf14-f344-4808-bed0-fa69138769fd",
@@ -6818,6 +6832,20 @@
    "updatedAt": 1794476855,
    "version": "0.7.1"
   },
+  "924e8e80-0bf4-4f2e-b53e-f2fcf640d685/AlduinRotation": {
+   "addOnVersion": "5",
+   "addonId": "924e8e80-0bf4-4f2e-b53e-f2fcf640d685",
+   "apiVersion": "101051 101052",
+   "author": "FiNk3F13",
+   "dependsOn": "",
+   "downloads": 3,
+   "folder": "AlduinRotation",
+   "isLibrary": "",
+   "optionalDependsOn": "LibHarvensAddonSettings",
+   "title": "Rot",
+   "updatedAt": 1798555388,
+   "version": "0.3.0"
+  },
   "927489b3-77bf-45d1-9b05-9d60e2102770/HeavyAttackTapTarget": {
    "addOnVersion": "1",
    "addonId": "927489b3-77bf-45d1-9b05-9d60e2102770",
@@ -7545,6 +7573,20 @@
    "title": "Simple Off Balance Tracker",
    "updatedAt": 1773067352,
    "version": "1.5.3"
+  },
+  "a21e302f-730d-4f6d-8ca7-95549ae1b262/RightToLeftTargetBar": {
+   "addOnVersion": "6",
+   "addonId": "a21e302f-730d-4f6d-8ca7-95549ae1b262",
+   "apiVersion": "101051 101052",
+   "author": "Melancholy",
+   "dependsOn": "",
+   "downloads": 1,
+   "folder": "RightToLeftTargetBar",
+   "isLibrary": "",
+   "optionalDependsOn": "",
+   "title": "LeftAlignedTargetBar",
+   "updatedAt": 1798551235,
+   "version": "1.0.0"
   },
   "a25448d4-0fb6-421f-bdb2-d9cf32a397d5/MovableHUD": {
    "addOnVersion": "20411",
@@ -13857,6 +13899,12 @@
    ],
    "version": "Rahaaden1.0.7"
   },
+  "56ce655e-0675-4ba0-b305-6914dfe512c6": {
+   "folders": [
+    "RempBuildSheet"
+   ],
+   "version": "0.1.3"
+  },
   "56cfaf14-f344-4808-bed0-fa69138769fd": {
    "folders": [
     "AtlasMiniMap"
@@ -15009,6 +15057,12 @@
    ],
    "version": "0.7.1"
   },
+  "924e8e80-0bf4-4f2e-b53e-f2fcf640d685": {
+   "folders": [
+    "AlduinRotation"
+   ],
+   "version": "0.3.0"
+  },
   "927489b3-77bf-45d1-9b05-9d60e2102770": {
    "folders": [
     "HeavyAttackTapTarget"
@@ -15323,6 +15377,12 @@
     "SimpleOffBalanceTracker"
    ],
    "version": "1.5.3"
+  },
+  "a21e302f-730d-4f6d-8ca7-95549ae1b262": {
+   "folders": [
+    "RightToLeftTargetBar"
+   ],
+   "version": "1.0.0"
   },
   "a25448d4-0fb6-421f-bdb2-d9cf32a397d5": {
    "folders": [

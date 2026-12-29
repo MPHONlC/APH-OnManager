@@ -27,6 +27,7 @@ aeriesCryTracker	LibNotify
 AggroArrows	LibHarvensAddonSettings
 ALCBenchmark	AutoLuaMemoryCleaner
 AlchemySurveyReroller	GuildMarket	LibHarvensAddonSettings	TSCPriceFetcher2
+AlduinRotation	LibHarvensAddonSettings
 AllinOne	AutoConsume	VerticalBuffsDebuffs
 AllInventories	JumpToSearch	LibConsoleLogger	LibSalesHistory
 AltAttributes	Azurah	LibAddonMenu-2.0	LibGamepad	LibHarvensAddonSettings	LibVotans
