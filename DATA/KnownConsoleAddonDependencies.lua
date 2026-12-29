@@ -65,6 +65,7 @@ BetterEffectViewer	LibAddonMenu-2.0
 BetterGroupFinderConsole	LibAddonMenu-2.0	LibHarvensAddonSettings
 BetterPerformance	LibHarvensAddonSettings
 BoostTimer	LibAddonMenu-2.0
+BuffDebuffIconMover	LibAddonMenu-2.0	LibHarvensAddonSettings
 BuildForge	LibAddonMenu-2.0
 CadenceCoach	LibHarvensAddonSettings
 CallToArm	LibConsoleDialogs	LibHarvensAddonSettings
@@ -158,6 +159,7 @@ InsatiableHungerBlocker	LibAddonMenu-2.0
 IsItTaunted	LibAddonMenu-2.0
 IWouldLikeAutoRunOnConsole	LibAddonMenu-2.0
 JHAttributeBars	LibAddonMenu-2.0	LibGamepad	LibStub
+JHUI	CrutchAlerts	FCOItemSaver	LibAddonMenu-2.0	LibGamepad	LibStub
 KDRTracker	LibHarvensAddonSettings
 KhajiitFengShui	LuiExtended
 LastRites	LibHarvensAddonSettings
@@ -285,6 +287,7 @@ PixelGroupUlt	LibGroupBroadcast	LibGroupCombatStats	LibGroupResources	LibHarvens
 PixelPullTimer	LibHarvensAddonSettings	LibVotans
 PixelSkills	LibAddonMenu-2.0	LibHarvensAddonSettings
 PixelSquad	LibGroupBroadcast	LibGroupCombatStats	LibGroupResources	LibHarvensAddonSettings
+PixelUltBorder	LibHarvensAddonSettings
 PixelVitals	LibHarvensAddonSettings
 PlayerMascotHealth2	LibAddonMenu-2.0
 PullWarning	LibHarvensAddonSettings	LibVotans

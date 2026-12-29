@@ -882,20 +882,6 @@
    "updatedAt": 1785038847,
    "version": "0.4.4"
   },
-  "13454433-f26a-41eb-beb3-043975c3d184/LibUser562": {
-   "addOnVersion": "49",
-   "addonId": "13454433-f26a-41eb-beb3-043975c3d184",
-   "apiVersion": "101048 101049 101050 101051",
-   "author": "user562x",
-   "dependsOn": "",
-   "downloads": 0,
-   "folder": "LibUser562",
-   "isLibrary": "true",
-   "optionalDependsOn": "LibGroupBroadcast LibRadialMenu",
-   "title": "b",
-   "updatedAt": 1798412023,
-   "version": "tt"
-  },
   "1360f84c-1b05-4dc3-bd53-06c5ba4927be/APH-Broker": {
    "addOnVersion": "26120901",
    "addonId": "1360f84c-1b05-4dc3-bd53-06c5ba4927be",
@@ -909,6 +895,20 @@
    "title": "APH Broker (Guild Trader Auto List)",
    "updatedAt": 1796753083,
    "version": "2026.12.09.01.04"
+  },
+  "136e5ee9-5fe9-4d17-bbfa-141dccb72622/PixelUltBorder": {
+   "addOnVersion": "130",
+   "addonId": "136e5ee9-5fe9-4d17-bbfa-141dccb72622",
+   "apiVersion": "101050 101051",
+   "author": "j3ss.",
+   "dependsOn": "",
+   "downloads": 2,
+   "folder": "PixelUltBorder",
+   "isLibrary": "",
+   "optionalDependsOn": "LibHarvensAddonSettings",
+   "title": "UltBorderCustomizer",
+   "updatedAt": 1798508777,
+   "version": "v2"
   },
   "13b7c120-6cfa-462b-b22a-d8eb5fb5389c/SimpleResourceBars": {
    "addOnVersion": "110",
@@ -1191,18 +1191,18 @@
    "version": "SnipersFriend-0.9.1-2026-12-17T024843"
   },
   "18ff75b0-417f-4d65-99dc-c7f5a842ee73/LibUser562": {
-   "addOnVersion": "46",
+   "addOnVersion": "51",
    "addonId": "18ff75b0-417f-4d65-99dc-c7f5a842ee73",
    "apiVersion": "101048 101049 101050 101051",
    "author": "user562x",
    "dependsOn": "",
-   "downloads": 5047,
+   "downloads": 6910,
    "folder": "LibUser562",
    "isLibrary": "true",
    "optionalDependsOn": "LibGroupBroadcast LibRadialMenu",
    "title": "LibUser562",
-   "updatedAt": 1797711804,
-   "version": "5.5"
+   "updatedAt": 1798505727,
+   "version": "5.7"
   },
   "1987390f-3dbd-407c-996d-aa3ef3ad9773/YeOldeInfos": {
    "addOnVersion": "202",
@@ -3417,18 +3417,18 @@
    "version": "1.9"
   },
   "46afefc4-e422-4c9f-a163-3b7ed6c11a84/TradeQR": {
-   "addOnVersion": "12",
+   "addOnVersion": "13",
    "addonId": "46afefc4-e422-4c9f-a163-3b7ed6c11a84",
    "apiVersion": "101051",
    "author": "RereRongonui",
    "dependsOn": "",
-   "downloads": 50,
+   "downloads": 52,
    "folder": "TradeQR",
    "isLibrary": "",
    "optionalDependsOn": "",
    "title": "TradeQR",
-   "updatedAt": 1798417525,
-   "version": "0.10.1"
+   "updatedAt": 1798504135,
+   "version": "0.11.0"
   },
   "4700c5de-fb02-411e-b563-1f326352b4ed/CooldownTracker": {
    "addOnVersion": "",
@@ -5027,18 +5027,18 @@
    "version": "1.0"
   },
   "69464318-77c1-482c-80d1-c0eddd358ceb/PixelBeacons": {
-   "addOnVersion": "110",
+   "addOnVersion": "201",
    "addonId": "69464318-77c1-482c-80d1-c0eddd358ceb",
    "apiVersion": "101051 101052",
    "author": "j3ss.",
    "dependsOn": "",
-   "downloads": 1,
+   "downloads": 2,
    "folder": "PixelBeacons",
    "isLibrary": "",
    "optionalDependsOn": "LibHarvensAddonSettings",
    "title": "BeamLightMarkers",
-   "updatedAt": 1798495915,
-   "version": "v1"
+   "updatedAt": 1798511963,
+   "version": "v2"
   },
   "6987c48d-827e-4583-a5a7-6cb748174190/NQOL": {
    "addOnVersion": "375",
@@ -5802,13 +5802,13 @@
    "apiVersion": "101048 101049 101050 101051",
    "author": "user562x",
    "dependsOn": "LibUser562>=46",
-   "downloads": 65,
+   "downloads": 66,
    "folder": "AllinOne",
    "isLibrary": "",
    "optionalDependsOn": "AutoConsume VerticalBuffsDebuffs",
    "title": "All In One",
-   "updatedAt": 1798411990,
-   "version": "26"
+   "updatedAt": 1798507326,
+   "version": "26.3"
   },
   "7b985ca5-bafc-42c9-be94-041c712725d9/MyExtras": {
    "addOnVersion": "",
@@ -6383,6 +6383,20 @@
    "title": "Auto Master Writs",
    "updatedAt": 1793223549,
    "version": "1.51.03"
+  },
+  "8b65f75f-0c1f-436f-93de-ae5e208869b7/JHUI": {
+   "addOnVersion": "",
+   "addonId": "8b65f75f-0c1f-436f-93de-ae5e208869b7",
+   "apiVersion": "101050 101051",
+   "author": "j.hhh",
+   "dependsOn": "",
+   "downloads": 4,
+   "folder": "JHUI",
+   "isLibrary": "",
+   "optionalDependsOn": "LibAddonMenu-2.0 LibStub LibGamepad CrutchAlerts FCOItemSaver",
+   "title": "jhhhh",
+   "updatedAt": 1798509576,
+   "version": "v1.0.2"
   },
   "8ba040d8-fba0-4a01-aa63-4ee74dd2d1d6/AdventurersToolkit": {
    "addOnVersion": "652",
@@ -7608,13 +7622,13 @@
    "apiVersion": "101051",
    "author": "MaxxData",
    "dependsOn": "LibHarvensAddonSettings",
-   "downloads": 10,
+   "downloads": 11,
    "folder": "!Maxxessibility",
    "isLibrary": "",
    "optionalDependsOn": "",
    "title": "!Maxxessibility",
-   "updatedAt": 1798501357,
-   "version": "0.3.2"
+   "updatedAt": 1798510928,
+   "version": "0.4.0"
   },
   "a31e5f3e-6209-4f6c-9a2f-bac71a9a3af3/ThisOneTeaches": {
    "addOnVersion": "",
@@ -9983,18 +9997,18 @@
    "version": "0.4.5"
   },
   "d3f1275d-0be6-41ef-829b-1a663a97e036/PixelSkills": {
-   "addOnVersion": "4",
+   "addOnVersion": "6",
    "addonId": "d3f1275d-0be6-41ef-829b-1a663a97e036",
    "apiVersion": "101051 101052",
    "author": "j3ss.",
    "dependsOn": "",
-   "downloads": 2,
+   "downloads": 4,
    "folder": "PixelSkills",
    "isLibrary": "",
    "optionalDependsOn": "LibAddonMenu-2.0 LibHarvensAddonSettings",
    "title": "PixelSkillBar",
-   "updatedAt": 1798499480,
-   "version": "v2"
+   "updatedAt": 1798503456,
+   "version": "v3"
   },
   "d527acdc-07b2-453a-9519-d34261e02e5c/LootLog": {
    "addOnVersion": "",
@@ -10725,7 +10739,7 @@
    "version": "1.0.7"
   },
   "e3b9e3c5-5966-4d5f-877f-84c638204516/PixelGroupBuffs": {
-   "addOnVersion": "140",
+   "addOnVersion": "210",
    "addonId": "e3b9e3c5-5966-4d5f-877f-84c638204516",
    "apiVersion": "101051 101052",
    "author": "j3ss.",
@@ -10735,8 +10749,8 @@
    "isLibrary": "",
    "optionalDependsOn": "LibHarvensAddonSettings",
    "title": "PixelBuffs",
-   "updatedAt": 1798462744,
-   "version": "v2"
+   "updatedAt": 1798511857,
+   "version": "v3"
   },
   "e3fd2115-d944-4ad2-8694-31ddb87ddc08/AeternalGroupTools": {
    "addOnVersion": "",
@@ -11704,6 +11718,20 @@
    "updatedAt": 1764440755,
    "version": "3.16.6"
   },
+  "f5616827-e50a-4ec5-84bf-6cb444c0db66/BuffDebuffIconMover": {
+   "addOnVersion": "10000",
+   "addonId": "f5616827-e50a-4ec5-84bf-6cb444c0db66",
+   "apiVersion": "101051 101052",
+   "author": "j3ss.",
+   "dependsOn": "",
+   "downloads": 1,
+   "folder": "BuffDebuffIconMover",
+   "isLibrary": "",
+   "optionalDependsOn": "LibAddonMenu-2.0>=32 LibHarvensAddonSettings",
+   "title": "BuffMover",
+   "updatedAt": 1798503000,
+   "version": "1"
+  },
   "f5b8ee78-0ef3-4ee5-803c-79785f34173d/CircularMinimap": {
    "addOnVersion": "",
    "addonId": "f5b8ee78-0ef3-4ee5-803c-79785f34173d",
@@ -12568,17 +12596,17 @@
    ],
    "version": "0.4.4"
   },
-  "13454433-f26a-41eb-beb3-043975c3d184": {
-   "folders": [
-    "LibUser562"
-   ],
-   "version": "tt"
-  },
   "1360f84c-1b05-4dc3-bd53-06c5ba4927be": {
    "folders": [
     "APH-Broker"
    ],
    "version": "2026.12.09.01.04"
+  },
+  "136e5ee9-5fe9-4d17-bbfa-141dccb72622": {
+   "folders": [
+    "PixelUltBorder"
+   ],
+   "version": "v2"
   },
   "13b7c120-6cfa-462b-b22a-d8eb5fb5389c": {
    "folders": [
@@ -12708,7 +12736,7 @@
    "folders": [
     "LibUser562"
    ],
-   "version": "5.5"
+   "version": "5.7"
   },
   "1987390f-3dbd-407c-996d-aa3ef3ad9773": {
    "folders": [
@@ -13400,7 +13428,7 @@
   },
   "384135b6-4bca-4589-8b05-ebf91afd43ee": {
    "folders": [],
-   "version": "0.0.622"
+   "version": "0.0.623"
   },
   "3880ed7f-304b-4af0-a403-83a982df9091": {
    "folders": [
@@ -13645,7 +13673,7 @@
    "folders": [
     "TradeQR"
    ],
-   "version": "0.10.1"
+   "version": "0.11.0"
   },
   "4700c5de-fb02-411e-b563-1f326352b4ed": {
    "folders": [
@@ -14352,7 +14380,7 @@
    "folders": [
     "PixelBeacons"
    ],
-   "version": "v1"
+   "version": "v2"
   },
   "6987c48d-827e-4583-a5a7-6cb748174190": {
    "folders": [
@@ -14695,7 +14723,7 @@
    "folders": [
     "AllinOne"
    ],
-   "version": "26"
+   "version": "26.3"
   },
   "7c18ff01-65ca-424a-9797-987227ea3ac6": {
    "folders": [
@@ -14936,6 +14964,12 @@
     "AutoMasterWrits"
    ],
    "version": "1.51.03"
+  },
+  "8b65f75f-0c1f-436f-93de-ae5e208869b7": {
+   "folders": [
+    "JHUI"
+   ],
+   "version": "v1.0.2"
   },
   "8ba040d8-fba0-4a01-aa63-4ee74dd2d1d6": {
    "folders": [
@@ -15478,7 +15512,7 @@
    "folders": [
     "!Maxxessibility"
    ],
-   "version": "0.3.2"
+   "version": "0.4.0"
   },
   "a31e5f3e-6209-4f6c-9a2f-bac71a9a3af3": {
    "folders": [
@@ -16507,7 +16541,7 @@
    "folders": [
     "PixelSkills"
    ],
-   "version": "v2"
+   "version": "v3"
   },
   "d527acdc-07b2-453a-9519-d34261e02e5c": {
    "folders": [
@@ -16840,7 +16874,7 @@
    "folders": [
     "PixelGroupBuffs"
    ],
-   "version": "v2"
+   "version": "v3"
   },
   "e3fd2115-d944-4ad2-8694-31ddb87ddc08": {
    "folders": [
@@ -17275,6 +17309,12 @@
     "HarvestMapConsole"
    ],
    "version": "3.16.6"
+  },
+  "f5616827-e50a-4ec5-84bf-6cb444c0db66": {
+   "folders": [
+    "BuffDebuffIconMover"
+   ],
+   "version": "1"
   },
   "f5b8ee78-0ef3-4ee5-803c-79785f34173d": {
    "folders": [
