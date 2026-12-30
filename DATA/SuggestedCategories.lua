@@ -488,6 +488,7 @@ AoM.SuggestedCategories = {
 	["CZHealthBars"] = "Unit Mods",
 	["CZMapStyles"] = "Map, Coords, Compasses",
 	["CZMiniGames"] = "Group, Guild & Friends",
+	["CZMiniMap"] = "Map, Coords, Compasses",
 	["CZNPCSubtitles"] = "Graphic UI Mods",
 	["CZQuickslotWheel"] = "Graphic UI Mods",
 	["DacksUndefinedGlobalsCatcher"] = "Developer Utilities",

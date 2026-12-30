@@ -159,6 +159,7 @@ AoM.KnownAddonDependencies = {
 	["CZEncounterGuide"] = { "LibCharacterKnowledge", "TamrielTradeCentre" },
 	["CZHealthBars"] = { "LibGroupBroadcast", "LibGroupResources" },
 	["CZMiniGames"] = { "LibAddonMenu-2.0", "LibCustomMenu", "LibGroupBroadcast" },
+	["CZMiniMap"] = { "HarvestMap", "LibGroupCombatStats" },
 	["CZNPCSubtitles"] = { "LibAddonMenu-2.0" },
 	["DailyAlchemy"] = { "ArkadiusTradeTools", "DolgubonsLazyWritCreator", "EsoPL", "FCOItemSaver", "MasterMerchant", "RuESO", "TamrielTradeCentre" },
 	["DailyAutoShare"] = { "pchat", "rChat" },
