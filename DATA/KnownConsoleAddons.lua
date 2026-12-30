@@ -17,7 +17,7 @@
 assert(APHOnManagerCore, "APH-OnManager.lua must be loaded before this file")
 local AoM = APHOnManagerCore
 AoM.KnownConsoleAddons = AoM.CreateConsoleTable([==[
-!Maxxessibility		0.4.0	101051	!Maxxessibility	MaxxData	a2d2e635-c499-4bf8-8b25-9123363516a9
+!Maxxessibility		0.5.1	101051	!Maxxessibility	MaxxData	a2d2e635-c499-4bf8-8b25-9123363516a9
 0NEUP	1	V 0.1	101049 101050 101051	0NEUP Composition	jRaidz	234cc4ca-99c3-4aa0-be89-edbeee2ee743
 1vXHelper	100	2.0.0	101048 101049	1vX Helper [BETA]	Vixen_Hunny	ba60ddff-639b-4bc0-8874-4fb3a3d200a7
 702sCraftCompletionistList		Version 2.4.3.4	101048 101049	702's Craft Completionist List	The702Guy	b3b32522-0ed3-419e-b20d-ef4b651bc013
@@ -48,7 +48,7 @@ AldrensWorldEvents		0.4.4	101050	Aldrens World Events	Rhyojaan	1314f50c-ef2d-47b
 AlduinRotation	5	0.3.0	101051 101052	Rot	FiNk3F13	924e8e80-0bf4-4f2e-b53e-f2fcf640d685
 AlkoshSynergyTracker	10	1.01.9	101050	Alkosh Timer	Eldibabalo	e1b107d5-082e-4ed1-9cfc-81b9a42e0528
 AllAP		1.3.3	101046	AllAP	Ace.r	c0c82f16-9b5b-4707-bf96-be0f3c78a77a
-AllinOne		26.6	101048 101049 101050 101051	All In One	user562x	7b985ca5-bafc-42c9-be94-041c712725d9
+AllinOne		27	101048 101049 101050 101051	All In One	user562x	7b985ca5-bafc-42c9-be94-041c712725d9
 AllInventories	120	AllInventories-0.3.18-2026-12-17T215332	101051 101052	All Inventories	clubwratt	2b0de121-1291-4256-8a2d-8f764aa7e71c
 AlreadyListed	101	1.1	101050	AlreadyListed	svammy	66e34000-1a7c-4b71-9c6b-18742fa714c5
 AltAttributes	2100	v1	101050	Alternative Attribute Bars (PS5)	j.hhh	e522328f-332e-4144-96c3-273d59d58ab6
@@ -74,6 +74,7 @@ APH-OnManager	26122607	2026.12.26.07.28	101051 101052	APH-On Manager	APH0NlC	7b8
 APH-Profiler	26120901	2026.12.09.01.04	101051 101052	APH Profiler	APH0NlC	0bfedee5-e73d-43f5-8e5a-cee64c2f5e6f
 APH-Search	26120901	2026.12.09.01.04	101051 101052	APH Search	APH0NlC	3b4ab551-7e9e-4a11-9db5-e23b03dcc608
 APH-Stats	26120901	2026.12.09.01.04	101051 101052	APH Stats	APH0NlC	e0ac0303-b41c-439c-9f20-8dc5ad789f3d
+AppearanceRoulette	1	1.0.0	101048	A R	Ellen-dar	1e80a18f-0f38-41db-878f-1f2f4e052525
 Archaeology		0.0.22	101047	Archaeology	ReliktKoala	30667c51-455c-4759-a4eb-84cb77525452
 ArchdruidTracker	010101	1.1.1	101051	ArchdruidTracker	tmbrinks	7b383e7f-a85f-491d-b950-dffc87bcec10
 archdruidTracker		2.5.6	101051	Archdruid Tracker	codeWarrior82	5c997615-ee42-43dd-a5d0-5337fb785714
@@ -186,7 +187,6 @@ ContainerHighlighter	651	14.12.651	101048	Adventures toolkit (Dev)	Tekatsu	e4270
 ContainerVisitHide	10000	1.0	101051 101050	Usable Containers	dicen9	9237369e-344f-4e5c-8966-b0f04b0be2c9
 CooldownTracker		CooldownTracker-1.1.2-2026-12-11T190122	101049	dev sandbox 5	clubwratt	a981c79d-3b39-400d-94d1-e164bdd88393
 CorpseLootEmote	10914	4.6	101051	corpse loot emote	Stabyoulous	4d369b9f-1d72-4d76-b277-1111ab2e5621
-CostumeDial	1	1.0.0	101048	CostumeDial	Ellen-dar	77c01eec-9e9f-4239-bfab-2877be26aa32
 CPSlotsConsole		1.3	101051	CPSlotsConsole	thewizadt	2fe8e45f-ebf9-4507-b981-91023b441f3e
 CPVeterancy		CPVeterancy-0.0.2-2026-07-30T204833	101050	CP Veterancy	clubwratt	7f8752f5-11f4-4e26-a26b-fc0ee813d8e1
 CraftMaster		1.0.13	101051	Craft Master	TheGreyWolf98	05de6273-f39c-4bd4-a38a-ee75245118af
@@ -213,7 +213,7 @@ DeadMarker_Holodeck	59	0.0.59	101048 101047	DeadMarker Holodeck	Fredgu3	87237de2
 DeskUI	6	0.6.0	101050 101051	Xbox-PCUI	ItsCraniBaby1	8e0c89af-87a5-4154-b9cd-1d1e5ed943a5
 Destinations	3002	30.02	101045 101046	Destinations	Sharlikran	72761e54-4d9a-471b-bd58-5dcec8942b9d
 DevSandbox3	42300	DevSandbox3-4.23.0-2026-12-03T171938	101050	dev sandbox 3	clubwratt	3a4024fc-1465-4e5e-a96f-6d6b6a781497
-DiabloFramesConsole	8	0.1.7	101051 101052	Diablo Frames Action Bar Console	RagePhoenix96	da37ddee-0a3a-403e-aee9-d45c9af8a488
+DiabloFramesConsole	9	0.1.8	101051 101052	Diablo Frames Action Bar Console	RagePhoenix96	da37ddee-0a3a-403e-aee9-d45c9af8a488
 DLCRoulette	5	1.1.3	101051	DLC Roulette	-Chin	0f2a1db4-049e-454b-96b8-52c65ff6cb85
 DLJExp		1.00	101032	DLJ's EXP Scroll Reminder	darkladyjupiter	ee8ca2af-a359-45b8-98c7-8cb4edcd19d2
 DM2_ParseFightStats	31811	3.18.11	101048 101047	DM2 Parse & Fight Stats	Fredgu3	d2f38194-bd78-47b6-817f-71932b3a5c42
@@ -237,7 +237,7 @@ EnemyAttackChat	100	1.0.0	101051	EnemyAttackChat	Melancholy	30d07693-5e4b-4f11-8
 EnemyNegateWarning		0.1.12	101050	Test addon	Copper0	0633023c-b987-4b33-ba10-4437f11b6efd
 ESO_BuildForge	400	v4.0.1	101050 101051	ESO_BuildForge	SremmurdDex	3ea08b32-8d76-48a9-8c15-7f6867883984
 ESO_UA_GoA_Console	2000100	2.0.1	101051 101052	GoA ESO UA	RSmichyk	82e86afe-2e1f-4703-954f-5717c4dd9ac5
-ESOAddonTesting	28	0.1.28		TestingStuff	xAkita-	8a7b7ef0-1478-459d-ae13-2f2790e995e1
+ESOAddonTesting	3031	2026.12.30.30.1		TestingStuff	xAkita-	8a7b7ef0-1478-459d-ae13-2f2790e995e1
 EsoAR	162	1.2	101050 101049	arabic 2	Lofand	b2c26533-74fd-43e9-9eed-70c5380ec0b3
 Esoar		3212	101044	EsoAR	Lofand	6aa72f53-f802-446b-9be4-55671bec2726
 ESOAssistant	10008	1.0.8	101048 101049	ESO Assistant by ESO-hub.com	ESO-Hub	3b053cc9-5963-4eb9-96b7-de3d29a5fa8b
@@ -267,7 +267,7 @@ Ev	20002	1.1	101047 101046	Ev	Mr_tee21	dd556dbe-ac20-41a5-8dba-9ba37eb97347
 EWPFinder	1	4.0.3 Removed Constant return	101046	EWPFinder	Vixen_Hunny	bf9cbf1c-54ac-48f3-b489-a2aeda4996e8
 ExoYsCruxTracker		v1.3	101050	Crux Tracker	j.hhh	7c2543a8-c08b-4c48-b4bf-47d2463b616f
 exporter	4	0.2.2	101050 101051	exporter	tiptoeing8680	6ffa4cdf-3fbc-448c-84b8-6679bc28d4d3
-EyeOnKeep		1.4.3	101051 101050	EyeOnKeep	SugaComa	4c644add-5991-49a0-ad77-6b91a5ffee42
+EyeOnKeep		1.5.4	101050 101051	EyeOnKeep	SugaComa	4c644add-5991-49a0-ad77-6b91a5ffee42
 EyesOfTheUndaunted	15103	1.51.03	101051	Eyes of the Undaunted	xbutch	b22ade94-a817-47da-bc4f-cfa7e1dd25ff
 FancyActionBarPlus	21909	2.18.9	101050	Fancy Action Bar+	acastanza	922792c1-1d90-4415-ada5-c356757e857f
 FashionMount		1.1.2	101049 101050 101051	Fashion Mount	SugaComa	91a5e014-74ee-4d3b-a612-b2b05dd223d8
@@ -327,7 +327,7 @@ GroupUltimateReadyTracker	223	19	101051	Group ulti Tracker	DaveeMafiaa	6cd30839-
 GrumpysLarcenistTracker		1.1.0	101050	Grumpy's Larcenist Tracker	ethilin	247c8a28-fdfb-4ffc-9bb8-21c4fd1a01da
 GrumpysSimplePlayTimeConsole		1.0.4	101049 101050	Grumpy's Simple Playtime	ethilin	118c6c05-d955-4eff-b2de-a1e171ee1215
 GuildActivityTracker		4.2.2	101047	Guild Activity Tracker	Eldibabalo	f0873593-4222-438e-8d90-019fa403178b
-GuildMarket	330	GuildMarketDev-1.0.111-2026-12-28T205653	101051 101052	dev sandbox 7	clubwratt	982ca695-d9e5-4825-84f3-5ff2f5de785a
+GuildMarket	331	GuildMarket-1.0.112-2026-12-29T183434	101051 101052	Guild Market	clubwratt	f076557a-c4b7-4a9f-afb9-952e430dcdcc
 GuildMarketScannerDev	300	v1.3.0	101051	Tamriel Collections – Guild Market Scanner	MajesticMinxi	f419b0e2-e53c-4875-bcf2-5bf0e372218b
 GuildNameTicker		GuildNameTicker-0.5.0-2026-10-17T152007	101050	Guild Name Ticker	clubwratt	cfca5ccd-3799-4e8b-9607-99f4f175a2df
 GuildSalesJournal		0.2.26	101049 101050	GuildSalesJournal	SugaComa	13c6152d-1296-46e6-8b14-b42b77bb68df
@@ -379,7 +379,7 @@ KhajiitFengShui	137	1.3.7	101050 101051	Khajiit Feng Shui	Dack.Janiels	cae51d07-
 KhajiitVoice		4.2	101049	Speak Like Khajiit	YFNatey	8edcdae2-d71b-4fb8-b99c-7d1fca55bfb2
 KillCount	3100	new	101049 101050	Kill Count	Dreadazar	29b689fc-d75c-432c-adfa-691d46ddf847
 KillFeedSeparator	170	k1	101050 101051	PixelKillFeed	j3ss.	93d373d0-4c20-41d3-b820-fc9f99d6f969
-LastRites	10117	1.1.17	101050 101051	Last Rites	SugaComa	e5420ffd-20f0-4b92-b30a-d74e81cd5e28
+LastRites	10202	1.2.2	101050 101051	Last Rites	SugaComa	e5420ffd-20f0-4b92-b30a-d74e81cd5e28
 LazyAlchemyLearner	116.1	4	101051 101052	Beta Dolg Alch	Dolgubon	2711aec8-a92b-4dae-97c9-096e8d72bf16
 LazyConfirm		1.0.4	101045 101046	Lazy Confirm (and delete)	Dolgubon	8fbbe7ae-8178-4e35-9755-3cafefd42095
 LazyConfirmPatch	100	LazyConfirmPatch-0.1.0-2026-11-24T163208	101050 101051	Lazy Confirm (Patch)	clubwratt	a2a9a715-4e28-49e9-9b50-446b33917287
@@ -459,7 +459,7 @@ LibTextFilter	13	1.0.7	101045 101046	LibTextFilter	sirinsidiator	e2dbb014-9ae4-4
 LibTextFormat	019	0.1.9	101050 101051	LibTextFormat	saranicole1980	cec7b602-5dc0-4af0-a949-cd5483dc7329
 LibTraitResearch	105	1.05	101049 101050	LibTraitResearch	Delte	deb4d4a9-52ea-4c0d-b446-dbcf31a7d437
 LibUndauntedPledges	102020	1.2.2	101046 101047	LibUndauntedPledges	code65536	9a183ede-4e80-4f0b-bf0c-13843831d603
-LibUser562	51	5.7	101048 101049 101050 101051	LibUser562	user562x	18ff75b0-417f-4d65-99dc-c7f5a842ee73
+LibUser562	55	6.1	101048 101049 101050 101051	LibUser562	user562x	18ff75b0-417f-4d65-99dc-c7f5a842ee73
 LibVotansAddonList	11001	1.10.1	101051 101052	Votan's Addon List	votan73	e0ba98a7-7f17-4c46-8ef2-b2dfc1a2f1e1
 LibZone	0901	9.01	101051 101052	LibZone	Baertram_ESOUI	271c1d87-b92b-4c7e-b1c6-199f8a56c776
 LiveAchiever		1.0.7	101048 101049	LiveAchiever	tomkolp	25add1be-e5d5-4983-be9d-98b3739bd22c
@@ -468,7 +468,7 @@ LiveBuffUptime2		2.4.20	101051	Testo	FiNk3F13	937915ef-c930-46a4-ad1d-baf147c74e
 Loadout	10001	1.0.1	101051	Loadout	TheGreyWolf98	b25439ca-4262-4d71-940e-8b5db7507286
 LootLog		0.7.20	101047	Loot Log	ReliktKoala	d527acdc-07b2-453a-9519-d34261e02e5c
 LoreBooks	96	96	101045 101046	Lorebooks	Sharlikran	d324f223-1cd9-40d2-8e37-8cf302dde557
-LoreLibrary	01000151	1.0.151	101051 101050	Lore Book Locations	Shinni42	ca0d62e7-58ab-4ea4-9729-f139cb28a64d
+LoreLibrary	01000152	1.0.152	101051 101050	Lore Book Locations	Shinni42	ca0d62e7-58ab-4ea4-9729-f139cb28a64d
 LoreTooltips		1.0.1	101049	LoreTooltips	tomkolp	39fc7c26-2635-417b-b2e4-1a071c50d41d
 LucentLightningTimer	11	0.4.2	101052	Lucent	FiNk3F13	85e8d9ac-97a5-4f7f-ba9f-0d38fa8fd721
 LuiData	7232	7.2.3.2	101051 101052	LuiData	Dack.Janiels	9bb39b20-896b-4b23-a901-0c9d110edac7
@@ -614,10 +614,11 @@ PinAutoResizer		2025.05.29	101046	PinAutoResizer	Masteroshi430	f386385b-2805-472
 PinKiller	200004	2.4	101046	PinKiller	Shinni42	b141aa03-f456-45eb-b8b9-eee57c6d78d9
 PixelAttributes	140	v1.2	101051 101052	PixelStats	j3ss.	301fd788-21a4-4ffe-af02-6e895bbe1537
 PixelBeacons	201	v2	101051 101052	BeamLightMarkers	j3ss.	69464318-77c1-482c-80d1-c0eddd358ceb
-PixelChatLog	210	v3	101050 101051	PixelChatLog	j3ss.	b2b59a7e-2213-4b59-9ccf-91b727c69da6
+PixelChatLog	230	v4	101050 101051	PixelChatLog	j3ss.	b2b59a7e-2213-4b59-9ccf-91b727c69da6
 PixelConvergence	110	v1	101051 101052	DarkCon Tracker	j3ss.	16279d31-4e3f-4df3-8261-44f2a9f49b09
-PixelCyroLog	261	v1	101051 101052	PixelCyroLog	j3ss.	a7f16cc3-6e7b-4b4b-97b0-7b6f4a554765
+PixelCyroLog	281	v2	101051 101052	PixelCyroLog	j3ss.	a7f16cc3-6e7b-4b4b-97b0-7b6f4a554765
 PixelGroupBuffs	210	v3	101051 101052	PixelBuffs	j3ss.	e3b9e3c5-5966-4d5f-877f-84c638204516
+PixelGroupBuffsTracker2	20400	v1	101051 101052	PixelBuffTracker2.0	j3ss.	40638d3e-f9dd-4810-81e9-7c3b1fd368ee
 PixelGroupUlt	240	6	101051 101052	PixelGroup	j3ss.	0e69ab82-2aa3-470a-8ea7-c0dcb4ec93b1
 PixelKills	101	kd	101051 101052	PixelKD	j3ss.	7a5bf3fe-08e2-40a0-9e52-f9951708d44d
 PixelPullTimer	10100	v1.2	101051 101052	PixelPullTimer	j3ss.	2b255e4b-2bed-465d-bcd1-91da3df638d7
@@ -661,7 +662,7 @@ RearOpportunities	19	v0.0.19⁠	101051 101052	Rear Opportunities (ROA)	Technyc05
 Rebar	71	REBAR 4.0.0	101044	Rebar	Vixen_Hunny	1e6ecfd4-9947-49dc-9392-c5fab2256ab2
 ReconstructedGearFix	100	DevSandbox22-0.1.0-2026-12-27T185012	101051 101052	dev sandbox 22	clubwratt	a6e6821a-5566-4623-b0ce-e9619806dedb
 RecoveryTracker	1.0.0	1.6.1	101046	RecoveryTracker	Vixen_Hunny	c8397663-7bee-4e0b-89de-16dcf5c029d7
-RempBuildSheet	108	0.1.8	101051	Remp Build Sheet	RempTrommel	56ce655e-0675-4ba0-b305-6914dfe512c6
+RempBuildSheet	110	0.1.10	101051	Remp Build Sheet	RempTrommel	56ce655e-0675-4ba0-b305-6914dfe512c6
 RempCleanCompass	10001	1.0.1	101051	Remp Clean Compass	RempTrommel	c066437d-42eb-4850-a564-c71975802347
 RempExpressionsTest	21	1.0.1	101050 101051	Remp Emote Wheel	RempTrommel	3be6d19f-ade3-4be2-8c1a-aec1b5eeb23d
 RempFurnitureStock	509	0.5.9	101051	Remp Furniture Stock	RempTrommel	0f4cab92-6e08-41b7-a64c-1196ec0512a7
@@ -752,7 +753,7 @@ TargetInfo		1.2.5	101049 101050 101051	TargetInfo	SugaComa	a8908085-8223-4986-ac
 TauntAssist	6	0.1	101047	Taunt Assist	Cozy_Radish	443e6038-7baa-4e81-84fb-afe6cd3f92d6
 Tauntless	6	0.0.6	101050	Tauntless	hoellik	153e64a6-b621-4c91-b84a-c2ae48778142
 TeaAndToast		2.2.3	101049 101050	Tea and Toast	SugaComa	8394c641-1cb2-45f3-8b73-b6f424d6c630
-Tech	10305	1.0	101051	Tech	runthasht	3b9567f2-eef8-4995-b685-a52f69e23e44
+Tech	10400	1.01	101051	Tech	runthasht	3b9567f2-eef8-4995-b685-a52f69e23e44
 Test		1.0.5		test	sirinsidiator	081b2e52-b426-454f-9be3-3a9a4aa5678f
 TetsuArcanistCrux	10015	1.0.15	101050 101051	Tetsu's Arcanist Crux Tracker	Tetsurion	1f8d805e-a54a-4b23-b91b-e92bd4ac3488
 TetsuCombatHealerHelper	10903	1.9.3	101050 101051	Tetsu's Raid Lead Assistant development	Tetsurion	a9073aea-3308-48be-91d6-ecdc650b851e
@@ -802,7 +803,7 @@ ValknarrTheme	35	0.1.34	101049 101050	Valknarr Theme	valknarr	08a203b9-7317-4950
 ValknarrUIE	43	1.0.8	101049 101050	Valknarr UI	valknarr	2d43e3ed-9017-4e93-95f0-125ddf2d99fa
 VampireStageReminder_v2		2.1.4	101049 101050 101051	VampireStageReminder_v2	SugaComa	80e0a510-1882-45f4-9e0a-8ed6cdff9032
 VaultTracker	2	VT 1.3.0	101046	Vixy's Testing Grounds	Vixen_Hunny	ac8a5471-5c72-448f-86f0-1d33a74c88ae
-VCAP2	2204  ; Test build 5 - do not publish as stable	2.2.5	101049 101050	VCAP2	SugaComa	8c18ca98-8921-4bf3-b455-1d63b2f761e3
+VCAP2	20301	2.3.1	101050 101051	VCAP2	SugaComa	8c18ca98-8921-4bf3-b455-1d63b2f761e3
 VersesAndVisions		2025.05.28	101046	VersesAndVisions	Masteroshi430	e4f41108-4101-452e-8607-b469bc8eb4b0
 VerticalBuffsDebuffs		1.9	101048 101049 101050 101051	VerticalBuffsDebuffs	user562x	73d5304a-565a-4a9d-bd38-aa245219f955
 VerticalCooldown	2	1.0.1	101047 101051	VerticalCooldown	Hopthings	d74c35db-4fb7-408b-9636-36bcb00a113e
@@ -825,6 +826,7 @@ WhatsMyBuildAgain	005005004	5.0.5	101050	What's My Build Again	Eldibabalo	61ffae
 WheeWheel		0.0.5	101050 101051	Wheewheel	murphyx	6b001219-cfeb-4b80-b418-e3c7da481d73
 WhereIsIt		1.9	101048 101049 101050 101051	Where Is It?	user562x	45d919f9-f85b-4930-9348-94fe2e245f98
 WhichBar	1	1.0.0	101047 101051	WhichBar	Hopthings	01931420-b794-49a6-b4ae-4947d58a439d
+WhichStationMakesThis	1	1.0.0	101048	WSMT	Ellen-dar	a45214a3-20fe-4518-a516-b4c3ac3ff583
 WhispersBeyond		1.0.6	101046	Whispers Beyond	Volcano_Beetle	5aa01879-0f7a-42e6-a52d-979261f97cf1
 WizardsHelper	2	0.1.1	101051	Wizard's Helper	xbutch	9dcd2732-49fe-45f8-b46e-86b0f938505f
 WizardsWardrobe	402	0.4.2	101048	Wizard's Wardrobe	STUDLETON	645213de-645d-4170-a4d0-0ee977090114

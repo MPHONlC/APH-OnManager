@@ -1177,18 +1177,18 @@
    "version": "SnipersFriend-0.9.1-2026-12-17T024843"
   },
   "18ff75b0-417f-4d65-99dc-c7f5a842ee73/LibUser562": {
-   "addOnVersion": "51",
+   "addOnVersion": "55",
    "addonId": "18ff75b0-417f-4d65-99dc-c7f5a842ee73",
    "apiVersion": "101048 101049 101050 101051",
    "author": "user562x",
    "dependsOn": "",
-   "downloads": 6910,
+   "downloads": 7775,
    "folder": "LibUser562",
    "isLibrary": "true",
    "optionalDependsOn": "LibGroupBroadcast LibRadialMenu",
    "title": "LibUser562",
-   "updatedAt": 1798505727,
-   "version": "5.7"
+   "updatedAt": 1798599856,
+   "version": "6.1"
   },
   "1987390f-3dbd-407c-996d-aa3ef3ad9773/YeOldeInfos": {
    "addOnVersion": "202",
@@ -1455,6 +1455,20 @@
    "title": "Console Metrics",
    "updatedAt": 1794408387,
    "version": "14.0.0"
+  },
+  "1e80a18f-0f38-41db-878f-1f2f4e052525/AppearanceRoulette": {
+   "addOnVersion": "1",
+   "addonId": "1e80a18f-0f38-41db-878f-1f2f4e052525",
+   "apiVersion": "101048",
+   "author": "Ellen-dar",
+   "dependsOn": "",
+   "downloads": 0,
+   "folder": "AppearanceRoulette",
+   "isLibrary": "",
+   "optionalDependsOn": "",
+   "title": "A R",
+   "updatedAt": 1798605604,
+   "version": "1.0.0"
   },
   "1f42735d-8e9b-47ab-a1a7-f70de8bef493/BeyondTheMap": {
    "addOnVersion": "15100",
@@ -2955,18 +2969,18 @@
    "version": "2026.12.09.01.04"
   },
   "3b9567f2-eef8-4995-b685-a52f69e23e44/Tech": {
-   "addOnVersion": "10305",
+   "addOnVersion": "10400",
    "addonId": "3b9567f2-eef8-4995-b685-a52f69e23e44",
    "apiVersion": "101051",
    "author": "runthasht",
    "dependsOn": "LibHarvensAddonSettings",
-   "downloads": 12,
+   "downloads": 28,
    "folder": "Tech",
    "isLibrary": "",
    "optionalDependsOn": "LibGroupBroadcast",
    "title": "Tech",
-   "updatedAt": 1797951041,
-   "version": "1.0"
+   "updatedAt": 1798603381,
+   "version": "1.01"
   },
   "3be6d19f-ade3-4be2-8c1a-aec1b5eeb23d/RempExpressionsTest": {
    "addOnVersion": "21",
@@ -3121,6 +3135,20 @@
    "title": "Instant Add-On Browser",
    "updatedAt": 1796865769,
    "version": "InstantAddOnBrowser-1.0.0-2026-12-09T172236"
+  },
+  "40638d3e-f9dd-4810-81e9-7c3b1fd368ee/PixelGroupBuffsTracker2": {
+   "addOnVersion": "20400",
+   "addonId": "40638d3e-f9dd-4810-81e9-7c3b1fd368ee",
+   "apiVersion": "101051 101052",
+   "author": "j3ss.",
+   "dependsOn": "",
+   "downloads": 0,
+   "folder": "PixelGroupBuffsTracker2",
+   "isLibrary": "",
+   "optionalDependsOn": "",
+   "title": "PixelBuffTracker2.0",
+   "updatedAt": 1798599669,
+   "version": "v1"
   },
   "416eb892-aa32-4a10-8d1a-7ba7cf27cedf/PBsChatAssistant": {
    "addOnVersion": "",
@@ -3755,16 +3783,16 @@
   "4c644add-5991-49a0-ad77-6b91a5ffee42/EyeOnKeep": {
    "addOnVersion": "",
    "addonId": "4c644add-5991-49a0-ad77-6b91a5ffee42",
-   "apiVersion": "101051 101050",
+   "apiVersion": "101050 101051",
    "author": "SugaComa",
    "dependsOn": "",
-   "downloads": 6844,
+   "downloads": 7181,
    "folder": "EyeOnKeep",
    "isLibrary": "",
    "optionalDependsOn": "LibHarvensAddonSettings",
    "title": "EyeOnKeep",
-   "updatedAt": 1795446256,
-   "version": "1.4.3"
+   "updatedAt": 1798603298,
+   "version": "1.5.4"
   },
   "4cd1ecbb-8d25-48e5-a67e-28b408761f77/necroTracker": {
    "addOnVersion": "",
@@ -4187,18 +4215,18 @@
    "version": "Rahaaden1.0.7"
   },
   "56ce655e-0675-4ba0-b305-6914dfe512c6/RempBuildSheet": {
-   "addOnVersion": "108",
+   "addOnVersion": "110",
    "addonId": "56ce655e-0675-4ba0-b305-6914dfe512c6",
    "apiVersion": "101051",
    "author": "RempTrommel",
    "dependsOn": "",
-   "downloads": 7,
+   "downloads": 13,
    "folder": "RempBuildSheet",
    "isLibrary": "",
    "optionalDependsOn": "",
    "title": "Remp Build Sheet",
-   "updatedAt": 1798574349,
-   "version": "0.1.8"
+   "updatedAt": 1798606378,
+   "version": "0.1.10"
   },
   "56cfaf14-f344-4808-bed0-fa69138769fd/AtlasMiniMap": {
    "addOnVersion": "9",
@@ -5600,20 +5628,6 @@
    "updatedAt": 1778345486,
    "version": "v1.0.1"
   },
-  "77c01eec-9e9f-4239-bfab-2877be26aa32/CostumeDial": {
-   "addOnVersion": "1",
-   "addonId": "77c01eec-9e9f-4239-bfab-2877be26aa32",
-   "apiVersion": "101048",
-   "author": "Ellen-dar",
-   "dependsOn": "LibRadialMenu LibAddonMenu-2.0",
-   "downloads": 0,
-   "folder": "CostumeDial",
-   "isLibrary": "",
-   "optionalDependsOn": "",
-   "title": "CostumeDial",
-   "updatedAt": 1798540074,
-   "version": "1.0.0"
-  },
   "782c659c-1b9a-4e03-aaef-6526095363ad/ShouldIUlt": {
    "addOnVersion": "",
    "addonId": "782c659c-1b9a-4e03-aaef-6526095363ad",
@@ -5774,13 +5788,13 @@
    "apiVersion": "101048 101049 101050 101051",
    "author": "user562x",
    "dependsOn": "LibUser562>=46",
-   "downloads": 67,
+   "downloads": 70,
    "folder": "AllinOne",
    "isLibrary": "",
    "optionalDependsOn": "AutoConsume VerticalBuffsDebuffs",
    "title": "All In One",
-   "updatedAt": 1798591187,
-   "version": "26.6"
+   "updatedAt": 1798601396,
+   "version": "27"
   },
   "7b985ca5-bafc-42c9-be94-041c712725d9/MyExtras": {
    "addOnVersion": "",
@@ -6329,18 +6343,18 @@
    "version": "1.0.0"
   },
   "8a7b7ef0-1478-459d-ae13-2f2790e995e1/ESOAddonTesting": {
-   "addOnVersion": "28",
+   "addOnVersion": "3031",
    "addonId": "8a7b7ef0-1478-459d-ae13-2f2790e995e1",
    "apiVersion": "",
    "author": "xAkita-",
    "dependsOn": "LibHarvensAddonSettings",
-   "downloads": 36,
+   "downloads": 39,
    "folder": "ESOAddonTesting",
    "isLibrary": "",
    "optionalDependsOn": "",
    "title": "TestingStuff",
-   "updatedAt": 1798591653,
-   "version": "0.1.28"
+   "updatedAt": 1798593795,
+   "version": "2026.12.30.30.1"
   },
   "8ac74138-bfc3-481a-9baf-7e2cdbca36a0/AutoMasterWrits": {
    "addOnVersion": "15103",
@@ -6413,18 +6427,18 @@
    "version": "1.0.0"
   },
   "8c18ca98-8921-4bf3-b455-1d63b2f761e3/VCAP2": {
-   "addOnVersion": "2204  ; Test build 5 - do not publish as stable",
+   "addOnVersion": "20301",
    "addonId": "8c18ca98-8921-4bf3-b455-1d63b2f761e3",
-   "apiVersion": "101049 101050",
+   "apiVersion": "101050 101051",
    "author": "SugaComa",
    "dependsOn": "",
-   "downloads": 52,
+   "downloads": 70,
    "folder": "VCAP2",
    "isLibrary": "false",
    "optionalDependsOn": "LibHarvensAddonSettings",
    "title": "VCAP2",
-   "updatedAt": 1784490464,
-   "version": "2.2.5"
+   "updatedAt": 1798596405,
+   "version": "2.3.1"
   },
   "8c834a42-03cd-4110-8b81-7847f13944b6/TorigaCam": {
    "addOnVersion": "",
@@ -7113,18 +7127,18 @@
    "version": "SatchelExchange-0.17.0-2026-12-26T165203"
   },
   "982ca695-d9e5-4825-84f3-5ff2f5de785a/GuildMarket": {
-   "addOnVersion": "330",
+   "addOnVersion": "331",
    "addonId": "982ca695-d9e5-4825-84f3-5ff2f5de785a",
    "apiVersion": "101051 101052",
    "author": "clubwratt",
    "dependsOn": "SmartTrader ShoppingList LibSalesHistory>=2",
-   "downloads": 144,
+   "downloads": 145,
    "folder": "GuildMarket",
    "isLibrary": "",
    "optionalDependsOn": "LibConsoleLogger TSCPriceFetcher2 LibRadialMenu",
    "title": "dev sandbox 7",
-   "updatedAt": 1798520225,
-   "version": "GuildMarketDev-1.0.111-2026-12-28T205653"
+   "updatedAt": 1798597999,
+   "version": "GuildMarketDev-1.0.112-2026-12-29T183307"
   },
   "989b1df5-3c15-479c-b13d-a42ed8b45214/CombatRecap": {
    "addOnVersion": "9",
@@ -7622,13 +7636,13 @@
    "apiVersion": "101051",
    "author": "MaxxData",
    "dependsOn": "LibHarvensAddonSettings",
-   "downloads": 11,
+   "downloads": 14,
    "folder": "!Maxxessibility",
    "isLibrary": "",
    "optionalDependsOn": "",
    "title": "!Maxxessibility",
-   "updatedAt": 1798510928,
-   "version": "0.4.0"
+   "updatedAt": 1798599649,
+   "version": "0.5.1"
   },
   "a31e5f3e-6209-4f6c-9a2f-bac71a9a3af3/ThisOneTeaches": {
    "addOnVersion": "",
@@ -7685,6 +7699,20 @@
    "title": "Tamriel Hello",
    "updatedAt": 1794176139,
    "version": "0.1.0"
+  },
+  "a45214a3-20fe-4518-a516-b4c3ac3ff583/WhichStationMakesThis": {
+   "addOnVersion": "1",
+   "addonId": "a45214a3-20fe-4518-a516-b4c3ac3ff583",
+   "apiVersion": "101048",
+   "author": "Ellen-dar",
+   "dependsOn": "",
+   "downloads": 0,
+   "folder": "WhichStationMakesThis",
+   "isLibrary": "false",
+   "optionalDependsOn": "",
+   "title": "WSMT",
+   "updatedAt": 1798606868,
+   "version": "1.0.0"
   },
   "a453b6d3-5eb9-42cb-812d-605c297e8e87/PvPUA": {
    "addOnVersion": "",
@@ -7813,18 +7841,18 @@
    "version": "1.0.3"
   },
   "a7f16cc3-6e7b-4b4b-97b0-7b6f4a554765/PixelCyroLog": {
-   "addOnVersion": "261",
+   "addOnVersion": "281",
    "addonId": "a7f16cc3-6e7b-4b4b-97b0-7b6f4a554765",
    "apiVersion": "101051 101052",
    "author": "j3ss.",
    "dependsOn": "",
-   "downloads": 2,
+   "downloads": 4,
    "folder": "PixelCyroLog",
    "isLibrary": "",
    "optionalDependsOn": "LibHarvensAddonSettings LibVotans",
    "title": "PixelCyroLog",
-   "updatedAt": 1798529101,
-   "version": "v1"
+   "updatedAt": 1798597956,
+   "version": "v2"
   },
   "a847021b-2ae6-4d43-81a4-9a8f3985f8b8/TamrielTextStudio": {
    "addOnVersion": "",
@@ -8401,18 +8429,18 @@
    "version": "1.0"
   },
   "b2b59a7e-2213-4b59-9ccf-91b727c69da6/PixelChatLog": {
-   "addOnVersion": "210",
+   "addOnVersion": "230",
    "addonId": "b2b59a7e-2213-4b59-9ccf-91b727c69da6",
    "apiVersion": "101050 101051",
    "author": "j3ss.",
    "dependsOn": "",
-   "downloads": 3,
+   "downloads": 4,
    "folder": "PixelChatLog",
    "isLibrary": "",
    "optionalDependsOn": "LibHarvensAddonSettings LibAddonMenu-2.0>=32 KillFeedSeparator",
    "title": "PixelChatLog",
-   "updatedAt": 1798587503,
-   "version": "v3"
+   "updatedAt": 1798596888,
+   "version": "v4"
   },
   "b2c26533-74fd-43e9-9eed-70c5380ec0b3/EsoAR": {
    "addOnVersion": "162",
@@ -9437,18 +9465,18 @@
    "version": "4.2 - Online logs hotfix"
   },
   "ca0d62e7-58ab-4ea4-9729-f139cb28a64d/LoreLibrary": {
-   "addOnVersion": "01000151",
+   "addOnVersion": "01000152",
    "addonId": "ca0d62e7-58ab-4ea4-9729-f139cb28a64d",
    "apiVersion": "101051 101050",
    "author": "Shinni42",
    "dependsOn": "LibHarvensAddonSettings",
-   "downloads": 30832,
+   "downloads": 31116,
    "folder": "LoreLibrary",
    "isLibrary": "",
    "optionalDependsOn": "MiniMap VotansMiniMap AUI LibHarvensAddonSettings",
    "title": "Lore Book Locations",
-   "updatedAt": 1798516815,
-   "version": "1.0.151"
+   "updatedAt": 1798603216,
+   "version": "1.0.152"
   },
   "cae51d07-5b11-4feb-ab79-11e17ca47dca/KhajiitFengShui": {
    "addOnVersion": "137",
@@ -10179,18 +10207,18 @@
    "version": "0.1.2"
   },
   "da37ddee-0a3a-403e-aee9-d45c9af8a488/DiabloFramesConsole": {
-   "addOnVersion": "8",
+   "addOnVersion": "9",
    "addonId": "da37ddee-0a3a-403e-aee9-d45c9af8a488",
    "apiVersion": "101051 101052",
    "author": "RagePhoenix96",
    "dependsOn": "LibHarvensAddonSettings>=20008",
-   "downloads": 330,
+   "downloads": 369,
    "folder": "DiabloFramesConsole",
    "isLibrary": "",
    "optionalDependsOn": "",
    "title": "Diablo Frames Action Bar Console",
-   "updatedAt": 1798500556,
-   "version": "0.1.7"
+   "updatedAt": 1798597373,
+   "version": "0.1.8"
   },
   "da61ba59-9a71-4945-9af6-c39f6b8fa393/LazyOverlandChallenger": {
    "addOnVersion": "",
@@ -10753,18 +10781,18 @@
    "version": "v1"
   },
   "e5420ffd-20f0-4b92-b30a-d74e81cd5e28/LastRites": {
-   "addOnVersion": "10117",
+   "addOnVersion": "10202",
    "addonId": "e5420ffd-20f0-4b92-b30a-d74e81cd5e28",
    "apiVersion": "101050 101051",
    "author": "SugaComa",
    "dependsOn": "",
-   "downloads": 38,
+   "downloads": 43,
    "folder": "LastRites",
    "isLibrary": "False",
    "optionalDependsOn": "LibHarvensAddonSettings",
    "title": "Last Rites",
-   "updatedAt": 1797882540,
-   "version": "1.1.17"
+   "updatedAt": 1798599186,
+   "version": "1.2.2"
   },
   "e54271d9-a6d8-4004-8e2a-6f8ddb3a4045/LibGPS": {
    "addOnVersion": "73",
@@ -11355,18 +11383,18 @@
    "version": "1.3.1"
   },
   "f076557a-c4b7-4a9f-afb9-952e430dcdcc/GuildMarket": {
-   "addOnVersion": "325",
+   "addOnVersion": "331",
    "addonId": "f076557a-c4b7-4a9f-afb9-952e430dcdcc",
    "apiVersion": "101051 101052",
    "author": "clubwratt",
    "dependsOn": "SmartTrader ShoppingList LibSalesHistory>=2",
-   "downloads": 76,
+   "downloads": 112,
    "folder": "GuildMarket",
    "isLibrary": "",
    "optionalDependsOn": "LibConsoleLogger TSCPriceFetcher2 LibRadialMenu",
    "title": "Guild Market",
-   "updatedAt": 1798332551,
-   "version": "GuildMarket-1.0.106-2026-12-26T164855"
+   "updatedAt": 1798598089,
+   "version": "GuildMarket-1.0.112-2026-12-29T183434"
   },
   "f0873593-4222-438e-8d90-019fa403178b/GuildActivityTracker": {
    "addOnVersion": "",
@@ -12618,7 +12646,7 @@
    "folders": [
     "LibUser562"
    ],
-   "version": "5.7"
+   "version": "6.1"
   },
   "1987390f-3dbd-407c-996d-aa3ef3ad9773": {
    "folders": [
@@ -12727,6 +12755,12 @@
     "ConsoleMetrics"
    ],
    "version": "14.0.0"
+  },
+  "1e80a18f-0f38-41db-878f-1f2f4e052525": {
+   "folders": [
+    "AppearanceRoulette"
+   ],
+   "version": "1.0.0"
   },
   "1f42735d-8e9b-47ab-a1a7-f70de8bef493": {
    "folders": [
@@ -13298,7 +13332,7 @@
   },
   "384135b6-4bca-4589-8b05-ebf91afd43ee": {
    "folders": [],
-   "version": "0.0.627"
+   "version": "0.0.628"
   },
   "3880ed7f-304b-4af0-a403-83a982df9091": {
    "folders": [
@@ -13382,7 +13416,7 @@
    "folders": [
     "Tech"
    ],
-   "version": "1.0"
+   "version": "1.01"
   },
   "3be6d19f-ade3-4be2-8c1a-aec1b5eeb23d": {
    "folders": [
@@ -13454,6 +13488,12 @@
     "InstantAddOnBrowser"
    ],
    "version": "InstantAddOnBrowser-1.0.0-2026-12-09T172236"
+  },
+  "40638d3e-f9dd-4810-81e9-7c3b1fd368ee": {
+   "folders": [
+    "PixelGroupBuffsTracker2"
+   ],
+   "version": "v1"
   },
   "416eb892-aa32-4a10-8d1a-7ba7cf27cedf": {
    "folders": [
@@ -13704,7 +13744,7 @@
    "folders": [
     "EyeOnKeep"
    ],
-   "version": "1.4.3"
+   "version": "1.5.4"
   },
   "4cd1ecbb-8d25-48e5-a67e-28b408761f77": {
    "folders": [
@@ -13903,7 +13943,7 @@
    "folders": [
     "RempBuildSheet"
    ],
-   "version": "0.1.8"
+   "version": "0.1.10"
   },
   "56cfaf14-f344-4808-bed0-fa69138769fd": {
    "folders": [
@@ -14522,12 +14562,6 @@
    "folders": [],
    "version": "1.1.2"
   },
-  "77c01eec-9e9f-4239-bfab-2877be26aa32": {
-   "folders": [
-    "CostumeDial"
-   ],
-   "version": "1.0.0"
-  },
   "782c659c-1b9a-4e03-aaef-6526095363ad": {
    "folders": [
     "ShouldIUlt"
@@ -14599,7 +14633,7 @@
    "folders": [
     "AllinOne"
    ],
-   "version": "26.6"
+   "version": "27"
   },
   "7c18ff01-65ca-424a-9797-987227ea3ac6": {
    "folders": [
@@ -14833,7 +14867,7 @@
    "folders": [
     "ESOAddonTesting"
    ],
-   "version": "0.1.28"
+   "version": "2026.12.30.30.1"
   },
   "8ac74138-bfc3-481a-9baf-7e2cdbca36a0": {
    "folders": [
@@ -14870,7 +14904,7 @@
    "folders": [
     "VCAP2"
    ],
-   "version": "2.2.5"
+   "version": "2.3.1"
   },
   "8c264217-f547-488b-ad19-55ac23a45e88": {
    "folders": [],
@@ -15183,7 +15217,7 @@
    "folders": [
     "GuildMarket"
    ],
-   "version": "GuildMarketDev-1.0.111-2026-12-28T205653"
+   "version": "GuildMarketDev-1.0.112-2026-12-29T183307"
   },
   "989b1df5-3c15-479c-b13d-a42ed8b45214": {
    "folders": [
@@ -15400,7 +15434,7 @@
    "folders": [
     "!Maxxessibility"
    ],
-   "version": "0.4.0"
+   "version": "0.5.1"
   },
   "a31e5f3e-6209-4f6c-9a2f-bac71a9a3af3": {
    "folders": [
@@ -15429,6 +15463,12 @@
   "a4490c0b-51bc-45bf-821f-acbbb21832a4": {
    "folders": [],
    "version": "0.0.3"
+  },
+  "a45214a3-20fe-4518-a516-b4c3ac3ff583": {
+   "folders": [
+    "WhichStationMakesThis"
+   ],
+   "version": "1.0.0"
   },
   "a453b6d3-5eb9-42cb-812d-605c297e8e87": {
    "folders": [
@@ -15489,7 +15529,7 @@
    "folders": [
     "PixelCyroLog"
    ],
-   "version": "v1"
+   "version": "v2"
   },
   "a847021b-2ae6-4d43-81a4-9a8f3985f8b8": {
    "folders": [
@@ -15731,7 +15771,7 @@
    "folders": [
     "PixelChatLog"
    ],
-   "version": "v3"
+   "version": "v4"
   },
   "b2c26533-74fd-43e9-9eed-70c5380ec0b3": {
    "folders": [
@@ -16183,7 +16223,7 @@
    "folders": [
     "LoreLibrary"
    ],
-   "version": "1.0.151"
+   "version": "1.0.152"
   },
   "cae51d07-5b11-4feb-ab79-11e17ca47dca": {
    "folders": [
@@ -16511,7 +16551,7 @@
    "folders": [
     "DiabloFramesConsole"
    ],
-   "version": "0.1.7"
+   "version": "0.1.8"
   },
   "da61ba59-9a71-4945-9af6-c39f6b8fa393": {
    "folders": [
@@ -16773,7 +16813,7 @@
    "folders": [
     "LastRites"
    ],
-   "version": "1.1.17"
+   "version": "1.2.2"
   },
   "e54271d9-a6d8-4004-8e2a-6f8ddb3a4045": {
    "folders": [
@@ -17045,7 +17085,7 @@
    "folders": [
     "GuildMarket"
    ],
-   "version": "GuildMarket-1.0.106-2026-12-26T164855"
+   "version": "GuildMarket-1.0.112-2026-12-29T183434"
   },
   "f0873593-4222-438e-8d90-019fa403178b": {
    "folders": [
