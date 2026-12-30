@@ -48,7 +48,7 @@ AldrensWorldEvents		0.4.4	101050	Aldrens World Events	Rhyojaan	1314f50c-ef2d-47b
 AlduinRotation	5	0.3.0	101051 101052	Rot	FiNk3F13	924e8e80-0bf4-4f2e-b53e-f2fcf640d685
 AlkoshSynergyTracker	10	1.01.9	101050	Alkosh Timer	Eldibabalo	e1b107d5-082e-4ed1-9cfc-81b9a42e0528
 AllAP		1.3.3	101046	AllAP	Ace.r	c0c82f16-9b5b-4707-bf96-be0f3c78a77a
-AllinOne		26.5	101048 101049 101050 101051	All In One	user562x	7b985ca5-bafc-42c9-be94-041c712725d9
+AllinOne		26.6	101048 101049 101050 101051	All In One	user562x	7b985ca5-bafc-42c9-be94-041c712725d9
 AllInventories	120	AllInventories-0.3.18-2026-12-17T215332	101051 101052	All Inventories	clubwratt	2b0de121-1291-4256-8a2d-8f764aa7e71c
 AlreadyListed	101	1.1	101050	AlreadyListed	svammy	66e34000-1a7c-4b71-9c6b-18742fa714c5
 AltAttributes	2100	v1	101050	Alternative Attribute Bars (PS5)	j.hhh	e522328f-332e-4144-96c3-273d59d58ab6
@@ -237,7 +237,7 @@ EnemyAttackChat	100	1.0.0	101051	EnemyAttackChat	Melancholy	30d07693-5e4b-4f11-8
 EnemyNegateWarning		0.1.12	101050	Test addon	Copper0	0633023c-b987-4b33-ba10-4437f11b6efd
 ESO_BuildForge	400	v4.0.1	101050 101051	ESO_BuildForge	SremmurdDex	3ea08b32-8d76-48a9-8c15-7f6867883984
 ESO_UA_GoA_Console	2000100	2.0.1	101051 101052	GoA ESO UA	RSmichyk	82e86afe-2e1f-4703-954f-5717c4dd9ac5
-ESOAddonTesting	24	0.1.24		TestingStuff	xAkita-	8a7b7ef0-1478-459d-ae13-2f2790e995e1
+ESOAddonTesting	28	0.1.28		TestingStuff	xAkita-	8a7b7ef0-1478-459d-ae13-2f2790e995e1
 EsoAR	162	1.2	101050 101049	arabic 2	Lofand	b2c26533-74fd-43e9-9eed-70c5380ec0b3
 Esoar		3212	101044	EsoAR	Lofand	6aa72f53-f802-446b-9be4-55671bec2726
 ESOAssistant	10008	1.0.8	101048 101049	ESO Assistant by ESO-hub.com	ESO-Hub	3b053cc9-5963-4eb9-96b7-de3d29a5fa8b
@@ -305,7 +305,7 @@ GCDMonitor	20001	2.01	101049 101050	Global Cooldown Monitor Revised	CaffeinatedM
 GearTracker	204	1.10	101051	GearTracker	thewizadt	fa5da270-ccfe-454b-ba19-4599992e272a
 GildedUI		0.2.46	101050 101051	Gilded UI	Fluazinam	5dce8bc1-61a1-4273-a23e-f74372f36b40
 GoldLedger	8	1.5.1	101050	Gold Ledger	Eldibabalo	53c19565-2bb9-4872-a40f-90825e736a2f
-GoldNation		1.2.4.8		Gold Nation	SvlphvryVoid	a168ff84-818b-4e00-9168-0c0c80a6d5af
+GoldNation		1.2.5.1		Gold Nation	SvlphvryVoid	a168ff84-818b-4e00-9168-0c0c80a6d5af
 GoldStandard		v1.9	101050	Gold Standard	m1lkst3ak	07abcedb-fa80-4064-afa8-408641a6e79e
 gorethiefTracker		1.1.4	101051	Gorethief Tracker	codeWarrior82	6077d87d-fafc-431b-9380-f25348d7b430
 GoronDev		0.0.2	101047 101048	Goron Dev	goron_spice	4ff8232a-3b96-4a66-8401-dad48e8b5301
@@ -378,7 +378,7 @@ KDRTracker		1	101050 101051	DaveeKDR	DaveeMafiaa	84fad8c0-9712-446a-9fff-e8bf44a
 KhajiitFengShui	137	1.3.7	101050 101051	Khajiit Feng Shui	Dack.Janiels	cae51d07-5b11-4feb-ab79-11e17ca47dca
 KhajiitVoice		4.2	101049	Speak Like Khajiit	YFNatey	8edcdae2-d71b-4fb8-b99c-7d1fca55bfb2
 KillCount	3100	new	101049 101050	Kill Count	Dreadazar	29b689fc-d75c-432c-adfa-691d46ddf847
-KillFeedSeparator	160	1x	101050 101051	PixelKillFeed	j3ss.	93d373d0-4c20-41d3-b820-fc9f99d6f969
+KillFeedSeparator	170	k1	101050 101051	PixelKillFeed	j3ss.	93d373d0-4c20-41d3-b820-fc9f99d6f969
 LastRites	10117	1.1.17	101050 101051	Last Rites	SugaComa	e5420ffd-20f0-4b92-b30a-d74e81cd5e28
 LazyAlchemyLearner	116.1	4	101051 101052	Beta Dolg Alch	Dolgubon	2711aec8-a92b-4dae-97c9-096e8d72bf16
 LazyConfirm		1.0.4	101045 101046	Lazy Confirm (and delete)	Dolgubon	8fbbe7ae-8178-4e35-9755-3cafefd42095
@@ -614,13 +614,13 @@ PinAutoResizer		2025.05.29	101046	PinAutoResizer	Masteroshi430	f386385b-2805-472
 PinKiller	200004	2.4	101046	PinKiller	Shinni42	b141aa03-f456-45eb-b8b9-eee57c6d78d9
 PixelAttributes	140	v1.2	101051 101052	PixelStats	j3ss.	301fd788-21a4-4ffe-af02-6e895bbe1537
 PixelBeacons	201	v2	101051 101052	BeamLightMarkers	j3ss.	69464318-77c1-482c-80d1-c0eddd358ceb
-PixelChatLog	140	x1	101050 101051	PixelChatLog	j3ss.	b2b59a7e-2213-4b59-9ccf-91b727c69da6
+PixelChatLog	210	v3	101050 101051	PixelChatLog	j3ss.	b2b59a7e-2213-4b59-9ccf-91b727c69da6
 PixelConvergence	110	v1	101051 101052	DarkCon Tracker	j3ss.	16279d31-4e3f-4df3-8261-44f2a9f49b09
 PixelCyroLog	261	v1	101051 101052	PixelCyroLog	j3ss.	a7f16cc3-6e7b-4b4b-97b0-7b6f4a554765
 PixelGroupBuffs	210	v3	101051 101052	PixelBuffs	j3ss.	e3b9e3c5-5966-4d5f-877f-84c638204516
 PixelGroupUlt	240	6	101051 101052	PixelGroup	j3ss.	0e69ab82-2aa3-470a-8ea7-c0dcb4ec93b1
 PixelKills	101	kd	101051 101052	PixelKD	j3ss.	7a5bf3fe-08e2-40a0-9e52-f9951708d44d
-PixelPullTimer	10000	v1.	101051 101052	PixelPullTimer	j3ss.	2b255e4b-2bed-465d-bcd1-91da3df638d7
+PixelPullTimer	10100	v1.2	101051 101052	PixelPullTimer	j3ss.	2b255e4b-2bed-465d-bcd1-91da3df638d7
 PixelSkills	6	v3	101051 101052	PixelSkillBar	j3ss.	d3f1275d-0be6-41ef-829b-1a663a97e036
 PixelSquad	150	v2	101050 101051	CuteGroupTools	j3ss.	7db131f2-54fc-4e33-b409-cacb63c02213
 PixelUltBorder	130	v2	101050 101051	UltBorderCustomizer	j3ss.	136e5ee9-5fe9-4d17-bbfa-141dccb72622
@@ -648,7 +648,7 @@ QAutoConfirm	1	1.0 Stable	101046	QAutoConfirm	Synkronist	9b9ff236-58fe-4815-8f7c
 QuestMover		51.03	101051	Quest Mover	Gamer_sa22	9a439c8a-322c-472e-99f9-e05a6f76532b
 queueNextWrit	300	3	101051 101052	queueNextWrit	Dack.Janiels	2ea327f5-7b87-49e2-a306-9e7ce0021db9
 QuickGroupTools	10000	0.1	101051 101052	quickgrouptools	BLKx777	73b1d543-0759-43e6-bfee-582ba5623de3
-RagsToRiches		1.6.4	101050 101051	Rags To Riches	SugaComa	67c87375-bbf1-4841-933b-9beec7f88155
+RagsToRiches		1.7.2	101050 101051	Rags To Riches	SugaComa	67c87375-bbf1-4841-933b-9beec7f88155
 RainbowAOE		0.1.3	101050	Rainbow AOE	Alpha-AC	f74afae1-50fc-4e7f-8883-573992187a63
 rallyingCryTracker		1.1.1	101051	Rallying Cry Tracker	codeWarrior82	cec19621-d3f2-4b43-b391-5d028918cfb4
 RanckorsBaggage	3.1.2	3.1.1	101050	Ranckor's Baggage	Ranckor90	a17836b4-17ec-478f-91a6-f0c59e123e2a

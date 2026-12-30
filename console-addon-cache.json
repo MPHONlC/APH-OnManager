@@ -2087,18 +2087,18 @@
    "version": "AllInventories-0.3.18-2026-12-17T215332"
   },
   "2b255e4b-2bed-465d-bcd1-91da3df638d7/PixelPullTimer": {
-   "addOnVersion": "10000",
+   "addOnVersion": "10100",
    "addonId": "2b255e4b-2bed-465d-bcd1-91da3df638d7",
    "apiVersion": "101051 101052",
    "author": "j3ss.",
    "dependsOn": "",
-   "downloads": 2,
+   "downloads": 6,
    "folder": "PixelPullTimer",
    "isLibrary": "",
    "optionalDependsOn": "LibVotans LibHarvensAddonSettings",
    "title": "PixelPullTimer",
-   "updatedAt": 1798442914,
-   "version": "v1."
+   "updatedAt": 1798587630,
+   "version": "v1.2"
   },
   "2b591c30-b518-46da-978a-c1a788963735/FurnitureFinder": {
    "addOnVersion": "3",
@@ -4948,13 +4948,13 @@
    "apiVersion": "101050 101051",
    "author": "SugaComa",
    "dependsOn": "",
-   "downloads": 3446,
+   "downloads": 3551,
    "folder": "RagsToRiches",
    "isLibrary": "",
    "optionalDependsOn": "LibHarvensAddonSettings",
    "title": "Rags To Riches",
-   "updatedAt": 1794990390,
-   "version": "1.6.4"
+   "updatedAt": 1798588941,
+   "version": "1.7.2"
   },
   "68111c3f-410f-4318-b9ec-582b8c68c374/LibNotification": {
    "addOnVersion": "15",
@@ -5774,13 +5774,13 @@
    "apiVersion": "101048 101049 101050 101051",
    "author": "user562x",
    "dependsOn": "LibUser562>=46",
-   "downloads": 66,
+   "downloads": 67,
    "folder": "AllinOne",
    "isLibrary": "",
    "optionalDependsOn": "AutoConsume VerticalBuffsDebuffs",
    "title": "All In One",
-   "updatedAt": 1798521788,
-   "version": "26.5"
+   "updatedAt": 1798591187,
+   "version": "26.6"
   },
   "7b985ca5-bafc-42c9-be94-041c712725d9/MyExtras": {
    "addOnVersion": "",
@@ -6329,18 +6329,18 @@
    "version": "1.0.0"
   },
   "8a7b7ef0-1478-459d-ae13-2f2790e995e1/ESOAddonTesting": {
-   "addOnVersion": "24",
+   "addOnVersion": "28",
    "addonId": "8a7b7ef0-1478-459d-ae13-2f2790e995e1",
    "apiVersion": "",
    "author": "xAkita-",
    "dependsOn": "LibHarvensAddonSettings",
-   "downloads": 26,
+   "downloads": 36,
    "folder": "ESOAddonTesting",
    "isLibrary": "",
    "optionalDependsOn": "",
    "title": "TestingStuff",
-   "updatedAt": 1798546288,
-   "version": "0.1.24"
+   "updatedAt": 1798591653,
+   "version": "0.1.28"
   },
   "8ac74138-bfc3-481a-9baf-7e2cdbca36a0/AutoMasterWrits": {
    "addOnVersion": "15103",
@@ -6931,18 +6931,18 @@
    "version": "NewMapPins 6"
   },
   "93d373d0-4c20-41d3-b820-fc9f99d6f969/KillFeedSeparator": {
-   "addOnVersion": "160",
+   "addOnVersion": "170",
    "addonId": "93d373d0-4c20-41d3-b820-fc9f99d6f969",
    "apiVersion": "101050 101051",
    "author": "j3ss.",
    "dependsOn": "",
-   "downloads": 3,
+   "downloads": 5,
    "folder": "KillFeedSeparator",
    "isLibrary": "",
    "optionalDependsOn": "LibAddonMenu-2.0 LibHarvensAddonSettings",
    "title": "PixelKillFeed",
-   "updatedAt": 1798531307,
-   "version": "1x"
+   "updatedAt": 1798586917,
+   "version": "k1"
   },
   "949980bd-b411-4102-82d7-4e64ba17bc3a/CraftMaterialAssistant": {
    "addOnVersion": "",
@@ -7510,13 +7510,13 @@
    "apiVersion": "",
    "author": "SvlphvryVoid",
    "dependsOn": "LibAddonMenu-2.0",
-   "downloads": 38,
+   "downloads": 44,
    "folder": "GoldNation",
    "isLibrary": "",
    "optionalDependsOn": "",
    "title": "Gold Nation",
-   "updatedAt": 1798416203,
-   "version": "1.2.4.8"
+   "updatedAt": 1798582147,
+   "version": "1.2.5.1"
   },
   "a17836b4-17ec-478f-91a6-f0c59e123e2a/RanckorsBaggage": {
    "addOnVersion": "3.1.2",
@@ -8401,18 +8401,18 @@
    "version": "1.0"
   },
   "b2b59a7e-2213-4b59-9ccf-91b727c69da6/PixelChatLog": {
-   "addOnVersion": "140",
+   "addOnVersion": "210",
    "addonId": "b2b59a7e-2213-4b59-9ccf-91b727c69da6",
    "apiVersion": "101050 101051",
    "author": "j3ss.",
    "dependsOn": "",
-   "downloads": 1,
+   "downloads": 3,
    "folder": "PixelChatLog",
    "isLibrary": "",
    "optionalDependsOn": "LibHarvensAddonSettings LibAddonMenu-2.0>=32 KillFeedSeparator",
    "title": "PixelChatLog",
-   "updatedAt": 1798538419,
-   "version": "x1"
+   "updatedAt": 1798587503,
+   "version": "v3"
   },
   "b2c26533-74fd-43e9-9eed-70c5380ec0b3/EsoAR": {
    "addOnVersion": "162",
@@ -12999,7 +12999,7 @@
    "folders": [
     "PixelPullTimer"
    ],
-   "version": "v1."
+   "version": "v1.2"
   },
   "2b323144-77d2-41bc-9e3e-d016c4dd0f30": {
    "folders": [],
@@ -13298,7 +13298,7 @@
   },
   "384135b6-4bca-4589-8b05-ebf91afd43ee": {
    "folders": [],
-   "version": "0.0.623"
+   "version": "0.0.627"
   },
   "3880ed7f-304b-4af0-a403-83a982df9091": {
    "folders": [
@@ -14232,7 +14232,7 @@
    "folders": [
     "RagsToRiches"
    ],
-   "version": "1.6.4"
+   "version": "1.7.2"
   },
   "68111c3f-410f-4318-b9ec-582b8c68c374": {
    "folders": [
@@ -14599,7 +14599,7 @@
    "folders": [
     "AllinOne"
    ],
-   "version": "26.5"
+   "version": "26.6"
   },
   "7c18ff01-65ca-424a-9797-987227ea3ac6": {
    "folders": [
@@ -14833,7 +14833,7 @@
    "folders": [
     "ESOAddonTesting"
    ],
-   "version": "0.1.24"
+   "version": "0.1.28"
   },
   "8ac74138-bfc3-481a-9baf-7e2cdbca36a0": {
    "folders": [
@@ -15103,7 +15103,7 @@
    "folders": [
     "KillFeedSeparator"
    ],
-   "version": "1x"
+   "version": "k1"
   },
   "949980bd-b411-4102-82d7-4e64ba17bc3a": {
    "folders": [
@@ -15351,7 +15351,7 @@
    "folders": [
     "GoldNation"
    ],
-   "version": "1.2.4.8"
+   "version": "1.2.5.1"
   },
   "a17836b4-17ec-478f-91a6-f0c59e123e2a": {
    "folders": [
@@ -15731,7 +15731,7 @@
    "folders": [
     "PixelChatLog"
    ],
-   "version": "x1"
+   "version": "v3"
   },
   "b2c26533-74fd-43e9-9eed-70c5380ec0b3": {
    "folders": [
