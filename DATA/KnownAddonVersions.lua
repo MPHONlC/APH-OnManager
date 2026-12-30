@@ -688,7 +688,7 @@ FlappyNord		1.0.5	4492	101049
 FlapRider	2	1.0.1	4503	101049
 FlatUI	1	1.0.0	3758	101040 101041
 FloatingDamageNumbers	141	1.4.1	4381	101049
-FlobotsBlameGame		2026-10-06	4920	101050 101051
+FlobotsBlameGame	10200	1.2.0	4920	101050 101051
 FlowersSheLikes		v.14.2	4398	101049
 FluctuatingCurrent	10002	v1.0.2	5237	101051 101052
 FluffielsPanicBeams	9	1.09	4579	101050
@@ -902,7 +902,7 @@ HouseClick		1.2	2962	101044
 HouseHotkey	183	1.8.3	4185	101051 101052
 HousePreviewHotkey	10	1.0	4391	101048
 HousersEphemera	131	1.3.1	5170	101051
-HousersQuartermaster	103	1.0.0	5323	101051
+HousersQuartermaster	116	1.1.0	5323	101051
 HousingHub		1776	1959	101050
 HoustonSkillPath		1.7	4051	101046
 HoverPreview		1.2	5112	101051 101052
@@ -1020,7 +1020,7 @@ KattsCryptIcons	18	1.7.2	3818	101050 101051
 KayzarUI	2	1.2	4387	101047 101048
 KeepDoor		1.0.6	3620	101049 101050
 KeepOne4Research		0.0.3	4605	101050
-KelaPadUIEnhanced	30201	3.2.1	5044	101051
+KelaPadUIEnhanced	30202	3.2.2	5044	101051
 KeybindCombos		1.0.0	4615	101049 101050
 KeybindDoubleTapDodge		1.0.9	2292	100034
 KeybindHolidayMemento		2.0.0	2310	101041
@@ -1483,7 +1483,7 @@ RitterDerAnanas_Gildenhalle		1.0.3	3457	101044 101045
 RNG Hate Counter		1.6.3	3425	101041
 RoadRoute	31	0.3.1	5319	101050 101051
 RoaringOpportunist	20501	2.5.1	2599	101051
-RobusMatrixschrank	7	0.0.7	5262	101051
+RobusMatrixschrank	8	0.0.8	5262	101051
 RogAllyPerformanceOptimization		2.0.2	3964	101051 101052
 RolePlayNeeds		0.7.1	4147	101046
 RoleplayPostSupport	10206	1.2.6	4888	101051 101052

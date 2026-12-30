@@ -248,6 +248,7 @@ AoM.KnownAddonDependencies = {
 	["FishBar"] = { "LibDebugLogger" },
 	["FishermansFriend"] = { "LibDebugLogger" },
 	["FishingStateMachine"] = { "LibDebugLogger" },
+	["FlobotsBlameGame"] = { "LibTimsUtilities" },
 	["FOB"] = { "CompanionFrame", "DailyProvisioning", "LibDebugLogger", "RuEso" },
 	["Fontaccessibility"] = { "LibAddonMenu-2.0", "LibMediaProvider-1.0" },
 	["FoundryTacticalCombat"] = { "DebugLogViewer", "LibDebugLogger", "UnitFramesRebirth" },
