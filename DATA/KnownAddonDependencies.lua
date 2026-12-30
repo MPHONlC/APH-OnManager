@@ -744,6 +744,7 @@ AoM.KnownAddonDependencies = {
 	["WishList"] = { "DolgubonsLazyWritCreator", "FCOItemSaver" },
 	["WitchesFestival"] = { "pchat" },
 	["WorldBossPathfinder"] = { "AUI", "Destinations", "LibAddonMenu-2.0" },
+	["WornSets"] = { "LibAddonMenu-2.0" },
 	["WPamA"] = { "AutoInvite" },
 	["Writ2Style"] = { "AwesomeGuildStore" },
 	["WritWorthy"] = { "AwesomeGuildStore", "HomeStationMarker", "LibCustomMenu", "LibDebugLogger", "LibSlashCommander" },

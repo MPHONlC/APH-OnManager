@@ -2240,6 +2240,7 @@ AoM.SuggestedCategories = {
 	["WorldEventAlert"] = "Graphic UI Mods",
 	["WorldEventsTracker"] = "Miscellaneous",
 	["WorldMapWayshrinesController"] = "Map, Coords, Compasses",
+	["WornSets"] = "Utility Mods",
 	["WPamA"] = "Info, Plug-in Bars",
 	["Writ2Style"] = "TradeSkill Mods",
 	["WritFolioInspector"] = "Auction House & Vendors",

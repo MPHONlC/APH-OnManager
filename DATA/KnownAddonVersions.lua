@@ -979,7 +979,7 @@ InventoryManagerTESO		1.0.2	4071	101041
 InventoryPulse	4	1.1.0	5012	101051 101052
 InventoryReforged		1.2	5151	101051
 InventoryUpkeep	1700	1.8.0.0	1045	101050 101051
-IRHelper		0.43.0	5330	101051 101052
+IRHelper		0.44.0	5330	101051 101052
 IsJustaBmuGamepadPlugin		1.4.2	3624	101042 101041
 IsJustaDeconCarriedList		3.3.2	2749	101041 101042
 IsJustaFavoriteCollectibles		3.5.2	3119	101043 101042
@@ -1667,7 +1667,7 @@ StatColours		1.0.3		101046
 StaticsAlreadyTaunted	2	2.0.1	3913	101044
 StaticsFurnishingImprovements	111	1.1.2	4447	101051
 StaticsLetterOpener	1	1.3.0	4368	101051
-StaticsRecruiter	4	4.0.0	3836	101051
+StaticsRecruiter	4	4.0.1	3836	101051
 StaticsSocialFeatures	2	2.0.2	4239	101051
 STG_EventBoxTimer		2023.11.23-1.1a	3755	101040
 StickerbookDropPools	10000	1	4985	101050 101051
@@ -1783,7 +1783,7 @@ TransmuteSetCrafter	10000	1.0.9	4581	101049
 TreasureBox		1.08	3178	101040
 TrialCompletionCount	150	1.5	3186	101047
 TrialFinderScanner		0.51.227	5241	101051
-TrialPositions	23046	2.4.1	5252	101051
+TrialPositions	23052	2.5.0	5252	101051
 TrialTeleport	206	2.6	4994	101051
 TripleTriadESO		1.0	4407	101048
 TSCPriceFetcher		0.0.1	4097	101045
@@ -1922,6 +1922,7 @@ WorldBossPathfinder		0.1.48	5137	101051
 WorldEventAlert		1.6.0	2335	101047 101048
 WorldEventsTracker		3.4.0	2459	101047
 WorldMapWayshrinesController		1.9	2381	101044 101045
+WornSets	4	1.3.0	5336	101051 101052
 WPamA	20609	2.6.9	1190	101051
 Writ2Style	20260203	2.02	3849	101049
 WritFolioInspector	823	1.0.0	5039	101051 101052
