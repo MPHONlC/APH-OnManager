@@ -45,7 +45,7 @@ AlchemyOpener	1	1.0.2	101046	Alchemy Opener	Vixen_Hunny	8f125308-c2a5-40e6-b249-
 AlchemySurveyReroller	900	AlchemySurveyReroller-0.9.0-2026-12-18T201938	101051 101052	Alchemy Survey Reroller	clubwratt	a197319b-1e83-4063-8e11-b1e2351077a1
 AldrensGrandmasterWorkshop		2.0.1	101050	Aldrens Grandmaster Workshop	Rhyojaan	764a614a-74ad-46e6-b587-0bea7cd6174c
 AldrensWorldEvents		0.4.4	101050	Aldrens World Events	Rhyojaan	1314f50c-ef2d-47b1-a8e8-18bf28416980
-AlduinRotation	9	0.5.1	101051 101052	Rot	FiNk3F13	924e8e80-0bf4-4f2e-b53e-f2fcf640d685
+AlduinRotation	10	0.6.0	101051 101052	Rot	FiNk3F13	924e8e80-0bf4-4f2e-b53e-f2fcf640d685
 AlkoshSynergyTracker	10	1.01.9	101050	Alkosh Timer	Eldibabalo	e1b107d5-082e-4ed1-9cfc-81b9a42e0528
 AllAP		1.3.3	101046	AllAP	Ace.r	c0c82f16-9b5b-4707-bf96-be0f3c78a77a
 AllinOne		27	101048 101049 101050 101051	All In One	user562x	7b985ca5-bafc-42c9-be94-041c712725d9
@@ -233,11 +233,11 @@ DWAllianceRankProgress	19	1.18	101048 101049	Alliance Rank Progress	Dusty-Wareho
 EasyMark	110	1.1.0	101051	EasyMark	Th3rtythr33	2efc3a91-8534-4f0c-964e-56389bb3aa9b
 EasyWrits		1.1.9	101051	Easy Writs	SugaComa	e70d154c-5225-4f3c-b69e-c6ae1c0d5b84
 EmoteScout	10000	1	101051	hescan	Stabyoulous	6413c71c-5200-4987-ac71-e6237ecd231a
-EnemyAttackChat	100	1.0.0	101051	EnemyAttackChat	Melancholy	30d07693-5e4b-4f11-86d5-fb2ec432135b
+EnemyAttackChat	101	1.1.0	101051 101052	EnemyAttackChat	Melancholy	30d07693-5e4b-4f11-86d5-fb2ec432135b
 EnemyNegateWarning		0.1.12	101050	Test addon	Copper0	0633023c-b987-4b33-ba10-4437f11b6efd
 ESO_BuildForge	400	v4.0.1	101050 101051	ESO_BuildForge	SremmurdDex	3ea08b32-8d76-48a9-8c15-7f6867883984
 ESO_UA_GoA_Console	2010000	2.1.0	101051 101052	GoA ESO UA	RSmichyk	82e86afe-2e1f-4703-954f-5717c4dd9ac5
-ESOAddonTesting	3435	2026.12.30.34.1		TestingStuff	xAkita-	8a7b7ef0-1478-459d-ae13-2f2790e995e1
+ESOAddonTesting	6951	2026.12.30.69.1		TestingStuff	xAkita-	8a7b7ef0-1478-459d-ae13-2f2790e995e1
 EsoAR	162	1.2	101050 101049	arabic 2	Lofand	b2c26533-74fd-43e9-9eed-70c5380ec0b3
 Esoar		3212	101044	EsoAR	Lofand	6aa72f53-f802-446b-9be4-55671bec2726
 ESOAssistant	10008	1.0.8	101048 101049	ESO Assistant by ESO-hub.com	ESO-Hub	3b053cc9-5963-4eb9-96b7-de3d29a5fa8b
@@ -267,7 +267,7 @@ Ev	20002	1.1	101047 101046	Ev	Mr_tee21	dd556dbe-ac20-41a5-8dba-9ba37eb97347
 EWPFinder	1	4.0.3 Removed Constant return	101046	EWPFinder	Vixen_Hunny	bf9cbf1c-54ac-48f3-b489-a2aeda4996e8
 ExoYsCruxTracker		v1.3	101050	Crux Tracker	j.hhh	7c2543a8-c08b-4c48-b4bf-47d2463b616f
 exporter	4	0.2.2	101050 101051	exporter	tiptoeing8680	6ffa4cdf-3fbc-448c-84b8-6679bc28d4d3
-EyeOnKeep		1.5.5	101050 101051	EyeOnKeep	SugaComa	4c644add-5991-49a0-ad77-6b91a5ffee42
+EyeOnKeep		1.5.8	101050 101051	EyeOnKeep	SugaComa	4c644add-5991-49a0-ad77-6b91a5ffee42
 EyesOfTheUndaunted	15103	1.51.03	101051	Eyes of the Undaunted	xbutch	b22ade94-a817-47da-bc4f-cfa7e1dd25ff
 FancyActionBarPlus	21909	2.18.9	101050	Fancy Action Bar+	acastanza	922792c1-1d90-4415-ada5-c356757e857f
 FashionMount		1.1.2	101049 101050 101051	Fashion Mount	SugaComa	91a5e014-74ee-4d3b-a612-b2b05dd223d8
@@ -391,6 +391,7 @@ LCCorrectMirrorsConsole	10001	1.0.1	101051 101052	Lucent Citadel Correct Mirrors
 LCMDemo		1.1.7	101050 101051	LCM Demo	Fluazinam	e27e2f85-110a-4725-ab46-5f878649b8a3
 LeadReminder	002	1.0.2	101045 101046	LeadReminder	aronsini	a10a8862-6862-4916-a685-c75f5a098637
 Leo_AbilityInspector		0.1.1	101051	Leo_abilityInspector_beta	LeonShu	c0145498-9c60-472f-9776-bed94e9fba11
+Leo_DungeonLedger		0.3	101051	Leo_DungeonLedger_beta	LeonShu	53dcde27-f586-4c7e-b06e-9016a34bb6ea
 Leo_stats_panel		0.2.7	101051	Leo_stat_panel_beta	LeonShu	66108dc4-7941-473d-8b4a-f129da12e33c
 Leo_status_panel		0.1.2	101051	Leo_status_panel_beta	LeonShu	cbe4d714-54cb-4495-a852-fdbd74443b5a
 Leo_sust_beta		0.1.9	101051	leo_sust_beta	LeonShu	e5d7ad9e-23ff-4fdd-8531-4e3b7596ad76
@@ -663,7 +664,7 @@ RearOpportunities	19	v0.0.19⁠	101051 101052	Rear Opportunities (ROA)	Technyc05
 Rebar	71	REBAR 4.0.0	101044	Rebar	Vixen_Hunny	1e6ecfd4-9947-49dc-9392-c5fab2256ab2
 ReconstructedGearFix	100	DevSandbox22-0.1.0-2026-12-27T185012	101051 101052	dev sandbox 22	clubwratt	a6e6821a-5566-4623-b0ce-e9619806dedb
 RecoveryTracker	1.0.0	1.6.1	101046	RecoveryTracker	Vixen_Hunny	c8397663-7bee-4e0b-89de-16dcf5c029d7
-RempBuildSheet	126	0.1.26	101051	Remp Build Sheet	RempTrommel	56ce655e-0675-4ba0-b305-6914dfe512c6
+RempBuildSheet	134	0.1.34	101051	Remp Build Sheet	RempTrommel	56ce655e-0675-4ba0-b305-6914dfe512c6
 RempCleanCompass	10001	1.0.1	101051	Remp Clean Compass	RempTrommel	c066437d-42eb-4850-a564-c71975802347
 RempExpressionsTest	21	1.0.1	101050 101051	Remp Emote Wheel	RempTrommel	3be6d19f-ade3-4be2-8c1a-aec1b5eeb23d
 RempFurnitureStock	509	0.5.9	101051	Remp Furniture Stock	RempTrommel	0f4cab92-6e08-41b7-a64c-1196ec0512a7
@@ -713,6 +714,7 @@ SimpleOffBalanceTracker	10501	1.5.3	101048 101049	Simple Off Balance Tracker	Shi
 SimpleResourceBars	110	v4	101051 101052	RSS Map	vendetta1672	13b7c120-6cfa-462b-b22a-d8eb5fb5389c
 SimpleUltShare	1	1	101049	SimpleUltShare	M0R	6a159f04-1342-485c-be46-ea92c4b7c730
 SimpleWarhornTimer		1.6.3	101051	SimpleWarhornTimer	FiNk3F13	543e2fe8-def0-4dc1-a833-07518e6432eb
+SkyrimDialogue	1	1.0.0	101051	Skyrim-Like Dialogue	Melancholy	1e7589f7-67e5-453f-83b5-dd13f739128f
 SkyShards	1059	10.59	101045 101046	Skyshards	Sharlikran	e0335eb7-8445-4bde-9db4-1a4ace8ee8b1
 SlayansBossTimer	3	1.0.1	101051	Slayan's Boss Timer	xSuperSlayan	e77534ef-ba1c-4ce2-becb-c7c534a86ebe
 SmartLooter	101020	1.1.2	101051	Smart Looter	code65536	09511722-e9f3-4e32-b5f9-d04c0cbee9c4
@@ -769,6 +771,7 @@ TheArtaeumAngler	1	1.0.7	101046	The Artaeum Angler	sehts_architect	2918facc-2603
 TheSynapticRegistry	9	0.1.8	101050 101049	The Synaptic Registry(The Clockwork Arsenal) _in_development_	sehts_architect	588eb388-ead2-4649-82cc-13838f638b1f
 ThisIsTheWayshrine		0.3.10	101050 101051	ThisIsTheWayshrine	saranicole1980	f524ac28-70c4-455c-8637-232a342f3c8f
 ThisOneTeaches		1.0.11	101049 101050	This One Teaches	SugaComa	a31e5f3e-6209-4f6c-9a2f-bac71a9a3af3
+TidyAuras	110	1.1.0	101051 101052	TidyAuras	Melancholy	2ac85f38-ad52-4798-9ed8-5f22ceef2185
 TimedRaidLifeDisplay	10002	1.0.3	101048 101049	Timer in Revive Counter	Shienar	845e13c0-5c9e-4d9b-94e1-a47d532e4b0c
 TinyQuests	2	1	101051 101052	QuestHider	j3ss.	971a4033-0b4c-4976-ae00-90d61de66529
 TitleLoop	1008	1.0.8	101050	Title Loop	Copper0	5e051775-8c73-4e96-bb6b-dcaa188dc064
