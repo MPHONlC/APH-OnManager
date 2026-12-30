@@ -287,6 +287,7 @@ PixelConvergence	LibHarvensAddonSettings
 PixelCyroLog	LibHarvensAddonSettings	LibVotans
 PixelGroupBuffs	LibHarvensAddonSettings
 PixelGroupUlt	LibGroupBroadcast	LibGroupCombatStats	LibGroupResources	LibHarvensAddonSettings
+PixelMiniMap	LibHarvensAddonSettings	LoreBooks
 PixelPullTimer	LibHarvensAddonSettings	LibVotans
 PixelSkills	LibAddonMenu-2.0	LibHarvensAddonSettings
 PixelSquad	LibGroupBroadcast	LibGroupCombatStats	LibGroupResources	LibHarvensAddonSettings
@@ -316,6 +317,7 @@ ScoreboardRemastered	LibAddonMenu-2.0	LibFights	LibHarvensAddonSettings
 ScryersLedger	LibHarvensAddonSettings
 Seamstress	LibHarvensAddonSettings
 SetTracker	LibHarvensAddonSettings
+ShieldWatch	LibHarvensAddonSettings
 ShogrinUI	LibAddonMenu-2.0	LibSlashCommander
 ShoppingList	LibHarvensAddonSettings
 ShowEquipped	LibHarvensAddonSettings

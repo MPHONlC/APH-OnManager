@@ -742,6 +742,20 @@
    "updatedAt": 1793867225,
    "version": "V1.1.1"
   },
+  "105a278f-cb21-4494-8338-1db68c994b77/PixelMiniMap": {
+   "addOnVersion": "200",
+   "addonId": "105a278f-cb21-4494-8338-1db68c994b77",
+   "apiVersion": "101050 101051",
+   "author": "j3ss.",
+   "dependsOn": "",
+   "downloads": 3,
+   "folder": "PixelMiniMap",
+   "isLibrary": "false",
+   "optionalDependsOn": "LibHarvensAddonSettings LoreBooks",
+   "title": "PixelMiniMap",
+   "updatedAt": 1798621418,
+   "version": "v1.2"
+  },
   "10a87c9d-556d-4389-8952-629b42b5a3bc/EsoPL": {
    "addOnVersion": "",
    "addonId": "10a87c9d-556d-4389-8952-629b42b5a3bc",
@@ -1456,20 +1470,6 @@
    "updatedAt": 1794408387,
    "version": "14.0.0"
   },
-  "1e80a18f-0f38-41db-878f-1f2f4e052525/AppearanceRoulette": {
-   "addOnVersion": "1",
-   "addonId": "1e80a18f-0f38-41db-878f-1f2f4e052525",
-   "apiVersion": "101048",
-   "author": "Ellen-dar",
-   "dependsOn": "",
-   "downloads": 0,
-   "folder": "AppearanceRoulette",
-   "isLibrary": "",
-   "optionalDependsOn": "",
-   "title": "A R",
-   "updatedAt": 1798605604,
-   "version": "1.0.0"
-  },
   "1f42735d-8e9b-47ab-a1a7-f70de8bef493/BeyondTheMap": {
    "addOnVersion": "15100",
    "addonId": "1f42735d-8e9b-47ab-a1a7-f70de8bef493",
@@ -1918,6 +1918,20 @@
    "updatedAt": 1789933826,
    "version": "9.01"
   },
+  "280d8b74-128c-4db3-8bed-f67555455629/PixelSetTracker": {
+   "addOnVersion": "121",
+   "addonId": "280d8b74-128c-4db3-8bed-f67555455629",
+   "apiVersion": "101051 101052",
+   "author": "j3ss.",
+   "dependsOn": "",
+   "downloads": 1,
+   "folder": "PixelSetTracker",
+   "isLibrary": "",
+   "optionalDependsOn": "",
+   "title": "PixelSetTracker",
+   "updatedAt": 1798616635,
+   "version": "v1"
+  },
   "282169ec-5b28-4744-bed7-c866d07adb4a/HerosCompass": {
    "addOnVersion": "",
    "addonId": "282169ec-5b28-4744-bed7-c866d07adb4a",
@@ -2311,18 +2325,18 @@
    "version": "V1.0.0"
   },
   "2f647ef0-f8d6-4c68-9039-e66f5a74e416/CinematicCameraImmersionAndTweaks": {
-   "addOnVersion": "102",
+   "addOnVersion": "110",
    "addonId": "2f647ef0-f8d6-4c68-9039-e66f5a74e416",
    "apiVersion": "101050 101051",
    "author": "Vilgax",
    "dependsOn": "LibAddonMenu-2.0 LibRadialMenu",
-   "downloads": 9,
+   "downloads": 17,
    "folder": "CinematicCameraImmersionAndTweaks",
    "isLibrary": "",
    "optionalDependsOn": "",
    "title": "Cinematic Camera Immersion And Tweaks",
-   "updatedAt": 1798449039,
-   "version": "1.0.2"
+   "updatedAt": 1798628517,
+   "version": "1.1.0"
   },
   "2f8a0754-ae3b-42c9-ad8a-90fd7b23daf5/EsoBR": {
    "addOnVersion": "",
@@ -2521,18 +2535,18 @@
    "version": "1.0.14"
   },
   "328cccc5-c71b-46b2-9d21-75d39cae6578/CompanionCheck": {
-   "addOnVersion": "1",
+   "addOnVersion": "2",
    "addonId": "328cccc5-c71b-46b2-9d21-75d39cae6578",
    "apiVersion": "101047 101051",
    "author": "Hopthings",
    "dependsOn": "",
-   "downloads": 0,
+   "downloads": 11,
    "folder": "CompanionCheck",
    "isLibrary": "",
    "optionalDependsOn": "LibHarvensAddonSettings",
    "title": "CompanionCheck",
-   "updatedAt": 1797412565,
-   "version": "1.0.0"
+   "updatedAt": 1798621728,
+   "version": "1.1.0"
   },
   "32a3f239-09f4-4ed7-8603-ca78b6cf3587/NProgress-dev": {
    "addOnVersion": "5",
@@ -3135,20 +3149,6 @@
    "title": "Instant Add-On Browser",
    "updatedAt": 1796865769,
    "version": "InstantAddOnBrowser-1.0.0-2026-12-09T172236"
-  },
-  "40638d3e-f9dd-4810-81e9-7c3b1fd368ee/PixelGroupBuffsTracker2": {
-   "addOnVersion": "20400",
-   "addonId": "40638d3e-f9dd-4810-81e9-7c3b1fd368ee",
-   "apiVersion": "101051 101052",
-   "author": "j3ss.",
-   "dependsOn": "",
-   "downloads": 0,
-   "folder": "PixelGroupBuffsTracker2",
-   "isLibrary": "",
-   "optionalDependsOn": "",
-   "title": "PixelBuffTracker2.0",
-   "updatedAt": 1798599669,
-   "version": "v1"
   },
   "416eb892-aa32-4a10-8d1a-7ba7cf27cedf/PBsChatAssistant": {
    "addOnVersion": "",
@@ -3786,13 +3786,13 @@
    "apiVersion": "101050 101051",
    "author": "SugaComa",
    "dependsOn": "",
-   "downloads": 7181,
+   "downloads": 7216,
    "folder": "EyeOnKeep",
    "isLibrary": "",
    "optionalDependsOn": "LibHarvensAddonSettings",
    "title": "EyeOnKeep",
-   "updatedAt": 1798603298,
-   "version": "1.5.4"
+   "updatedAt": 1798631893,
+   "version": "1.5.5"
   },
   "4cd1ecbb-8d25-48e5-a67e-28b408761f77/necroTracker": {
    "addOnVersion": "",
@@ -3919,6 +3919,20 @@
    "title": "Ned's Group Manager",
    "updatedAt": 1772496261,
    "version": "1.5"
+  },
+  "4f94cc6b-b673-4be2-99be-e94b6b4e4d07/AppearanceRoulette": {
+   "addOnVersion": "9",
+   "addonId": "4f94cc6b-b673-4be2-99be-e94b6b4e4d07",
+   "apiVersion": "101048 101049 101050 101051",
+   "author": "Ellen-dar",
+   "dependsOn": "",
+   "downloads": 9,
+   "folder": "AppearanceRoulette",
+   "isLibrary": "",
+   "optionalDependsOn": "",
+   "title": "Appearance Roulette",
+   "updatedAt": 1798624913,
+   "version": "1.0.8"
   },
   "4fda2eee-1b8d-4a0b-94c2-e748543364b9/AAA_RuntimeWatch": {
    "addOnVersion": "1",
@@ -4215,18 +4229,18 @@
    "version": "Rahaaden1.0.7"
   },
   "56ce655e-0675-4ba0-b305-6914dfe512c6/RempBuildSheet": {
-   "addOnVersion": "110",
+   "addOnVersion": "126",
    "addonId": "56ce655e-0675-4ba0-b305-6914dfe512c6",
    "apiVersion": "101051",
    "author": "RempTrommel",
    "dependsOn": "",
-   "downloads": 13,
+   "downloads": 27,
    "folder": "RempBuildSheet",
    "isLibrary": "",
    "optionalDependsOn": "",
    "title": "Remp Build Sheet",
-   "updatedAt": 1798606378,
-   "version": "0.1.10"
+   "updatedAt": 1798631834,
+   "version": "0.1.26"
   },
   "56cfaf14-f344-4808-bed0-fa69138769fd/AtlasMiniMap": {
    "addOnVersion": "9",
@@ -4537,18 +4551,18 @@
    "version": "2.0.0"
   },
   "5fd04a8a-63d6-40ce-bc42-fe09c6da3fee/EsoBuildCompanion": {
-   "addOnVersion": "8",
+   "addOnVersion": "9",
    "addonId": "5fd04a8a-63d6-40ce-bc42-fe09c6da3fee",
    "apiVersion": "101047 101051",
    "author": "Hopthings",
    "dependsOn": "",
-   "downloads": 7,
+   "downloads": 12,
    "folder": "EsoBuildCompanion",
    "isLibrary": "",
    "optionalDependsOn": "",
    "title": "ESO Build Companion",
-   "updatedAt": 1796814378,
-   "version": "0.6.0"
+   "updatedAt": 1798621741,
+   "version": "0.7.0"
   },
   "6062f2e4-8b5a-48e5-9327-cf8de18eb5e5/TradeSkills": {
    "addOnVersion": "12",
@@ -6049,18 +6063,18 @@
    "version": "0.3.6"
   },
   "82e86afe-2e1f-4703-954f-5717c4dd9ac5/ESO_UA_GoA_Console": {
-   "addOnVersion": "2000100",
+   "addOnVersion": "2010000",
    "addonId": "82e86afe-2e1f-4703-954f-5717c4dd9ac5",
    "apiVersion": "101051 101052",
    "author": "RSmichyk",
    "dependsOn": "",
-   "downloads": 6,
+   "downloads": 8,
    "folder": "ESO_UA_GoA_Console",
    "isLibrary": "",
    "optionalDependsOn": "",
    "title": "GoA ESO UA",
-   "updatedAt": 1798389212,
-   "version": "2.0.1"
+   "updatedAt": 1798630516,
+   "version": "2.1.0"
   },
   "838c4ba0-f7d2-4d29-ab28-7bd838a4973b/DoesThisThingGoAnyFaster": {
    "addOnVersion": "13",
@@ -6189,18 +6203,18 @@
    "version": "1.1.1"
   },
   "8555b46c-2141-4b97-a741-0dd4502d9f37/DarkMode": {
-   "addOnVersion": "8",
+   "addOnVersion": "10",
    "addonId": "8555b46c-2141-4b97-a741-0dd4502d9f37",
    "apiVersion": "",
    "author": "xAkita-",
    "dependsOn": "LibHarvensAddonSettings",
-   "downloads": 18,
+   "downloads": 33,
    "folder": "DarkMode",
    "isLibrary": "",
    "optionalDependsOn": "",
    "title": "DarkMode",
-   "updatedAt": 1798463697,
-   "version": "1.5.4"
+   "updatedAt": 1798623572,
+   "version": "1.5.6"
   },
   "85e2f419-414a-48a9-ad3b-4b713c098ca2/ChatBeGone": {
    "addOnVersion": "10143",
@@ -6343,18 +6357,18 @@
    "version": "1.0.0"
   },
   "8a7b7ef0-1478-459d-ae13-2f2790e995e1/ESOAddonTesting": {
-   "addOnVersion": "3031",
+   "addOnVersion": "3435",
    "addonId": "8a7b7ef0-1478-459d-ae13-2f2790e995e1",
    "apiVersion": "",
    "author": "xAkita-",
    "dependsOn": "LibHarvensAddonSettings",
-   "downloads": 39,
+   "downloads": 44,
    "folder": "ESOAddonTesting",
    "isLibrary": "",
    "optionalDependsOn": "",
    "title": "TestingStuff",
-   "updatedAt": 1798593795,
-   "version": "2026.12.30.30.1"
+   "updatedAt": 1798621610,
+   "version": "2026.12.30.34.1"
   },
   "8ac74138-bfc3-481a-9baf-7e2cdbca36a0/AutoMasterWrits": {
    "addOnVersion": "15103",
@@ -6847,18 +6861,18 @@
    "version": "0.7.1"
   },
   "924e8e80-0bf4-4f2e-b53e-f2fcf640d685/AlduinRotation": {
-   "addOnVersion": "5",
+   "addOnVersion": "9",
    "addonId": "924e8e80-0bf4-4f2e-b53e-f2fcf640d685",
    "apiVersion": "101051 101052",
    "author": "FiNk3F13",
    "dependsOn": "",
-   "downloads": 3,
+   "downloads": 7,
    "folder": "AlduinRotation",
    "isLibrary": "",
    "optionalDependsOn": "LibHarvensAddonSettings",
    "title": "Rot",
-   "updatedAt": 1798555388,
-   "version": "0.3.0"
+   "updatedAt": 1798632423,
+   "version": "0.5.1"
   },
   "927489b3-77bf-45d1-9b05-9d60e2102770/HeavyAttackTapTarget": {
    "addOnVersion": "1",
@@ -7700,20 +7714,6 @@
    "updatedAt": 1794176139,
    "version": "0.1.0"
   },
-  "a45214a3-20fe-4518-a516-b4c3ac3ff583/WhichStationMakesThis": {
-   "addOnVersion": "1",
-   "addonId": "a45214a3-20fe-4518-a516-b4c3ac3ff583",
-   "apiVersion": "101048",
-   "author": "Ellen-dar",
-   "dependsOn": "",
-   "downloads": 0,
-   "folder": "WhichStationMakesThis",
-   "isLibrary": "false",
-   "optionalDependsOn": "",
-   "title": "WSMT",
-   "updatedAt": 1798606868,
-   "version": "1.0.0"
-  },
   "a453b6d3-5eb9-42cb-812d-605c297e8e87/PvPUA": {
    "addOnVersion": "",
    "addonId": "a453b6d3-5eb9-42cb-812d-605c297e8e87",
@@ -7841,18 +7841,18 @@
    "version": "1.0.3"
   },
   "a7f16cc3-6e7b-4b4b-97b0-7b6f4a554765/PixelCyroLog": {
-   "addOnVersion": "281",
+   "addOnVersion": "320",
    "addonId": "a7f16cc3-6e7b-4b4b-97b0-7b6f4a554765",
    "apiVersion": "101051 101052",
    "author": "j3ss.",
    "dependsOn": "",
-   "downloads": 4,
+   "downloads": 6,
    "folder": "PixelCyroLog",
    "isLibrary": "",
    "optionalDependsOn": "LibHarvensAddonSettings LibVotans",
    "title": "PixelCyroLog",
-   "updatedAt": 1798597956,
-   "version": "v2"
+   "updatedAt": 1798617474,
+   "version": "v6"
   },
   "a847021b-2ae6-4d43-81a4-9a8f3985f8b8/TamrielTextStudio": {
    "addOnVersion": "",
@@ -8429,18 +8429,18 @@
    "version": "1.0"
   },
   "b2b59a7e-2213-4b59-9ccf-91b727c69da6/PixelChatLog": {
-   "addOnVersion": "230",
+   "addOnVersion": "242",
    "addonId": "b2b59a7e-2213-4b59-9ccf-91b727c69da6",
    "apiVersion": "101050 101051",
    "author": "j3ss.",
    "dependsOn": "",
-   "downloads": 4,
+   "downloads": 5,
    "folder": "PixelChatLog",
    "isLibrary": "",
    "optionalDependsOn": "LibHarvensAddonSettings LibAddonMenu-2.0>=32 KillFeedSeparator",
    "title": "PixelChatLog",
-   "updatedAt": 1798596888,
-   "version": "v4"
+   "updatedAt": 1798616916,
+   "version": "v5"
   },
   "b2c26533-74fd-43e9-9eed-70c5380ec0b3/EsoAR": {
    "addOnVersion": "162",
@@ -10359,6 +10359,20 @@
    "title": "Test suite",
    "updatedAt": 1779749821,
    "version": "1.6.17"
+  },
+  "dc506bb1-c6c6-447c-9766-18d9da74d430/ShieldWatch": {
+   "addOnVersion": "2",
+   "addonId": "dc506bb1-c6c6-447c-9766-18d9da74d430",
+   "apiVersion": "101047 101051",
+   "author": "Hopthings",
+   "dependsOn": "",
+   "downloads": 0,
+   "folder": "ShieldWatch",
+   "isLibrary": "",
+   "optionalDependsOn": "LibHarvensAddonSettings",
+   "title": "ShieldWatch (Test)",
+   "updatedAt": 1798621722,
+   "version": "0.1.1"
   },
   "dc653131-c684-4f94-b875-35a29506436b/ArtaeumGroupTool": {
    "addOnVersion": "613",
@@ -12451,6 +12465,12 @@
    ],
    "version": "V1.1.1"
   },
+  "105a278f-cb21-4494-8338-1db68c994b77": {
+   "folders": [
+    "PixelMiniMap"
+   ],
+   "version": "v1.2"
+  },
   "10a87c9d-556d-4389-8952-629b42b5a3bc": {
    "folders": [
     "EsoPL"
@@ -12756,12 +12776,6 @@
    ],
    "version": "14.0.0"
   },
-  "1e80a18f-0f38-41db-878f-1f2f4e052525": {
-   "folders": [
-    "AppearanceRoulette"
-   ],
-   "version": "1.0.0"
-  },
   "1f42735d-8e9b-47ab-a1a7-f70de8bef493": {
    "folders": [
     "BeyondTheMap"
@@ -12949,6 +12963,12 @@
    ],
    "version": "9.01"
   },
+  "280d8b74-128c-4db3-8bed-f67555455629": {
+   "folders": [
+    "PixelSetTracker"
+   ],
+   "version": "v1"
+  },
   "282169ec-5b28-4744-bed7-c866d07adb4a": {
    "folders": [
     "HerosCompass"
@@ -13128,7 +13148,7 @@
    "folders": [
     "CinematicCameraImmersionAndTweaks"
    ],
-   "version": "1.0.2"
+   "version": "1.1.0"
   },
   "2f8a0754-ae3b-42c9-ad8a-90fd7b23daf5": {
    "folders": [
@@ -13219,7 +13239,7 @@
    "folders": [
     "CompanionCheck"
    ],
-   "version": "1.0.0"
+   "version": "1.1.0"
   },
   "32a3f239-09f4-4ed7-8603-ca78b6cf3587": {
    "folders": [
@@ -13332,7 +13352,7 @@
   },
   "384135b6-4bca-4589-8b05-ebf91afd43ee": {
    "folders": [],
-   "version": "0.0.628"
+   "version": "0.0.629"
   },
   "3880ed7f-304b-4af0-a403-83a982df9091": {
    "folders": [
@@ -13488,12 +13508,6 @@
     "InstantAddOnBrowser"
    ],
    "version": "InstantAddOnBrowser-1.0.0-2026-12-09T172236"
-  },
-  "40638d3e-f9dd-4810-81e9-7c3b1fd368ee": {
-   "folders": [
-    "PixelGroupBuffsTracker2"
-   ],
-   "version": "v1"
   },
   "416eb892-aa32-4a10-8d1a-7ba7cf27cedf": {
    "folders": [
@@ -13744,7 +13758,7 @@
    "folders": [
     "EyeOnKeep"
    ],
-   "version": "1.5.4"
+   "version": "1.5.5"
   },
   "4cd1ecbb-8d25-48e5-a67e-28b408761f77": {
    "folders": [
@@ -13803,6 +13817,12 @@
     "NedsGroupManager"
    ],
    "version": "1.5"
+  },
+  "4f94cc6b-b673-4be2-99be-e94b6b4e4d07": {
+   "folders": [
+    "AppearanceRoulette"
+   ],
+   "version": "1.0.8"
   },
   "4fda2eee-1b8d-4a0b-94c2-e748543364b9": {
    "folders": [
@@ -13943,7 +13963,7 @@
    "folders": [
     "RempBuildSheet"
    ],
-   "version": "0.1.10"
+   "version": "0.1.26"
   },
   "56cfaf14-f344-4808-bed0-fa69138769fd": {
    "folders": [
@@ -14082,7 +14102,7 @@
    "folders": [
     "EsoBuildCompanion"
    ],
-   "version": "0.6.0"
+   "version": "0.7.0"
   },
   "6062f2e4-8b5a-48e5-9327-cf8de18eb5e5": {
    "folders": [
@@ -14735,7 +14755,7 @@
    "folders": [
     "ESO_UA_GoA_Console"
    ],
-   "version": "2.0.1"
+   "version": "2.1.0"
   },
   "838c4ba0-f7d2-4d29-ab28-7bd838a4973b": {
    "folders": [
@@ -14796,7 +14816,7 @@
    "folders": [
     "DarkMode"
    ],
-   "version": "1.5.4"
+   "version": "1.5.6"
   },
   "85e2f419-414a-48a9-ad3b-4b713c098ca2": {
    "folders": [
@@ -14867,7 +14887,7 @@
    "folders": [
     "ESOAddonTesting"
    ],
-   "version": "2026.12.30.30.1"
+   "version": "2026.12.30.34.1"
   },
   "8ac74138-bfc3-481a-9baf-7e2cdbca36a0": {
    "folders": [
@@ -15095,7 +15115,7 @@
    "folders": [
     "AlduinRotation"
    ],
-   "version": "0.3.0"
+   "version": "0.5.1"
   },
   "927489b3-77bf-45d1-9b05-9d60e2102770": {
    "folders": [
@@ -15464,12 +15484,6 @@
    "folders": [],
    "version": "0.0.3"
   },
-  "a45214a3-20fe-4518-a516-b4c3ac3ff583": {
-   "folders": [
-    "WhichStationMakesThis"
-   ],
-   "version": "1.0.0"
-  },
   "a453b6d3-5eb9-42cb-812d-605c297e8e87": {
    "folders": [
     "PvPUA"
@@ -15529,7 +15543,7 @@
    "folders": [
     "PixelCyroLog"
    ],
-   "version": "v2"
+   "version": "v6"
   },
   "a847021b-2ae6-4d43-81a4-9a8f3985f8b8": {
    "folders": [
@@ -15771,7 +15785,7 @@
    "folders": [
     "PixelChatLog"
    ],
-   "version": "v4"
+   "version": "v5"
   },
   "b2c26533-74fd-43e9-9eed-70c5380ec0b3": {
    "folders": [
@@ -16613,6 +16627,12 @@
     "BuildForge"
    ],
    "version": "1.6.17"
+  },
+  "dc506bb1-c6c6-447c-9766-18d9da74d430": {
+   "folders": [
+    "ShieldWatch"
+   ],
+   "version": "0.1.1"
   },
   "dc653131-c684-4f94-b875-35a29506436b": {
    "folders": [
