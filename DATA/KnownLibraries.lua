@@ -43,6 +43,7 @@ DsRPlayerDBData	100	2026.04.29	3776	101048 101049	DsR GuildRoster (Loot-/ Invent
 esoa_datastore	110	2.00.10	2070	100030 100031	ElderScrollsOfAlts	esoa_datastore
 FCOAccessibility	20300	2.3	3586	101050 101051	FCO Accessibility	FCOAccessibility
 GankProbability		1.0.0	3890	101041 101042	Gank Probability	GankProbability
+GoA_NodeDetectionUAPatch	100	1.48.61	4702	101051 101052	GoA_ESO_UA	GoA_NodeDetectionUAPatch
 GS00Data	100	3.8.34	2753	101049 101050	Master Merchant 3.0	GS00Data
 GS01Data	100	3.8.34	2753	101049 101050	Master Merchant 3.0	GS01Data
 GS02Data	100	3.8.34	2753	101049 101050	Master Merchant 3.0	GS02Data
