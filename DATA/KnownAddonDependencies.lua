@@ -126,6 +126,7 @@ AoM.KnownAddonDependencies = {
 	["CogsAssistants"] = { "LibAddonMenu-2.0" },
 	["CollectiblesTracker"] = { "LibMultiAccountCollectibles" },
 	["Colorblind"] = { "LibAddonMenu-2.0" },
+	["ColorblindItemQuality"] = { "LibAddonMenu-2.0" },
 	["CombatAlerts"] = { "LibAddonMenu-2.0" },
 	["CombatAlertsExtended"] = { "OdySupportIcons" },
 	["CombatCoordination"] = { "HodorReflexes", "LibChatMenuButton", "LibCustomMenu" },
