@@ -102,7 +102,7 @@ AntiDismount	1	1.0.1	4570	101049
 AntiquitiesTracker	1	1.0	4172	101041
 AntiquityAtlas	1501	0.15.1	5066	101051
 AntiquityCompareKeybind	10202	1.2.2	4667	101050
-AntiquityCurator	10000	1.0.0	5286	101051
+AntiquityCurator	10100	1.1.0	5286	101051
 AntiquityDealIntel		2.0.0	4401	101048 101049
 AntiquityLeadFilter		4.0.0	4918	101051 101052
 AntiquityLeadsExpiryWarnings	100	1.0.8	3813	101042
@@ -461,6 +461,7 @@ CZCompanionRapport	10009	1.0.9	5342	101051
 CZDangerAlert	10006	1.0.6	5320	101051
 CZDeathScreen	10101	1.1.1	5324	101051
 CZEncounterGuide	1201	1.2.1	5309	101051 101052
+CZHareAlerts	10008	1.0.8	5344	101051
 CZHealthBars	10010	1.0.10	5327	101051
 CZMapStyles	10315	1.3.15	5325	101051
 CZMiniGames	10303	1.2.4	5310	101050 101051
@@ -710,7 +711,7 @@ FrankGrinder	5100	51.0.0	3892	101051
 FreshUI		1.4.1	3804	101046
 Frostfall	31	3.4.35	4710	101051 101052
 FunKillFeed		1.3.5	4286	101046
-FurnishingPlanHunter		0.9,14	5152	101051 101052
+FurnishingPlanHunter		0.9,26	5152	101051 101052
 FurnishingRecipeCollector		1.4.9	3862	101050
 FurnitureCatalogue	9000000	9.0.0	1617	101051 101052
 FurnitureCatalogue_DevUtility		9.0.0	1617	101051 101052
@@ -981,7 +982,7 @@ InventoryAssistant		1.21.261002-beta	2015	101051
 InventoryCompanion	11101	1.11.1	4997	101051
 InventoryManagerTESO		1.0.2	4071	101041
 InventoryPulse	4	1.1.0	5012	101051 101052
-InventoryReforged		1.2	5151	101051
+InventoryReforged		1.3	5151	101051
 InventoryUpkeep	1700	1.8.0.0	1045	101050 101051
 IRHelper		0.45.0	5330	101051 101052
 IsJustaBmuGamepadPlugin		1.4.2	3624	101042 101041
@@ -1029,6 +1030,7 @@ KeybindCombos		1.0.0	4615	101049 101050
 KeybindDoubleTapDodge		1.0.9	2292	100034
 KeybindHolidayMemento		2.0.0	2310	101041
 KeyChording		1.0		101048 101049
+KGuildBankItems		1.0.0	5345	101051 101052
 KillCount	100	1.0.0	4806	101050 101051
 KillCounter		3.5.1	337	101040 101041
 KillFeedFilter		1.4.5	4268	101041
@@ -1193,7 +1195,7 @@ MinistryOfNormalWalks		1.0.0	4022	101044
 MiraclesBetterScoreboard	16	Version 3	5013	101051
 MirrorlandGuildHalls		2.0.0	3016	101049 101050
 MitigationFilter		1.00	4767	101046
-MonsterCofferHelper	10200	1.2.0	4752	101051
+MonsterCofferHelper	10201	1.2.1	4752	101051
 MonsterSetShoulderCollector		1.4.5	2860	101041
 MoreColourfulGroupFrames	1	1	4607	101049
 MoreTargetInformation		3.52	1189	101051 101052
@@ -1928,7 +1930,6 @@ WorldBossPathfinder		0.1.48	5137	101051
 WorldEventAlert		1.6.0	2335	101047 101048
 WorldEventsTracker		3.4.0	2459	101047
 WorldMapWayshrinesController		1.9	2381	101044 101045
-WornSets	4	1.3.0	5336	101051 101052
 WPamA	20609	2.6.9	1190	101051
 Writ2Style	20260203	2.02	3849	101049
 WritFolioInspector	823	1.0.0	5039	101051 101052
