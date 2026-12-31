@@ -743,18 +743,18 @@
    "version": "V1.1.1"
   },
   "105a278f-cb21-4494-8338-1db68c994b77/PixelMiniMap": {
-   "addOnVersion": "230",
+   "addOnVersion": "240",
    "addonId": "105a278f-cb21-4494-8338-1db68c994b77",
    "apiVersion": "101050 101051",
    "author": "j3ss.",
    "dependsOn": "",
-   "downloads": 5,
+   "downloads": 8,
    "folder": "PixelMiniMap",
    "isLibrary": "false",
    "optionalDependsOn": "LibHarvensAddonSettings LoreBooks",
    "title": "PixelMiniMap",
-   "updatedAt": 1798673085,
-   "version": "v5"
+   "updatedAt": 1798683205,
+   "version": "v6"
   },
   "10a87c9d-556d-4389-8952-629b42b5a3bc/EsoPL": {
    "addOnVersion": "",
@@ -1233,18 +1233,18 @@
    "version": "7.2.8.4"
   },
   "1a0ccc5f-726d-4a27-bc42-7b3e77954a41/BuffCheck": {
-   "addOnVersion": "11",
+   "addOnVersion": "30",
    "addonId": "1a0ccc5f-726d-4a27-bc42-7b3e77954a41",
    "apiVersion": "101051 101052",
    "author": "TruDPS",
    "dependsOn": "LibHarvensAddonSettings",
-   "downloads": 2,
+   "downloads": 12,
    "folder": "BuffCheck",
    "isLibrary": "",
    "optionalDependsOn": "",
    "title": "BuffCheck",
-   "updatedAt": 1797901062,
-   "version": "2.0"
+   "updatedAt": 1798681720,
+   "version": "2.19"
   },
   "1a29fcf8-992f-4334-bf0a-088cc4ac73a7/GamepadInventoryTweaks": {
    "addOnVersion": "041",
@@ -2941,18 +2941,18 @@
    "version": "2.5.0"
   },
   "3a4024fc-1465-4e5e-a96f-6d6b6a781497/DevSandbox3": {
-   "addOnVersion": "42300",
+   "addOnVersion": "42400",
    "addonId": "3a4024fc-1465-4e5e-a96f-6d6b6a781497",
    "apiVersion": "101050",
    "author": "clubwratt",
    "dependsOn": "",
-   "downloads": 104,
+   "downloads": 106,
    "folder": "DevSandbox3",
    "isLibrary": "",
    "optionalDependsOn": "LibConsoleLogger LibHarvensAddonSettings",
    "title": "dev sandbox 3",
-   "updatedAt": 1796347187,
-   "version": "DevSandbox3-4.23.0-2026-12-03T171938"
+   "updatedAt": 1798695072,
+   "version": "DevSandbox3-4.24.0-2026-12-30T213055"
   },
   "3a49967e-c0fb-4b54-b2f0-f681b2a23b7d/GamepadUITweaks": {
    "addOnVersion": "107",
@@ -3044,13 +3044,13 @@
    "apiVersion": "101051",
    "author": "MaxxData",
    "dependsOn": "LibHarvensAddonSettings",
-   "downloads": 191,
+   "downloads": 206,
    "folder": "ESOMaxx",
    "isLibrary": "",
    "optionalDependsOn": "",
    "title": "ESO Maxx",
-   "updatedAt": 1798676592,
-   "version": "1.2.0"
+   "updatedAt": 1798685579,
+   "version": "1.3.0"
   },
   "3c805ef7-47fe-43a7-b480-52342549e9f4/CustomCompassPins": {
    "addOnVersion": "137",
@@ -3893,18 +3893,18 @@
    "version": "1.0.3"
   },
   "4e3c5175-19fd-4274-b147-6e0fa81a803a/GrilloGamepad": {
-   "addOnVersion": "802",
+   "addOnVersion": "902",
    "addonId": "4e3c5175-19fd-4274-b147-6e0fa81a803a",
    "apiVersion": "101051",
    "author": "ElTioGrillo",
    "dependsOn": "LibHarvensAddonSettings LibAddonMenu-2.0>=43",
-   "downloads": 21,
+   "downloads": 22,
    "folder": "GrilloGamepad",
    "isLibrary": "",
    "optionalDependsOn": "",
    "title": "Grillo UI",
-   "updatedAt": 1798675967,
-   "version": "0.8.2"
+   "updatedAt": 1798694210,
+   "version": "0.9.2"
   },
   "4e562dc4-090e-42a9-9a27-6c9ef5e1daee/CBStampOfManufacture": {
    "addOnVersion": "1",
@@ -5209,18 +5209,18 @@
    "version": "1.9.10"
   },
   "6bd5f4ac-b518-489a-b1b8-31811650b446/LibConsoleLogger": {
-   "addOnVersion": "903",
+   "addOnVersion": "1000",
    "addonId": "6bd5f4ac-b518-489a-b1b8-31811650b446",
    "apiVersion": "101051 101052",
    "author": "clubwratt",
    "dependsOn": "",
-   "downloads": 232,
+   "downloads": 250,
    "folder": "LibConsoleLogger",
    "isLibrary": "true",
    "optionalDependsOn": "LibHarvensAddonSettings",
    "title": "LibConsoleLogger",
-   "updatedAt": 1797736107,
-   "version": "LibConsoleLogger-0.9.3-2026-12-19T190816"
+   "updatedAt": 1798694323,
+   "version": "LibConsoleLogger-0.10.0-2026-12-30T211831"
   },
   "6c2f0adf-9ca4-4dc4-bd4f-e1f6f5059665/StaggerTracker": {
    "addOnVersion": "",
@@ -5305,6 +5305,20 @@
    "title": "exporter",
    "updatedAt": 1795933650,
    "version": "0.2.2"
+  },
+  "703ffc5b-a9fc-4698-b609-292afb9b74e7/petrifyTest": {
+   "addOnVersion": "",
+   "addonId": "703ffc5b-a9fc-4698-b609-292afb9b74e7",
+   "apiVersion": "101051",
+   "author": "codeWarrior82",
+   "dependsOn": "LibAddonMenu-2.0>=42 LibChatMessage",
+   "downloads": 1,
+   "folder": "petrifyTest",
+   "isLibrary": "",
+   "optionalDependsOn": "",
+   "title": "petrify test",
+   "updatedAt": 1798679541,
+   "version": "1.0.0"
   },
   "7060bc04-97b8-4d52-879f-1806c658dfc8/AutoDeconstruct": {
    "addOnVersion": "2",
@@ -5844,13 +5858,13 @@
    "apiVersion": "101048 101049 101050 101051",
    "author": "user562x",
    "dependsOn": "LibUser562>=46",
-   "downloads": 71,
+   "downloads": 72,
    "folder": "AllinOne",
    "isLibrary": "",
    "optionalDependsOn": "AutoConsume VerticalBuffsDebuffs",
    "title": "All In One",
-   "updatedAt": 1798669889,
-   "version": "27.1"
+   "updatedAt": 1798678642,
+   "version": "27.3"
   },
   "7b985ca5-bafc-42c9-be94-041c712725d9/MyExtras": {
    "addOnVersion": "",
@@ -5937,18 +5951,18 @@
    "version": "1.6.3"
   },
   "7db131f2-54fc-4e33-b409-cacb63c02213/PixelSquad": {
-   "addOnVersion": "150",
+   "addOnVersion": "213",
    "addonId": "7db131f2-54fc-4e33-b409-cacb63c02213",
    "apiVersion": "101050 101051",
    "author": "j3ss.",
    "dependsOn": "LibAddonMenu-2.0",
-   "downloads": 2,
+   "downloads": 7,
    "folder": "PixelSquad",
    "isLibrary": "",
    "optionalDependsOn": "LibGroupBroadcast LibGroupResources LibGroupCombatStats LibHarvensAddonSettings",
    "title": "CuteGroupTools",
-   "updatedAt": 1798499717,
-   "version": "v2"
+   "updatedAt": 1798693202,
+   "version": "v6"
   },
   "7dd87315-5f9a-4644-887f-a38632d7f70e/NumbersOnDummyOnly": {
    "addOnVersion": "",
@@ -6399,18 +6413,18 @@
    "version": "1.0.0"
   },
   "8a7b7ef0-1478-459d-ae13-2f2790e995e1/ESOAddonTesting": {
-   "addOnVersion": "6951",
+   "addOnVersion": "7435",
    "addonId": "8a7b7ef0-1478-459d-ae13-2f2790e995e1",
    "apiVersion": "",
    "author": "xAkita-",
    "dependsOn": "LibHarvensAddonSettings",
-   "downloads": 55,
+   "downloads": 62,
    "folder": "ESOAddonTesting",
    "isLibrary": "",
    "optionalDependsOn": "",
    "title": "TestingStuff",
-   "updatedAt": 1798648316,
-   "version": "2026.12.30.69.1"
+   "updatedAt": 1798696797,
+   "version": "2026.12.31.74.1"
   },
   "8ac74138-bfc3-481a-9baf-7e2cdbca36a0/AutoMasterWrits": {
    "addOnVersion": "15103",
@@ -6721,18 +6735,18 @@
    "version": "1.0.4"
   },
   "907d1030-3b91-4fa4-a87d-05125dec0012/PBsCombatAssistant": {
-   "addOnVersion": "12",
+   "addOnVersion": "13",
    "addonId": "907d1030-3b91-4fa4-a87d-05125dec0012",
    "apiVersion": "101050 101051",
    "author": "PinkBanther",
    "dependsOn": "",
-   "downloads": 26,
+   "downloads": 33,
    "folder": "PBsCombatAssistant",
    "isLibrary": "",
    "optionalDependsOn": "LibHarvensAddonSettings>=20106",
    "title": "PinkB's CombatAssistant Original by Meru-Sawa",
-   "updatedAt": 1797132345,
-   "version": "0.8.0"
+   "updatedAt": 1798678938,
+   "version": "0.9.0"
   },
   "90c97baa-6170-421f-bd23-7fd88500168d/LibMessagePlugin": {
    "addOnVersion": "110",
@@ -7183,7 +7197,7 @@
    "version": "SatchelExchange-0.17.0-2026-12-26T165203"
   },
   "982ca695-d9e5-4825-84f3-5ff2f5de785a/GuildMarket": {
-   "addOnVersion": "331",
+   "addOnVersion": "332",
    "addonId": "982ca695-d9e5-4825-84f3-5ff2f5de785a",
    "apiVersion": "101051 101052",
    "author": "clubwratt",
@@ -7193,8 +7207,8 @@
    "isLibrary": "",
    "optionalDependsOn": "LibConsoleLogger TSCPriceFetcher2 LibRadialMenu",
    "title": "dev sandbox 7",
-   "updatedAt": 1798597999,
-   "version": "GuildMarketDev-1.0.112-2026-12-29T183307"
+   "updatedAt": 1798696084,
+   "version": "GuildMarketDev-1.0.113-2026-12-30T214709"
   },
   "989b1df5-3c15-479c-b13d-a42ed8b45214/CombatRecap": {
    "addOnVersion": "9",
@@ -7211,18 +7225,18 @@
    "version": "1.0.2"
   },
   "98f32493-8e63-4605-9227-5c890ee9df98/AttunableStationChecklist": {
-   "addOnVersion": "100",
+   "addOnVersion": "122",
    "addonId": "98f32493-8e63-4605-9227-5c890ee9df98",
    "apiVersion": "101051 101052",
    "author": "clubwratt",
    "dependsOn": "",
-   "downloads": 0,
+   "downloads": 3,
    "folder": "AttunableStationChecklist",
    "isLibrary": "",
    "optionalDependsOn": "LibHarvensAddonSettings",
    "title": "Attunable Station Checklist",
-   "updatedAt": 1798674669,
-   "version": "AttunableStationChecklist-1.0.0-2026-12-30T155051"
+   "updatedAt": 1798688500,
+   "version": "AttunableStationChecklist-1.2.2-2026-12-30T194125"
   },
   "9926b8d4-d4ca-4215-8790-013c0b1630c0/AutoLuaMemoryCleaner": {
    "addOnVersion": "26120901",
@@ -7897,18 +7911,18 @@
    "version": "1.0.3"
   },
   "a7f16cc3-6e7b-4b4b-97b0-7b6f4a554765/PixelCyroLog": {
-   "addOnVersion": "380",
+   "addOnVersion": "3120",
    "addonId": "a7f16cc3-6e7b-4b4b-97b0-7b6f4a554765",
    "apiVersion": "101051 101052",
    "author": "j3ss.",
    "dependsOn": "",
-   "downloads": 7,
+   "downloads": 10,
    "folder": "PixelCyroLog",
    "isLibrary": "",
    "optionalDependsOn": "LibHarvensAddonSettings LibVotans",
    "title": "PixelCyroLog",
-   "updatedAt": 1798673185,
-   "version": "v7"
+   "updatedAt": 1798683488,
+   "version": "v6"
   },
   "a847021b-2ae6-4d43-81a4-9a8f3985f8b8/TamrielTextStudio": {
    "addOnVersion": "",
@@ -8896,13 +8910,13 @@
    "apiVersion": "101051 101052",
    "author": "clubwratt",
    "dependsOn": "",
-   "downloads": 341,
+   "downloads": 342,
    "folder": "SatchelExchange",
    "isLibrary": "",
    "optionalDependsOn": "LibRadialMenu",
    "title": "dev sandbox 2",
-   "updatedAt": 1798332754,
-   "version": "SatchelExchange-0.17.0-2026-12-26T165223"
+   "updatedAt": 1798694063,
+   "version": "SatchelExchange-0.18.0-2026-12-30T211414"
   },
   "bcbbd5b5-03d6-4958-a225-2c9f4b63cfa8/CritTracker": {
    "addOnVersion": "",
@@ -9269,18 +9283,18 @@
    "version": "1.0.18"
   },
   "c4de2daa-9d9b-4dbb-acd7-08ba095db57e/WritLedger": {
-   "addOnVersion": "10300",
+   "addOnVersion": "10401",
    "addonId": "c4de2daa-9d9b-4dbb-acd7-08ba095db57e",
    "apiVersion": "101051 101052",
    "author": "Rogue0rbit",
    "dependsOn": "LibHarvensAddonSettings",
-   "downloads": 10,
+   "downloads": 20,
    "folder": "WritLedger",
    "isLibrary": "",
    "optionalDependsOn": "TSCPriceDataAPI TSCPriceFetcher2 LibPrice",
    "title": "Writ Ledger",
-   "updatedAt": 1797882559,
-   "version": "Tt"
+   "updatedAt": 1798686392,
+   "version": "ttt"
   },
   "c68a988b-e050-4ab0-8cfe-4f7f9e5f5f50/MyFontSwitcher": {
    "addOnVersion": "",
@@ -9521,18 +9535,18 @@
    "version": "4.2 - Online logs hotfix"
   },
   "ca0d62e7-58ab-4ea4-9729-f139cb28a64d/LoreLibrary": {
-   "addOnVersion": "01000152",
+   "addOnVersion": "01000153",
    "addonId": "ca0d62e7-58ab-4ea4-9729-f139cb28a64d",
    "apiVersion": "101051 101050",
    "author": "Shinni42",
    "dependsOn": "LibHarvensAddonSettings",
-   "downloads": 31116,
+   "downloads": 31387,
    "folder": "LoreLibrary",
    "isLibrary": "",
    "optionalDependsOn": "MiniMap VotansMiniMap AUI LibHarvensAddonSettings",
    "title": "Lore Book Locations",
-   "updatedAt": 1798603216,
-   "version": "1.0.152"
+   "updatedAt": 1798689614,
+   "version": "1.0.153"
   },
   "cae51d07-5b11-4feb-ab79-11e17ca47dca/KhajiitFengShui": {
    "addOnVersion": "137",
@@ -10583,6 +10597,20 @@
    "title": "TSC Data Hub",
    "updatedAt": 1783300916,
    "version": "127"
+  },
+  "df865ecc-0492-4773-b894-8eb3e8c265d1/BadBatch": {
+   "addOnVersion": "1770",
+   "addonId": "df865ecc-0492-4773-b894-8eb3e8c265d1",
+   "apiVersion": "101051 101052",
+   "author": "RustedHulk",
+   "dependsOn": "",
+   "downloads": 1,
+   "folder": "BadBatch",
+   "isLibrary": "",
+   "optionalDependsOn": "LibHarvensAddonSettings LibVotans",
+   "title": "The Bad Batch (Test)",
+   "updatedAt": 1798695473,
+   "version": "1.7.7"
   },
   "dfed21f9-988b-44b9-a054-89bfcce20639/NewQuestAssist": {
    "addOnVersion": "1",
@@ -12525,7 +12553,7 @@
    "folders": [
     "PixelMiniMap"
    ],
-   "version": "v5"
+   "version": "v6"
   },
   "10a87c9d-556d-4389-8952-629b42b5a3bc": {
    "folders": [
@@ -12744,7 +12772,7 @@
    "folders": [
     "BuffCheck"
    ],
-   "version": "2.0"
+   "version": "2.19"
   },
   "1a29fcf8-992f-4334-bf0a-088cc4ac73a7": {
    "folders": [
@@ -13420,7 +13448,7 @@
   },
   "384135b6-4bca-4589-8b05-ebf91afd43ee": {
    "folders": [],
-   "version": "0.0.629"
+   "version": "0.0.630"
   },
   "3880ed7f-304b-4af0-a403-83a982df9091": {
    "folders": [
@@ -13474,7 +13502,7 @@
    "folders": [
     "DevSandbox3"
    ],
-   "version": "DevSandbox3-4.23.0-2026-12-03T171938"
+   "version": "DevSandbox3-4.24.0-2026-12-30T213055"
   },
   "3a49967e-c0fb-4b54-b2f0-f681b2a23b7d": {
    "folders": [
@@ -13516,7 +13544,7 @@
    "folders": [
     "ESOMaxx"
    ],
-   "version": "1.2.0"
+   "version": "1.3.0"
   },
   "3c805ef7-47fe-43a7-b480-52342549e9f4": {
    "folders": [
@@ -13866,7 +13894,7 @@
    "folders": [
     "GrilloGamepad"
    ],
-   "version": "0.8.2"
+   "version": "0.9.2"
   },
   "4e562dc4-090e-42a9-9a27-6c9ef5e1daee": {
    "folders": [
@@ -14444,7 +14472,7 @@
    "folders": [
     "LibConsoleLogger"
    ],
-   "version": "LibConsoleLogger-0.9.3-2026-12-19T190816"
+   "version": "LibConsoleLogger-0.10.0-2026-12-30T211831"
   },
   "6c2f0adf-9ca4-4dc4-bd4f-e1f6f5059665": {
    "folders": [
@@ -14482,6 +14510,12 @@
     "exporter"
    ],
    "version": "0.2.2"
+  },
+  "703ffc5b-a9fc-4698-b609-292afb9b74e7": {
+   "folders": [
+    "petrifyTest"
+   ],
+   "version": "1.0.0"
   },
   "7060bc04-97b8-4d52-879f-1806c658dfc8": {
    "folders": [
@@ -14727,7 +14761,7 @@
    "folders": [
     "AllinOne"
    ],
-   "version": "27.1"
+   "version": "27.3"
   },
   "7c18ff01-65ca-424a-9797-987227ea3ac6": {
    "folders": [
@@ -14757,7 +14791,7 @@
    "folders": [
     "PixelSquad"
    ],
-   "version": "v2"
+   "version": "v6"
   },
   "7dd87315-5f9a-4644-887f-a38632d7f70e": {
    "folders": [
@@ -14961,7 +14995,7 @@
    "folders": [
     "ESOAddonTesting"
    ],
-   "version": "2026.12.30.69.1"
+   "version": "2026.12.31.74.1"
   },
   "8ac74138-bfc3-481a-9baf-7e2cdbca36a0": {
    "folders": [
@@ -15110,7 +15144,7 @@
    "folders": [
     "PBsCombatAssistant"
    ],
-   "version": "0.8.0"
+   "version": "0.9.0"
   },
   "90c97baa-6170-421f-bd23-7fd88500168d": {
    "folders": [
@@ -15311,7 +15345,7 @@
    "folders": [
     "GuildMarket"
    ],
-   "version": "GuildMarketDev-1.0.112-2026-12-29T183307"
+   "version": "GuildMarketDev-1.0.113-2026-12-30T214709"
   },
   "989b1df5-3c15-479c-b13d-a42ed8b45214": {
    "folders": [
@@ -15323,7 +15357,7 @@
    "folders": [
     "AttunableStationChecklist"
    ],
-   "version": "AttunableStationChecklist-1.0.0-2026-12-30T155051"
+   "version": "AttunableStationChecklist-1.2.2-2026-12-30T194125"
   },
   "9926b8d4-d4ca-4215-8790-013c0b1630c0": {
    "folders": [
@@ -15623,7 +15657,7 @@
    "folders": [
     "PixelCyroLog"
    ],
-   "version": "v7"
+   "version": "v6"
   },
   "a847021b-2ae6-4d43-81a4-9a8f3985f8b8": {
    "folders": [
@@ -16029,7 +16063,7 @@
    "folders": [
     "SatchelExchange"
    ],
-   "version": "SatchelExchange-0.17.0-2026-12-26T165223"
+   "version": "SatchelExchange-0.18.0-2026-12-30T211414"
   },
   "bcbbd5b5-03d6-4958-a225-2c9f4b63cfa8": {
    "folders": [
@@ -16201,7 +16235,7 @@
    "folders": [
     "WritLedger"
    ],
-   "version": "Tt"
+   "version": "ttt"
   },
   "c68a988b-e050-4ab0-8cfe-4f7f9e5f5f50": {
    "folders": [
@@ -16317,7 +16351,7 @@
    "folders": [
     "LoreLibrary"
    ],
-   "version": "1.0.152"
+   "version": "1.0.153"
   },
   "cae51d07-5b11-4feb-ab79-11e17ca47dca": {
    "folders": [
@@ -16784,6 +16818,12 @@
     "TSCDataHub"
    ],
    "version": "127"
+  },
+  "df865ecc-0492-4773-b894-8eb3e8c265d1": {
+   "folders": [
+    "BadBatch"
+   ],
+   "version": "1.7.7"
   },
   "dfed21f9-988b-44b9-a054-89bfcce20639": {
    "folders": [
