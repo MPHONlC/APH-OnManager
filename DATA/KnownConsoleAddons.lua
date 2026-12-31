@@ -504,7 +504,7 @@ Meterskull		0.0.1	101048	METERSKULL Port	mYoda01	36532469-e4dc-4cc3-b312-16b8a4b
 MeterskullConsole		1.1	101050	Meterskull Console	j.hhh	90fcc3e4-279e-4654-834d-5ed6e5dc9a32
 MiatsTickTracker	11303	v1.2	101051	Recovery Tick Tracker	j.hhh	eff02a68-b788-4269-be3d-78283a26f306
 MicToggle	1	1.5	101050	Talk Toggle	dicen9	cda29292-5e10-4045-9219-10ff1a9444fe
-MissingBuffs	5	1.4.0	101047 101051	MissingBuffs	Hopthings	70c1fc76-3d3a-4d68-a275-f59dc8a11a05
+MissingBuffs	7	1.4.2	101047 101051	MissingBuffs	Hopthings	70c1fc76-3d3a-4d68-a275-f59dc8a11a05
 MissingFoodDrinkCSA	1	1.1	101049 101050	Missing Food/Drink Buff CSA	Dack.Janiels	a8df6914-51e2-4059-8c77-a773a30bee81
 MissingIngredients	5	1.3.0	101047 101051	MissingIngredients	Hopthings	da832e2d-19c2-49d4-9a20-522a3c3cf7e1
 MoreTargetInformation		3.52.0	101051 101052	More Target Information	lordrichter	b2507553-0888-4fae-9f69-5b1f89f1b266
@@ -650,7 +650,7 @@ Puma	1	2.0.0	101046	Puma	Vixen_Hunny	5fcc6401-3a36-427e-acd5-9611fb589e78
 PVPBuddy		0.1.0	101050	PVP Buddy	Alpha-AC	643e39fa-2b3f-46f8-aef4-eee9ff92360d
 PvPCooldownTracker	121	25.0	101046	PvPCooldownTracker	Vixen_Hunny	b3a44425-48ff-494d-bbfe-64c8be868720
 PvpReadyEmotes		1.1		Pvp Ready Emotes	Architectofmusic	2d86078c-b982-4ffc-a7f0-7905e41c2354
-PvPTargetInfo	122	v2.7.1	101050	PvP Target Info	Bucketmore	a5490d07-2b02-4714-bf07-a18820977a3c
+PvPTargetInfo	123	v2.7.2	101050	PvP Target Info	Bucketmore	a5490d07-2b02-4714-bf07-a18820977a3c
 PvPUA		5.4	101048 101049 101050 101051	PvP UA!	user562x	a453b6d3-5eb9-42cb-812d-605c297e8e87
 PvPUAPatch		PvPUAPatch-5.32.1-2026-12-17T024821	101051 101052	PvP UA (Patch)	clubwratt	5079d9ce-7098-43fd-8b50-42b172512fd7
 QAutoConfirm	1	1.0 Stable	101046	QAutoConfirm	Synkronist	9b9ff236-58fe-4815-8f7c-4b8c41245568
@@ -670,6 +670,7 @@ RearOpportunities	19	v0.0.19⁠	101051 101052	Rear Opportunities (ROA)	Technyc05
 Rebar	71	REBAR 4.0.0	101044	Rebar	Vixen_Hunny	1e6ecfd4-9947-49dc-9392-c5fab2256ab2
 ReconstructedGearFix	100	DevSandbox22-0.1.0-2026-12-27T185012	101051 101052	dev sandbox 22	clubwratt	a6e6821a-5566-4623-b0ce-e9619806dedb
 RecoveryTracker	1.0.0	1.6.1	101046	RecoveryTracker	Vixen_Hunny	c8397663-7bee-4e0b-89de-16dcf5c029d7
+RempBuffDock	102	0.1.2	101051	Remp Buff Dock	RempTrommel	a2488044-5d3a-44bc-9d86-63a9d24b3f7b
 RempBuildSheet	138	0.1.38	101051	Remp Build Sheet	RempTrommel	56ce655e-0675-4ba0-b305-6914dfe512c6
 RempCleanCompass	10001	1.0.1	101051	Remp Clean Compass	RempTrommel	c066437d-42eb-4850-a564-c71975802347
 RempExpressionsTest	21	1.0.1	101050 101051	Remp Emote Wheel	RempTrommel	3be6d19f-ade3-4be2-8c1a-aec1b5eeb23d
@@ -704,7 +705,7 @@ ScryMaster		1.0.1	101051	Skill Point Finder	TheGreyWolf98	427000e9-72c4-4fc9-b9b
 Seamstress		1.5.0b	101049 101050	Seamstress	SugaComa	8bc4c7c2-ee0d-488d-a3b5-ecab07912f95
 SetTracker		0.4.5	101050 101051	Set Perk Tracker	SugaComa	9e3a7462-c06e-4ee2-a7da-ac5279f979c8
 SheatheTimer	10003	1.2	101051	sheathe timer	Stabyoulous	08351567-4f9c-4c31-b737-46cea7c712bf
-ShieldWatch	4	0.1.3	101047 101051	ShieldWatch (Test)	Hopthings	dc506bb1-c6c6-447c-9766-18d9da74d430
+ShieldWatch	7	0.3.1	101047 101051	ShieldWatch	Hopthings	dc506bb1-c6c6-447c-9766-18d9da74d430
 ShogrinUI	10106	1.1.51	101045 101046	ShogrinUI	sshogrin	8e6dc008-7b2f-4d55-8a1b-3ee825b1de0f
 ShoppingList	207	ShoppingList-1.4.0-2026-12-19T211648	101051 101052	Shopping List	clubwratt	2c2744d5-acf2-46ce-a034-9a883845a8c8
 ShouldIUlt		9	101050	buffybeta	YFNatey	086be98f-893e-4cea-a222-aad748e474c9
@@ -763,6 +764,7 @@ TamrielTextStudio		2.4.3	101051	Tamriel Text Studio	Animosiityy	a847021b-2ae6-4d
 TargetInfo		1.2.5	101049 101050 101051	TargetInfo	SugaComa	a8908085-8223-4986-ac34-5932bc2c5172
 TauntAssist	6	0.1	101047	Taunt Assist	Cozy_Radish	443e6038-7baa-4e81-84fb-afe6cd3f92d6
 Tauntless	6	0.0.6	101050	Tauntless	hoellik	153e64a6-b621-4c91-b84a-c2ae48778142
+TCCExporter	6	0.2.4	101051	Tamriel Command Centre Exporter	Ashmore74	f7f3c3bd-7c95-4b93-8ac3-9b80ccefaa46
 TeaAndToast		2.2.3	101049 101050	Tea and Toast	SugaComa	8394c641-1cb2-45f3-8b73-b6f424d6c630
 Tech	10400	1.01	101051	Tech	runthasht	3b9567f2-eef8-4995-b685-a52f69e23e44
 Test		1.0.5		test	sirinsidiator	081b2e52-b426-454f-9be3-3a9a4aa5678f
@@ -839,6 +841,7 @@ WheeWheel		0.0.5	101050 101051	Wheewheel	murphyx	6b001219-cfeb-4b80-b418-e3c7da4
 WhereIsIt		1.9	101048 101049 101050 101051	Where Is It?	user562x	45d919f9-f85b-4930-9348-94fe2e245f98
 WheresMyStuff	30201	v2	101051 101052	Wheres My Stuff?	j3ss.	c61dc71a-d181-4bdb-9c34-d8bed975d08e
 WhichBar	1	1.0.0	101047 101051	WhichBar	Hopthings	01931420-b794-49a6-b4ae-4947d58a439d
+WhichUltimate	3	0.1.2	101047 101051	WhichUltimate	Hopthings	1ef7564e-f7ac-4068-8b85-dd2c671d3515
 WhispersBeyond		1.0.6	101046	Whispers Beyond	Volcano_Beetle	5aa01879-0f7a-42e6-a52d-979261f97cf1
 WizardsHelper	2	0.1.1	101051	Wizard's Helper	xbutch	9dcd2732-49fe-45f8-b46e-86b0f938505f
 WizardsWardrobe	402	0.4.2	101048	Wizard's Wardrobe	STUDLETON	645213de-645d-4170-a4d0-0ee977090114

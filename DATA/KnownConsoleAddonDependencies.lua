@@ -340,6 +340,7 @@ SXUIBeaconPet	LibAddonMenu-2.0
 TamrielMasterLedger	LibHistoire	LibMainMenu-2.0
 TargetInfo	LibHarvensAddonSettings
 TauntAssist	LibAddonMenu	LibHarvensAddonSettings
+TCCExporter	LibQRC	LibQRCode
 TeaAndToast	LibHarvensAddonSettings
 Tech	LibGroupBroadcast
 TinyQuests	LibHarvensAddonSettings
@@ -370,6 +371,7 @@ WhatsMissing	LibRadialMenu
 WhereIsIt	TSCPriceFetcher2
 WheresMyStuff	LibAddonMenu-2.0	LibHarvensAddonSettings
 WhichBar	LibHarvensAddonSettings
+WhichUltimate	LibHarvensAddonSettings
 WizardsHelper	LibRadialMenu
 wretchedVitalityTracker	LibNotify
 WritLedger	LibPrice	TSCPriceDataAPI	TSCPriceFetcher2
