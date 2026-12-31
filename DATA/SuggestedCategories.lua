@@ -364,6 +364,7 @@ AoM.SuggestedCategories = {
 	["ChatSetup"] = "Chat Mods",
 	["ChatWindowManager"] = "Chat Mods",
 	["Chess"] = "Chat Mods",
+	["ChestAndSackTracker"] = "Bags, Bank, Inventory",
 	["ChestFarmer"] = "Data Mods",
 	["ChillItemShare"] = "Chat Mods",
 	["ChimersRecall"] = "Homestead",

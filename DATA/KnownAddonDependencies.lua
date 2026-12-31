@@ -118,6 +118,7 @@ AoM.KnownAddonDependencies = {
 	["CharacterMarkdown"] = { "LibAddonMenu-2.0", "LibDebugLogger", "LibSets", "LibSlashCommander" },
 	["ChatEx"] = { "PerfectPixel", "pChat", "rChat" },
 	["ChatInputViewer"] = { "pChat" },
+	["ChestAndSackTracker"] = { "LibGroupBroadcast" },
 	["ChestFarmer"] = { "LibCustomMenu" },
 	["ChimersRecall"] = { "LibAddonMenu-2.0" },
 	["Chorus"] = { "LibAddonMenu-2.0", "LibMediaProvider-1.0" },
