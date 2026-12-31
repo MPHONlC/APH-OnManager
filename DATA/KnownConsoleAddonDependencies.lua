@@ -45,6 +45,7 @@ archdruidTracker	LibNotify
 ArdysBuffTracker	LibHarvensAddonSettings	LibVotans
 AsylumTimers	LibHarvensAddonSettings
 atronachTracker	LibNotify
+AttunableStationChecklist	LibHarvensAddonSettings
 AutoComplete	pChat
 AutoDeconstruct	LibHarvensAddonSettings
 AutoDialogue	LibHarvensAddonSettings

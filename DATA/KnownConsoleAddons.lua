@@ -48,7 +48,7 @@ AldrensWorldEvents		0.4.4	101050	Aldrens World Events	Rhyojaan	1314f50c-ef2d-47b
 AlduinRotation	10	0.6.0	101051 101052	Rot	FiNk3F13	924e8e80-0bf4-4f2e-b53e-f2fcf640d685
 AlkoshSynergyTracker	10	1.01.9	101050	Alkosh Timer	Eldibabalo	e1b107d5-082e-4ed1-9cfc-81b9a42e0528
 AllAP		1.3.3	101046	AllAP	Ace.r	c0c82f16-9b5b-4707-bf96-be0f3c78a77a
-AllinOne		27	101048 101049 101050 101051	All In One	user562x	7b985ca5-bafc-42c9-be94-041c712725d9
+AllinOne		27.1	101048 101049 101050 101051	All In One	user562x	7b985ca5-bafc-42c9-be94-041c712725d9
 AllInventories	120	AllInventories-0.3.18-2026-12-17T215332	101051 101052	All Inventories	clubwratt	2b0de121-1291-4256-8a2d-8f764aa7e71c
 AlreadyListed	101	1.1	101050	AlreadyListed	svammy	66e34000-1a7c-4b71-9c6b-18742fa714c5
 AltAttributes	2100	v1	101050	Alternative Attribute Bars (PS5)	j.hhh	e522328f-332e-4144-96c3-273d59d58ab6
@@ -87,6 +87,7 @@ AsylumTimers	10303	1.3.5	101048 101049	Asylum Timers	Shienar	b95c419b-3f27-4214-
 Atlas	10008	1.0.8	101051	Atlas	TheGreyWolf98	f01417b0-7ff1-43e7-9d6e-9ff9e62279b3
 AtlasMiniMap	9	1.0.6	101050 101051	Atlas Mini Map	TheGreyWolf98	56cfaf14-f344-4808-bed0-fa69138769fd
 atronachTracker		1.1.5	101051	Storm Atronach Tracker	codeWarrior82	a70e4425-99f9-4fdb-85da-dc21b578e10f
+AttunableStationChecklist	100	AttunableStationChecklist-1.0.0-2026-12-30T155051	101051 101052	Attunable Station Checklist	clubwratt	98f32493-8e63-4605-9227-5c890ee9df98
 AutoAcceptQ	4	1.3.0	101048 101049	AutoAcceptQ	Vixen_Hunny	485900c9-f745-42fa-a0f4-d0bc09f8bc3c
 AutoClaimGoldenPursuits	200010	2.0.1	101050	Auto-Claim or Hide Golden Pursuits	code65536	48b63611-befb-44e1-b87a-1bac567ee234
 AutoClaimTomePoints	200010	2.0.1	101050 101051	Auto-Claim or Hide Tome Challenges	code65536	910446ca-4e83-47c8-8c9b-a5d99bcec73e
@@ -157,7 +158,7 @@ ChatKeeper	13	1.0.2	101050 101051	Chat keeper	TheGreyWolf98	47608f50-4be4-46b1-8
 ChatLogPreserver		ChatLogPreserver-0.0.6-2026-12-16T221937	101051 101052	Chat Log Preserver	clubwratt	cebfe41b-3168-432c-a3cf-795bbe56e54e
 ChatPalette	3	1.0.1	101050 101051	Chat Palette	TheGreyWolf98	3ecd8aa0-ce2c-4b41-b059-214dad8bac4f
 ChatSkipper	100	1.0.1	101048 101049	Chat Skipper	mYoda01	5e1a067b-7af6-4752-bbb0-3de588e8587e
-CinematicCameraImmersionAndTweaks	110	1.1.0	101050 101051	Cinematic Camera Immersion And Tweaks	Vilgax	2f647ef0-f8d6-4c68-9039-e66f5a74e416
+CinematicCameraImmersionAndTweaks	120	1.2.0	101050 101051	Cinematic Camera Immersion And Tweaks	Vilgax	2f647ef0-f8d6-4c68-9039-e66f5a74e416
 CircularMinimap		2.0.1	101048 101049	Circular Votan's Mini Map	votan73	f5b8ee78-0ef3-4ee5-803c-79785f34173d
 CleanLeadsUI		1.0.0	101040	CleanLeadsUI	akbosser	2150f7ed-d4e8-426c-b6e0-2df807f1db92
 ClearSight		1.2.6	101050	ClearSight	SugaComa	c720ddc7-a982-4027-ac83-204540d2b013
@@ -256,7 +257,7 @@ ESOCSkillPointFinder	7	0.1.6	101051	Skill Point Finder	Khazaril	da73e1a0-38b3-44
 ESOFantasy	40.0.0	v5.0.4	2.5.3.0	Battle Ground Rating (BGR)	m1lkst3ak	b6cb7ba1-4505-427c-811d-0a008aeb4e79
 EsoKR	1022	10.22	101049 101050	EsoKR	Sharlikran	b15376ba-5e02-4e7a-b5f8-249f644ad1ac
 EsoLiveToolbar		1.1.3	101050	EsoLiveToolbar	Eldibabalo	cce864e9-8d4b-4b05-b635-c68b101420de
-ESOMaxx		1.1.2	101051	ESO Maxx	MaxxData	3c468395-8785-4af6-8f1b-166238ad8228
+ESOMaxx		1.2.0	101051	ESO Maxx	MaxxData	3c468395-8785-4af6-8f1b-166238ad8228
 EsoPL		1.0.24	101051	EsoPL - Spolszczenie	tomkolp	10a87c9d-556d-4389-8952-629b42b5a3bc
 esoReport		1.7.2	101051	eso Report	codeWarrior82	52e26019-7e65-4ad8-9af6-bfdf51ef2bce
 EsoTR		Rahaaden1.0.7	101049 101050 101051	Türkçe çeviri - ESOTR	XANTOSTR	56b19964-a32d-4e97-b922-6d446ff6b6fc
@@ -310,7 +311,7 @@ GoldStandard		v1.9	101050	Gold Standard	m1lkst3ak	07abcedb-fa80-4064-afa8-408641
 gorethiefTracker		1.1.4	101051	Gorethief Tracker	codeWarrior82	6077d87d-fafc-431b-9380-f25348d7b430
 GoronDev		0.0.2	101047 101048	Goron Dev	goron_spice	4ff8232a-3b96-4a66-8401-dad48e8b5301
 GottaOpenEmAll		1.0.1	101048 101049	Gotta Open 'em all!	Eldibabalo	c8456e9d-2e93-40d9-a266-88d0ad1f9332
-GrilloGamepad	800	0.8.0	101051	Grillo UI	ElTioGrillo	4e3c5175-19fd-4274-b147-6e0fa81a803a
+GrilloGamepad	802	0.8.2	101051	Grillo UI	ElTioGrillo	4e3c5175-19fd-4274-b147-6e0fa81a803a
 GroupBearings	1	0.1.1	101051 101052	Group Bearings	absolventR3M	e67de641-75bf-4db4-a98c-86b854bc23f6
 GroupBuffPanels	203030	2.3.3	101050 101051	Group Buff Panels	code65536	da882875-d281-47d4-b525-aa19f4f40875
 GroupEncore		0.1.3	101049 101050	GroupEncore	SugaComa	6a072e95-965d-4368-9c0f-196d198ad5dd
@@ -580,7 +581,7 @@ PBsHpsChecker		0.6.4	101050 101051	PinkB's HpsChecker for AD Stalkers	PinkBanthe
 PBsHudManager		1.4.0	101050 101051	PinkB's HudManager	PinkBanther	9f445510-52db-43d8-bb0a-c6e497fce454
 PBsItemSearch	1	0.1.0	101050 101051	PinkB's ItemSearch	PinkBanther	75673007-c2e5-4a0f-aa45-8b405f4527c8
 PBsJanken	10010	1.0.10	101050	PinkB's Tamriel de Janken	PinkBanther	d20dffae-5fe1-494b-b70d-0c0a5967bf72
-PBsKillLog		1.10.0	101050 101051	PinkB's KillLog	PinkBanther	ff4bafd1-1006-4f21-8d38-7a45f4527518
+PBsKillLog		1.12.0	101050 101051	PinkB's KillLog	PinkBanther	ff4bafd1-1006-4f21-8d38-7a45f4527518
 PBsLowestPriceFinder		0.5.1	101050 101051	PinkB's LowestPriceFinder	PinkBanther	72f3b989-5d83-4337-8114-fa1c23d38d9e
 PBsLuaMemoryMonitor		0.5.0	101050 101051	PinkB's LuaMemoryMonitor	PinkBanther	f4878125-abb0-49bd-b8d3-ca06c9ad746a
 PBsMailerExtension		1.9.2	101050 101051	PinkB's MailerExtension	PinkBanther	371fcd02-ae32-4937-a1d4-de4f33b01870
@@ -617,11 +618,11 @@ PixelAttributes	140	v1.2	101051 101052	PixelStats	j3ss.	301fd788-21a4-4ffe-af02-
 PixelBeacons	201	v2	101051 101052	BeamLightMarkers	j3ss.	69464318-77c1-482c-80d1-c0eddd358ceb
 PixelChatLog	242	v5	101050 101051	PixelChatLog	j3ss.	b2b59a7e-2213-4b59-9ccf-91b727c69da6
 PixelConvergence	110	v1	101051 101052	DarkCon Tracker	j3ss.	16279d31-4e3f-4df3-8261-44f2a9f49b09
-PixelCyroLog	320	v6	101051 101052	PixelCyroLog	j3ss.	a7f16cc3-6e7b-4b4b-97b0-7b6f4a554765
+PixelCyroLog	380	v7	101051 101052	PixelCyroLog	j3ss.	a7f16cc3-6e7b-4b4b-97b0-7b6f4a554765
 PixelGroupBuffs	210	v3	101051 101052	PixelBuffs	j3ss.	e3b9e3c5-5966-4d5f-877f-84c638204516
 PixelGroupUlt	240	6	101051 101052	PixelGroup	j3ss.	0e69ab82-2aa3-470a-8ea7-c0dcb4ec93b1
 PixelKills	101	kd	101051 101052	PixelKD	j3ss.	7a5bf3fe-08e2-40a0-9e52-f9951708d44d
-PixelMiniMap	200	v1.2	101050 101051	PixelMiniMap	j3ss.	105a278f-cb21-4494-8338-1db68c994b77
+PixelMiniMap	230	v5	101050 101051	PixelMiniMap	j3ss.	105a278f-cb21-4494-8338-1db68c994b77
 PixelPullTimer	10100	v1.2	101051 101052	PixelPullTimer	j3ss.	2b255e4b-2bed-465d-bcd1-91da3df638d7
 PixelSetTracker	121	v1	101051 101052	PixelSetTracker	j3ss.	280d8b74-128c-4db3-8bed-f67555455629
 PixelSkills	6	v3	101051 101052	PixelSkillBar	j3ss.	d3f1275d-0be6-41ef-829b-1a663a97e036

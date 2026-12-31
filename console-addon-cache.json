@@ -743,18 +743,18 @@
    "version": "V1.1.1"
   },
   "105a278f-cb21-4494-8338-1db68c994b77/PixelMiniMap": {
-   "addOnVersion": "200",
+   "addOnVersion": "230",
    "addonId": "105a278f-cb21-4494-8338-1db68c994b77",
    "apiVersion": "101050 101051",
    "author": "j3ss.",
    "dependsOn": "",
-   "downloads": 3,
+   "downloads": 5,
    "folder": "PixelMiniMap",
    "isLibrary": "false",
    "optionalDependsOn": "LibHarvensAddonSettings LoreBooks",
    "title": "PixelMiniMap",
-   "updatedAt": 1798621418,
-   "version": "v1.2"
+   "updatedAt": 1798673085,
+   "version": "v5"
   },
   "10a87c9d-556d-4389-8952-629b42b5a3bc/EsoPL": {
    "addOnVersion": "",
@@ -2353,18 +2353,18 @@
    "version": "V1.0.0"
   },
   "2f647ef0-f8d6-4c68-9039-e66f5a74e416/CinematicCameraImmersionAndTweaks": {
-   "addOnVersion": "110",
+   "addOnVersion": "120",
    "addonId": "2f647ef0-f8d6-4c68-9039-e66f5a74e416",
    "apiVersion": "101050 101051",
    "author": "Vilgax",
    "dependsOn": "LibAddonMenu-2.0 LibRadialMenu",
-   "downloads": 17,
+   "downloads": 21,
    "folder": "CinematicCameraImmersionAndTweaks",
    "isLibrary": "",
    "optionalDependsOn": "",
    "title": "Cinematic Camera Immersion And Tweaks",
-   "updatedAt": 1798628517,
-   "version": "1.1.0"
+   "updatedAt": 1798675810,
+   "version": "1.2.0"
   },
   "2f8a0754-ae3b-42c9-ad8a-90fd7b23daf5/EsoBR": {
    "addOnVersion": "",
@@ -3044,13 +3044,13 @@
    "apiVersion": "101051",
    "author": "MaxxData",
    "dependsOn": "LibHarvensAddonSettings",
-   "downloads": 183,
+   "downloads": 191,
    "folder": "ESOMaxx",
    "isLibrary": "",
    "optionalDependsOn": "",
    "title": "ESO Maxx",
-   "updatedAt": 1798656025,
-   "version": "1.1.2"
+   "updatedAt": 1798676592,
+   "version": "1.2.0"
   },
   "3c805ef7-47fe-43a7-b480-52342549e9f4/CustomCompassPins": {
    "addOnVersion": "137",
@@ -3893,18 +3893,18 @@
    "version": "1.0.3"
   },
   "4e3c5175-19fd-4274-b147-6e0fa81a803a/GrilloGamepad": {
-   "addOnVersion": "800",
+   "addOnVersion": "802",
    "addonId": "4e3c5175-19fd-4274-b147-6e0fa81a803a",
    "apiVersion": "101051",
    "author": "ElTioGrillo",
    "dependsOn": "LibHarvensAddonSettings LibAddonMenu-2.0>=43",
-   "downloads": 10,
+   "downloads": 21,
    "folder": "GrilloGamepad",
    "isLibrary": "",
    "optionalDependsOn": "",
    "title": "Grillo UI",
-   "updatedAt": 1798240091,
-   "version": "0.8.0"
+   "updatedAt": 1798675967,
+   "version": "0.8.2"
   },
   "4e562dc4-090e-42a9-9a27-6c9ef5e1daee/CBStampOfManufacture": {
    "addOnVersion": "1",
@@ -5844,13 +5844,13 @@
    "apiVersion": "101048 101049 101050 101051",
    "author": "user562x",
    "dependsOn": "LibUser562>=46",
-   "downloads": 70,
+   "downloads": 71,
    "folder": "AllinOne",
    "isLibrary": "",
    "optionalDependsOn": "AutoConsume VerticalBuffsDebuffs",
    "title": "All In One",
-   "updatedAt": 1798601396,
-   "version": "27"
+   "updatedAt": 1798669889,
+   "version": "27.1"
   },
   "7b985ca5-bafc-42c9-be94-041c712725d9/MyExtras": {
    "addOnVersion": "",
@@ -7210,6 +7210,20 @@
    "updatedAt": 1792944346,
    "version": "1.0.2"
   },
+  "98f32493-8e63-4605-9227-5c890ee9df98/AttunableStationChecklist": {
+   "addOnVersion": "100",
+   "addonId": "98f32493-8e63-4605-9227-5c890ee9df98",
+   "apiVersion": "101051 101052",
+   "author": "clubwratt",
+   "dependsOn": "",
+   "downloads": 0,
+   "folder": "AttunableStationChecklist",
+   "isLibrary": "",
+   "optionalDependsOn": "LibHarvensAddonSettings",
+   "title": "Attunable Station Checklist",
+   "updatedAt": 1798674669,
+   "version": "AttunableStationChecklist-1.0.0-2026-12-30T155051"
+  },
   "9926b8d4-d4ca-4215-8790-013c0b1630c0/AutoLuaMemoryCleaner": {
    "addOnVersion": "26120901",
    "addonId": "9926b8d4-d4ca-4215-8790-013c0b1630c0",
@@ -7883,18 +7897,18 @@
    "version": "1.0.3"
   },
   "a7f16cc3-6e7b-4b4b-97b0-7b6f4a554765/PixelCyroLog": {
-   "addOnVersion": "320",
+   "addOnVersion": "380",
    "addonId": "a7f16cc3-6e7b-4b4b-97b0-7b6f4a554765",
    "apiVersion": "101051 101052",
    "author": "j3ss.",
    "dependsOn": "",
-   "downloads": 6,
+   "downloads": 7,
    "folder": "PixelCyroLog",
    "isLibrary": "",
    "optionalDependsOn": "LibHarvensAddonSettings LibVotans",
    "title": "PixelCyroLog",
-   "updatedAt": 1798617474,
-   "version": "v6"
+   "updatedAt": 1798673185,
+   "version": "v7"
   },
   "a847021b-2ae6-4d43-81a4-9a8f3985f8b8/TamrielTextStudio": {
    "addOnVersion": "",
@@ -12116,13 +12130,13 @@
    "apiVersion": "101050 101051",
    "author": "PinkBanther",
    "dependsOn": "",
-   "downloads": 42,
+   "downloads": 49,
    "folder": "PBsKillLog",
    "isLibrary": "",
    "optionalDependsOn": "LibHarvensAddonSettings>=20106",
    "title": "PinkB's KillLog",
-   "updatedAt": 1798106436,
-   "version": "1.10.0"
+   "updatedAt": 1798674091,
+   "version": "1.12.0"
   },
   "ff73a91e-28b3-476c-be2b-ac5e47d079eb/LibHarvensAddonSettings": {
    "addOnVersion": "20203",
@@ -12511,7 +12525,7 @@
    "folders": [
     "PixelMiniMap"
    ],
-   "version": "v1.2"
+   "version": "v5"
   },
   "10a87c9d-556d-4389-8952-629b42b5a3bc": {
    "folders": [
@@ -13202,7 +13216,7 @@
    "folders": [
     "CinematicCameraImmersionAndTweaks"
    ],
-   "version": "1.1.0"
+   "version": "1.2.0"
   },
   "2f8a0754-ae3b-42c9-ad8a-90fd7b23daf5": {
    "folders": [
@@ -13502,7 +13516,7 @@
    "folders": [
     "ESOMaxx"
    ],
-   "version": "1.1.2"
+   "version": "1.2.0"
   },
   "3c805ef7-47fe-43a7-b480-52342549e9f4": {
    "folders": [
@@ -13852,7 +13866,7 @@
    "folders": [
     "GrilloGamepad"
    ],
-   "version": "0.8.0"
+   "version": "0.8.2"
   },
   "4e562dc4-090e-42a9-9a27-6c9ef5e1daee": {
    "folders": [
@@ -14713,7 +14727,7 @@
    "folders": [
     "AllinOne"
    ],
-   "version": "27"
+   "version": "27.1"
   },
   "7c18ff01-65ca-424a-9797-987227ea3ac6": {
    "folders": [
@@ -15305,6 +15319,12 @@
    ],
    "version": "1.0.2"
   },
+  "98f32493-8e63-4605-9227-5c890ee9df98": {
+   "folders": [
+    "AttunableStationChecklist"
+   ],
+   "version": "AttunableStationChecklist-1.0.0-2026-12-30T155051"
+  },
   "9926b8d4-d4ca-4215-8790-013c0b1630c0": {
    "folders": [
     "AutoLuaMemoryCleaner"
@@ -15603,7 +15623,7 @@
    "folders": [
     "PixelCyroLog"
    ],
-   "version": "v6"
+   "version": "v7"
   },
   "a847021b-2ae6-4d43-81a4-9a8f3985f8b8": {
    "folders": [
@@ -17460,7 +17480,7 @@
    "folders": [
     "PBsKillLog"
    ],
-   "version": "1.10.0"
+   "version": "1.12.0"
   },
   "ff73a91e-28b3-476c-be2b-ac5e47d079eb": {
    "folders": [
