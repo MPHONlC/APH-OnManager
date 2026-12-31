@@ -109,7 +109,7 @@ AutoRoll	1.0.0	AR 1.0.0 LAM UPDATE	101046	bugfixxxxx	Vixen_Hunny	b057d22b-1ffd-4
 AwesomeGuildStore	3282	1.7.8	101050	AwesomeGuildStore	sirinsidiator	28cfc719-5113-4b1f-aab6-570be159ab81
 BaasWritCrafter	4057	v1.1	101049 101050	Baas-Writ-Crafter	D5rkSh5dow	173a593f-d0c6-473b-a865-5c8961942c06
 BackBarTimer		2.1.4	101049 101050 101051	BackBarTimer	SugaComa	ae6c1833-5a02-4baf-8bf6-d18c7c8d33d8
-BadBatch	1770	1.7.7	101051 101052	The Bad Batch (Test)	RustedHulk	df865ecc-0492-4773-b894-8eb3e8c265d1
+BadBatch	1870	1.8.7	101051 101052	The Bad Batch	RustedHulk	94bc4d4b-c591-40ac-9ac2-67a222c55f83
 BagSpaceIndicator		3.52.0	101051 101052	Bag Space Indicator	lordrichter	5af6522d-980d-4335-9328-4e5077cee058
 BAHelp		3.0.0	101045 101046	Bound Armaments Help	dacu	6681b779-77ba-4212-ba6d-2d20e6e08ee7
 BannerStatus		1.0.6	101047	Banner Status	Phamo1000	608b7ab5-db64-423a-af5c-2438027f0eed
@@ -238,7 +238,7 @@ EnemyAttackChat	101	1.1.0	101051 101052	EnemyAttackChat	Melancholy	30d07693-5e4b
 EnemyNegateWarning		0.1.12	101050	Test addon	Copper0	0633023c-b987-4b33-ba10-4437f11b6efd
 ESO_BuildForge	400	v4.0.1	101050 101051	ESO_BuildForge	SremmurdDex	3ea08b32-8d76-48a9-8c15-7f6867883984
 ESO_UA_GoA_Console	2010000	2.1.0	101051 101052	GoA ESO UA	RSmichyk	82e86afe-2e1f-4703-954f-5717c4dd9ac5
-ESOAddonTesting	7435	2026.12.31.74.1		TestingStuff	xAkita-	8a7b7ef0-1478-459d-ae13-2f2790e995e1
+ESOAddonTesting	8642	2026.12.31.86.1		TestingStuff	xAkita-	8a7b7ef0-1478-459d-ae13-2f2790e995e1
 EsoAR	162	1.2	101050 101049	arabic 2	Lofand	b2c26533-74fd-43e9-9eed-70c5380ec0b3
 Esoar		3212	101044	EsoAR	Lofand	6aa72f53-f802-446b-9be4-55671bec2726
 ESOAssistant	10008	1.0.8	101048 101049	ESO Assistant by ESO-hub.com	ESO-Hub	3b053cc9-5963-4eb9-96b7-de3d29a5fa8b
@@ -278,6 +278,7 @@ FavoriteGuildCycler	140	1.4.0	101051 101050 101049 101048	Favorite Guild Cycler	
 FavoriteHomeTeleports		1.5	101049	Favorite Home Teleporter	codeman1734	fc9f4f62-3d31-41cd-b9ee-e1a0ea0f6ecb
 FCOLockpicker	003100	0.31	101050 101051	FCO Lockpicker	Baertram_ESOUI	f141edd7-7b4f-4b3e-b32e-9e6df1ec228b
 feedingFrenzyTracker		1.3.8	101051	Feeding Frenzy Tracker	codeWarrior82	9526cff9-d7f1-4c3c-a96b-aecfb0daa347
+FightLog	1	0.1.0	101047 101051	FightLog (Test)	Hopthings	78ce1385-0ec7-4d37-92cd-84ba0eaa3ae1
 FindMyStuff	110	2.5.0	101049 101050	Find My Stuff	Vixen_Hunny	3a04382d-3f1c-4340-9fa5-abd6af19a2af
 FishingAssistant	10	1.0.1	101050 101051	Fishing Assistant	Crzytoast1	a6ebed0c-d881-4caa-bd1c-702d7a156788
 FishingMap		52.03	101051 101052	Fishing Map	Gamer_sa22	4b76af9c-bb6e-4eab-b0dc-c8c4e5c7c226
@@ -487,6 +488,7 @@ M0RCameraSensitivity	101	1.1	101047	More Camera Sensitivity	M0R	c12b4c6f-c657-4d
 M0RMarkers	222	2.2.2	101050	More Markers	M0R	c41f5a50-974f-45e6-a218-e99590da3841
 MailHistoryConsole	1	1.0	101050	MailHistoryConsole	svammy	68d33b7d-c5e1-4b2e-a1f2-52275806fc62
 MaliBuuLanternKeeper	100	1.0	101046	MaliBuu Lantern Keeper	MaliBuuGaming	555cab61-7b0a-41ba-8fe9-4c8df0f82ed3
+MapCheck	120	2	101050 101051	mapcheck	j3ss.	d54adb2f-2a5a-4175-a71a-45bea310f63d
 MapFilterTestCase		50.12	101050	Map Filter Test Case	Gamer_sa22	e0a62e77-93d4-43e7-9639-fb2737b3e00a
 MapOfManyRiches	25103	2.51.03	101051	Map of Many Riches	xbutch	918caf2a-e100-4088-ae58-92d9240520a5
 MapPins		50.25	101050	Map Pins	art1ink	d9a6dba3-bff5-4696-ac94-a914acd957c2
@@ -497,11 +499,12 @@ MasterThief		1.6	101051	MasterThief	thewizadt	f7a31693-2690-4ce0-973f-0af5e5ce92
 mechAcuityTracker		1.3.7	101051	Mechanical Acuity Tracker	codeWarrior82	254690df-a05a-4c44-9c95-9a898dea8d92
 Medic	185	2.2.0	101048	Medic - UI Fixes	sirinsidiator	b0c7d3d5-b3e6-4a61-b509-5d05a12c2130
 MemoryUsage	100	1.0	101045 101046	MemoryUsage	Shinni42	ebe3290d-93b5-49b9-8113-71ecf6bf6c52
+MenuFreezeStopper	100	1	101050 101051	MenuFreezeHelper	j3ss.	f3a395e0-11a8-4ed3-ae5b-c9741d67744b
 Meterskull		0.0.1	101048	METERSKULL Port	mYoda01	36532469-e4dc-4cc3-b312-16b8a4bebc5b
 MeterskullConsole		1.1	101050	Meterskull Console	j.hhh	90fcc3e4-279e-4654-834d-5ed6e5dc9a32
 MiatsTickTracker	11303	v1.2	101051	Recovery Tick Tracker	j.hhh	eff02a68-b788-4269-be3d-78283a26f306
 MicToggle	1	1.5	101050	Talk Toggle	dicen9	cda29292-5e10-4045-9219-10ff1a9444fe
-MissingBuffs	3	1.2.0	101047 101051	MissingBuffs	Hopthings	70c1fc76-3d3a-4d68-a275-f59dc8a11a05
+MissingBuffs	5	1.4.0	101047 101051	MissingBuffs	Hopthings	70c1fc76-3d3a-4d68-a275-f59dc8a11a05
 MissingFoodDrinkCSA	1	1.1	101049 101050	Missing Food/Drink Buff CSA	Dack.Janiels	a8df6914-51e2-4059-8c77-a773a30bee81
 MissingIngredients	5	1.3.0	101047 101051	MissingIngredients	Hopthings	da832e2d-19c2-49d4-9a20-522a3c3cf7e1
 MoreTargetInformation		3.52.0	101051 101052	More Target Information	lordrichter	b2507553-0888-4fae-9f69-5b1f89f1b266
@@ -561,7 +564,7 @@ PBsBattleScrolls		0.5.0	101050 101051	PinkB's BattleScrolls	PinkBanther	6f38f130
 PBsChatAssistant		1.31.0	101050 101051	PinkB's ChatAssistant	PinkBanther	416eb892-aa32-4a10-8d1a-7ba7cf27cedf
 PBsChatWindowCustomizer		1.3.2	101050 101051	PinkB's ChatWindowCustomizer	PinkBanther	095b24d1-d035-4472-ae1d-9da85c61cb99
 PBsClock		1.3.1	101050 101051	PinkB's Clock	PinkBanther	cebcd954-5127-461d-9d39-52bcbffe79ca
-PBsCombatAssistant	13	0.9.0	101050 101051	PinkB's CombatAssistant Original by Meru-Sawa	PinkBanther	907d1030-3b91-4fa4-a87d-05125dec0012
+PBsCombatAssistant	14	0.10.0	101050 101051	PinkB's CombatAssistant Original by Meru-Sawa	PinkBanther	907d1030-3b91-4fa4-a87d-05125dec0012
 PBsCompanionAffinity	51	0.5.1	101050 101051	PinkB's CompanionAffinity	PinkBanther	8524a1bc-9aef-4585-a4b5-6b2c50c1675a
 PBsCompass	120	1.2.0	101050 101051	PinkB's Compass	PinkBanther	9cf7a466-7ad1-4e05-b1d9-093450347229
 PBsConsoleHudCustomizer		1.27.18	101050 101051	PinkB's ResourceAndSkillBarCustomizer	PinkBanther	51bd8b59-40b0-4e2f-b31d-527bb63f0bfc
@@ -611,10 +614,11 @@ PermMemento	26120901	2026.12.09.01.04	101051 101052	Permanent Memento	APH0NlC	2a
 Persona		1.3.3	101051 101050	Persona	SugaComa	a3bda6e6-a854-4387-825a-dccb05d706d8
 PersonalDpsTracker	21007	2.1.7	101050 101051	Personal Dps Tracker	Shienar	c9b85989-bab6-4000-a3fc-80ed49e25e87
 PetHealth	1.15.1	1.15.1	101048	Pet Health	Gamer_sa22	d8639f08-8c9a-4f4c-af6d-5a86588cd787
-petrifyTest		1.0.0	101051	petrify test	codeWarrior82	703ffc5b-a9fc-4698-b609-292afb9b74e7
+petrifyTest		1.0.7	101051	petrify test	codeWarrior82	703ffc5b-a9fc-4698-b609-292afb9b74e7
 PillagerProfitTrackerLite		1.5	101040	use buff group panels to track pilly cd now	NamesJacks	64f89b81-db7d-4b9c-9027-3f6185a2d96c
 PinAutoResizer		2025.05.29	101046	PinAutoResizer	Masteroshi430	f386385b-2805-4720-8481-1d87d1cd1d0c
 PinKiller	200004	2.4	101046	PinKiller	Shinni42	b141aa03-f456-45eb-b8b9-eee57c6d78d9
+PixelAddonDoctor	102	1	101051 101052	AntiCorruptAddon	j3ss.	c30c2fdc-ff56-4793-a66f-5b3d5adb2ea0
 PixelAttributes	140	v1.2	101051 101052	PixelStats	j3ss.	301fd788-21a4-4ffe-af02-6e895bbe1537
 PixelBeacons	201	v2	101051 101052	BeamLightMarkers	j3ss.	69464318-77c1-482c-80d1-c0eddd358ceb
 PixelChatLog	242	v5	101050 101051	PixelChatLog	j3ss.	b2b59a7e-2213-4b59-9ccf-91b727c69da6
@@ -700,7 +704,7 @@ ScryMaster		1.0.1	101051	Skill Point Finder	TheGreyWolf98	427000e9-72c4-4fc9-b9b
 Seamstress		1.5.0b	101049 101050	Seamstress	SugaComa	8bc4c7c2-ee0d-488d-a3b5-ecab07912f95
 SetTracker		0.4.5	101050 101051	Set Perk Tracker	SugaComa	9e3a7462-c06e-4ee2-a7da-ac5279f979c8
 SheatheTimer	10003	1.2	101051	sheathe timer	Stabyoulous	08351567-4f9c-4c31-b737-46cea7c712bf
-ShieldWatch	2	0.1.1	101047 101051	ShieldWatch (Test)	Hopthings	dc506bb1-c6c6-447c-9766-18d9da74d430
+ShieldWatch	4	0.1.3	101047 101051	ShieldWatch (Test)	Hopthings	dc506bb1-c6c6-447c-9766-18d9da74d430
 ShogrinUI	10106	1.1.51	101045 101046	ShogrinUI	sshogrin	8e6dc008-7b2f-4d55-8a1b-3ee825b1de0f
 ShoppingList	207	ShoppingList-1.4.0-2026-12-19T211648	101051 101052	Shopping List	clubwratt	2c2744d5-acf2-46ce-a034-9a883845a8c8
 ShouldIUlt		9	101050	buffybeta	YFNatey	086be98f-893e-4cea-a222-aad748e474c9
@@ -736,6 +740,7 @@ StonehulkDominationTracker		1.5.0	101049	StonehulkDominationTracker	FiNk3F13	230
 StoneTalker	010101	1.1.1	101051	StoneTalker	tmbrinks	b9e43d9e-2e7b-4530-941b-01e90bd15f5a
 StyleNewCleaner	000100000	1.0.3	101050	Style New Cleaner	Eldibabalo	a77b6722-e51b-4b17-9543-632248774cf3
 SulXan		1.5	101048	Sul-Xan's Soul Catcher	Lykeion+	aa271fb4-3ce5-4584-ac5c-338617e92f62
+SuperSensitivity	131	v2	101051	SuperSensitivity	j3ss.	bf734be7-4e52-4216-9152-1c36059ad045
 SupressErrors	1	0	101046	Test	wh0c4r35ab0utth15	43eacadc-428c-4ca4-b0da-e2777148a4fb
 SurveyResetMarker	020209	2.2.9	101051	Reset Markers (Survey & Treasure Map)	tmbrinks	6a2d5726-84d1-4db6-adba-e378e2005067
 SurveyResetter		1.0	101052	Survey Resetter	Lykeion+	be74c988-2267-4f01-a4e5-c54cbf6aba19
@@ -832,6 +837,7 @@ WhatsMissing	15110	1.51.10	101051	What's Missing? - Skill Point Tracker	xbutch	e
 WhatsMyBuildAgain	005005004	5.0.5	101050	What's My Build Again	Eldibabalo	61ffae27-7976-4d4b-a9fa-0fafb387434a
 WheeWheel		0.0.5	101050 101051	Wheewheel	murphyx	6b001219-cfeb-4b80-b418-e3c7da481d73
 WhereIsIt		1.9	101048 101049 101050 101051	Where Is It?	user562x	45d919f9-f85b-4930-9348-94fe2e245f98
+WheresMyStuff	30201	v2	101051 101052	Wheres My Stuff?	j3ss.	c61dc71a-d181-4bdb-9c34-d8bed975d08e
 WhichBar	1	1.0.0	101047 101051	WhichBar	Hopthings	01931420-b794-49a6-b4ae-4947d58a439d
 WhispersBeyond		1.0.6	101046	Whispers Beyond	Volcano_Beetle	5aa01879-0f7a-42e6-a52d-979261f97cf1
 WizardsHelper	2	0.1.1	101051	Wizard's Helper	xbutch	9dcd2732-49fe-45f8-b46e-86b0f938505f

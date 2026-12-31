@@ -130,6 +130,7 @@ FancyActionBarPlus	ActionBarSkillStyles	Untaunted
 FashionMount	LibHarvensAddonSettings
 FavoriteGuildCycler	LibHarvensAddonSettings
 feedingFrenzyTracker	LibNotify
+FightLog	LibHarvensAddonSettings
 FindMyStuff	LibAddonMenu-2.0	LibHarvensAddonSettings
 FishMap	LibHarvensAddonSettings
 FlexibleBars	LibCombatAlerts
@@ -367,6 +368,7 @@ warmaskTracker	LibNotify
 WarmasktrackerByJH	LibAddonMenu-2.0
 WhatsMissing	LibRadialMenu
 WhereIsIt	TSCPriceFetcher2
+WheresMyStuff	LibAddonMenu-2.0	LibHarvensAddonSettings
 WhichBar	LibHarvensAddonSettings
 WizardsHelper	LibRadialMenu
 wretchedVitalityTracker	LibNotify
