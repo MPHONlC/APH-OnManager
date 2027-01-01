@@ -1242,7 +1242,7 @@ NeltharionsHealer	33	2.22	2955	101046
 NeofoxSupportIcons		1.0.1	4111	101045
 NewDialogOrder		0.2.5	4305	101049
 NewLifeFestival	3	15.3	3263	101051
-NewLifeFestivalPlus		1.0	5261	101052 101053
+NewLifeFestivalPlus		1.1	5261	101052 101053
 NextTryStatusTracker	10200	1.2.0	4589	101050 101051
 NextTryUltimateTracker	10200	1.2.0	4650	101050 101051
 NightbladeMastery	101	1.1	4850	101050 101051
@@ -1262,6 +1262,7 @@ NoHostileDots	1	1.1	4966	101046
 NoireJinsReticle		1.7.2	4955	101051
 NoJumpToLeader		1.0.6	3675	101049 101050
 NoLogoutConfirmation		1.0	3551	101036
+NoM0RErrors	110	1.1.0	5347	101051
 NoMailDeletionConfirmation	102000	1.2.0	2986	101050
 NoMoreAntiquityComparisons	1	1.0	4719	101050
 NoResearchDupes	3	3	2964	100033 100034

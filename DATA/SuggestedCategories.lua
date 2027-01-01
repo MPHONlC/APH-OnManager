@@ -1564,6 +1564,7 @@ AoM.SuggestedCategories = {
 	["NoireJinsReticle"] = "Casting Bars, Cooldowns",
 	["NoJumpToLeader"] = "Miscellaneous",
 	["NoLogoutConfirmation"] = "Utility Mods",
+	["NoM0RErrors"] = "Utility Mods",
 	["NoMailDeletionConfirmation"] = "Mail",
 	["NoMoreAntiquityComparisons"] = "Utility Mods",
 	["NoResearchDupes"] = "TradeSkill Mods",
