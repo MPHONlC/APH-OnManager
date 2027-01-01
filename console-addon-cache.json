@@ -1709,18 +1709,18 @@
    "version": "2.7.89"
   },
   "22b9d3d3-0152-4001-b696-0864ab31636d/PsijicBreachHelper": {
-   "addOnVersion": "032",
+   "addOnVersion": "033",
    "addonId": "22b9d3d3-0152-4001-b696-0864ab31636d",
-   "apiVersion": "101050 101051",
+   "apiVersion": "101051 101052",
    "author": "saranicole1980",
    "dependsOn": "LibMapPins-1.0>=10047, CustomCompassPins>=137",
-   "downloads": 22780,
+   "downloads": 29688,
    "folder": "PsijicBreachHelper",
    "isLibrary": "",
    "optionalDependsOn": "",
    "title": "PsijicBreachHelper",
-   "updatedAt": 1789857016,
-   "version": "0.3.2"
+   "updatedAt": 1798822769,
+   "version": "0.3.3"
   },
   "230ed4c2-9e8f-43c0-a778-abad31557b72/StonehulkDominationTracker": {
    "addOnVersion": "",
@@ -4313,18 +4313,18 @@
    "version": "Rahaaden1.0.7"
   },
   "56ce655e-0675-4ba0-b305-6914dfe512c6/RempBuildSheet": {
-   "addOnVersion": "140",
+   "addOnVersion": "152",
    "addonId": "56ce655e-0675-4ba0-b305-6914dfe512c6",
    "apiVersion": "101051",
    "author": "RempTrommel",
    "dependsOn": "",
-   "downloads": 41,
+   "downloads": 52,
    "folder": "RempBuildSheet",
    "isLibrary": "",
    "optionalDependsOn": "",
    "title": "Remp Build Sheet",
-   "updatedAt": 1798809321,
-   "version": "0.1.40"
+   "updatedAt": 1798824968,
+   "version": "0.1.52"
   },
   "56cfaf14-f344-4808-bed0-fa69138769fd/AtlasMiniMap": {
    "addOnVersion": "9",
@@ -4481,18 +4481,18 @@
    "version": "1.0.3"
   },
   "5d54d232-188f-4ee1-a2fa-61c641f2538b/CombatMetrics2": {
-   "addOnVersion": "1071800",
+   "addOnVersion": "1071900",
    "addonId": "5d54d232-188f-4ee1-a2fa-61c641f2538b",
    "apiVersion": "101051 101052",
    "author": "FiNk3F13",
    "dependsOn": "",
-   "downloads": 21,
+   "downloads": 22,
    "folder": "CombatMetrics2",
    "isLibrary": "",
    "optionalDependsOn": "LibRadialMenu",
    "title": "Test",
-   "updatedAt": 1798034979,
-   "version": "1.7.18"
+   "updatedAt": 1798821432,
+   "version": "1.7.19"
   },
   "5d612b95-1149-48f4-b359-2aaee406bd86/ItalianScrollsOnline": {
    "addOnVersion": "",
@@ -4761,18 +4761,18 @@
    "version": "5.0.5"
   },
   "6214b947-f6ff-4d1b-b443-987daf528ecb/TraitCraft": {
-   "addOnVersion": "243",
+   "addOnVersion": "244",
    "addonId": "6214b947-f6ff-4d1b-b443-987daf528ecb",
-   "apiVersion": "101050 101051",
+   "apiVersion": "101051 101052",
    "author": "saranicole1980",
    "dependsOn": "LibHarvensAddonSettings>=20101",
-   "downloads": 21349,
+   "downloads": 26197,
    "folder": "TraitCraft",
    "isLibrary": "",
    "optionalDependsOn": "LibLazyCrafting LibDynamicMail LibTextFormat",
    "title": "TraitCraft",
-   "updatedAt": 1789857249,
-   "version": "2.4.3"
+   "updatedAt": 1798822833,
+   "version": "2.4.4"
   },
   "63900961-28c3-49d2-8576-476e5906e80b/SatuveXboxUI": {
    "addOnVersion": "",
@@ -8667,18 +8667,18 @@
    "version": "6.1"
   },
   "b57202fe-9b3a-4021-ad86-f2db8dfe0c5e/PairsWellWithCheese": {
-   "addOnVersion": "029",
+   "addOnVersion": "0210",
    "addonId": "b57202fe-9b3a-4021-ad86-f2db8dfe0c5e",
-   "apiVersion": "101050 101051",
+   "apiVersion": "101051 101052",
    "author": "saranicole1980",
-   "dependsOn": "LibHarvensAddonSettings>=20101",
-   "downloads": 209,
+   "dependsOn": "LibHarvensAddonSettings>=20203",
+   "downloads": 233,
    "folder": "PairsWellWithCheese",
    "isLibrary": "",
    "optionalDependsOn": "",
    "title": "PairsWellWithCheese",
-   "updatedAt": 1789856915,
-   "version": "0.2.9"
+   "updatedAt": 1798822747,
+   "version": "0.2.10"
   },
   "b587d2c7-6bdd-4515-a0d6-1210d251eebb/PBsFurniturePreview": {
    "addOnVersion": "23",
@@ -9941,18 +9941,18 @@
    "version": "1.1.1"
   },
   "cec7b602-5dc0-4af0-a949-cd5483dc7329/LibTextFormat": {
-   "addOnVersion": "019",
+   "addOnVersion": "0110",
    "addonId": "cec7b602-5dc0-4af0-a949-cd5483dc7329",
    "apiVersion": "101050 101051",
    "author": "saranicole1980",
    "dependsOn": "",
-   "downloads": 652,
+   "downloads": 981,
    "folder": "LibTextFormat",
    "isLibrary": "true",
    "optionalDependsOn": "",
    "title": "LibTextFormat",
-   "updatedAt": 1789856817,
-   "version": "0.1.9"
+   "updatedAt": 1798822725,
+   "version": "0.1.10"
   },
   "cf03f2d9-c234-46ee-a20b-ae75c678e225/Flexatron": {
    "addOnVersion": "21",
@@ -10375,18 +10375,18 @@
    "version": "1.4.8"
   },
   "d98298fa-549a-4a02-ad04-7c3f0dc92445/LibDynamicMail": {
-   "addOnVersion": "024",
+   "addOnVersion": "025",
    "addonId": "d98298fa-549a-4a02-ad04-7c3f0dc92445",
-   "apiVersion": "101050 101051",
+   "apiVersion": "101051 101052",
    "author": "saranicole1980",
    "dependsOn": "",
-   "downloads": 671,
+   "downloads": 1148,
    "folder": "LibDynamicMail",
    "isLibrary": "true",
    "optionalDependsOn": "",
    "title": "LibDynamicMail",
-   "updatedAt": 1789856732,
-   "version": "0.2.4"
+   "updatedAt": 1798822686,
+   "version": "0.2.5"
   },
   "d9a6dba3-bff5-4696-ac94-a914acd957c2/MapPins": {
    "addOnVersion": "",
@@ -11833,16 +11833,16 @@
   "f524ac28-70c4-455c-8637-232a342f3c8f/ThisIsTheWayshrine": {
    "addOnVersion": "",
    "addonId": "f524ac28-70c4-455c-8637-232a342f3c8f",
-   "apiVersion": "101050 101051",
+   "apiVersion": "101051 101052",
    "author": "saranicole1980",
-   "dependsOn": "LibHarvensAddonSettings>=20101",
-   "downloads": 3386,
+   "dependsOn": "LibHarvensAddonSettings>=20203",
+   "downloads": 4592,
    "folder": "ThisIsTheWayshrine",
    "isLibrary": "",
    "optionalDependsOn": "",
    "title": "ThisIsTheWayshrine",
-   "updatedAt": 1789857124,
-   "version": "0.3.10"
+   "updatedAt": 1798822788,
+   "version": "0.3.11"
   },
   "f53af274-25ac-4c9f-8785-ad598d053a11/StatColours": {
    "addOnVersion": "",
@@ -13114,7 +13114,7 @@
    "folders": [
     "PsijicBreachHelper"
    ],
-   "version": "0.3.2"
+   "version": "0.3.3"
   },
   "230ed4c2-9e8f-43c0-a778-abad31557b72": {
    "folders": [
@@ -14237,7 +14237,7 @@
    "folders": [
     "RempBuildSheet"
    ],
-   "version": "0.1.40"
+   "version": "0.1.52"
   },
   "56cfaf14-f344-4808-bed0-fa69138769fd": {
    "folders": [
@@ -14309,7 +14309,7 @@
    "folders": [
     "CombatMetrics2"
    ],
-   "version": "1.7.18"
+   "version": "1.7.19"
   },
   "5d612b95-1149-48f4-b359-2aaee406bd86": {
    "folders": [
@@ -14430,7 +14430,7 @@
    "folders": [
     "TraitCraft"
    ],
-   "version": "2.4.3"
+   "version": "2.4.4"
   },
   "62be4a00-fcc8-465b-a269-616f2b5c1134": {
    "folders": [],
@@ -16129,7 +16129,7 @@
    "folders": [
     "PairsWellWithCheese"
    ],
-   "version": "0.2.9"
+   "version": "0.2.10"
   },
   "b587d2c7-6bdd-4515-a0d6-1210d251eebb": {
    "folders": [
@@ -16679,7 +16679,7 @@
    "folders": [
     "LibTextFormat"
    ],
-   "version": "0.1.9"
+   "version": "0.1.10"
   },
   "cf03f2d9-c234-46ee-a20b-ae75c678e225": {
    "folders": [
@@ -16875,7 +16875,7 @@
    "folders": [
     "LibDynamicMail"
    ],
-   "version": "0.2.4"
+   "version": "0.2.5"
   },
   "d9a6dba3-bff5-4696-ac94-a914acd957c2": {
    "folders": [
@@ -17534,7 +17534,7 @@
    "folders": [
     "ThisIsTheWayshrine"
    ],
-   "version": "0.3.10"
+   "version": "0.3.11"
   },
   "f53af274-25ac-4c9f-8785-ad598d053a11": {
    "folders": [
