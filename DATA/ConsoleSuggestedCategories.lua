@@ -194,6 +194,7 @@ MoreTargetInformation	Graphic UI Mods
 MSPAINTUI	Graphic UI Mods
 MuchSmarterAutoLoot	Bags, Bank, Inventory
 MuteyPacrooti	Miscellaneous
+NoM0RErrors	Utility Mods
 NumbersOnDummyOnly	Info, Plug-in Bars
 OffBalanceTracker	Combat Mods
 Olorime	Buff, Debuff, Spell

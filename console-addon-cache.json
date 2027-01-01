@@ -42,6 +42,20 @@
    "updatedAt": 1797058301,
    "version": "1.0.0"
   },
+  "02150e5e-65a7-455d-b65c-d5ef4d8b8359/PBsQuickSlotExtention": {
+   "addOnVersion": "1",
+   "addonId": "02150e5e-65a7-455d-b65c-d5ef4d8b8359",
+   "apiVersion": "101051 101052",
+   "author": "PinkBanther",
+   "dependsOn": "",
+   "downloads": 0,
+   "folder": "PBsQuickSlotExtention",
+   "isLibrary": "",
+   "optionalDependsOn": "LibHarvensAddonSettings>=20106",
+   "title": "PB's QuickSlotExtension",
+   "updatedAt": 1798763498,
+   "version": "0.1.0"
+  },
   "0308c3b9-4770-4548-939d-cc4550f58fcc/PBsReticle": {
    "addOnVersion": "110",
    "addonId": "0308c3b9-4770-4548-939d-cc4550f58fcc",
@@ -2820,13 +2834,13 @@
    "apiVersion": "101051",
    "author": "codeWarrior82",
    "dependsOn": "LibChatMessage LibAddonMenu-2.0>=42 LibMapPins-1.0>=47",
-   "downloads": 6264,
+   "downloads": 6885,
    "folder": "CyroAlerts",
    "isLibrary": "",
    "optionalDependsOn": "LibNotify",
    "title": "Cyrodiil Alerts",
-   "updatedAt": 1794792960,
-   "version": "3.4.0"
+   "updatedAt": 1798759800,
+   "version": "3.4.5"
   },
   "37c5ac25-1087-4f14-8fe5-61105b3757da/BuildSwapWheel": {
    "addOnVersion": "103",
@@ -4122,13 +4136,13 @@
    "apiVersion": "101051",
    "author": "codeWarrior82",
    "dependsOn": "LibAddonMenu-2.0>=42 LibChatMessage",
-   "downloads": 69,
+   "downloads": 75,
    "folder": "esoReport",
    "isLibrary": "",
    "optionalDependsOn": "",
    "title": "eso Report",
-   "updatedAt": 1797699143,
-   "version": "1.7.2"
+   "updatedAt": 1798753655,
+   "version": "1.7.3"
   },
   "53c19565-2bb9-4872-a40f-90825e736a2f/GoldLedger": {
    "addOnVersion": "8",
@@ -5333,20 +5347,6 @@
    "title": "exporter",
    "updatedAt": 1795933650,
    "version": "0.2.2"
-  },
-  "703ffc5b-a9fc-4698-b609-292afb9b74e7/petrifyTest": {
-   "addOnVersion": "",
-   "addonId": "703ffc5b-a9fc-4698-b609-292afb9b74e7",
-   "apiVersion": "101051",
-   "author": "codeWarrior82",
-   "dependsOn": "LibAddonMenu-2.0>=42 LibChatMessage",
-   "downloads": 15,
-   "folder": "petrifyTest",
-   "isLibrary": "",
-   "optionalDependsOn": "",
-   "title": "petrify test",
-   "updatedAt": 1798720215,
-   "version": "1.0.7"
   },
   "7060bc04-97b8-4d52-879f-1806c658dfc8/AutoDeconstruct": {
    "addOnVersion": "2",
@@ -6777,18 +6777,18 @@
    "version": "1.0.4"
   },
   "907d1030-3b91-4fa4-a87d-05125dec0012/PBsCombatAssistant": {
-   "addOnVersion": "14",
+   "addOnVersion": "15",
    "addonId": "907d1030-3b91-4fa4-a87d-05125dec0012",
    "apiVersion": "101050 101051",
    "author": "PinkBanther",
    "dependsOn": "",
-   "downloads": 37,
+   "downloads": 42,
    "folder": "PBsCombatAssistant",
    "isLibrary": "",
    "optionalDependsOn": "LibHarvensAddonSettings>=20106",
    "title": "PinkB's CombatAssistant Original by Meru-Sawa",
-   "updatedAt": 1798711077,
-   "version": "0.10.0"
+   "updatedAt": 1798755373,
+   "version": "0.10.1"
   },
   "90c97baa-6170-421f-bd23-7fd88500168d/LibMessagePlugin": {
    "addOnVersion": "110",
@@ -7650,13 +7650,13 @@
    "apiVersion": "",
    "author": "SvlphvryVoid",
    "dependsOn": "LibAddonMenu-2.0",
-   "downloads": 44,
+   "downloads": 50,
    "folder": "GoldNation",
    "isLibrary": "",
    "optionalDependsOn": "",
    "title": "Gold Nation",
-   "updatedAt": 1798582147,
-   "version": "1.2.5.1"
+   "updatedAt": 1798761175,
+   "version": "1.2.5.3"
   },
   "a17836b4-17ec-478f-91a6-f0c59e123e2a/RanckorsBaggage": {
    "addOnVersion": "3.1.2",
@@ -7867,6 +7867,20 @@
    "title": "PvP Target Info",
    "updatedAt": 1798722144,
    "version": "v2.7.2"
+  },
+  "a561b6b4-4caf-4dc9-b8b8-c0e18620388b/CSIT": {
+   "addOnVersion": "",
+   "addonId": "a561b6b4-4caf-4dc9-b8b8-c0e18620388b",
+   "apiVersion": "101051",
+   "author": "xAkita-",
+   "dependsOn": "",
+   "downloads": 1,
+   "folder": "CSIT",
+   "isLibrary": "",
+   "optionalDependsOn": "",
+   "title": "Custom Skill Icons (testing)",
+   "updatedAt": 1798761178,
+   "version": "0.4.0"
   },
   "a5a47140-37bb-4fb8-a0be-2d8b424ad400/PBsPlayerMarkerExtension": {
    "addOnVersion": "12",
@@ -12354,6 +12368,12 @@
    ],
    "version": "1.0.0"
   },
+  "02150e5e-65a7-455d-b65c-d5ef4d8b8359": {
+   "folders": [
+    "PBsQuickSlotExtention"
+   ],
+   "version": "0.1.0"
+  },
   "0308c3b9-4770-4548-939d-cc4550f58fcc": {
    "folders": [
     "PBsReticle"
@@ -13570,7 +13590,7 @@
    "folders": [
     "CyroAlerts"
    ],
-   "version": "3.4.0"
+   "version": "3.4.5"
   },
   "37c5ac25-1087-4f14-8fe5-61105b3757da": {
    "folders": [
@@ -14124,7 +14144,7 @@
    "folders": [
     "esoReport"
    ],
-   "version": "1.7.2"
+   "version": "1.7.3"
   },
   "53c19565-2bb9-4872-a40f-90825e736a2f": {
    "folders": [
@@ -14648,12 +14668,6 @@
     "exporter"
    ],
    "version": "0.2.2"
-  },
-  "703ffc5b-a9fc-4698-b609-292afb9b74e7": {
-   "folders": [
-    "petrifyTest"
-   ],
-   "version": "1.0.7"
   },
   "7060bc04-97b8-4d52-879f-1806c658dfc8": {
    "folders": [
@@ -15288,7 +15302,7 @@
    "folders": [
     "PBsCombatAssistant"
    ],
-   "version": "0.10.0"
+   "version": "0.10.1"
   },
   "90c97baa-6170-421f-bd23-7fd88500168d": {
    "folders": [
@@ -15663,7 +15677,7 @@
    "folders": [
     "GoldNation"
    ],
-   "version": "1.2.5.1"
+   "version": "1.2.5.3"
   },
   "a17836b4-17ec-478f-91a6-f0c59e123e2a": {
    "folders": [
@@ -15759,6 +15773,12 @@
     "PvPTargetInfo"
    ],
    "version": "v2.7.2"
+  },
+  "a561b6b4-4caf-4dc9-b8b8-c0e18620388b": {
+   "folders": [
+    "CSIT"
+   ],
+   "version": "0.4.0"
   },
   "a5a47140-37bb-4fb8-a0be-2d8b424ad400": {
    "folders": [
