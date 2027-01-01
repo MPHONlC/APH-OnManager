@@ -65,6 +65,7 @@ AoM.KnownAddonDependencies = {
 	["ArchiveHelper"] = { "LibChatMessage", "LibDataShare", "LykeionsFabledMarker" },
 	["ArdysOBTracker"] = { "LibAddonMenu-2.0" },
 	["AriesFurnitureCatalog"] = { "DecoTrack", "IIfA", "LeadList", "LibMultiAccountAchievements", "LibScrollableMenu", "TamrielTradeCentre" },
+	["AriesHousingAssistant"] = { "DecoTrack", "IIfA", "LeadList", "LibMultiAccountAchievements", "LibScrollableMenu", "TamrielTradeCentre" },
 	["ArkadiusTradeToolsSales"] = { "AwesomeGuildStore", "LibGuildRoster" },
 	["ArmoryStyleManager"] = { "LibAddonMenu-2.0" },
 	["ArtaeumGroupTool"] = { "LibFilteredChatPanel" },

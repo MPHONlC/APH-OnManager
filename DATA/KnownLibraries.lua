@@ -109,7 +109,7 @@ LibDeconValue	121	1.2.1	5083	101051 101052	LibDeconValue	LibDeconValue
 LibDelayedHandler	2	0.0.2	2807	100033 100034	LibDelayedHandler	LibDelayedHandler
 LibDialog	127	1.27	1931	101039 101040	LibDialog	LibDialog
 LibDungeonFinder	120	1.2.0	4600	101049 101050	LibDungeonFinder	LibDungeonFinder
-LibDynamicMail	24	0.2.4	4379	101050 101051	LibDynamicMail	LibDynamicMail
+LibDynamicMail	25	0.2.5	4379	101051 101052	LibDynamicMail	LibDynamicMail
 LibEmote	1013	1.13	3715	101049	LibEmote	LibEmote
 LibEnchantingStation	234	2.3.5	2437	100033 100034	LibEnchantingStation	LibEnchantingStation
 LibEsoHubPrices	20	2026.12.28.02.54	4095	101051	LibEsoHubPrices	LibEsoHubPrices
@@ -231,7 +231,7 @@ LibTableFunctions-1.0	101	1.0.1	2624	100030	LibTableFunctions-1.0	LibTableFuncti
 LibTarget		1.0.0	4830	101049	LibTarget	LibTarget
 LibTeamShadows	10303	1.3.3	4669	101050 101051	LibTeamshadows	LibTeamShadows
 LibTextFilter	13	1.0.7	1311	101045 101046	LibTextFilter	LibTextFilter
-LibTextFormat	19	0.1.9	4380	101050 101051	LibTextFormat	LibTextFormat
+LibTextFormat	110	0.1.10	4380	101050 101051	LibTextFormat	LibTextFormat
 LibTimsUtilities	10200	1.2.0	5263	101051	LibTimsUtilities	LibTimsUtilities
 LibTraitResearch	105	1.05	3264	101049 101050	LibTraitResearch	LibTraitResearch
 LibTreasure	24	24	3227	101049	LibTreasure	LibTreasure
