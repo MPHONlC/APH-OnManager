@@ -2241,18 +2241,18 @@
    "version": "1.7.0"
   },
   "2c2744d5-acf2-46ce-a034-9a883845a8c8/ShoppingList": {
-   "addOnVersion": "207",
+   "addOnVersion": "208",
    "addonId": "2c2744d5-acf2-46ce-a034-9a883845a8c8",
    "apiVersion": "101051 101052",
    "author": "clubwratt",
    "dependsOn": "",
-   "downloads": 211,
+   "downloads": 414,
    "folder": "ShoppingList",
    "isLibrary": "",
    "optionalDependsOn": "LibHarvensAddonSettings",
    "title": "Shopping List",
-   "updatedAt": 1797743822,
-   "version": "ShoppingList-1.4.0-2026-12-19T211648"
+   "updatedAt": 1798785793,
+   "version": "ShoppingList-1.5.0-2026-12-31T224239"
   },
   "2c6301b6-2c09-4282-9496-84ffcb7577ce/LibNotify": {
    "addOnVersion": "",
@@ -4313,18 +4313,18 @@
    "version": "Rahaaden1.0.7"
   },
   "56ce655e-0675-4ba0-b305-6914dfe512c6/RempBuildSheet": {
-   "addOnVersion": "138",
+   "addOnVersion": "140",
    "addonId": "56ce655e-0675-4ba0-b305-6914dfe512c6",
    "apiVersion": "101051",
    "author": "RempTrommel",
    "dependsOn": "",
-   "downloads": 40,
+   "downloads": 41,
    "folder": "RempBuildSheet",
    "isLibrary": "",
    "optionalDependsOn": "",
    "title": "Remp Build Sheet",
-   "updatedAt": 1798654366,
-   "version": "0.1.38"
+   "updatedAt": 1798809321,
+   "version": "0.1.40"
   },
   "56cfaf14-f344-4808-bed0-fa69138769fd/AtlasMiniMap": {
    "addOnVersion": "9",
@@ -4635,18 +4635,18 @@
    "version": "2.0.0"
   },
   "5fd04a8a-63d6-40ce-bc42-fe09c6da3fee/EsoBuildCompanion": {
-   "addOnVersion": "9",
+   "addOnVersion": "10",
    "addonId": "5fd04a8a-63d6-40ce-bc42-fe09c6da3fee",
    "apiVersion": "101047 101051",
    "author": "Hopthings",
    "dependsOn": "",
-   "downloads": 12,
+   "downloads": 13,
    "folder": "EsoBuildCompanion",
    "isLibrary": "",
    "optionalDependsOn": "",
    "title": "ESO Build Companion",
-   "updatedAt": 1798621741,
-   "version": "0.7.0"
+   "updatedAt": 1798798818,
+   "version": "0.7.1"
   },
   "6062f2e4-8b5a-48e5-9327-cf8de18eb5e5/TradeSkills": {
    "addOnVersion": "12",
@@ -5391,18 +5391,18 @@
    "version": "0.8.2"
   },
   "70c1fc76-3d3a-4d68-a275-f59dc8a11a05/MissingBuffs": {
-   "addOnVersion": "7",
+   "addOnVersion": "8",
    "addonId": "70c1fc76-3d3a-4d68-a275-f59dc8a11a05",
    "apiVersion": "101047 101051",
    "author": "Hopthings",
    "dependsOn": "",
-   "downloads": 15,
+   "downloads": 19,
    "folder": "MissingBuffs",
    "isLibrary": "",
    "optionalDependsOn": "LibHarvensAddonSettings",
    "title": "MissingBuffs",
-   "updatedAt": 1798733799,
-   "version": "1.4.2"
+   "updatedAt": 1798798812,
+   "version": "1.4.3"
   },
   "7108ffcd-1a85-402c-a049-0559f5e1996e/PBsCraftAssistant": {
    "addOnVersion": "11",
@@ -5755,7 +5755,7 @@
    "version": "v0.0.03"
   },
   "78ce1385-0ec7-4d37-92cd-84ba0eaa3ae1/FightLog": {
-   "addOnVersion": "1",
+   "addOnVersion": "2",
    "addonId": "78ce1385-0ec7-4d37-92cd-84ba0eaa3ae1",
    "apiVersion": "101047 101051",
    "author": "Hopthings",
@@ -5764,9 +5764,9 @@
    "folder": "FightLog",
    "isLibrary": "",
    "optionalDependsOn": "LibHarvensAddonSettings",
-   "title": "FightLog (Test)",
-   "updatedAt": 1798709026,
-   "version": "0.1.0"
+   "title": "FightLog",
+   "updatedAt": 1798798800,
+   "version": "0.1.1"
   },
   "79482b3e-9063-4aa7-a50f-81fedd155fc5/PBsWeaveBlockTrainer": {
    "addOnVersion": "",
@@ -5993,18 +5993,18 @@
    "version": "1.6.3"
   },
   "7db131f2-54fc-4e33-b409-cacb63c02213/PixelSquad": {
-   "addOnVersion": "213",
+   "addOnVersion": "220",
    "addonId": "7db131f2-54fc-4e33-b409-cacb63c02213",
    "apiVersion": "101050 101051",
    "author": "j3ss.",
    "dependsOn": "LibAddonMenu-2.0",
-   "downloads": 7,
+   "downloads": 12,
    "folder": "PixelSquad",
    "isLibrary": "",
    "optionalDependsOn": "LibGroupBroadcast LibGroupResources LibGroupCombatStats LibHarvensAddonSettings",
    "title": "CuteGroupTools",
-   "updatedAt": 1798693202,
-   "version": "v6"
+   "updatedAt": 1798795797,
+   "version": "v7"
   },
   "7dd87315-5f9a-4644-887f-a38632d7f70e/NumbersOnDummyOnly": {
    "addOnVersion": "",
@@ -6306,13 +6306,13 @@
    "apiVersion": "",
    "author": "xAkita-",
    "dependsOn": "LibHarvensAddonSettings",
-   "downloads": 33,
+   "downloads": 48,
    "folder": "DarkMode",
    "isLibrary": "",
    "optionalDependsOn": "",
    "title": "DarkMode",
-   "updatedAt": 1798623572,
-   "version": "1.5.6"
+   "updatedAt": 1798807161,
+   "version": "1.5.6.1"
   },
   "85e2f419-414a-48a9-ad3b-4b713c098ca2/ChatBeGone": {
    "addOnVersion": "10143",
@@ -7253,7 +7253,7 @@
    "version": "v1"
   },
   "982ca695-d9e5-4825-84f3-5ff2f5de785a/GuildMarket": {
-   "addOnVersion": "333",
+   "addOnVersion": "337",
    "addonId": "982ca695-d9e5-4825-84f3-5ff2f5de785a",
    "apiVersion": "101051 101052",
    "author": "clubwratt",
@@ -7263,8 +7263,8 @@
    "isLibrary": "",
    "optionalDependsOn": "LibConsoleLogger TSCPriceFetcher2 LibRadialMenu",
    "title": "dev sandbox 7",
-   "updatedAt": 1798784388,
-   "version": "GuildMarketDev-1.0.114-2026-12-31T221934"
+   "updatedAt": 1798788673,
+   "version": "GuildMarketDev-1.0.118-2026-12-31T233101"
   },
   "989b1df5-3c15-479c-b13d-a42ed8b45214/CombatRecap": {
    "addOnVersion": "9",
@@ -7321,20 +7321,6 @@
    "title": "SpringPeace (Dev)",
    "updatedAt": 1784416522,
    "version": "1.8.6"
-  },
-  "9949a7b3-1847-4029-8daf-1f51c18f95b2/WhichStationMakesThis": {
-   "addOnVersion": "1",
-   "addonId": "9949a7b3-1847-4029-8daf-1f51c18f95b2",
-   "apiVersion": "101048",
-   "author": "Ellen-dar",
-   "dependsOn": "",
-   "downloads": 0,
-   "folder": "WhichStationMakesThis",
-   "isLibrary": "false",
-   "optionalDependsOn": "",
-   "title": "WS",
-   "updatedAt": 1798785174,
-   "version": "1.0.0"
   },
   "9a183ede-4e80-4f0b-bf0c-13843831d603/LibUndauntedPledges": {
    "addOnVersion": "102020",
@@ -7902,13 +7888,13 @@
    "apiVersion": "101051",
    "author": "xAkita-",
    "dependsOn": "LibHarvensAddonSettings",
-   "downloads": 4,
+   "downloads": 19,
    "folder": "CSIT",
    "isLibrary": "",
    "optionalDependsOn": "",
-   "title": "Custom Skill Icons (testing)",
-   "updatedAt": 1798776963,
-   "version": "0.6.0"
+   "title": "Temporary Testing Addon",
+   "updatedAt": 1798806733,
+   "version": "0.10.12"
   },
   "a5a47140-37bb-4fb8-a0be-2d8b424ad400/PBsPlayerMarkerExtension": {
    "addOnVersion": "12",
@@ -10585,18 +10571,18 @@
    "version": "1.6.17"
   },
   "dc506bb1-c6c6-447c-9766-18d9da74d430/ShieldWatch": {
-   "addOnVersion": "7",
+   "addOnVersion": "8",
    "addonId": "dc506bb1-c6c6-447c-9766-18d9da74d430",
    "apiVersion": "101047 101051",
    "author": "Hopthings",
    "dependsOn": "",
-   "downloads": 4,
+   "downloads": 5,
    "folder": "ShieldWatch",
    "isLibrary": "",
    "optionalDependsOn": "LibHarvensAddonSettings",
    "title": "ShieldWatch",
-   "updatedAt": 1798733793,
-   "version": "0.3.1"
+   "updatedAt": 1798798806,
+   "version": "0.3.2"
   },
   "dc653131-c684-4f94-b875-35a29506436b/ArtaeumGroupTool": {
    "addOnVersion": "613",
@@ -13363,7 +13349,7 @@
    "folders": [
     "ShoppingList"
    ],
-   "version": "ShoppingList-1.4.0-2026-12-19T211648"
+   "version": "ShoppingList-1.5.0-2026-12-31T224239"
   },
   "2c6301b6-2c09-4282-9496-84ffcb7577ce": {
    "folders": [
@@ -14251,7 +14237,7 @@
    "folders": [
     "RempBuildSheet"
    ],
-   "version": "0.1.38"
+   "version": "0.1.40"
   },
   "56cfaf14-f344-4808-bed0-fa69138769fd": {
    "folders": [
@@ -14390,7 +14376,7 @@
    "folders": [
     "EsoBuildCompanion"
    ],
-   "version": "0.7.0"
+   "version": "0.7.1"
   },
   "6062f2e4-8b5a-48e5-9327-cf8de18eb5e5": {
    "folders": [
@@ -14720,7 +14706,7 @@
    "folders": [
     "MissingBuffs"
    ],
-   "version": "1.4.2"
+   "version": "1.4.3"
   },
   "7108ffcd-1a85-402c-a049-0559f5e1996e": {
    "folders": [
@@ -14886,7 +14872,7 @@
    "folders": [
     "FightLog"
    ],
-   "version": "0.1.0"
+   "version": "0.1.1"
   },
   "79482b3e-9063-4aa7-a50f-81fedd155fc5": {
    "folders": [
@@ -14977,7 +14963,7 @@
    "folders": [
     "PixelSquad"
    ],
-   "version": "v6"
+   "version": "v7"
   },
   "7dd87315-5f9a-4644-887f-a38632d7f70e": {
    "folders": [
@@ -15110,7 +15096,7 @@
    "folders": [
     "DarkMode"
    ],
-   "version": "1.5.6"
+   "version": "1.5.6.1"
   },
   "85e2f419-414a-48a9-ad3b-4b713c098ca2": {
    "folders": [
@@ -15537,7 +15523,7 @@
    "folders": [
     "GuildMarket"
    ],
-   "version": "GuildMarketDev-1.0.114-2026-12-31T221934"
+   "version": "GuildMarketDev-1.0.118-2026-12-31T233101"
   },
   "989b1df5-3c15-479c-b13d-a42ed8b45214": {
    "folders": [
@@ -15562,12 +15548,6 @@
     "SpringPeaceDev"
    ],
    "version": "1.8.6"
-  },
-  "9949a7b3-1847-4029-8daf-1f51c18f95b2": {
-   "folders": [
-    "WhichStationMakesThis"
-   ],
-   "version": "1.0.0"
   },
   "9a183ede-4e80-4f0b-bf0c-13843831d603": {
    "folders": [
@@ -15818,7 +15798,7 @@
    "folders": [
     "CSIT"
    ],
-   "version": "0.6.0"
+   "version": "0.10.12"
   },
   "a5a47140-37bb-4fb8-a0be-2d8b424ad400": {
    "folders": [
@@ -16980,7 +16960,7 @@
    "folders": [
     "ShieldWatch"
    ],
-   "version": "0.3.1"
+   "version": "0.3.2"
   },
   "dc653131-c684-4f94-b875-35a29506436b": {
    "folders": [

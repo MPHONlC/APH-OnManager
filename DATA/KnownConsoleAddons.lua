@@ -201,7 +201,7 @@ CrowdednESO		2026.07.09	101050	CrowdednESO	Masteroshi430	9d131435-84c4-4c6d-9d73
 CrownAndCrux	1.3.7	1.3.7	101049 101050	Crown And Crux	SaintAres97	0ac5fe21-6f1a-4c14-8b9f-be1a308a9619
 CrutchAlerts	23100	2.31.0	101051 101052	CrutchAlerts	Kyzeragon	21f0cc83-5ba3-4776-ac75-a5a266fde574
 CruxTracker-2.0		2.7.1	101040	CruxTracker-2.0	akbosser	aef7e9f0-ed11-4b67-99f7-c500cdc0b343
-CSIT		0.6.0	101051	Custom Skill Icons (testing)	xAkita-	a561b6b4-4caf-4dc9-b8b8-c0e18620388b
+CSIT		0.10.12	101051	Temporary Testing Addon	xAkita-	a561b6b4-4caf-4dc9-b8b8-c0e18620388b
 CTest	2606272	260627.2	101050	Calamath's Test Site	Calamath	23ee5193-1c27-4b42-b005-05c3f28ad835
 CurvedHUD		1.1.3	101050 101051 101052	Curved Resource HUD	Kaos_Arbiter	bc307fb6-b7b8-4905-b81a-1b33b24c8662
 CustomCompassPins	137	1.37	101045 101046	CustomCompassPins	Sharlikran	3c805ef7-47fe-43a7-b480-52342549e9f4
@@ -211,7 +211,7 @@ DailiesTracker	4	1.3.0	101047 101051	DailiesTracker	Hopthings	b01467fe-4030-4ba1
 DailyQuestTracker		3.3.7	101050	Daily Quest Tracker	Eldibabalo	a84f8a0c-210f-481a-b8a7-6dc95bff7664
 DarkConvergenceTimer	1.0.4	1.0.4	101049 101050	Dark Convergence Timer	SaintAres97	2709a81d-caea-4f77-a89d-0d83661bf7ee
 darkConvergenceTracker		1.0.9	101051	Dark Convergence Tracker	codeWarrior82	8dff29ed-8886-46e4-ad37-c73add153c3f
-DarkMode	10	1.5.6		DarkMode	xAkita-	8555b46c-2141-4b97-a741-0dd4502d9f37
+DarkMode	10	1.5.6.1		DarkMode	xAkita-	8555b46c-2141-4b97-a741-0dd4502d9f37
 DeadMarker2	10203	1.2.3	101048 101047	DeadMarker2	Fredgu3	6f38e877-6d9e-464c-a1c8-83de0f7f3d88
 DeadMarker_Holodeck	59	0.0.59	101048 101047	DeadMarker Holodeck	Fredgu3	87237de2-d657-4844-8498-ed9136ff45cc
 DeskUI	6	0.6.0	101050 101051	Xbox-PCUI	ItsCraniBaby1	8e0c89af-87a5-4154-b9cd-1d1e5ed943a5
@@ -246,7 +246,7 @@ EsoAR	162	1.2	101050 101049	arabic 2	Lofand	b2c26533-74fd-43e9-9eed-70c5380ec0b3
 Esoar		3212	101044	EsoAR	Lofand	6aa72f53-f802-446b-9be4-55671bec2726
 ESOAssistant	10008	1.0.8	101048 101049	ESO Assistant by ESO-hub.com	ESO-Hub	3b053cc9-5963-4eb9-96b7-de3d29a5fa8b
 EsoBR		1.3.2	101052	Tradução Português - ESOBR	frooke	2f8a0754-ae3b-42c9-ad8a-90fd7b23daf5
-EsoBuildCompanion	9	0.7.0	101047 101051	ESO Build Companion	Hopthings	5fd04a8a-63d6-40ce-bc42-fe09c6da3fee
+EsoBuildCompanion	10	0.7.1	101047 101051	ESO Build Companion	Hopthings	5fd04a8a-63d6-40ce-bc42-fe09c6da3fee
 ESOBuildTracker	4	0.3.0	101050	ESO Build Tracker - Prototype	ItsCraniBaby1	23c4dbd3-8273-4fc3-8416-f6c79eeb76ab
 ESOCCPPresets	6	1.0.5	101051	CP Presets	Khazaril	365347f8-e16a-45e1-9416-68b2cd63ad06
 ESOCGoldDigger	19	0.9.3	101051	Gold Digger	Khazaril	e739c3a3-b9ea-4ac4-afff-0962e63338c6
@@ -281,7 +281,7 @@ FavoriteGuildCycler	140	1.4.0	101051 101050 101049 101048	Favorite Guild Cycler	
 FavoriteHomeTeleports		1.5	101049	Favorite Home Teleporter	codeman1734	fc9f4f62-3d31-41cd-b9ee-e1a0ea0f6ecb
 FCOLockpicker	003100	0.31	101050 101051	FCO Lockpicker	Baertram_ESOUI	f141edd7-7b4f-4b3e-b32e-9e6df1ec228b
 feedingFrenzyTracker		1.3.8	101051	Feeding Frenzy Tracker	codeWarrior82	9526cff9-d7f1-4c3c-a96b-aecfb0daa347
-FightLog	1	0.1.0	101047 101051	FightLog (Test)	Hopthings	78ce1385-0ec7-4d37-92cd-84ba0eaa3ae1
+FightLog	2	0.1.1	101047 101051	FightLog	Hopthings	78ce1385-0ec7-4d37-92cd-84ba0eaa3ae1
 FindMyStuff	110	2.5.0	101049 101050	Find My Stuff	Vixen_Hunny	3a04382d-3f1c-4340-9fa5-abd6af19a2af
 FishingAssistant	10	1.0.1	101050 101051	Fishing Assistant	Crzytoast1	a6ebed0c-d881-4caa-bd1c-702d7a156788
 FishingMap		52.03	101051 101052	Fishing Map	Gamer_sa22	4b76af9c-bb6e-4eab-b0dc-c8c4e5c7c226
@@ -332,7 +332,7 @@ GroupUltimateReadyTracker	223	19	101051	Group ulti Tracker	DaveeMafiaa	6cd30839-
 GrumpysLarcenistTracker		1.1.0	101050	Grumpy's Larcenist Tracker	ethilin	247c8a28-fdfb-4ffc-9bb8-21c4fd1a01da
 GrumpysSimplePlayTimeConsole		1.0.4	101049 101050	Grumpy's Simple Playtime	ethilin	118c6c05-d955-4eff-b2de-a1e171ee1215
 GuildActivityTracker		4.2.2	101047	Guild Activity Tracker	Eldibabalo	f0873593-4222-438e-8d90-019fa403178b
-GuildMarket	333	GuildMarketDev-1.0.114-2026-12-31T221934	101051 101052	dev sandbox 7	clubwratt	982ca695-d9e5-4825-84f3-5ff2f5de785a
+GuildMarket	337	GuildMarketDev-1.0.118-2026-12-31T233101	101051 101052	dev sandbox 7	clubwratt	982ca695-d9e5-4825-84f3-5ff2f5de785a
 GuildMarketScannerDev	300	v1.3.0	101051	Tamriel Collections – Guild Market Scanner	MajesticMinxi	f419b0e2-e53c-4875-bcf2-5bf0e372218b
 GuildNameTicker		GuildNameTicker-0.5.0-2026-10-17T152007	101050	Guild Name Ticker	clubwratt	cfca5ccd-3799-4e8b-9607-99f4f175a2df
 GuildSalesJournal		0.2.26	101049 101050	GuildSalesJournal	SugaComa	13c6152d-1296-46e6-8b14-b42b77bb68df
@@ -507,7 +507,7 @@ Meterskull		0.0.1	101048	METERSKULL Port	mYoda01	36532469-e4dc-4cc3-b312-16b8a4b
 MeterskullConsole		1.1	101050	Meterskull Console	j.hhh	90fcc3e4-279e-4654-834d-5ed6e5dc9a32
 MiatsTickTracker	11303	v1.2	101051	Recovery Tick Tracker	j.hhh	eff02a68-b788-4269-be3d-78283a26f306
 MicToggle	1	1.5	101050	Talk Toggle	dicen9	cda29292-5e10-4045-9219-10ff1a9444fe
-MissingBuffs	7	1.4.2	101047 101051	MissingBuffs	Hopthings	70c1fc76-3d3a-4d68-a275-f59dc8a11a05
+MissingBuffs	8	1.4.3	101047 101051	MissingBuffs	Hopthings	70c1fc76-3d3a-4d68-a275-f59dc8a11a05
 MissingFoodDrinkCSA	1	1.1	101049 101050	Missing Food/Drink Buff CSA	Dack.Janiels	a8df6914-51e2-4059-8c77-a773a30bee81
 MissingIngredients	5	1.3.0	101047 101051	MissingIngredients	Hopthings	da832e2d-19c2-49d4-9a20-522a3c3cf7e1
 MoreTargetInformation		3.52.0	101051 101052	More Target Information	lordrichter	b2507553-0888-4fae-9f69-5b1f89f1b266
@@ -634,7 +634,7 @@ PixelMiniMap	240	v6	101050 101051	PixelMiniMap	j3ss.	105a278f-cb21-4494-8338-1db
 PixelPullTimer	10100	v1.2	101051 101052	PixelPullTimer	j3ss.	2b255e4b-2bed-465d-bcd1-91da3df638d7
 PixelSetTracker	121	v1	101051 101052	PixelSetTracker	j3ss.	280d8b74-128c-4db3-8bed-f67555455629
 PixelSkills	6	v3	101051 101052	PixelSkillBar	j3ss.	d3f1275d-0be6-41ef-829b-1a663a97e036
-PixelSquad	213	v6	101050 101051	CuteGroupTools	j3ss.	7db131f2-54fc-4e33-b409-cacb63c02213
+PixelSquad	220	v7	101050 101051	CuteGroupTools	j3ss.	7db131f2-54fc-4e33-b409-cacb63c02213
 PixelUltBorder	130	v2	101050 101051	UltBorderCustomizer	j3ss.	136e5ee9-5fe9-4d17-bbfa-141dccb72622
 PixelVitals	160	v1z	101051 101052	PixelVitalBars	j3ss.	b95bab80-47d6-4716-9399-02b9f206e7d9
 PlayerMascotHealth2	211	v2.1.1	101048 101049 101050 101051	Mascot	Bucketmore	5d143529-b075-433f-b9b6-c5e28e44497a
@@ -674,7 +674,7 @@ Rebar	71	REBAR 4.0.0	101044	Rebar	Vixen_Hunny	1e6ecfd4-9947-49dc-9392-c5fab2256a
 ReconstructedGearFix	100	DevSandbox22-0.1.0-2026-12-27T185012	101051 101052	dev sandbox 22	clubwratt	a6e6821a-5566-4623-b0ce-e9619806dedb
 RecoveryTracker	1.0.0	1.6.1	101046	RecoveryTracker	Vixen_Hunny	c8397663-7bee-4e0b-89de-16dcf5c029d7
 RempBuffDock	106	0.1.6	101051	Remp Buff Dock	RempTrommel	a2488044-5d3a-44bc-9d86-63a9d24b3f7b
-RempBuildSheet	138	0.1.38	101051	Remp Build Sheet	RempTrommel	56ce655e-0675-4ba0-b305-6914dfe512c6
+RempBuildSheet	140	0.1.40	101051	Remp Build Sheet	RempTrommel	56ce655e-0675-4ba0-b305-6914dfe512c6
 RempCleanCompass	10001	1.0.1	101051	Remp Clean Compass	RempTrommel	c066437d-42eb-4850-a564-c71975802347
 RempExpressionsTest	21	1.0.1	101050 101051	Remp Emote Wheel	RempTrommel	3be6d19f-ade3-4be2-8c1a-aec1b5eeb23d
 RempFurnitureStock	10000	1.0.0	101051	Remp Furniture Stock	RempTrommel	0f4cab92-6e08-41b7-a64c-1196ec0512a7
@@ -708,9 +708,9 @@ ScryMaster		1.0.1	101051	Skill Point Finder	TheGreyWolf98	427000e9-72c4-4fc9-b9b
 Seamstress		1.5.0b	101049 101050	Seamstress	SugaComa	8bc4c7c2-ee0d-488d-a3b5-ecab07912f95
 SetTracker		0.4.5	101050 101051	Set Perk Tracker	SugaComa	9e3a7462-c06e-4ee2-a7da-ac5279f979c8
 SheatheTimer	10003	1.2	101051	sheathe timer	Stabyoulous	08351567-4f9c-4c31-b737-46cea7c712bf
-ShieldWatch	7	0.3.1	101047 101051	ShieldWatch	Hopthings	dc506bb1-c6c6-447c-9766-18d9da74d430
+ShieldWatch	8	0.3.2	101047 101051	ShieldWatch	Hopthings	dc506bb1-c6c6-447c-9766-18d9da74d430
 ShogrinUI	10106	1.1.51	101045 101046	ShogrinUI	sshogrin	8e6dc008-7b2f-4d55-8a1b-3ee825b1de0f
-ShoppingList	207	ShoppingList-1.4.0-2026-12-19T211648	101051 101052	Shopping List	clubwratt	2c2744d5-acf2-46ce-a034-9a883845a8c8
+ShoppingList	208	ShoppingList-1.5.0-2026-12-31T224239	101051 101052	Shopping List	clubwratt	2c2744d5-acf2-46ce-a034-9a883845a8c8
 ShouldIUlt		9	101050	buffybeta	YFNatey	086be98f-893e-4cea-a222-aad748e474c9
 ShowAPIVersion		3.0.0	101049	ShowApiVersion	FIG_BOT	cf379dee-3395-4310-ab3f-433677ac7201
 ShowBagSpace		1.0	101050	ShowBagSpace	TankiestTank	b288ca12-6f96-416d-8cc1-13397e5f997a
@@ -844,7 +844,6 @@ WheeWheel		0.0.5	101050 101051	Wheewheel	murphyx	6b001219-cfeb-4b80-b418-e3c7da4
 WhereIsIt		1.9	101048 101049 101050 101051	Where Is It?	user562x	45d919f9-f85b-4930-9348-94fe2e245f98
 WheresMyStuff	30201	v2	101051 101052	Wheres My Stuff?	j3ss.	c61dc71a-d181-4bdb-9c34-d8bed975d08e
 WhichBar	1	1.0.0	101047 101051	WhichBar	Hopthings	01931420-b794-49a6-b4ae-4947d58a439d
-WhichStationMakesThis	1	1.0.0	101048	WS	Ellen-dar	9949a7b3-1847-4029-8daf-1f51c18f95b2
 WhichUltimate	3	0.1.2	101047 101051	WhichUltimate	Hopthings	1ef7564e-f7ac-4068-8b85-dd2c671d3515
 WhispersBeyond		1.0.6	101046	Whispers Beyond	Volcano_Beetle	5aa01879-0f7a-42e6-a52d-979261f97cf1
 WizardsHelper	2	0.1.1	101051	Wizard's Helper	xbutch	9dcd2732-49fe-45f8-b46e-86b0f938505f
