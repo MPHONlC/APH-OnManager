@@ -659,18 +659,18 @@
    "version": "1.1.3"
   },
   "0f4cab92-6e08-41b7-a64c-1196ec0512a7/RempFurnitureStock": {
-   "addOnVersion": "509",
+   "addOnVersion": "10000",
    "addonId": "0f4cab92-6e08-41b7-a64c-1196ec0512a7",
    "apiVersion": "101051",
    "author": "RempTrommel",
    "dependsOn": "",
-   "downloads": 19,
+   "downloads": 24,
    "folder": "RempFurnitureStock",
    "isLibrary": "",
    "optionalDependsOn": "LibHarvensAddonSettings",
    "title": "Remp Furniture Stock",
-   "updatedAt": 1798486711,
-   "version": "0.5.9"
+   "updatedAt": 1798782411,
+   "version": "1.0.0"
   },
   "0fa32336-8528-4747-9b01-ccba9408f654/LibMediaProvider": {
    "addOnVersion": "39",
@@ -2507,18 +2507,18 @@
    "version": "1.3"
   },
   "30d07693-5e4b-4f11-86d5-fb2ec432135b/EnemyAttackChat": {
-   "addOnVersion": "101",
+   "addOnVersion": "105",
    "addonId": "30d07693-5e4b-4f11-86d5-fb2ec432135b",
    "apiVersion": "101051 101052",
    "author": "Melancholy",
    "dependsOn": "",
-   "downloads": 2,
+   "downloads": 3,
    "folder": "EnemyAttackChat",
    "isLibrary": "",
    "optionalDependsOn": "",
    "title": "EnemyAttackChat",
-   "updatedAt": 1798642006,
-   "version": "1.1.0"
+   "updatedAt": 1798779521,
+   "version": "1.2.0"
   },
   "311a560b-a6b2-4545-ba13-2c6142e34001/CustomQueueSoundsConsole": {
    "addOnVersion": "1",
@@ -3086,13 +3086,13 @@
    "apiVersion": "101051",
    "author": "MaxxData",
    "dependsOn": "LibHarvensAddonSettings",
-   "downloads": 215,
+   "downloads": 235,
    "folder": "ESOMaxx",
    "isLibrary": "",
    "optionalDependsOn": "",
    "title": "ESO Maxx",
-   "updatedAt": 1798748476,
-   "version": "1.3.1"
+   "updatedAt": 1798771807,
+   "version": "1.3.4"
   },
   "3c805ef7-47fe-43a7-b480-52342549e9f4/CustomCompassPins": {
    "addOnVersion": "137",
@@ -3991,18 +3991,18 @@
    "version": "1.5"
   },
   "4f94cc6b-b673-4be2-99be-e94b6b4e4d07/AppearanceRoulette": {
-   "addOnVersion": "9",
+   "addOnVersion": "10",
    "addonId": "4f94cc6b-b673-4be2-99be-e94b6b4e4d07",
    "apiVersion": "101048 101049 101050 101051",
    "author": "Ellen-dar",
    "dependsOn": "",
-   "downloads": 9,
+   "downloads": 15,
    "folder": "AppearanceRoulette",
    "isLibrary": "",
    "optionalDependsOn": "",
    "title": "Appearance Roulette",
-   "updatedAt": 1798624913,
-   "version": "1.0.8"
+   "updatedAt": 1798783933,
+   "version": "1.0.9"
   },
   "4fda2eee-1b8d-4a0b-94c2-e748543364b9/AAA_RuntimeWatch": {
    "addOnVersion": "1",
@@ -7238,19 +7238,33 @@
    "updatedAt": 1798332738,
    "version": "SatchelExchange-0.17.0-2026-12-26T165203"
   },
+  "97f210a5-231f-4aa1-8574-5c48e87a3ac1/ChatUIMover": {
+   "addOnVersion": "120",
+   "addonId": "97f210a5-231f-4aa1-8574-5c48e87a3ac1",
+   "apiVersion": "101051 101052",
+   "author": "j3ss.",
+   "dependsOn": "",
+   "downloads": 0,
+   "folder": "ChatUIMover",
+   "isLibrary": "",
+   "optionalDependsOn": "LibHarvensAddonSettings LibVotans",
+   "title": "ChatUIMover",
+   "updatedAt": 1798776887,
+   "version": "v1"
+  },
   "982ca695-d9e5-4825-84f3-5ff2f5de785a/GuildMarket": {
-   "addOnVersion": "332",
+   "addOnVersion": "333",
    "addonId": "982ca695-d9e5-4825-84f3-5ff2f5de785a",
    "apiVersion": "101051 101052",
    "author": "clubwratt",
    "dependsOn": "SmartTrader ShoppingList LibSalesHistory>=2",
-   "downloads": 145,
+   "downloads": 146,
    "folder": "GuildMarket",
    "isLibrary": "",
    "optionalDependsOn": "LibConsoleLogger TSCPriceFetcher2 LibRadialMenu",
    "title": "dev sandbox 7",
-   "updatedAt": 1798696084,
-   "version": "GuildMarketDev-1.0.113-2026-12-30T214709"
+   "updatedAt": 1798784388,
+   "version": "GuildMarketDev-1.0.114-2026-12-31T221934"
   },
   "989b1df5-3c15-479c-b13d-a42ed8b45214/CombatRecap": {
    "addOnVersion": "9",
@@ -7307,6 +7321,20 @@
    "title": "SpringPeace (Dev)",
    "updatedAt": 1784416522,
    "version": "1.8.6"
+  },
+  "9949a7b3-1847-4029-8daf-1f51c18f95b2/WhichStationMakesThis": {
+   "addOnVersion": "1",
+   "addonId": "9949a7b3-1847-4029-8daf-1f51c18f95b2",
+   "apiVersion": "101048",
+   "author": "Ellen-dar",
+   "dependsOn": "",
+   "downloads": 0,
+   "folder": "WhichStationMakesThis",
+   "isLibrary": "false",
+   "optionalDependsOn": "",
+   "title": "WS",
+   "updatedAt": 1798785174,
+   "version": "1.0.0"
   },
   "9a183ede-4e80-4f0b-bf0c-13843831d603/LibUndauntedPledges": {
    "addOnVersion": "102020",
@@ -7873,14 +7901,14 @@
    "addonId": "a561b6b4-4caf-4dc9-b8b8-c0e18620388b",
    "apiVersion": "101051",
    "author": "xAkita-",
-   "dependsOn": "",
-   "downloads": 1,
+   "dependsOn": "LibHarvensAddonSettings",
+   "downloads": 4,
    "folder": "CSIT",
    "isLibrary": "",
    "optionalDependsOn": "",
    "title": "Custom Skill Icons (testing)",
-   "updatedAt": 1798761178,
-   "version": "0.4.0"
+   "updatedAt": 1798776963,
+   "version": "0.6.0"
   },
   "a5a47140-37bb-4fb8-a0be-2d8b424ad400/PBsPlayerMarkerExtension": {
    "addOnVersion": "12",
@@ -9002,20 +9030,6 @@
    "updatedAt": 1783038691,
    "version": "3.1.3"
   },
-  "bd26405b-4978-4991-a94a-fb698a45b25c/DataCollection": {
-   "addOnVersion": "",
-   "addonId": "bd26405b-4978-4991-a94a-fb698a45b25c",
-   "apiVersion": "101051",
-   "author": "codeWarrior82",
-   "dependsOn": "LibChatMessage",
-   "downloads": 48,
-   "folder": "DataCollection",
-   "isLibrary": "",
-   "optionalDependsOn": "",
-   "title": "Data Collection",
-   "updatedAt": 1797539269,
-   "version": "1.5.0"
-  },
   "bd5812eb-e78e-4c4a-b6d9-30092c4597ab/AOD": {
    "addOnVersion": "",
    "addonId": "bd5812eb-e78e-4c4a-b6d9-30092c4597ab",
@@ -9827,6 +9841,20 @@
    "title": "Bweh pt 2",
    "updatedAt": 1757548357,
    "version": "1.0.0"
+  },
+  "cd6f1824-802d-4d9f-a410-24c43a64a177/collectData": {
+   "addOnVersion": "",
+   "addonId": "cd6f1824-802d-4d9f-a410-24c43a64a177",
+   "apiVersion": "101051",
+   "author": "codeWarrior82",
+   "dependsOn": "",
+   "downloads": 2,
+   "folder": "collectData",
+   "isLibrary": "",
+   "optionalDependsOn": "LibChatMessage",
+   "title": "Collect Data",
+   "updatedAt": 1798769393,
+   "version": "1.0.2"
   },
   "cda29292-5e10-4045-9219-10ff1a9444fe/MicToggle": {
    "addOnVersion": "1",
@@ -10921,18 +10949,18 @@
    "version": "1.0.7"
   },
   "e3b9e3c5-5966-4d5f-877f-84c638204516/PixelGroupBuffs": {
-   "addOnVersion": "210",
+   "addOnVersion": "310",
    "addonId": "e3b9e3c5-5966-4d5f-877f-84c638204516",
    "apiVersion": "101051 101052",
    "author": "j3ss.",
    "dependsOn": "",
-   "downloads": 3,
+   "downloads": 5,
    "folder": "PixelGroupBuffs",
    "isLibrary": "",
    "optionalDependsOn": "LibHarvensAddonSettings",
    "title": "PixelBuffs",
-   "updatedAt": 1798511857,
-   "version": "v3"
+   "updatedAt": 1798778789,
+   "version": "5"
   },
   "e42700aa-3021-495e-9ff4-9e83377c9f99/ContainerHighlighter": {
    "addOnVersion": "651",
@@ -12653,7 +12681,7 @@
    "folders": [
     "RempFurnitureStock"
    ],
-   "version": "0.5.9"
+   "version": "1.0.0"
   },
   "0f87c2f6-55c7-4450-b93b-d6395ac2004d": {
    "folders": [],
@@ -13450,7 +13478,7 @@
    "folders": [
     "EnemyAttackChat"
    ],
-   "version": "1.1.0"
+   "version": "1.2.0"
   },
   "311a560b-a6b2-4545-ba13-2c6142e34001": {
    "folders": [
@@ -13702,7 +13730,7 @@
    "folders": [
     "ESOMaxx"
    ],
-   "version": "1.3.1"
+   "version": "1.3.4"
   },
   "3c805ef7-47fe-43a7-b480-52342549e9f4": {
    "folders": [
@@ -14076,7 +14104,7 @@
    "folders": [
     "AppearanceRoulette"
    ],
-   "version": "1.0.8"
+   "version": "1.0.9"
   },
   "4fda2eee-1b8d-4a0b-94c2-e748543364b9": {
    "folders": [
@@ -15499,11 +15527,17 @@
    ],
    "version": "SatchelExchange-0.17.0-2026-12-26T165203"
   },
+  "97f210a5-231f-4aa1-8574-5c48e87a3ac1": {
+   "folders": [
+    "ChatUIMover"
+   ],
+   "version": "v1"
+  },
   "982ca695-d9e5-4825-84f3-5ff2f5de785a": {
    "folders": [
     "GuildMarket"
    ],
-   "version": "GuildMarketDev-1.0.113-2026-12-30T214709"
+   "version": "GuildMarketDev-1.0.114-2026-12-31T221934"
   },
   "989b1df5-3c15-479c-b13d-a42ed8b45214": {
    "folders": [
@@ -15528,6 +15562,12 @@
     "SpringPeaceDev"
    ],
    "version": "1.8.6"
+  },
+  "9949a7b3-1847-4029-8daf-1f51c18f95b2": {
+   "folders": [
+    "WhichStationMakesThis"
+   ],
+   "version": "1.0.0"
   },
   "9a183ede-4e80-4f0b-bf0c-13843831d603": {
    "folders": [
@@ -15778,7 +15818,7 @@
    "folders": [
     "CSIT"
    ],
-   "version": "0.4.0"
+   "version": "0.6.0"
   },
   "a5a47140-37bb-4fb8-a0be-2d8b424ad400": {
    "folders": [
@@ -16241,12 +16281,6 @@
    ],
    "version": "3.1.3"
   },
-  "bd26405b-4978-4991-a94a-fb698a45b25c": {
-   "folders": [
-    "DataCollection"
-   ],
-   "version": "1.5.0"
-  },
   "bd5812eb-e78e-4c4a-b6d9-30092c4597ab": {
    "folders": [
     "AOD"
@@ -16612,6 +16646,12 @@
     "PvPCooldownTracker"
    ],
    "version": "1.0.0"
+  },
+  "cd6f1824-802d-4d9f-a410-24c43a64a177": {
+   "folders": [
+    "collectData"
+   ],
+   "version": "1.0.2"
   },
   "cda29292-5e10-4045-9219-10ff1a9444fe": {
    "folders": [
@@ -17110,7 +17150,7 @@
    "folders": [
     "PixelGroupBuffs"
    ],
-   "version": "v3"
+   "version": "5"
   },
   "e42700aa-3021-495e-9ff4-9e83377c9f99": {
    "folders": [

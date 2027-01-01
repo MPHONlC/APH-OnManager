@@ -76,7 +76,9 @@ CBStampOfManufacture	LibAddonMenu-2.0
 cChat	LibAsync
 CharacterBoundItemHider	LibAPH
 ChatBeGone	LibAddonMenu-2.0	LibChatMessage	LibHarvensAddonSettings	pChat	rChat
+ChatUIMover	LibHarvensAddonSettings	LibVotans
 ClearSight	LibHarvensAddonSettings
+collectData	LibChatMessage
 CombatAlerts	LibAddonMenu-2.0
 CombatBar	ActionBarSkillStyles	FancyActionBar+
 CombatIntel	LibAddonMenu-2.0	LibGroupCombatStats	LibRadialMenu	LibSetDetection
