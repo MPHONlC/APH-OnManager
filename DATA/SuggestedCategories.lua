@@ -492,6 +492,7 @@ AoM.SuggestedCategories = {
 	["CZHareAlerts"] = "Graphic UI Mods",
 	["CZHealthBars"] = "Unit Mods",
 	["CZMapStyles"] = "Map, Coords, Compasses",
+	["CZMapStyles2"] = "Map, Coords, Compasses",
 	["CZMiniGames"] = "Group, Guild & Friends",
 	["CZMiniMap"] = "Map, Coords, Compasses",
 	["CZNPCSubtitles"] = "Graphic UI Mods",
