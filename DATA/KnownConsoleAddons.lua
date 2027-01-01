@@ -138,7 +138,7 @@ BuffDebuffIconMover	10000	1	101051 101052	BuffMover	j3ss.	f5616827-e50a-4ec5-84b
 BuffoverhaulByJH		v3	101050	Buffoverhaul	j.hhh	3b05def8-1192-4bc3-8954-f69f9cf0977c
 BuildAdvisor	5	0.1.6	101050 101051	BuildAdvisor	yodased-mods	c0db4e1c-b7ae-4821-b7e8-4a8cfed56e96
 BuildForge	1617	1.6.17	101050	Test suite	Tekatsu	dc420d92-00cf-428d-8c89-a7cb5ceecd44
-BuildSwapWheel	103	0.1.3	101051 101052	Build Swap Wheel	Jrstegman	37c5ac25-1087-4f14-8fe5-61105b3757da
+BuildSwapWheel	109	0.1.9	101051 101052	Build Swap Wheel	Jrstegman	3f662edd-780a-48c6-9a9c-56b10a35c75a
 BulkBuy		1.8.2	101047	Bulk buy	Copper0	0ad00225-1c8b-4f4a-8e95-ca8986209a7f
 CadenceCoach		0.0.7	101049 101050	CadenceCoach	SugaComa	09535f7c-d041-4d75-963a-167fa47d3df2
 CallToArm		1.4.12	101051 101050	Call To Arms	SugaComa	72f77b51-a84a-492e-a266-4f7175a53a71
@@ -674,7 +674,7 @@ Rebar	71	REBAR 4.0.0	101044	Rebar	Vixen_Hunny	1e6ecfd4-9947-49dc-9392-c5fab2256a
 ReconstructedGearFix	100	DevSandbox22-0.1.0-2026-12-27T185012	101051 101052	dev sandbox 22	clubwratt	a6e6821a-5566-4623-b0ce-e9619806dedb
 RecoveryTracker	1.0.0	1.6.1	101046	RecoveryTracker	Vixen_Hunny	c8397663-7bee-4e0b-89de-16dcf5c029d7
 RempBuffDock	106	0.1.6	101051	Remp Buff Dock	RempTrommel	a2488044-5d3a-44bc-9d86-63a9d24b3f7b
-RempBuildSheet	152	0.1.52	101051	Remp Build Sheet	RempTrommel	56ce655e-0675-4ba0-b305-6914dfe512c6
+RempBuildSheet	153	0.1.53	101051	Remp Build Sheet	RempTrommel	56ce655e-0675-4ba0-b305-6914dfe512c6
 RempCleanCompass	10001	1.0.1	101051	Remp Clean Compass	RempTrommel	c066437d-42eb-4850-a564-c71975802347
 RempExpressionsTest	21	1.0.1	101050 101051	Remp Emote Wheel	RempTrommel	3be6d19f-ade3-4be2-8c1a-aec1b5eeb23d
 RempFurnitureStock	10000	1.0.0	101051	Remp Furniture Stock	RempTrommel	0f4cab92-6e08-41b7-a64c-1196ec0512a7
