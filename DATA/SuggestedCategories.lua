@@ -2096,6 +2096,7 @@ AoM.SuggestedCategories = {
 	["tralceVanity"] = "Miscellaneous",
 	["TrampleMount"] = "Raid Mods",
 	["TransmuteSetCrafter"] = "TradeSkill Mods",
+	["TrashMailer"] = "Bags, Bank, Inventory",
 	["TreasureBox"] = "Bags, Bank, Inventory",
 	["TrialCompletionCount"] = "Miscellaneous",
 	["TrialFinderScanner"] = "Map, Coords, Compasses",

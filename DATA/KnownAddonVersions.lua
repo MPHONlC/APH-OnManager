@@ -342,7 +342,7 @@ ChatInputViewer	14	1.4.0	4158	101051 101051
 ChatSetup		0.2	3854	101041
 ChatWindowManager		1.37	1041	101039 101040
 Chess		5.0	2082	101041
-ChestAndSackTracker	100000	1.0.0	5346	101051 101052
+ChestAndSackTracker	100001	1.0.1	5346	101051 101052
 ChestFarmer		1.22	3045	101047 101048
 ChillItemShare	10000	2.0	5054	101051
 ChimersRecall	102001	1.2.1	5103	101051
@@ -1785,6 +1785,7 @@ tralceCollectibles		2025-06-03	2907	101046
 tralceVanity		2025-06-06	3233	101046
 TrampleMount		1.0	4210	101046
 TransmuteSetCrafter	10000	1.0.9	4581	101049
+TrashMailer	110	1.1.0	5348	101051
 TreasureBox		1.08	3178	101040
 TrialCompletionCount	150	1.5	3186	101047
 TrialFinderScanner		0.51.227	5241	101051
