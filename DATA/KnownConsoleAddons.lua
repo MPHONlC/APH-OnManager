@@ -201,7 +201,7 @@ CrowdednESO		2026.07.09	101050	CrowdednESO	Masteroshi430	9d131435-84c4-4c6d-9d73
 CrownAndCrux	1.3.7	1.3.7	101049 101050	Crown And Crux	SaintAres97	0ac5fe21-6f1a-4c14-8b9f-be1a308a9619
 CrutchAlerts	23100	2.31.0	101051 101052	CrutchAlerts	Kyzeragon	21f0cc83-5ba3-4776-ac75-a5a266fde574
 CruxTracker-2.0		2.7.1	101040	CruxTracker-2.0	akbosser	aef7e9f0-ed11-4b67-99f7-c500cdc0b343
-CSIT		0.10.12	101051	Temporary Testing Addon	xAkita-	a561b6b4-4caf-4dc9-b8b8-c0e18620388b
+CSIT		0.10.15	101051	Temporary Testing Addon	xAkita-	a561b6b4-4caf-4dc9-b8b8-c0e18620388b
 CTest	2606272	260627.2	101050	Calamath's Test Site	Calamath	23ee5193-1c27-4b42-b005-05c3f28ad835
 CurvedHUD		1.1.3	101050 101051 101052	Curved Resource HUD	Kaos_Arbiter	bc307fb6-b7b8-4905-b81a-1b33b24c8662
 CustomCompassPins	137	1.37	101045 101046	CustomCompassPins	Sharlikran	3c805ef7-47fe-43a7-b480-52342549e9f4
@@ -284,7 +284,7 @@ feedingFrenzyTracker		1.3.8	101051	Feeding Frenzy Tracker	codeWarrior82	9526cff9
 FightLog	2	0.1.1	101047 101051	FightLog	Hopthings	78ce1385-0ec7-4d37-92cd-84ba0eaa3ae1
 FindMyStuff	110	2.5.0	101049 101050	Find My Stuff	Vixen_Hunny	3a04382d-3f1c-4340-9fa5-abd6af19a2af
 FishingAssistant	10	1.0.1	101050 101051	Fishing Assistant	Crzytoast1	a6ebed0c-d881-4caa-bd1c-702d7a156788
-FishingMap		52.03	101051 101052	Fishing Map	Gamer_sa22	4b76af9c-bb6e-4eab-b0dc-c8c4e5c7c226
+FishingMap		52.05	101051 101052	Fishing Map	Gamer_sa22	4b76af9c-bb6e-4eab-b0dc-c8c4e5c7c226
 FishMap	15	v3.1.2	101051	Fish Map	vendetta1672	b9b795e0-de9f-4ffd-90a8-780c8af5e040
 FleshspawnFocus	20301	2.3.1	101051 101052	Fleshspawn Focus Beta	EightPuppies	a0ed3bcd-ddad-4c68-9497-70ebb7de2c66
 Flexatron	21	0.8.6.2	101050	Flexatron	-Chin	cf03f2d9-c234-46ee-a20b-ae75c678e225
@@ -496,14 +496,13 @@ MapCheck	120	2	101050 101051	mapcheck	j3ss.	d54adb2f-2a5a-4175-a71a-45bea310f63d
 MapFilterTestCase		50.12	101050	Map Filter Test Case	Gamer_sa22	e0a62e77-93d4-43e7-9639-fb2737b3e00a
 MapOfManyRiches	25103	2.51.03	101051	Map of Many Riches	xbutch	918caf2a-e100-4088-ae58-92d9240520a5
 MapPins		50.25	101050	Map Pins	art1ink	d9a6dba3-bff5-4696-ac94-a914acd957c2
-MapPinsTextureFix		3	101050	Map Pins Texture Fix	Gamer_sa22	d081d271-bda5-4b78-a18c-251878246156
 MARA	6	6	101050	Mara: M0R's Assorted Radial Actions	M0R	76d8e5e1-619c-48d4-b331-b3895b578dc6
 MasterBaiter	14	1.0.2	101050 101051	Master Baiter	TheGreyWolf98	fcf311fe-14ad-4eff-ae72-cee32d7b5943
 MasterThief		1.6	101051	MasterThief	thewizadt	f7a31693-2690-4ce0-973f-0af5e5ce92f8
 mechAcuityTracker		1.3.7	101051	Mechanical Acuity Tracker	codeWarrior82	254690df-a05a-4c44-9c95-9a898dea8d92
 Medic	185	2.2.0	101048	Medic - UI Fixes	sirinsidiator	b0c7d3d5-b3e6-4a61-b509-5d05a12c2130
 MemoryUsage	100	1.0	101045 101046	MemoryUsage	Shinni42	ebe3290d-93b5-49b9-8113-71ecf6bf6c52
-MenuFreezeStopper	100	1	101050 101051	MenuFreezeHelper	j3ss.	f3a395e0-11a8-4ed3-ae5b-c9741d67744b
+MenuFreezeStopper	101	v2	101050 101051	MenuFreezeHelper	j3ss.	f3a395e0-11a8-4ed3-ae5b-c9741d67744b
 Meterskull		0.0.1	101048	METERSKULL Port	mYoda01	36532469-e4dc-4cc3-b312-16b8a4bebc5b
 MeterskullConsole		1.1	101050	Meterskull Console	j.hhh	90fcc3e4-279e-4654-834d-5ed6e5dc9a32
 MiatsTickTracker	11303	v1.2	101051	Recovery Tick Tracker	j.hhh	eff02a68-b788-4269-be3d-78283a26f306
@@ -569,7 +568,7 @@ PBsBattleScrolls		0.5.0	101050 101051	PinkB's BattleScrolls	PinkBanther	6f38f130
 PBsChatAssistant		1.31.0	101050 101051	PinkB's ChatAssistant	PinkBanther	416eb892-aa32-4a10-8d1a-7ba7cf27cedf
 PBsChatWindowCustomizer		1.3.2	101050 101051	PinkB's ChatWindowCustomizer	PinkBanther	095b24d1-d035-4472-ae1d-9da85c61cb99
 PBsClock		1.3.1	101050 101051	PinkB's Clock	PinkBanther	cebcd954-5127-461d-9d39-52bcbffe79ca
-PBsCombatAssistant	15	0.10.1	101050 101051	PinkB's CombatAssistant Original by Meru-Sawa	PinkBanther	907d1030-3b91-4fa4-a87d-05125dec0012
+PBsCombatAssistant	16	0.11.0	101050 101051	PinkB's CombatAssistant Original by Meru-Sawa	PinkBanther	907d1030-3b91-4fa4-a87d-05125dec0012
 PBsCompanionAffinity	51	0.5.1	101050 101051	PinkB's CompanionAffinity	PinkBanther	8524a1bc-9aef-4585-a4b5-6b2c50c1675a
 PBsCompass	120	1.2.0	101050 101051	PinkB's Compass	PinkBanther	9cf7a466-7ad1-4e05-b1d9-093450347229
 PBsConsoleHudCustomizer		1.27.18	101050 101051	PinkB's ResourceAndSkillBarCustomizer	PinkBanther	51bd8b59-40b0-4e2f-b31d-527bb63f0bfc
@@ -636,7 +635,7 @@ PixelMiniMap	240	v6	101050 101051	PixelMiniMap	j3ss.	105a278f-cb21-4494-8338-1db
 PixelPullTimer	10100	v1.2	101051 101052	PixelPullTimer	j3ss.	2b255e4b-2bed-465d-bcd1-91da3df638d7
 PixelSetTracker	121	v1	101051 101052	PixelSetTracker	j3ss.	280d8b74-128c-4db3-8bed-f67555455629
 PixelSkills	6	v3	101051 101052	PixelSkillBar	j3ss.	d3f1275d-0be6-41ef-829b-1a663a97e036
-PixelSquad	232	v8	101050 101051	CuteGroupTools	j3ss.	7db131f2-54fc-4e33-b409-cacb63c02213
+PixelSquad	241	9	101050 101051	CuteGroupTools	j3ss.	7db131f2-54fc-4e33-b409-cacb63c02213
 PixelUltBorder	130	v2	101050 101051	UltBorderCustomizer	j3ss.	136e5ee9-5fe9-4d17-bbfa-141dccb72622
 PixelVitals	160	v1z	101051 101052	PixelVitalBars	j3ss.	b95bab80-47d6-4716-9399-02b9f206e7d9
 PlayerMascotHealth2	211	v2.1.1	101048 101049 101050 101051	Mascot	Bucketmore	5d143529-b075-433f-b9b6-c5e28e44497a
@@ -680,7 +679,7 @@ RempBuildSheet	153	0.1.53	101051	Remp Build Sheet	RempTrommel	56ce655e-0675-4ba0
 RempCleanCompass	10001	1.0.1	101051	Remp Clean Compass	RempTrommel	c066437d-42eb-4850-a564-c71975802347
 RempExpressionsTest	21	1.0.1	101050 101051	Remp Emote Wheel	RempTrommel	3be6d19f-ade3-4be2-8c1a-aec1b5eeb23d
 RempFurnitureStock	10000	1.0.0	101051	Remp Furniture Stock	RempTrommel	0f4cab92-6e08-41b7-a64c-1196ec0512a7
-RempGearCare	100	0.1.0	101051	Remp Gear Care	RempTrommel	07adfe25-78e9-4e1c-ad05-77eb06b95ba3
+RempGearCare	107	0.1.7	101051	Remp Gear Care	RempTrommel	07adfe25-78e9-4e1c-ad05-77eb06b95ba3
 ResearchTracker		1.2.1	101050	Research Tracker	Eldibabalo	54cf96b5-2fa3-481c-8c8f-80854b944e56
 ReticleRainbow		1.3	101049	Reticle Rainbow	FiNk3F13	30b30033-06cc-48b7-a0c6-7be8d27487cf
 RezAlert		1.0.13	101044	RezAlert	RipleyZepher	9d977c03-cdc6-45ef-99da-5dcd825ccfa1
@@ -709,6 +708,7 @@ ScreenshotModeEnhanced	10104	1.1.4	101051	Screenshot Mode Enhanced	Calamath	37f4
 ScryersLedger		1.0.3	101050 101051 101052	Scryer’s Ledger	SugaComa	47f8828e-c68c-4a8d-ba6f-69a87c8539b8
 ScryMaster		1.0.1	101051	Skill Point Finder	TheGreyWolf98	427000e9-72c4-4fc9-b9b6-3cca4f863607
 Seamstress		1.5.0b	101049 101050	Seamstress	SugaComa	8bc4c7c2-ee0d-488d-a3b5-ecab07912f95
+SetMemory	1	v1	101051 101052	Set Memory	Bucketmore	c591fafc-8537-488d-a2f6-c1e0605a40db
 SetTracker		0.4.5	101050 101051	Set Perk Tracker	SugaComa	9e3a7462-c06e-4ee2-a7da-ac5279f979c8
 SheatheTimer	10003	1.2	101051	sheathe timer	Stabyoulous	08351567-4f9c-4c31-b737-46cea7c712bf
 ShieldWatch	8	0.3.2	101047 101051	ShieldWatch	Hopthings	dc506bb1-c6c6-447c-9766-18d9da74d430
@@ -770,7 +770,7 @@ TamrielTextStudio		2.4.3	101051	Tamriel Text Studio	Animosiityy	a847021b-2ae6-4d
 TargetInfo		1.2.5	101049 101050 101051	TargetInfo	SugaComa	a8908085-8223-4986-ac34-5932bc2c5172
 TauntAssist	6	0.1	101047	Taunt Assist	Cozy_Radish	443e6038-7baa-4e81-84fb-afe6cd3f92d6
 Tauntless	6	0.0.6	101050	Tauntless	hoellik	153e64a6-b621-4c91-b84a-c2ae48778142
-TCCExporter	6	0.2.4	101051	Tamriel Command Centre Exporter	Ashmore74	f7f3c3bd-7c95-4b93-8ac3-9b80ccefaa46
+TCCExporter	9	0.2.7	101051	Tamriel Command Centre Exporter	Ashmore74	f7f3c3bd-7c95-4b93-8ac3-9b80ccefaa46
 TeaAndToast		2.2.3	101049 101050	Tea and Toast	SugaComa	8394c641-1cb2-45f3-8b73-b6f424d6c630
 Tech	10400	1.01	101051	Tech	runthasht	3b9567f2-eef8-4995-b685-a52f69e23e44
 Test		1.0.5		test	sirinsidiator	081b2e52-b426-454f-9be3-3a9a4aa5678f
@@ -848,6 +848,7 @@ WheeWheel		0.0.5	101050 101051	Wheewheel	murphyx	6b001219-cfeb-4b80-b418-e3c7da4
 WhereIsIt		1.9	101048 101049 101050 101051	Where Is It?	user562x	45d919f9-f85b-4930-9348-94fe2e245f98
 WheresMyStuff	30201	v2	101051 101052	Wheres My Stuff?	j3ss.	c61dc71a-d181-4bdb-9c34-d8bed975d08e
 WhichBar	1	1.0.0	101047 101051	WhichBar	Hopthings	01931420-b794-49a6-b4ae-4947d58a439d
+WhichStationMakesThis	2	1.1.0	101048	Which Station Makes This?	Ellen-dar	9949a7b3-1847-4029-8daf-1f51c18f95b2
 WhichUltimate	3	0.1.2	101047 101051	WhichUltimate	Hopthings	1ef7564e-f7ac-4068-8b85-dd2c671d3515
 WhispersBeyond		1.0.6	101046	Whispers Beyond	Volcano_Beetle	5aa01879-0f7a-42e6-a52d-979261f97cf1
 WizardsHelper	2	0.1.1	101051	Wizard's Helper	xbutch	9dcd2732-49fe-45f8-b46e-86b0f938505f

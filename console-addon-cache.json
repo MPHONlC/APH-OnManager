@@ -309,18 +309,18 @@
    "version": "v1.9"
   },
   "07adfe25-78e9-4e1c-ad05-77eb06b95ba3/RempGearCare": {
-   "addOnVersion": "100",
+   "addOnVersion": "107",
    "addonId": "07adfe25-78e9-4e1c-ad05-77eb06b95ba3",
    "apiVersion": "101051",
    "author": "RempTrommel",
    "dependsOn": "",
-   "downloads": 0,
+   "downloads": 7,
    "folder": "RempGearCare",
    "isLibrary": "",
    "optionalDependsOn": "",
    "title": "Remp Gear Care",
-   "updatedAt": 1798861564,
-   "version": "0.1.0"
+   "updatedAt": 1798886529,
+   "version": "0.1.7"
   },
   "081b2e52-b426-454f-9be3-3a9a4aa5678f/Test": {
    "addOnVersion": "",
@@ -3814,13 +3814,13 @@
    "apiVersion": "101051 101052",
    "author": "Gamer_sa22",
    "dependsOn": "LibMapPins-1.0",
-   "downloads": 257619,
+   "downloads": 267223,
    "folder": "FishingMap",
    "isLibrary": "",
    "optionalDependsOn": "",
    "title": "Fishing Map",
-   "updatedAt": 1797823087,
-   "version": "52.03"
+   "updatedAt": 1798888615,
+   "version": "52.05"
   },
   "4b83f722-f447-4d05-a262-1f0427f9fca2/TraitScout": {
    "addOnVersion": "1",
@@ -6021,18 +6021,18 @@
    "version": "1.6.3"
   },
   "7db131f2-54fc-4e33-b409-cacb63c02213/PixelSquad": {
-   "addOnVersion": "232",
+   "addOnVersion": "241",
    "addonId": "7db131f2-54fc-4e33-b409-cacb63c02213",
    "apiVersion": "101050 101051",
    "author": "j3ss.",
    "dependsOn": "LibAddonMenu-2.0",
-   "downloads": 13,
+   "downloads": 16,
    "folder": "PixelSquad",
    "isLibrary": "",
    "optionalDependsOn": "LibGroupBroadcast LibGroupResources LibGroupCombatStats LibHarvensAddonSettings",
    "title": "CuteGroupTools",
-   "updatedAt": 1798842849,
-   "version": "v8"
+   "updatedAt": 1798879700,
+   "version": "9"
   },
   "7dd87315-5f9a-4644-887f-a38632d7f70e/NumbersOnDummyOnly": {
    "addOnVersion": "",
@@ -6805,18 +6805,18 @@
    "version": "1.0.4"
   },
   "907d1030-3b91-4fa4-a87d-05125dec0012/PBsCombatAssistant": {
-   "addOnVersion": "15",
+   "addOnVersion": "16",
    "addonId": "907d1030-3b91-4fa4-a87d-05125dec0012",
    "apiVersion": "101050 101051",
    "author": "PinkBanther",
    "dependsOn": "",
-   "downloads": 42,
+   "downloads": 55,
    "folder": "PBsCombatAssistant",
    "isLibrary": "",
    "optionalDependsOn": "LibHarvensAddonSettings>=20106",
    "title": "PinkB's CombatAssistant Original by Meru-Sawa",
-   "updatedAt": 1798755373,
-   "version": "0.10.1"
+   "updatedAt": 1798878468,
+   "version": "0.11.0"
   },
   "90c97baa-6170-421f-bd23-7fd88500168d/LibMessagePlugin": {
    "addOnVersion": "110",
@@ -7349,6 +7349,20 @@
    "title": "SpringPeace (Dev)",
    "updatedAt": 1784416522,
    "version": "1.8.6"
+  },
+  "9949a7b3-1847-4029-8daf-1f51c18f95b2/WhichStationMakesThis": {
+   "addOnVersion": "2",
+   "addonId": "9949a7b3-1847-4029-8daf-1f51c18f95b2",
+   "apiVersion": "101048",
+   "author": "Ellen-dar",
+   "dependsOn": "LibHarvensAddonSettings",
+   "downloads": 47,
+   "folder": "WhichStationMakesThis",
+   "isLibrary": "false",
+   "optionalDependsOn": "",
+   "title": "Which Station Makes This?",
+   "updatedAt": 1798878951,
+   "version": "1.1.0"
   },
   "9a183ede-4e80-4f0b-bf0c-13843831d603/LibUndauntedPledges": {
    "addOnVersion": "102020",
@@ -7916,13 +7930,13 @@
    "apiVersion": "101051",
    "author": "xAkita-",
    "dependsOn": "LibHarvensAddonSettings",
-   "downloads": 19,
+   "downloads": 22,
    "folder": "CSIT",
    "isLibrary": "",
    "optionalDependsOn": "",
    "title": "Temporary Testing Addon",
-   "updatedAt": 1798806733,
-   "version": "0.10.12"
+   "updatedAt": 1798882825,
+   "version": "0.10.15"
   },
   "a5a47140-37bb-4fb8-a0be-2d8b424ad400/PBsPlayerMarkerExtension": {
    "addOnVersion": "12",
@@ -9422,6 +9436,20 @@
    "updatedAt": 1798686392,
    "version": "ttt"
   },
+  "c591fafc-8537-488d-a2f6-c1e0605a40db/SetMemory": {
+   "addOnVersion": "1",
+   "addonId": "c591fafc-8537-488d-a2f6-c1e0605a40db",
+   "apiVersion": "101051 101052",
+   "author": "Bucketmore",
+   "dependsOn": "",
+   "downloads": 1,
+   "folder": "SetMemory",
+   "isLibrary": "",
+   "optionalDependsOn": "",
+   "title": "Set Memory",
+   "updatedAt": 1798873540,
+   "version": "v1"
+  },
   "c61dc71a-d181-4bdb-9c34-d8bed975d08e/WheresMyStuff": {
    "addOnVersion": "30201",
    "addonId": "c61dc71a-d181-4bdb-9c34-d8bed975d08e",
@@ -10051,20 +10079,6 @@
    "title": "Guild Dues",
    "updatedAt": 1796995643,
    "version": "0.2.0"
-  },
-  "d081d271-bda5-4b78-a18c-251878246156/MapPinsTextureFix": {
-   "addOnVersion": "",
-   "addonId": "d081d271-bda5-4b78-a18c-251878246156",
-   "apiVersion": "101050",
-   "author": "Gamer_sa22",
-   "dependsOn": "MapPins",
-   "downloads": 1110,
-   "folder": "MapPinsTextureFix",
-   "isLibrary": "",
-   "optionalDependsOn": "",
-   "title": "Map Pins Texture Fix",
-   "updatedAt": 1784943153,
-   "version": "3"
   },
   "d13d8dac-6694-4ebe-8685-ce038ec06a1e/FavOptions": {
    "addOnVersion": "",
@@ -11775,18 +11789,18 @@
    "version": "2025.05.29"
   },
   "f3a395e0-11a8-4ed3-ae5b-c9741d67744b/MenuFreezeStopper": {
-   "addOnVersion": "100",
+   "addOnVersion": "101",
    "addonId": "f3a395e0-11a8-4ed3-ae5b-c9741d67744b",
    "apiVersion": "101050 101051",
    "author": "j3ss.",
    "dependsOn": "",
-   "downloads": 0,
+   "downloads": 5,
    "folder": "MenuFreezeStopper",
    "isLibrary": "",
    "optionalDependsOn": "",
    "title": "MenuFreezeHelper",
-   "updatedAt": 1798720309,
-   "version": "1"
+   "updatedAt": 1798879881,
+   "version": "v2"
   },
   "f3dd1d3e-85df-448d-8d84-fdf6545dbebb/LibRadialMenu": {
    "addOnVersion": "9",
@@ -12027,7 +12041,7 @@
    "version": "1.6"
   },
   "f7f3c3bd-7c95-4b93-8ac3-9b80ccefaa46/TCCExporter": {
-   "addOnVersion": "6",
+   "addOnVersion": "9",
    "addonId": "f7f3c3bd-7c95-4b93-8ac3-9b80ccefaa46",
    "apiVersion": "101051",
    "author": "Ashmore74",
@@ -12037,8 +12051,8 @@
    "isLibrary": "",
    "optionalDependsOn": "LibQRC LibQRCode",
    "title": "Tamriel Command Centre Exporter",
-   "updatedAt": 1798728371,
-   "version": "0.2.4"
+   "updatedAt": 1798887430,
+   "version": "0.2.7"
   },
   "f7fc3e7c-b17d-47bd-915b-40c09291efb0/LibHistoire": {
    "addOnVersion": "1112",
@@ -12568,7 +12582,7 @@
    "folders": [
     "RempGearCare"
    ],
-   "version": "0.1.0"
+   "version": "0.1.7"
   },
   "080f12f0-6b90-43c7-b89f-352feee686e2": {
    "folders": [],
@@ -14064,7 +14078,7 @@
    "folders": [
     "FishingMap"
    ],
-   "version": "52.03"
+   "version": "52.05"
   },
   "4b83f722-f447-4d05-a262-1f0427f9fca2": {
    "folders": [
@@ -15031,7 +15045,7 @@
    "folders": [
     "PixelSquad"
    ],
-   "version": "v8"
+   "version": "9"
   },
   "7dd87315-5f9a-4644-887f-a38632d7f70e": {
    "folders": [
@@ -15384,7 +15398,7 @@
    "folders": [
     "PBsCombatAssistant"
    ],
-   "version": "0.10.1"
+   "version": "0.11.0"
   },
   "90c97baa-6170-421f-bd23-7fd88500168d": {
    "folders": [
@@ -15616,6 +15630,12 @@
     "SpringPeaceDev"
    ],
    "version": "1.8.6"
+  },
+  "9949a7b3-1847-4029-8daf-1f51c18f95b2": {
+   "folders": [
+    "WhichStationMakesThis"
+   ],
+   "version": "1.1.0"
   },
   "9a183ede-4e80-4f0b-bf0c-13843831d603": {
    "folders": [
@@ -15866,7 +15886,7 @@
    "folders": [
     "CSIT"
    ],
-   "version": "0.10.12"
+   "version": "0.10.15"
   },
   "a5a47140-37bb-4fb8-a0be-2d8b424ad400": {
    "folders": [
@@ -16501,6 +16521,12 @@
    ],
    "version": "ttt"
   },
+  "c591fafc-8537-488d-a2f6-c1e0605a40db": {
+   "folders": [
+    "SetMemory"
+   ],
+   "version": "v1"
+  },
   "c61dc71a-d181-4bdb-9c34-d8bed975d08e": {
    "folders": [
     "WheresMyStuff"
@@ -16778,12 +16804,6 @@
     "ESOCGuildDues"
    ],
    "version": "0.2.0"
-  },
-  "d081d271-bda5-4b78-a18c-251878246156": {
-   "folders": [
-    "MapPinsTextureFix"
-   ],
-   "version": "3"
   },
   "d13d8dac-6694-4ebe-8685-ce038ec06a1e": {
    "folders": [
@@ -17566,7 +17586,7 @@
    "folders": [
     "MenuFreezeStopper"
    ],
-   "version": "1"
+   "version": "v2"
   },
   "f3dd1d3e-85df-448d-8d84-fdf6545dbebb": {
    "folders": [
@@ -17674,7 +17694,7 @@
    "folders": [
     "TCCExporter"
    ],
-   "version": "0.2.4"
+   "version": "0.2.7"
   },
   "f7fc3e7c-b17d-47bd-915b-40c09291efb0": {
    "folders": [
