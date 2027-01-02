@@ -349,6 +349,7 @@ HelloGoodbye		1.2.3	101050 101051	Hello, goodbye	murphyx	80a0dbcb-9e84-4f98-8d1d
 HelloWorld		0.0.6	101047	HelloWorld	ReliktKoala	d3514a63-e01b-4267-ab25-f1b8e79aa586
 HerosCompass		1.4.2	101050 101051	Hero's Compass	murphyx	282169ec-5b28-4744-bed7-c866d07adb4a
 HideAntiquariansEyePrompt	100000	1.0.0	101051	Hide Antiquarian's Eye Prompt	code65536	9d18decc-c49a-447c-afad-03a243ddfc6a
+HideEnemyRank	2	2	101050 101051	HidePVPBPRank	j3ss.	4b1eafdb-0e35-43ae-b9b1-d32f3847594c
 HideGroupNecro		1.4.0	101046	HideGroupNecro	B7TxSpeed	8e7b0d7b-4c3c-4dfc-896e-6c413074928b
 HodorReflexes	20261025	2026-10-25	101049 101050	HodorReflexes	m00nyONE	fef0db78-bc0e-4c89-b77e-f03d570d10a9
 HomeTourHistory		Beta	101035	House ID	Trunxrdm	1a4c7280-2bf3-4373-b9b5-6f872886f724
@@ -634,7 +635,7 @@ PixelMiniMap	240	v6	101050 101051	PixelMiniMap	j3ss.	105a278f-cb21-4494-8338-1db
 PixelPullTimer	10100	v1.2	101051 101052	PixelPullTimer	j3ss.	2b255e4b-2bed-465d-bcd1-91da3df638d7
 PixelSetTracker	121	v1	101051 101052	PixelSetTracker	j3ss.	280d8b74-128c-4db3-8bed-f67555455629
 PixelSkills	6	v3	101051 101052	PixelSkillBar	j3ss.	d3f1275d-0be6-41ef-829b-1a663a97e036
-PixelSquad	220	v7	101050 101051	CuteGroupTools	j3ss.	7db131f2-54fc-4e33-b409-cacb63c02213
+PixelSquad	232	v8	101050 101051	CuteGroupTools	j3ss.	7db131f2-54fc-4e33-b409-cacb63c02213
 PixelUltBorder	130	v2	101050 101051	UltBorderCustomizer	j3ss.	136e5ee9-5fe9-4d17-bbfa-141dccb72622
 PixelVitals	160	v1z	101051 101052	PixelVitalBars	j3ss.	b95bab80-47d6-4716-9399-02b9f206e7d9
 PlayerMascotHealth2	211	v2.1.1	101048 101049 101050 101051	Mascot	Bucketmore	5d143529-b075-433f-b9b6-c5e28e44497a

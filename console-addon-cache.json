@@ -3738,6 +3738,20 @@
    "updatedAt": 1789485904,
    "version": "1.5"
   },
+  "4b1eafdb-0e35-43ae-b9b1-d32f3847594c/HideEnemyRank": {
+   "addOnVersion": "2",
+   "addonId": "4b1eafdb-0e35-43ae-b9b1-d32f3847594c",
+   "apiVersion": "101050 101051",
+   "author": "j3ss.",
+   "dependsOn": "",
+   "downloads": 2,
+   "folder": "HideEnemyRank",
+   "isLibrary": "",
+   "optionalDependsOn": "LibHarvensAddonSettings",
+   "title": "HidePVPBPRank",
+   "updatedAt": 1798844779,
+   "version": "2"
+  },
   "4b4ddced-3d97-431c-8c43-a9c732ea2cae/ConsoleMetrics": {
    "addOnVersion": "",
    "addonId": "4b4ddced-3d97-431c-8c43-a9c732ea2cae",
@@ -5993,18 +6007,18 @@
    "version": "1.6.3"
   },
   "7db131f2-54fc-4e33-b409-cacb63c02213/PixelSquad": {
-   "addOnVersion": "220",
+   "addOnVersion": "232",
    "addonId": "7db131f2-54fc-4e33-b409-cacb63c02213",
    "apiVersion": "101050 101051",
    "author": "j3ss.",
    "dependsOn": "LibAddonMenu-2.0",
-   "downloads": 12,
+   "downloads": 13,
    "folder": "PixelSquad",
    "isLibrary": "",
    "optionalDependsOn": "LibGroupBroadcast LibGroupResources LibGroupCombatStats LibHarvensAddonSettings",
    "title": "CuteGroupTools",
-   "updatedAt": 1798795797,
-   "version": "v7"
+   "updatedAt": 1798842849,
+   "version": "v8"
   },
   "7dd87315-5f9a-4644-887f-a38632d7f70e/NumbersOnDummyOnly": {
    "addOnVersion": "",
@@ -13974,6 +13988,12 @@
    ],
    "version": "v2.7"
   },
+  "4b1eafdb-0e35-43ae-b9b1-d32f3847594c": {
+   "folders": [
+    "HideEnemyRank"
+   ],
+   "version": "2"
+  },
   "4b4ddced-3d97-431c-8c43-a9c732ea2cae": {
    "folders": [
     "ConsoleMetrics"
@@ -14963,7 +14983,7 @@
    "folders": [
     "PixelSquad"
    ],
-   "version": "v7"
+   "version": "v8"
   },
   "7dd87315-5f9a-4644-887f-a38632d7f70e": {
    "folders": [
