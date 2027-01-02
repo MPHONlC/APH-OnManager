@@ -240,6 +240,7 @@ AoM.KnownAddonDependencies = {
 	["FancyActionBar"] = { "Azurah" },
 	["FancyActionBar+"] = { "ActionBarSkillStyles", "AdvancedDisableControllerUI", "Azurah", "BanditsUserInterface", "DarkUI", "LibMediaProvider", "LuiExtended", "PerfectWeave", "Pre101046UI", "Untaunted" },
 	["FarmersToolkit"] = { "LibAddonMenu-2.0", "LibCustomMenu", "TamrielTradeCentre" },
+	["FarmForecast"] = { "LibAddonMenu-2.0", "TamrielTradeCentre" },
 	["FarmingPartyPlus"] = { "LibGroupBroadcast" },
 	["FasterTravel"] = { "LibZone", "tom" },
 	["FCOAccessibility"] = { "FluffielsPanicBeams" },
