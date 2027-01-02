@@ -165,7 +165,7 @@ CircularMinimap		2.0.1	101048 101049	Circular Votan's Mini Map	votan73	f5b8ee78-
 CleanLeadsUI		1.0.0	101040	CleanLeadsUI	akbosser	2150f7ed-d4e8-426c-b6e0-2df807f1db92
 ClearSight		1.2.6	101050	ClearSight	SugaComa	c720ddc7-a982-4027-ac83-204540d2b013
 CollectablesTesting		1.0.8	101047	CollectablesTesting	brossin13	9cb042d4-e427-4f0c-9c9c-48e1a355c970
-collectData		1.0.2	101051	Collect Data	codeWarrior82	cd6f1824-802d-4d9f-a410-24c43a64a177
+collectData		1.0.7	101051	Collect Data	codeWarrior82	cd6f1824-802d-4d9f-a410-24c43a64a177
 CollectThemAll		1.2.2	101048 101049 101050	Collect Them All	Springpeace2575	75167780-fb8c-479c-86be-c0a208443b97
 CombatAlerts	207040	2.7.4	101051 101052	Code's Combat Alerts	code65536	fe065445-3217-4a76-8932-23a0a1c9c16c
 CombatBar	30706	v3.7.6	101050	Combat Bar	Bucketmore	e7fa5b62-6312-4a1b-80ea-b30ff284595a
@@ -260,7 +260,7 @@ ESOCSkillPointFinder	7	0.1.6	101051	Skill Point Finder	Khazaril	da73e1a0-38b3-44
 ESOFantasy	40.0.0	v5.0.4	2.5.3.0	Battle Ground Rating (BGR)	m1lkst3ak	b6cb7ba1-4505-427c-811d-0a008aeb4e79
 EsoKR	1022	10.22	101049 101050	EsoKR	Sharlikran	b15376ba-5e02-4e7a-b5f8-249f644ad1ac
 EsoLiveToolbar		1.1.3	101050	EsoLiveToolbar	Eldibabalo	cce864e9-8d4b-4b05-b635-c68b101420de
-ESOMaxx		1.3.4	101051	ESO Maxx	MaxxData	3c468395-8785-4af6-8f1b-166238ad8228
+ESOMaxx		1.3.5	101051	ESO Maxx	MaxxData	3c468395-8785-4af6-8f1b-166238ad8228
 EsoPL		1.0.24	101051	EsoPL - Spolszczenie	tomkolp	10a87c9d-556d-4389-8952-629b42b5a3bc
 esoReport		1.7.3	101051	eso Report	codeWarrior82	52e26019-7e65-4ad8-9af6-bfdf51ef2bce
 EsoTR		Rahaaden1.0.7	101049 101050 101051	Türkçe çeviri - ESOTR	XANTOSTR	56b19964-a32d-4e97-b922-6d446ff6b6fc
@@ -544,6 +544,7 @@ NGear-dev	44	44	101050 101051	NGear-dev	unacntble	842f6e57-44cf-436d-b2fb-b38615
 NodeRunner		0.2.1	101051 101052	Node Runner	SugaComa	5da3c77f-9566-4904-9300-ed2e31d03f07
 NoM0RErrors	101	1.0.1	101046	No More Errors	M0R	91c0799a-d1f2-46e3-9ef6-2c470d6869f6
 NoTargetFrame	110	Final version	101050	Hide Targetframe by JH	j.hhh	b1bf0d35-ce24-4850-a553-507da6b0e5e5
+Notefinder	4	1.0.0	101051 101052	Guild Note Finder	Vixen_Hunny	ff6bbd1a-9623-4404-abad-a9c5ada25cc0
 NotMyCrown		1.0.3	101050 101051	Not My Crown	SugaComa	bb44f8ff-3f48-426e-beb6-5a2272f70ddc
 NProgress	6	6	101050 101051	NProgress	unacntble	e7fb3635-63a3-4bf5-a669-428406309868
 NProgress-dev	5	5	101050 101051	NProgress-dev	unacntble	32a3f239-09f4-4ed7-8603-ca78b6cf3587
@@ -679,6 +680,7 @@ RempBuildSheet	153	0.1.53	101051	Remp Build Sheet	RempTrommel	56ce655e-0675-4ba0
 RempCleanCompass	10001	1.0.1	101051	Remp Clean Compass	RempTrommel	c066437d-42eb-4850-a564-c71975802347
 RempExpressionsTest	21	1.0.1	101050 101051	Remp Emote Wheel	RempTrommel	3be6d19f-ade3-4be2-8c1a-aec1b5eeb23d
 RempFurnitureStock	10000	1.0.0	101051	Remp Furniture Stock	RempTrommel	0f4cab92-6e08-41b7-a64c-1196ec0512a7
+RempGearCare	100	0.1.0	101051	Remp Gear Care	RempTrommel	07adfe25-78e9-4e1c-ad05-77eb06b95ba3
 ResearchTracker		1.2.1	101050	Research Tracker	Eldibabalo	54cf96b5-2fa3-481c-8c8f-80854b944e56
 ReticleRainbow		1.3	101049	Reticle Rainbow	FiNk3F13	30b30033-06cc-48b7-a0c6-7be8d27487cf
 RezAlert		1.0.13	101044	RezAlert	RipleyZepher	9d977c03-cdc6-45ef-99da-5dcd825ccfa1
@@ -827,6 +829,7 @@ VerticalBuffsDebuffs		1.9	101048 101049 101050 101051	VerticalBuffsDebuffs	user5
 VerticalCooldown	2	1.0.1	101047 101051	VerticalCooldown	Hopthings	d74c35db-4fb7-408b-9636-36bcb00a113e
 VestigeMirror		v1.0.1	101049	Vestige Mirror	Wrynch	76fce7e2-297a-472f-bdf6-3e80756e7e8c
 vigorTracker		1.0.7	101051	Vigor Tracker	codeWarrior82	2aa54bfe-011a-4602-830c-7304cc48ba5d
+VixenBugReport	10000	REMOVED AUTH REQ	101051 101052	Vixen Bug Report	Vixen_Hunny	e97ebb52-f64c-41e5-8d81-bfe950a286ef
 VixensGamedpadScene	10000	4.0.0	101049 101048	Vixen's Gamepad Scene	Vixen_Hunny	172f8b4f-bfe0-48c6-8108-584c738c28e3
 VotansFisherman		1.16.4	101051 101052	Votan's Fisherman	votan73	033f7a4a-8918-4753-be5b-2874afa50230
 VotansMiniMap		2.3.0	101051 101052	Votan's Minimap	votan73	afe5bbbc-a2e0-48de-965a-29eff222393f

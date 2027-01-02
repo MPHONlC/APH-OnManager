@@ -308,6 +308,20 @@
    "updatedAt": 1796053692,
    "version": "v1.9"
   },
+  "07adfe25-78e9-4e1c-ad05-77eb06b95ba3/RempGearCare": {
+   "addOnVersion": "100",
+   "addonId": "07adfe25-78e9-4e1c-ad05-77eb06b95ba3",
+   "apiVersion": "101051",
+   "author": "RempTrommel",
+   "dependsOn": "",
+   "downloads": 0,
+   "folder": "RempGearCare",
+   "isLibrary": "",
+   "optionalDependsOn": "",
+   "title": "Remp Gear Care",
+   "updatedAt": 1798861564,
+   "version": "0.1.0"
+  },
   "081b2e52-b426-454f-9be3-3a9a4aa5678f/Test": {
    "addOnVersion": "",
    "addonId": "081b2e52-b426-454f-9be3-3a9a4aa5678f",
@@ -3072,13 +3086,13 @@
    "apiVersion": "101051",
    "author": "MaxxData",
    "dependsOn": "LibHarvensAddonSettings",
-   "downloads": 235,
+   "downloads": 256,
    "folder": "ESOMaxx",
    "isLibrary": "",
    "optionalDependsOn": "",
    "title": "ESO Maxx",
-   "updatedAt": 1798771807,
-   "version": "1.3.4"
+   "updatedAt": 1798860541,
+   "version": "1.3.5"
   },
   "3c805ef7-47fe-43a7-b480-52342549e9f4/CustomCompassPins": {
    "addOnVersion": "137",
@@ -9848,13 +9862,13 @@
    "apiVersion": "101051",
    "author": "codeWarrior82",
    "dependsOn": "",
-   "downloads": 2,
+   "downloads": 8,
    "folder": "collectData",
    "isLibrary": "",
    "optionalDependsOn": "LibChatMessage",
    "title": "Collect Data",
-   "updatedAt": 1798769393,
-   "version": "1.0.2"
+   "updatedAt": 1798859555,
+   "version": "1.0.7"
   },
   "cda29292-5e10-4045-9219-10ff1a9444fe/MicToggle": {
    "addOnVersion": "1",
@@ -11298,6 +11312,20 @@
    "updatedAt": 1788989208,
    "version": "1.1.0"
   },
+  "e97ebb52-f64c-41e5-8d81-bfe950a286ef/VixenBugReport": {
+   "addOnVersion": "10000",
+   "addonId": "e97ebb52-f64c-41e5-8d81-bfe950a286ef",
+   "apiVersion": "101051 101052",
+   "author": "Vixen_Hunny",
+   "dependsOn": "LibAddonMenu-2.0>=44 LibHarvensAddonSettings",
+   "downloads": 14,
+   "folder": "VixenBugReport",
+   "isLibrary": "",
+   "optionalDependsOn": "",
+   "title": "Vixen Bug Report",
+   "updatedAt": 1798856311,
+   "version": "REMOVED AUTH REQ "
+  },
   "ea28fcab-28b2-43ca-addc-2547aa85a38f/TetsuQuietZone": {
    "addOnVersion": "10003",
    "addonId": "ea28fcab-28b2-43ca-addc-2547aa85a38f",
@@ -12334,6 +12362,20 @@
    "updatedAt": 1798674091,
    "version": "1.12.0"
   },
+  "ff6bbd1a-9623-4404-abad-a9c5ada25cc0/Notefinder": {
+   "addOnVersion": "4",
+   "addonId": "ff6bbd1a-9623-4404-abad-a9c5ada25cc0",
+   "apiVersion": "101051 101052",
+   "author": "Vixen_Hunny",
+   "dependsOn": "",
+   "downloads": 0,
+   "folder": "Notefinder",
+   "isLibrary": "",
+   "optionalDependsOn": "",
+   "title": "Guild Note Finder",
+   "updatedAt": 1798857037,
+   "version": "1.0.0"
+  },
   "ff73a91e-28b3-476c-be2b-ac5e47d079eb/LibHarvensAddonSettings": {
    "addOnVersion": "20203",
    "addonId": "ff73a91e-28b3-476c-be2b-ac5e47d079eb",
@@ -12521,6 +12563,12 @@
     "GoldStandard"
    ],
    "version": "v1.9"
+  },
+  "07adfe25-78e9-4e1c-ad05-77eb06b95ba3": {
+   "folders": [
+    "RempGearCare"
+   ],
+   "version": "0.1.0"
   },
   "080f12f0-6b90-43c7-b89f-352feee686e2": {
    "folders": [],
@@ -13628,7 +13676,7 @@
   },
   "384135b6-4bca-4589-8b05-ebf91afd43ee": {
    "folders": [],
-   "version": "0.0.631"
+   "version": "0.0.633"
   },
   "3880ed7f-304b-4af0-a403-83a982df9091": {
    "folders": [
@@ -13724,7 +13772,7 @@
    "folders": [
     "ESOMaxx"
    ],
-   "version": "1.3.4"
+   "version": "1.3.5"
   },
   "3c805ef7-47fe-43a7-b480-52342549e9f4": {
    "folders": [
@@ -16651,7 +16699,7 @@
    "folders": [
     "collectData"
    ],
-   "version": "1.0.2"
+   "version": "1.0.7"
   },
   "cda29292-5e10-4045-9219-10ff1a9444fe": {
    "folders": [
@@ -17302,6 +17350,12 @@
    ],
    "version": "1.1.0"
   },
+  "e97ebb52-f64c-41e5-8d81-bfe950a286ef": {
+   "folders": [
+    "VixenBugReport"
+   ],
+   "version": "REMOVED AUTH REQ "
+  },
   "ea28fcab-28b2-43ca-addc-2547aa85a38f": {
    "folders": [
     "TetsuQuietZone"
@@ -17761,6 +17815,12 @@
     "PBsKillLog"
    ],
    "version": "1.12.0"
+  },
+  "ff6bbd1a-9623-4404-abad-a9c5ada25cc0": {
+   "folders": [
+    "Notefinder"
+   ],
+   "version": "1.0.0"
   },
   "ff73a91e-28b3-476c-be2b-ac5e47d079eb": {
    "folders": [
